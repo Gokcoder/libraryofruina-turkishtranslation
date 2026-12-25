@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Streetlight Office</GroupName>
+  <Character ID="San">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Arkadaşlar, her zamanki gibi yavaş… ve dikkatli ilerleyelim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Fazla derin düşünmeyelim, yoksa tereddüt edebiliriz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Kendimizi fazla zorlamayalım, arkadaşlar.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">İyi iş çıkardınız, millet! Size güvenebileceğimi biliyordum.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Fazla sorun yaşamadan başardık. Kutlamak için Juli’nin yerine gidelim.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bunların hepsi benim suçum… Ekibimi bu kadar az bilgiyle buraya getirmemeliydim…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH" />
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">İkimizin de vazgeçemeyeceği şeyler var.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">…Bu tür işler… bana gerçekten göre değil.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Üzgünüm. Ama bunu yapmak zorundaydık. Halletmemiz gereken kendi meselelerimiz var…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Mars">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Soğukkanlılığımızı koruyup şu işi halledelim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bu kılıç saçma derecede büyük görünebilir ama savaşta savurmakta hiç zorlanmıyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Hıh, canavar olduklarını duymuştum ama sıradan insanlara benziyorlar.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bir kılıcın değeri tamamen onu kimin kullandığına bağlıdır.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Gördün mü patron? O öfkeli bezelye kafadan çok daha hızlıydım.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Biraz daha uğraşırsam başarabilirim sanmıştım…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Belki de ona hislerimi söylemeliydim.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH" />
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Aptal gibi etrafa savrulup duruyorsunuz, farkında değil misiniz?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Çocuk oyuncağı. Lulu bunun için amma mızmızlanıyor.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Çok yavaşsın. Hamlelerini baştan sona okuyabiliyordum.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Lulu">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Hey, çekil kenara! Aptal gibi dikilmeyi bırakıp benimle dövüşsene?!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Hadi, hadi! Hepinizi pataklayacağım!!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Tetikte olun. Gardımızı düşürmediğimiz sürece bunu kazanabiliriz.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Evet! Gördün mü patron? Çoook güvenilirim, değil mi?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Şuradaki Bay Torpil’in aksine işlerini tarzımla bitirdim~</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Göründüklerinden daha dişli çıktılar… İşler pek iyi görünmüyor, şimdilik geri çekiliyorum.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH" />
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Hıhım~ Benim için çocuk oyuncağı!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Evet, evet~ Sizin yerinize hepsinin icabına Lulu bakmalı zaten!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">“Küçük bezelyeler daha sert ısırır” lafını hiç duymuş muydun? Hayır mı? …Artık duymuş oldun.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="LuluAgain">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Gelin bakalım, bok herifler!!!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Ne kadar da yüzsüzce dikiliyorsunuz. İğrenç piçler…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Buraya öylece ölmeye gelmemişti… Sikeyim, bunların hepsi sizin suçunuz.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">İntikamını aldım, Mars. Aldığın pastanın bedelini ödemiş oldum, değil mi? ……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Seni aptal… Bu eziklerin seni alt etmesine nasıl izin verdin…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Böyle gidemem… Ben de burada aynı şekilde ölemem!!!</BattleDialog>
+      <BattleDialog ID="DEATH_1">O piçlerin… kafataslarını ezmem lazım…!</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Biri düştü. Dikkatimi toplamam lazım.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…Başkalarını düşünecek lüksüm yok.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Mars öyle ölebileceğini bile bile savaşmaya devam etti. Onun cesaretinden aşağı kalamam.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Hepsi sizin suçunuz. Sizin yüzünüzden olmasaydı Mars ölmeyecekti!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Gördün mü? Sizin gibilerden çok daha güçlüyüm!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Burada durmayacağım!!!</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Evet, sen… Kafatasını ortadan ikiye yaracağım.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">AAAARRRRRGH!!!! Kapa çeneni!!! Seni kendi ellerimle döve döve öldüreceğim…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">Evet… O kişi sen olmalısın. O piçlerin lideri.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_3">Kapa çeneni!!!</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

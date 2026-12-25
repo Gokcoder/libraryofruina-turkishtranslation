@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<localize>
+  <text id="BattleUI_StartBattle_Act">Sahne {0}</text>
+  <text id="BattleUI_StartBattle_WaveInfo">Perde {0}</text>
+  <text id="BattleUI_Victory_Floor">{0} üzerinde {1}. Perde'nin perdeleri kapanıyor</text>
+  <text id="BattleUI_Victory_Final">{0} Reception'ı için perde kapanışı</text>
+  <text id="BattleUI_Defeat_Floor">{0} üzerinde {1}. Perde yarıda kesildi</text>
+  <text id="BattleUI_Defeat_Final">{0} Reception'ı sonuçlandı</text>
+  <text id="BattleUI_HideCard">Gizle</text>
+  <text id="BattleUI_ShowCard">Göster</text>
+  <text id="BattleUI_GetBook">{0} Elde Edildi</text>
+  <text id="BattleUI_Abnormality">Abnormality</text>
+  <text id="BattleUI_Light">Light</text>
+  <text id="BattleUI_Ability">Etki</text>
+  <text id="BattleUI_Passive">Pasif Yetenek</text>
+  <text id="BattleUI_SelectAbnormality">Abnormality Page Seç</text>
+  <text id="BattleUI_Get_Emotion_Positive">Pozitif Duygu Birikti</text>
+  <text id="BattleUI_Get_Emotion_Negative">Negatif Duygu Birikti</text>
+  <text id="BattleUI_Quick_Mode">Hızlı Mod</text>
+  <text id="BattleUI_MaxValue">Maksimum Hasar!</text>
+  <text id="BattleUI_Breaked">Stagger!</text>
+  <text id="BattleUI_SpeedDiceBonus">Hız Farkı Bonusu</text>
+  <text id="BattleUI_Deflect">Savuşturuldu!</text>
+  <text id="BattleUI_StartBattle_CreatureInfo">{0}</text>
+  <text id="BattleUI_Victory_Creature">{0} Bastırılması Tamamlandı</text>
+  <text id="BattleUI_Defeat_Creature">{0} Bastırılması Başarısız</text>
+
+  <text id="BattleUI_EmotionLevel">Emotion Level</text>
+
+  <text id="BattleUI_Selectegocard">E.G.O Page Seç</text>
+
+  <text id="BattleUI_DiceTypeBonus">Tür Avantajı Gücü +{0}</text>
+
+  <text id="BattleUI_EmotionLevel_AddMaxPlayPoint">Maks. Light +1</text>
+  <text id="BattleUI_EmotionLevel_AddSpeedDice">Hız Zarı Sayısı +1</text>
+  <text id="BattleUI_EmotionLevel_AddDrawNum">Bir Sahne'de iki veya daha fazla Combat Page oynadıktan sonra, sonraki Sahne'de ek bir sayfa çek</text>
+
+
+  <text id="BattleUI_Book_DropProb">{0}: %{1}</text>
+  <text id="BattleUI_Book_DropNum">{0} kopya</text>
+
+  <text id="BattleUI_Speed_Max">Maks. Hız</text>
+
+  <text id="BattleUI_debuf">Durum Etkisi</text>
+</localize>

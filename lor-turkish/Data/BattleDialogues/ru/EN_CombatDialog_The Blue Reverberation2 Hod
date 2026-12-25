@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>The Blue Reverberation2 Hod</GroupName>
+  <Character ID="H_G_Greta">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Hahhaha! Malzemeleri hazırlama vakti mi geldi?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Orada ne ilginç malzemeler var öyle!</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Diğerlerinin durumu nasıl acaba!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Eh… Burada gerçek bir lezzetle karşılaştım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH" />
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Ah, bu kötü oldu… Yani onları hemen oracıkta pişiremiyor muyum?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Ezik! Seni tek lokmada yutabilirim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Pek de ferahlatıcı bir tadı yokmuş! Dürüst olmak gerekirse.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Bu bana taze bir ilham patlaması veriyor!</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_G_Hod">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Hepinizi izleyerek çok şey öğrendim.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY" />
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Biraz olsun yardımım dokunabildiyse.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Ben hâlâ iyiyim… Ya siz?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…Bundan kurtulmanın iyi bir yolunu bulmalıyız.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">E-evet, iyiyim. Pes etmeyeceğim!</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Hayallerini yıkmak istememiştim. Sadece…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_G_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Hod Hanım. İyi olacak mısınız?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY" />
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Bunu hak etmiştim.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Olamaz… …Dikkatli olmazsak daha da dezavantajlı duruma düşeceğiz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bizi henüz köşeye sıkıştırmadı.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Hareketlerini okumalıyız…</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">…Görünüşe göre bu rakibin üstesinden gelmeyi başardık.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_G_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bizim kendimiz için endişelenmemiz gerek.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY" />
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Henüz… pek yardımım dokunamadı…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Soğukkanlılığımızı korumalı… ve devam etmeliyiz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Ne büyük bir vahşet…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bu en kötünün de kötüsü değil… sanırım…?</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Bununla başa çıkabildik, çok şükür…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_G_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Diğer Floor'lar için endişeleniyorum… Hepsi iyi olacak mı acaba…?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Sanırım… yapabileceğim kadarını yaptım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Üzgünüm. Artık senin için yapabileceğim bir şey yok…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Dikkat etmezsem, yakında… ben de…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Gidişat henüz tersine dönmedi…</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Onu durdurmak için kendimizi toparladık…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_G_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bunun kaç tane ağzı var böyle…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY" />
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Kahretsin… Dikkatsiz davrandım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Daha dikkatli olmalı ve yolundan çekilmeliyiz…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Şu köpekbalığı kız… Biraz fazla pervasız davranmıyor mu?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bizi gerçekten avlanacak yiyecek olarak mı görüyor…?</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Of… Şu devasa silahı biraz korkutucuydu.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

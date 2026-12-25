@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PassiveDescRoot>
+  <PassiveDesc ID="1301011">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Bunların Maliyeti 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1301012">
+    <Name>Dağlayan Kılıç</Name>
+    <Desc>Aşırı Isınmış haldeyken: Vuruşta hedefe 1 Burn uygula ve darbe alındığında saldırgana 1 Burn uygula.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1301013">
+    <Name>Dağlayan Kılıç</Name>
+    <Desc>Aşırı Isınmış haldeyken: Vuruşta hedefe 1 Burn uygula ve darbe alındığında saldırgana 1 Burn uygula.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1301014">
+    <Name>Alev Almış Bir Kılıç</Name>
+    <Desc>Vuruşta hedefe 1 Burn uygula ve darbe alındığında saldırgana 1 Burn uygula.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="1301015">
+    <Name>Soğumuş Kalp</Name>
+    <Desc>Burn'den hasar almaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1301016">
+    <Name>Köz Kılıcı</Name>
+    <Desc>Combat Page'ler ile Burn uygularken +1 ek yük uygula.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1301017">
+    <Name>Tavlanmış Tutku</Name>
+    <Desc>Emotion Level her yükseldiğinde, kendisi dahil tüm karakterlere 3 Burn uygula.\nMevcut Emotion Level'ın yarısı kadar Güç kazan (Aşağı yuvarlanır)</Desc>
+  </PassiveDesc>
+    <PassiveDesc ID="1301018">
+    <Name>Aşırı Isınma</Name>
+    <Desc>Sahne başında karakterde 15 veya daha fazla Burn varsa Aşırı Isınmış hale geçer; saldırılarla daha fazla hasar verir ancak Stagger hasarına karşı daha savunmasız hale gelir.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="1301019">
+    <Name>Çatırdayan Kalp</Name>
+    <Desc>HP, Maks. HP'nin %60'ının altına düşmez. Stagger olduğunda bir sonraki aşamaya geçer, dirençleri değiştirir ve üzerindeki tüm durum etkilerini temizler.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="1301030">
+    <Name>Yitip Gitmiş Zihin</Name>
+    <Desc>Bir Konuşmayan Çocuk yenildiğinde, sonraki Sahne o ana kadar alt edilen Konuşmayan Çocuk sayısı kadar Güç kaybet.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1301032">
+    <Name>Cızırdayan Kalp</Name>
+    <Desc>HP, Maks. HP'nin %30'unun altına düşmez. Stagger olduğunda bir sonraki aşamaya geçer, dirençleri değiştirir ve üzerindeki tüm durum etkilerini temizler.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="1301021">
+    <Name>Yakılmış Kalp</Name>
+    <Desc>Burn'den yarı yarıya daha az hasar alır. Ortaya çıktığı Sahneden sonraki Sahneden itibaren her Sahne 1 Strength ve Endurance kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1301022">
+    <Name>Aşırı Isınma</Name>
+    <Desc>Sahne başında karakterde 15 veya daha fazla Burn varsa Aşırı Isınmış hale geçer; saldırılarla daha fazla hasar verir ancak Stagger hasarına karşı daha savunmasız hale gelir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1301023">
+    <Name>Tutuşma</Name>
+    <Desc>Aşırı Isınmış haldeyken: Her Sahne 3 Fragile kazan ve vuruşta hedefe 1 Burn uygula. Ayrıca farklı bir Combat Page seti kullanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="1401011">
+    <Name>Ödünç Alınmış Közler</Name>
+    <Desc>Hayattayken, müttefiklerin her çarpışmada oynadığı ilk Saldırı zarı vuruşta 1 Burn uygular.\nÖlümünden sonra, müttefikler darbe aldığında 1 Burn alır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1401012">
+    <Name>Süper Isınma</Name> 
+    <Desc>Sahne başında karakterde 10 veya daha fazla Burn varsa Aşırı Isınmış hale geçer ve daha fazla hasar verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1401014">
+    <Name>Kavurucu Çaresizlik</Name>
+    <Desc>Her 3 Sahnede bir: Ele 'Kavurucu Çaresizlik' eklenir ve aynı Sahne içinde kullanılır.</Desc>
+  </PassiveDesc>&gt;
+  <PassiveDesc ID="1401017">
+    <Name>Kısıtlamalar</Name>
+    <Desc>Üzerinde 3 veya daha fazla 'Kısıtlama' yükü bulunan bir hedefe vurulduğunda, hedefi sonraki Sahne için Hareketsiz Bırak.</Desc>
+  </PassiveDesc>&gt;
+</PassiveDescRoot>

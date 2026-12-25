@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleEffectTextRoot>
+  <effectTextList>
+        
+    
+    <BattleEffectText ID="ForbidRecovery">
+      <Name>İyileşme Engeli</Name>
+      <Desc>{0} Sahne boyunca HP veya Stagger Resist yenileyemez.</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="ArgaliaUpsurge">
+      <Name>Emozioni Intensificantesi</Name>
+      <Desc>Sahne başında {0} Strength ve Endurance kazanır.</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="PlutoUnfairProtect">
+      <Name>Adaletsiz Sözleşme: Savunma</Name>
+      <Desc>Şu anda elinde 'Adaletsiz Karşılık: Savunma' bulunuyor</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="PlutoUnfairAtk">
+      <Name>Adaletsiz Sözleşme: Saldırı</Name>
+      <Desc>Şu anda elinde 'Adaletsiz Karşılık: Saldırı' bulunuyor</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="PlutoUnfairLight">
+      <Name>Adaletsiz Sözleşme: Light</Name>
+      <Desc>Şu anda elinde 'Adaletsiz Karşılık: Light' bulunuyor</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="onlypage_eileen_Keyword">
+      <Name>Eileen'e Özel Page</Name>
+      <Desc>Yalnızca Eileen'in Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_oswald_Keyword">
+      <Name>Oswald'a Özel Page</Name>
+      <Desc>Yalnızca Oswald'ın Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_greta_Keyword">
+      <Name>Greta'ya Özel Page</Name>
+      <Desc>Yalnızca Greta'nın Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_bremen_Keyword">
+      <Name>Bremen'e Özel Page</Name>
+      <Desc>Yalnızca Bremen'in Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_jaeheon_Keyword">
+      <Name>Jae-heon'a Özel Page</Name>
+      <Desc>Yalnızca Jae-heon'un Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+    
+  </effectTextList>  
+</BattleEffectTextRoot>

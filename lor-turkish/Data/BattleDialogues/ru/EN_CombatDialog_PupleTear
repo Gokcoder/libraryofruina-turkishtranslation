@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>PupleTear</GroupName>
+  <Character ID="PupleTear">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Pekâlâ… Becerilerinizi sınayayım mı?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bakalım Library ne kadar büyümüş.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Vaktimiz olduğuna göre, yavaştan ısınalım.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Daha fazlasını umuyordum ama sanırım henüz o seviyeye gelmemişsiniz…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Oldukça eğlenceliydi. Amaaa… Sanırım henüz tam olarak hazır değilsiniz.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Güzel… Yavaş ama istikrarlı bir şekilde güçleniyorsunuz.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Hâlâ kendini çözebilmiş değilsin, değil mi?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Hm, beklentilerimin altındaydı.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bana karşı bu kadar uzun süre dayanarak harika bir iş çıkardın. Yine de yazık oldu.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Bir dahaki karşılaşmamızda daha hazırlıklı olmalısın, evlat?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Oldukça iyisin. Bir dövüşte bu kadar baskı altında kalmayalı uzun zaman olmuştu.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_5">Vay canına, sesin de ne kadar kendinden emin çıkıyordu… Gerçekten elinden gelenin en iyisi bu muydu?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="PupleTear_MeetBinah">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Eh… Burada olman hiç şaşırtıcı değil.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Seni daha önce birkaç kez görmüştüm, yani…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Öyle bir varlıkla bile hiçbir farkı yoktu.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Haha… Kesinlikle ilginç…</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Bu sefer işlerin farklı olacağını düşünmüştüm.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="PupleTear_MeetGebura">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Seni gerçekten Kali ile aynı varlık olarak göremem, değil mi?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bakalım öğretilerimi hatırlıyor musun… Bana göstermeye ne dersin?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Kali. Öğrencilerinle başa çıkmak kesinlikle biraz zordu.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">İyi hatırlıyorsun…</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Gücünün eskisi gibi olmayacağını tahmin etmiştim…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="PupleTear_MeetRoland">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Cık cık, kıpırdama ve tek kelime bile etme.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Görüyorum ki fena gitmiyorsun.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Gerçekten elinden gelenin en iyisi bu muydu?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Evet. Seni buraya göndermenin zahmetime değdiğini bana gösterdin.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Hadi ama… Çok yumuşamışsın.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Binah_MeetPupleTear">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Elbette. Ben de seni tanıyorum.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Beklendiği gibi… Hayret etmekten kendimi alamıyorum.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Hüneri, dayanabileceğinin çok ötesindeydi.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Sorun değil. Huzur içinde dinlenebilirsin.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Yine de etkileyici bir süre dayandın.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Gebura_MeetPupleTear">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">…Anlamsız şeyler söylemekle uğraşmayacağım.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Güçlü. Ve onda bana benzeyen bir şey var…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Geri kalanınız buna daha uzun süre dayanabilir, değil mi?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…Bir Color da o kadar farklı değilmiş.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Sabırsızlanma. Öyle yaparsan sadece daha fazla hata yaparsın.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Roland_MeetPupleTear">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">…Hah.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">…Beni görmeye endişelendiğin için geldiysen, boşuna zahmet etmişsin.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Cesaretin kırılmasın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Devam edelim.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

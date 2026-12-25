@@ -1,0 +1,454 @@
+<?xml version='1.0' encoding='utf-8'?>
+<localize xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<text id="ui_manual_title_1">Invitation</text>
+	<text id="ui_manual_title_2">Reception</text>
+	<text id="ui_manual_title_3">Kütüphane</text>
+	<text id="ui_manuals_subtitle_1_1">Kırmızı Invitation Gönderme</text>
+	<text id="ui_manuals_subtitle_1_2">Genel Invitation Gönderme</text>
+
+	<text id="ui_manuals_subtitle_2_1">Reception'a Hazırlanma</text>
+	<text id="ui_manuals_subtitle_2_2">Savaşın Temelleri</text>
+
+	<text id="ui_manuals_subtitle_2_3">Reception Süreci</text>
+	<text id="ui_manuals_subtitle_2_4">Duygu ve Abnormality'ler</text>
+	<text id="ui_manuals_subtitle_2_5">Reception Sonu</text>
+	<text id="ui_manuals_subtitle_2_6">Page Türleri</text>
+
+	<text id="ui_manuals_subtitle_3_1">Page Edinme</text>
+	<text id="ui_manuals_subtitle_3_2">Librarian'ları Donatma</text>
+	<text id="ui_manuals_subtitle_3_3">Kütüphane'nin Gelişimi</text>
+	<text id="ui_manuals_subtitle_3_4">Hikayeyi İnceleme</text>
+
+	<text id="ui_manuals_subsubtitle_1_1_1">Guest Seçimi</text>
+	<text id="ui_manuals_subsubtitle_1_1_2">Book Yerleştirme Ⅰ</text>
+	<text id="ui_manuals_subsubtitle_1_1_3">Book Yerleştirme Ⅱ</text>
+	<text id="ui_manuals_subsubtitle_1_1_4">Invitation Gönderme</text>
+	<text id="ui_manuals_subsubtitle_1_2_1">Genel Invitation Gönderme</text>
+	<text id="ui_manuals_subsubtitle_2_2_1">Combat Page Nedir?</text>
+	<text id="ui_manuals_subsubtitle_2_3_1">Hız Zarlarını Atma</text>
+	<text id="ui_manuals_subsubtitle_2_3_2">Combat Page Seçimi</text>
+	<text id="ui_manuals_subsubtitle_2_3_3">Savaşı Başlatma</text>
+	<text id="ui_manuals_subsubtitle_2_3_4">Zar Atma</text>
+	<text id="ui_manuals_subsubtitle_2_3_5">Tek Taraflı Saldırılar</text>
+	<text id="ui_manuals_subsubtitle_2_3_6">Clash Ⅰ</text>
+	<text id="ui_manuals_subsubtitle_2_3_7">Clash Ⅱ</text>
+	<text id="ui_manuals_subsubtitle_2_3_8">Stagger</text>
+	<text id="ui_manuals_subsubtitle_2_3_9">Book Çözümleme</text>
+	<text id="ui_manuals_subsubtitle_2_3_10">Dirençler</text>
+	<text id="ui_manuals_subsubtitle_2_4_1">Duyguları Yükseltme Ⅰ</text>
+	<text id="ui_manuals_subsubtitle_2_4_2">Duyguları Yükseltme Ⅱ</text>
+	<text id="ui_manuals_subsubtitle_2_4_3">Takım Emotion Level'ı</text>
+	<text id="ui_manuals_subsubtitle_2_4_4">Abnormality Page'ler</text>
+
+	<text id="ui_manuals_subsubtitle_2_5_1">Sahne Ardına Sahne</text>
+	<text id="ui_manuals_subsubtitle_2_5_2">Sahne Oyunu</text>
+	<text id="ui_manuals_subsubtitle_2_5_3">Final</text>
+
+	<text id="ui_manuals_subsubtitle_2_6_1">Yakın Dövüş</text>
+	<text id="ui_manuals_subsubtitle_2_6_2">Menzilli</text>
+	<text id="ui_manuals_subsubtitle_2_6_3">Karşı Saldırı</text>
+	<text id="ui_manuals_subsubtitle_2_6_4">Toplu Saldırı</text>
+	<text id="ui_manuals_subsubtitle_2_6_5">Toplu Saldırı Özellikleri</text>
+	<text id="ui_manuals_subsubtitle_2_6_6">Toplu - Bireysel</text>
+	<text id="ui_manuals_subsubtitle_2_6_7">Toplu - Toplam</text>
+
+	
+	<text id="ui_manuals_subsubtitle_2_6_1_1">Yakın Dövüş Page Simgesi</text>
+	<text id="ui_manuals_subsubtitle_2_6_1_2">- Daha yaygın olan Combat Page türüdür.
+- Bir Yakın Dövüş Page'i bir Menzilli Page ile Clash'e girdiğinde, Saldırı zarı rakibin Saldırı zarını Clash'te yense bile Menzilli rakibe anında hasar veremez.
+Ancak Yakın Dövüş zarı, Clash'i kazandığında korunur ve tekrar kullanılmak üzere zar kuyruğunun sonuna taşınır.</text>
+
+	<text id="ui_manuals_subsubtitle_2_6_2_1">Menzilli Page Simgesi</text>
+	<text id="ui_manuals_subsubtitle_2_6_2_2">- Menzilli Page'ler, Hız'dan bağımsız olarak *her zaman* Yakın Dövüş'ten önce oynanır.
+- Uzaktan saldırı gerçekleştiren daha nadir Combat Page'lerdir.
+- Bir Menzilli Page'in Saldırı zarı, bir Yakın Dövüş Page'inin Saldırı zarına karşı Clash'i kaybetse bile Menzilli kullanıcı anında hasar almaz.
+- Ancak bu durumda rakibin Yakın Dövüş zarı korunur ve tekrar kullanılmak üzere zar kuyruğunun sonuna taşınır.</text>
+
+	<text id="ui_manuals_subsubtitle_2_6_3_1">Karşı Saldırı Zarları</text>
+	<text id="ui_manuals_subsubtitle_2_6_3_2">Karşı Saldırı zarları sarı renkte gösterilir.
+Bu zarlar, bir düşman tek taraflı saldırı girişiminde bulunana kadar saklanır.
+Bir Karşı Saldırı zarı Clash'i kazanırsa, rakibin Combat Page'inde hâlâ zar kaldığı sürece yeniden kullanılır.</text>
+	<text id="ui_manuals_subsubtitle_2_6_4_1">Toplu Saldırı Page Simgesi</text>
+	<text id="ui_manuals_subsubtitle_2_6_4_2">&lt;color=#ff5622ff&gt;‘Combat Page’&lt;/color&gt; üzerindeki simge, bunun bir Toplu Saldırı Page'i olduğunu gösterir.
+- Bir Toplu Saldırı Page'i ile hedef seçtiğinizde,
+diğer her düşman için otomatik olarak rastgele bir Hız zarı hedeflenir.</text>
+
+	<text id="ui_manuals_subsubtitle_2_6_5_1">Toplu Saldırı Page'leri, Hız'dan bağımsız olarak *her zaman* Yakın Dövüş ve Menzilli Page'lerden önce oynanır.
+Toplu Saldırı Page'inin zar sonuçları, hedeflenen Hız zarlarındaki Combat Page'lerin zar sonuçlarıyla karşılaştırılır; Toplu Saldırı'dan daha düşük zar atan hedefler hasar alır ve zarları yok edilir.</text>
+
+	<text id="ui_manuals_subsubtitle_2_6_6_1">İki tür Toplu Saldırı Page'i vardır: &lt;color=#ff5622ff&gt;‘Bireysel’&lt;/color&gt; ve &lt;color=#ff5622ff&gt;‘Toplam’&lt;/color&gt;. &lt;color=#ff5622ff&gt;‘Bireysel’&lt;/color&gt; Toplu Saldırılar, hedeflenen Hız zarlarındaki Combat Page'in her bir zarının sonucuyla sırayla karşılaştırılır (Karşı Saldırı Zarları hariç).</text>
+	<text id="ui_manuals_subsubtitle_2_6_7_1">&lt;color=#ff5622ff&gt;‘Toplam’&lt;/color&gt; Toplu Saldırılar, hedeflenen Hız zarlarındaki Combat Page'in zar sonuçlarının toplamıyla karşılaştırılır. (Karşı Saldırı Zarları hariç)</text>
+
+	<text id="ui_manuals_subsubtitle_3_1_1">Book Yakma Ⅰ</text>
+	<text id="ui_manuals_subsubtitle_3_1_2">Book Yakma Ⅱ</text>
+	<text id="ui_manuals_subsubtitle_3_1_3">Yakma Ganimetleri</text>
+	<text id="ui_manuals_subsubtitle_3_1_4">Page Türleri</text>
+	<text id="ui_manuals_subsubtitle_3_1_5">Page Dereceleri</text>
+	<text id="ui_manuals_subsubtitle_3_2_1">Kütüphane Arayüzü Bilgisi</text>
+	<text id="ui_manuals_subsubtitle_3_2_2">Karakter Arayüzü Bilgisi</text>
+	<text id="ui_manuals_subsubtitle_3_2_3">Key Page Kuşanma</text>
+	<text id="ui_manuals_subsubtitle_3_2_4">Combat Page Düzenleme</text>
+	<text id="ui_manuals_subsubtitle_3_2_5">Battle Symbol'leri Kuşanma</text>
+	<text id="ui_manuals_subsubtitle_3_2_6">Librarian Özelleştirme</text>
+	<text id="ui_manuals_subsubtitle_3_2_7">Pasif Aktarımı Ⅰ</text>
+	<text id="ui_manuals_subsubtitle_3_2_8">Pasif Aktarımı Ⅱ</text>
+	<text id="ui_manuals_subsubtitle_3_3_1">Floor Realization'ı Yükseltme</text>
+	<text id="ui_manuals_subsubtitle_3_3_2">Abnormality Savaşları</text>
+	<text id="ui_manuals_subsubtitle_3_3_3">Library'yi Yüceltme</text>
+	<text id="ui_manuals_subsubtitle_3_3_4">Yeni Floor'lar Açma</text>
+	<text id="ui_manuals_subsubtitle_3_4_1">Patron Librarian'ların Sahneleri</text>
+	<text id="ui_manuals_subsubtitle_3_4_2">Ana Hikaye Bölümlerini İzleme</text>
+	<text id="ui_manuals_subsubtitle_3_4_3">Page'leri ve Book'ları Okuma</text>
+
+	
+	<text id="ui_manuals_subsubtitle_1_1_1_1">1. Adım: Invitation menüsünden davet etmek istediğiniz Guest'leri logolarına göre seçin (henüz karşılamadıysanız ‘?’ simgesini seçin).</text>
+	<text id="ui_manuals_subsubtitle_1_1_1_4">Reception, sevgili Guest'lerinize bir ‘Invitation’ göndererek başlar.
+Hikayeyi ilerletecek bir ‘Red Invitation’ göndermek için aşağıdaki adımları (sonraki sayfalarda 1-5) izleyin.</text>
+	<text id="ui_manuals_subsubtitle_1_1_2_1">2. Adım: Büyütülmüş menüden Guest'leri davet etmek istediğiniz bölümün simgesine tıklayın.</text>
+	<text id="ui_manuals_subsubtitle_1_1_2_2">3. Adım: Bir bölüm seçtiğinizde, gereken Book'ların listesi Invitation üzerinde gösterilir.
+Listedeki yuvalara tıklayın.</text>
+	<text id="ui_manuals_subsubtitle_1_1_3_1">4. Adım: ‘Books of the Day’ için gereken Book'ları seçin.</text>
+	<text id="ui_manuals_subsubtitle_1_1_4_1">5. Adım: Invitation'ı hazırlayıp tamamlamak için ‘Send Invitation’ düğmesine basın.</text>
+	<text id="ui_manuals_subsubtitle_1_1_4_2">6. Adım: Beklenen Guest'lerinize Invitation'ı göndermek için altın düğmeye tıklayın.</text>
+	<text id="ui_manuals_subsubtitle_1_1_4_3">Guest'lerinizi ilk kez davet ettiğinizde ayrıntıları görüntülenemez.
+
+Onlarla bir kez savaştıktan sonra savaşla ilgili bilgilerini görebilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_1_2_1_1">General Invitation'lar, hikayeyi ilerletmeyecek önemsiz Guest'lere gönderilir.
+Ancak Library'yi büyütmeye yardımcı olacak kaynaklar sağlayabilirler.
+
+General Invitation göndermek için aşağıdaki adımları (1-2) izleyin.</text>
+	<text id="ui_manuals_subsubtitle_1_2_1_2">1. Adım: Boş bir ‘Register Book’ yuvasına tıklayarak ‘Books of the Day’ olarak kaydetmek istediğiniz *herhangi* bir Book'u seçin.
+(Miktarı/derecesi fark etmez.)
+Not: Bir Red Invitation (hikaye karakterleri) için kullanılan Book kombinasyonunu koyarsanız bunun yerine eşleşen Guest'ler davet edilir.</text>
+	<text id="ui_manuals_subsubtitle_1_2_1_3">2. Adım: Guest'leri davet etmek için ‘Send’ düğmesine basın.</text>
+	<text id="ui_manuals_subsubtitle_1_2_1_4">General Invitation'larda ilgi gösterecek Guest türleri, kaydettiğiniz Book'ların değerine bağlıdır.</text>
+
+
+	<text id="ui_manuals_subsubtitle_2_2_1_1">Combat Page'ler ve zarları, Reception'ın temel bileşenleridir.</text>
+	<text id="ui_manuals_subsubtitle_2_2_1_2">Bu metin, Page'in genellikle &lt;color=#ff5622ff&gt;kullanıldığında etkinleşen&lt;/color&gt; yeteneğini açıklar.</text>
+	
+	<text id="ui_manuals_subsubtitle_2_2_1_3">Savaşta her biri farklı bir hasar türüne karşılık gelen &lt;color=#ff5622ff&gt;3 tür Offensive zar&lt;/color&gt; bulunur.
+  
+Bu simge ‘Slash’ hasar türünü temsil eder; bu simgeye sahip bir Offensive zar oynandığında Slash türü bir saldırı gerçekleştirilir.
+	
+Aynı şekilde, ‘Pierce’ simgesine sahip bir Offensive zar oynamak Pierce türü bir saldırı gerçekleştirir.
+	
+Son olarak, ‘Blunt’ simgesine sahip bir Offensive zar oynamak Blunt türü bir saldırı gerçekleştirir.</text>
+
+	<text id="ui_manuals_subsubtitle_2_3_1_1">Yeni bir Scene başladığında Speed zarlarını atmak için Boşluk tuşuna basın.
+(Veya ekranın üst-orta kısmındaki şık logo düğmesine tıklayabilirsiniz.)
+
+Bir karakterin her Scene'de kullanabileceği Combat Page sayısı, &lt;color=#ff5622ff&gt;sahip olduğu Speed zarı sayısına&lt;/color&gt; bağlıdır.
+
+Daha yüksek Speed zarı atan karakterler:
+- Önce hareket eder.
+- Daha düşük Speed'e sahip düşmanların hedefini &lt;color=#ff5622ff&gt;kendilerine yönlendirebilir&lt;/color&gt;.</text>
+  
+  <text id="ui_manuals_subsubtitle_2_3_1_1_pad">Yeni bir Scene başladığında Speed zarlarını atmak için [4] tuşuna basın.
+(Veya ekranın üst-orta kısmındaki şık logo düğmesine tıklayabilirsiniz.)
+
+Bir karakterin her Scene'de kullanabileceği Combat Page sayısı, &lt;color=#ff5622ff&gt;sahip olduğu Speed zarı sayısına&lt;/color&gt; bağlıdır.
+
+Daha yüksek Speed zarı atan karakterler:
+- Önce hareket eder.
+- Daha düşük Speed'e sahip düşmanların hedefini &lt;color=#ff5622ff&gt;kendilerine yönlendirebilir&lt;/color&gt;.</text>
+  
+	<text id="ui_manuals_subsubtitle_2_3_2_1">#3. Librarian'ın seçilen Page ile hedef almasını istediğiniz Guest'in Zarına tıklayın.
+
+İmleci düşmanın zarının üzerine getirmek, hangi hamleleri kullanmayı planladığını da gösterir.</text>
+	<text id="ui_manuals_subsubtitle_2_3_2_2">#1. Librarian'ın Speed zarına tıklayın.
+Ayrıca, seçtiğiniz Page'i iptal etmek için parlayan bir Speed zarına sağ tıklayabilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_2_3_2_3">#2. Elindeki Combat Page'lerden kullanmak için birini seçin.</text>
+	<text id="ui_manuals_subsubtitle_2_3_2_4" xsi:nil="true" />
+	<text id="ui_manuals_subsubtitle_2_3_2_5">Bir Librarian bir Page kullandığında, &lt;color=#ff5622ff&gt;maliyetine eşit miktarda ‘Light’&lt;/color&gt; harcanır.
+Light her Scene'in başında 1 yenilenir.</text>
+	<text id="ui_manuals_subsubtitle_2_3_3_1">Hedef kontrol düğmelerine tıklamak, Guest'lerin ve Librarian'ların hedeflerine genel bir bakış sunar.
+(Soldan: Kırmızı - Guest Hedefleri; Sarı - Clash'ler; Yeşil - Librarian Hedefleri.)</text>
+	<text id="ui_manuals_subsubtitle_2_3_3_2">Savaşı başlatmak için ‘Begin Scene’ düğmesine tıklayın
+veya Boşluk tuşuna basın.</text>
+  <text id="ui_manuals_subsubtitle_2_3_3_2_pad">Savaşı başlatmak için ‘Begin Scene’ düğmesine tıklayın
+veya [[4]] tuşuna basın.</text>
+	<text id="ui_manuals_subsubtitle_2_3_3_3">&lt;color=#ff5622ff&gt;Seçtiğiniz Page'i iptal etmek&lt;/color&gt; için parlayan bir Speed zarına sağ tıklayabilirsiniz.</text>
+  <text id="ui_manuals_subsubtitle_2_3_3_3_pad" />
+  
+	<text id="ui_manuals_subsubtitle_2_3_3_4">Hızlı Modu AÇMAK/KAPATMAK için buraya tıklayın.
+Hızlı Mod KAPALI olduğunda zarlar manuel olarak atılır.</text>
+	<text id="ui_manuals_subsubtitle_2_3_4_1">Savaş aşaması başladığında her karakter eylem için hedefine yaklaşır.
+Hareket hızları, attıkları Speed zarlarına bağlıdır.
+
+Karakterler hedeflerine ulaştıklarında eylemlerine başlar.</text>
+	<text id="ui_manuals_subsubtitle_2_3_4_2">Karakterler eylemlerini Combat Page'lerinin zarlarını kullanarak gerçekleştirir.
+Zar türlerine bağlı olarak karakter ya saldırır ya da savunma yapar.
+
+Her eylemin sonucu zar atışlarına göre belirlenir.</text>
+	<text id="ui_manuals_subsubtitle_2_3_4_3">Atışlar belirlendikten sonra karakterler, atış sonucuna göre hasar verir veya rakibinin saldırısını engeller.
+Hedefin başkasının eylemine &lt;color=#ff5622ff&gt;karşılık verecek zarı olup olmamasına göre&lt;/color&gt; işler farklı gelişir.</text>
+
+	<text id="ui_manuals_subsubtitle_2_3_7_1">Block Zarı</text>
+	<text id="ui_manuals_subsubtitle_2_3_7_2">&lt;Offensive zarlara karşı Clash kazanma&gt;
+Hasarı tamamen engeller.
+Saldırgana değer farkı kadar Stagger hasarı verir.
+
+&lt;Offensive zarlara karşı Clash kaybetme&gt;
+Gelen hasarı zar değeri kadar azaltır.
+
+&lt;Defensive zarlara karşı Clash kazanma&gt;
+Zar değerine eşit Stagger hasarı verir.</text>
+	<text id="ui_manuals_subsubtitle_2_3_7_3">Evade Zarı</text>
+	<text id="ui_manuals_subsubtitle_2_3_7_4">&lt;Offensive zarlara karşı Clash kazanma&gt;
+Hasarı tamamen önler.
+Evade zarı korunur.
+
+&lt;Offensive zarlara karşı Clash berabere kalma&gt;
+Hasarı tamamen önler.
+Evade zarı kaybedilir.
+
+&lt;Defensive zarlara karşı Clash kazanma&gt;
+Karakter Stagger Resist yeniler.</text>
+	<text id="ui_manuals_subsubtitle_2_3_8_1">Bir karakter iki tür hasar verebilir veya alabilir:
+&lt;Fiziksel&gt; hasar ve &lt;Stagger&gt; hasarı.
+
+Stagger hasarı veren saldırılar, isabet ettiğinde hedefin Stagger Resist'ini (sarı gösterge) azaltır.
+
+Stagger Resist 0'a düştüğünde karakter ‘Stagger’ durumuna geçer.
+(Bu, kırık Speed zarlarıyla gösterilir.)</text>
+	<text id="ui_manuals_subsubtitle_2_3_8_2">&lt;color=#ff5622ff&gt;Stagger&lt;/color&gt; durumundaki bir karakter:
+- Her türlü saldırıdan Fatal hasar alır.
+- Mevcut Scene'in geri kalanında ve bir sonraki Scene'de hareket edemez.
+- Bir sonraki Scene'in başında Light yenileyemez.
+- Bir sonraki Scene'in başında Page çekemez.
+
+Bir rakibi Stagger durumuna düşüren karakter 1 Light yeniler.</text>
+	<text id="ui_manuals_subsubtitle_2_3_9_1">Fiziksel hasar almak, karakterin kırmızı göstergeyle belirtilen Canını azaltır.
+
+Bir Librarian'ın veya Guest'in Canı 0'a düştüğünde ölür.</text>
+	<text id="ui_manuals_subsubtitle_2_3_9_2">Library'de &lt;color=#ff5622ff&gt;hayatını kaybeden&lt;/color&gt; Guest'ler &lt;color=#ff5622ff&gt;Book'lara&lt;/color&gt; dönüşür.
+
+Guest'in ‘Emotion Level’ı ne kadar yüksekse, öldüğünde daha fazla miktarda veya daha yüksek kalitede Book bırakma olasılığı o kadar artar.
+
+Bir Librarian savaş sırasında ölse bile Reception sona erdiğinde yeniden dirilir.</text>
+	<text id="ui_manuals_subsubtitle_2_3_10_1">Hasar Direnci</text>
+	<text id="ui_manuals_subsubtitle_2_3_10_2">Stagger Direnci</text>
+	<text id="ui_manuals_subsubtitle_2_3_10_3">Fatal: Hasar x2
+
+Weak: Hasar x1.5
+
+Normal: Aynı hasar
+
+Endured: Hasar x0.5
+
+Ineffective:
+Hasar x0.25</text>
+	<text id="ui_manuals_subsubtitle_2_3_10_4">Her karakterin (ve Key Page'in), her saldırı türünün verdiği fiziksel hasara ve Stagger hasarına karşı farklı dirençleri vardır.
+
+Rakibin zayıf olduğu, &lt;color=#ff5622ff&gt;"Fatal"&lt;/color&gt; ve &lt;color=#ff5622ff&gt;"Weak"&lt;/color&gt; olarak belirtilen hasar türleriyle saldırarak ekstra hasar verebilirsiniz.
+Buna karşılık, direnci &lt;color=#ff5622ff&gt;"Endured"&lt;/color&gt; veya &lt;color=#ff5622ff&gt;"Ineffective"&lt;/color&gt; olan hasar türleriyle saldırmak daha az hasar verir.
+
+Reception'larda dirençleri kendi lehinize kullanın.</text>
+	<text id="ui_manuals_subsubtitle_2_4_1_1">Savaş ilerledikçe Librarian'ların ve Guest'lerin duygusal gerilimi artar.</text>
+	<text id="ui_manuals_subsubtitle_2_4_1_2">Pozitif Emotion Puanları (Mavi)
+- Bir Clash kazanıldığında veya savaşta üstünlük sağlandığında kazanılır
+(Örn: Bir düşmanı yenmek)
+
+Negatif Emotion Puanları (Kırmızı)
+- Bir Clash kaybedildiğinde veya savaşta dezavantajlı duruma düşüldüğünde kazanılır
+(Örn: Bir müttefiki kaybetmek)</text>
+	<text id="ui_manuals_subsubtitle_2_4_1_3">Emotion göstergesi tamamen dolduğunda karakterin Emotion Level'ı yükselir.
+
+Bir karakterin Emotion Level'ı yükseldiğinde:
+- Maksimum Light kapasitesinin artması gibi avantajlar kazanır.
+- Light'ı tamamen yenilenir.
+
+Bir Librarian'ın Maksimum Emotion Level'ı, bulunduğu Floor'un Realization Level'ına bağlıdır.</text>
+	<text id="ui_manuals_subsubtitle_2_4_2_1">Karakterlerin Emotion Level'ları yükseldikçe ait oldukları takımların genel duygusal yoğunluğu da artar.
+
+Takımınızın Emotion Level'ı yükseldiğinde, bir sonraki Scene'in başında kullanmak üzere bir Abnormality Page seçebilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_2_4_2_2">İki tür Abnormality Page vardır: Awakening (Mavi) ve Breakdown (Kırmızı).
+
+Awakening Page'ler genellikle kullanıcı için tamamen faydalı etkilerden oluşur.
+Breakdown Page'ler ise dezavantajlarla birlikte gelen güçlü etkiler sunar.
+
+Her Floor seçilebilecek farklı bir Abnormality Page seti sunar ve her Page türünün sunulma olasılığı, takımın biriktirdiği Pozitif ve Negatif Emotion Puanlarının oranına bağlıdır.</text>
+	<text id="ui_manuals_subsubtitle_2_5_1_1">Tüm karakterler eylemlerini tamamladığında Scene sona erer ve bir sonraki Scene başlar.
+
+Bu döngü, Act bir zafer finaliyle ya da yarıda kesilerek sona erene kadar devam eder.</text>
+	<text id="ui_manuals_subsubtitle_2_5_1_2">Tüm Guest'ler Book'a dönüştürüldüğünde Act zaferle kapanır.</text>
+	<text id="ui_manuals_subsubtitle_2_5_1_3">Öte yandan, tüm Librarian'larınız ölürse Act yarıda kesilir.</text>
+	<text id="ui_manuals_subsubtitle_2_5_2_1">Bazı Reception'lar art arda gelen birden fazla savaş Act'inden oluşur.
+
+Bu durumda, bir Act sona erdiğinde Reception hazırlık aşamasına döner ve bir sonraki Act için hazırlanırsınız.
+
+Can ve Abnormality Page'ler Act'ler arasında korunur.
+Durum etkileri ve Stagger Resist sıfırlanır.
+
+
+Hâlâ kalan Act varken Guest'leri karşılayacak uygun Floor kalmazsa Reception erken sona erer.</text>
+	<text id="ui_manuals_subsubtitle_2_5_3_1">Reception yenilginizle sonuçlanırsa Guest'ler Günün Book'larını alır.</text>
+	<text id="ui_manuals_subsubtitle_2_5_3_2">Bir Reception'a katılan Librarian'lar aşağıdaki kazanımları elde eder.</text>
+	<text id="ui_manuals_subsubtitle_2_5_3_3">
+- Belirli koşulları yerine getirdiklerinde ‘Battle Symbol’ler’ (küçük istatistik artışı sağlayan kozmetikler) elde edebilirler.</text>
+	<text id="ui_manuals_subsubtitle_2_5_3_4">Reception'dan elde edilen Book'ları buradan görebilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_2_5_3_5">Library lobisine dönmek ve bir sonraki hamlenizi planlamak için bu düğmeye basın.</text>
+	<text id="ui_manuals_subsubtitle_3_1_1_1">Reception'lardan kazandığınız Book'ları yakarak Page (ekipman ve kart) elde edebilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_3_1_1_2">1. Adım: ‘Burn Books’ sekmesine tıklayın.</text>
+	<text id="ui_manuals_subsubtitle_3_1_2_1">3. Adım: ‘Burn Books’ düğmesine basın.</text>
+	<text id="ui_manuals_subsubtitle_3_1_2_2">2. Adım: Listeden yakılacak Book'ları seçin.</text>
+	<text id="ui_manuals_subsubtitle_3_1_2_3">Her Book'un yakıldığında verebileceği bir Page havuzu vardır ve her Page'in düşebilecek belirli bir kopya sayısı bulunur.
+
+Book'un havuzundaki tüm Page'ler alındığında kalan ödüller listesi otomatik olarak sıfırlanır. (Key Page'ler hariç)
+Alternatif olarak, ‘Reset Rewards’ düğmesine basarak havuzu manuel olarak doldurabilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_3_1_3_1">Bir Floor'da Book yaktığınızda, o Floor'un renginde hoş bir animasyon görürsünüz ve o Book'a ait Page'leri rastgele elde edebilirsiniz.
+
+Bir Book'u yakmak, şansa bağlı olarak her seferinde farklı Page'ler verir.</text>
+	<text id="ui_manuals_subsubtitle_3_1_4_1">Book'lardan elde edebileceğiniz iki tür Page vardır: ‘Key Page'ler’ ve ‘Combat Page'ler’.
+
+Key Page'ler bir Librarian'ın bünyesini oluşturur; ekipman görevi görür.
+Combat Page'ler ise Librarian'ların savaşta kullandığı kartlar ve tekniklerdir.</text>
+	<text id="ui_manuals_subsubtitle_3_1_5_1">Bir Page'in nadirliği &lt;Paperback&gt;, &lt;Hardcover&gt;, &lt;Limited&gt; ve &lt;Objet d’art&gt; arasında değişir.
+
+Daha yüksek dereceli Page'ler daha güçlüdür, ancak Book yakarken elde edilmeleri daha nadirdir.
+Ayrıca Key Page'lerin nadirliğine bağlı olarak aynı anda sahip olunabilecek belirli bir sayı sınırı vardır.</text>
+	<text id="ui_manuals_subsubtitle_3_2_1_1">Library'nin mevcut derecesi.</text>
+	<text id="ui_manuals_subsubtitle_3_2_1_2">Seçilen menü sekmesine gider.</text>
+	<text id="ui_manuals_subsubtitle_3_2_1_3">Floor bilgilerini görüntüler.</text>
+	<text id="ui_manuals_subsubtitle_3_2_1_4">Librarian'ların durumunu buradan kontrol edin.</text>
+	<text id="ui_manuals_subsubtitle_3_2_1_5">Mevcut Floor'daki Görevlerin listesi.</text>
+	<text id="ui_manuals_subsubtitle_3_2_1_6">Mevcut Floor'daki Abnormality Page'lerin listesi.</text>
+	<text id="ui_manuals_subsubtitle_3_2_2_1">Buradan neyi düzenlemek istediğinizi seçin.</text>
+	<text id="ui_manuals_subsubtitle_3_2_2_2">Seçilen Floor'daki Librarian'ların listesini gösterir.</text>
+	<text id="ui_manuals_subsubtitle_3_2_2_3">Seçilen Librarian'ın bilgilerini gösterir.</text>
+	<text id="ui_manuals_subsubtitle_3_2_2_4">Librarian'ınızın mevcut Key Page'i
+Key Page'i değiştirmek için buraya tıklayabilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_3_2_2_5">Kuşanılan Key Page'deki pasif yeteneklerin listesi
+Pasif yeteneklerini ayarlamak için buraya tıklayabilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_3_2_2_6">Mevcut Key Page'in Combat Page listesi (deste)
+Düzenlemeye başlamak için buraya tıklayabilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_3_2_3_1">Favori Key Page listenizi veya şu anda diğer Librarian'lar tarafından kuşanılmış olanları buradan kontrol edebilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_3_2_3_2">Bir Key Page'e tıklayıp ‘Equip’ seçeneğini seçerek Key Page'i Librarian'a atayabilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_3_2_3_3">Belirli bir derecedeki Key Page'leri görüntüler.</text>
+	<text id="ui_manuals_subsubtitle_3_2_3_4">Şu anda kuşanılmış Key Page ile seçilen Key Page'in bilgilerini karşılaştırabilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_3_2_3_5">Mevcut Key Page'i çıkarır.</text>
+	<text id="ui_manuals_subsubtitle_3_2_4_1">Desteden tüm Combat Page'leri kaldırır.</text>
+	<text id="ui_manuals_subsubtitle_3_2_4_2">Seçili yuvadan kaldırmak için bir Combat Page'e sol tıklayın.</text>
+	<text id="ui_manuals_subsubtitle_3_2_4_3">Boş yuvalar savaşta otomatik olarak rastgele temel Page'lerle doldurulur.</text>
+	<text id="ui_manuals_subsubtitle_3_2_4_4">Seçilen ölçütlere uyan Page'leri gösterir.</text>
+	<text id="ui_manuals_subsubtitle_3_2_4_5">Seçilen Combat Page'i boş bir yuvaya eklemek için sol tıklayın.</text>
+	<text id="ui_manuals_subsubtitle_3_2_4_6">Genellikle bir desteye her Page'den en fazla kaç tane koyabileceğinizin bir sınırı vardır.</text>
+	<text id="ui_manuals_subsubtitle_3_2_4_7">Combat Page şablonlarını buradan kaydedin veya yükleyin.</text>
+	<text id="ui_manuals_subsubtitle_3_2_5_1">O bölgedeki Battle Symbol'ü çıkarmak için tıklayın.</text>
+	<text id="ui_manuals_subsubtitle_3_2_5_2">Librarian'ın kazandığı Battle Symbol'lerin listesi; kuşanılmış olan en üstte yer alır.</text>
+	<text id="ui_manuals_subsubtitle_3_2_5_3">Battle Symbol'leri değiştirmek için bir plakaya tıklayın.</text>
+	<text id="ui_manuals_subsubtitle_3_2_5_4">Librarian özelleştirme düğmesi.</text>
+	<text id="ui_manuals_subsubtitle_3_2_5_5">Battle Symbol yuvasına tıklayarak belirli bir bölgeye ait Battle Symbol listesini kontrol edebilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_3_2_5_6">Battle Symbol'ün görünürlüğünü ayarlamak için
+yuvanın yanındaki göz düğmesine basabilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_3_2_6_1">Bu özelleştirme menüsünde Librarian'ınızın adını, unvanını, görünümünü, vücut boyutunu ve diyaloglarını düzenleyebilirsiniz.
+Nugget'larınızı oluştururken keyif alın ve ekrandan çıkmadan önce kaydetmeyi unutmayın.</text>
+	<text id="ui_manuals_subsubtitle_3_2_6_2">Rastgele oluştur.</text>
+	<text id="ui_manuals_subsubtitle_3_2_6_3">Varsayılana döndür.</text>
+	<text id="ui_manuals_subsubtitle_3_2_6_4">Seçilen özellikleri düzenlemeye başla.</text>
+	<text id="ui_manuals_subsubtitle_3_2_6_5">Mevcut değişiklikleri kaydet.</text>
+	<text id="ui_manuals_subsubtitle_3_2_6_6">Değişiklikleri kaydetmeden kapat.</text>
+	<text id="ui_manuals_subsubtitle_3_2_7_1">Passive Attribution sayesinde bir Key Page'in pasif yeteneklerini başka bir Key Page'e yerleştirebilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_3_2_7_2">Passive Attribution açılır menüsünü açmak için pasif yetenekler listesine tıklamanız yeterlidir.</text>
+	<text id="ui_manuals_subsubtitle_3_2_7_3">Aktarım yoluyla diğer Key Page'lerin pasif yeteneklerine sahip olan Key Page'lerin (Enhanced Page olarak bilinir) listesini kontrol edebilir 
+ve şu anda başka Page'lere aktarılmış olan Key Page'lerin listesini görebilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_3_2_8_1">1. Adım: Mevcut Key Page'e aktarmak için bir Key Page'e tıklayın.</text>
+	<text id="ui_manuals_subsubtitle_3_2_8_2">2. Adım: Aktarılan Key Page'ler listesinden kullanmak istediğiniz bir pasif yetenek seçin.</text>
+	<text id="ui_manuals_subsubtitle_3_2_8_3">Her pasif yeteneğin bir maliyeti vardır ve Key Page'lerde aynı anda kaç pasif yeteneğin kuşanabileceğini sınırlayan bir maliyet eşiği ile maksimum miktar bulunur.
+Ayrıca, aynı pasif yetenekten aynı anda birden fazla kuşanılamaz.</text>
+	<text id="ui_manuals_subsubtitle_3_3_1_1">Bir seviyedeki tüm Görevleri tamamlayarak Floor'un Realization Level'ını yükseltebilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_3_3_1_2">Realization Level'ı yükseltilebilecek Floor'larda kırmızı bir bildirim (!) simgesi gösterilir.</text>
+	<text id="ui_manuals_subsubtitle_3_3_1_3">Bir Floor'un Realization Level'ını yükseltmek için mevcut seviyedeki Abnormality savaşını tamamlamanız gerekir.
+
+Bildirime tıklayın.
+Ardından Abnormality ile savaşın.</text>
+	<text id="ui_manuals_subsubtitle_3_3_2_1">Bir Abnormality savaşında, kendi Book'unun içinde uyuyan Abnormality'yi bastırmanız gerekir.
+Bunlar birden fazla deneme gerektirecek ve özgün stratejiler isteyecek benzersiz savaşlardır.
+
+Bir Abnormality savaşını tamamladıktan sonra…
+- Floor'un Realization Level'ı yükselir.
+- Yeni Abnormality Page'lerin kilidi açılır.
+- Yeni Librarian'lar uyanabilir (belirli seviyelerde).
+- Yeni Görevler verilir.</text>
+	<text id="ui_manuals_subsubtitle_3_3_3_1">Her Floor'un Realization Level'ını yükseltmek, Library'nin bir tehdit olarak genel varlığını artıracaktır.
+Library'nin mevcut varlığı maksimuma ulaştığında, daha yüksek bir dereceye yükseltilir.</text>
+	<text id="ui_manuals_subsubtitle_3_3_3_2">‘Library Grade’, ‘The Library’nin City tarafından algılanan mevcut tehlike seviyesidir.
+
+Library'nin derecesi yükseldikçe daha fazla Guest davet edebilirsiniz.
+Ayrıca ek Floor'lar açmanıza da olanak tanıyabilir.</text>
+	<text id="ui_manuals_subsubtitle_3_3_4_1">Library'de toplam on Floor vardır.
+Ancak Library henüz tamamlanmadığı için Floor'lar başlangıçta uykudadır ve Librarian'ları içlerinde uyumaktadır.</text>
+	<text id="ui_manuals_subsubtitle_3_3_4_2">Yeni Floor'ların kilidini açmak için hikayede ilerleyin veya Library'nin derecesini yükseltin.
+
+Yeni bir Floor açıldığında Patron Librarian'ı uyanır ve o Floor'u Reception için kullanabilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_3_4_1_1">Credenza'da çeşitli hikaye içeriklerini okuyabilir ve inceleyebilirsiniz.
+Görmek istediğiniz hikayelerin listesine geçmek için ilgili sekmeye basın.</text>
+	<text id="ui_manuals_subsubtitle_3_4_1_2">Patron Librarian'larınızın hikaye bölümlerini tekrar izleyin.</text>
+	<text id="ui_manuals_subsubtitle_3_4_1_3">Patron Librarian'lar arasındaki kısa etkileşim bölümlerini izleyin.</text>
+	<text id="ui_manuals_subsubtitle_3_4_2_1">Bir Guest grubuna ve ardından bir bölüme tıklayın.</text>
+	<text id="ui_manuals_subsubtitle_3_4_2_2">Bir Guest grubu için savaş öncesi ve savaş sonrası hikaye bölümlerini izleyebilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_3_4_3_1">Hikaye Bölümünü ve Guest grubunu seçin.</text>
+	<text id="ui_manuals_subsubtitle_3_4_3_2">Hikayesini okumak istediğiniz Page'i seçin.</text>
+	<text id="ui_manuals_subsubtitle_3_4_3_3">Seçilen Page'in hikayesini buradan okuyun.</text>
+	<text id="ui_manuals_back">Geri Dön</text>
+
+	
+	
+	<text id="ui_manuals_subsubtitle_2_2_2">Zar Yetenekleri</text>
+	<text id="ui_manuals_subsubtitle_2_2_2_1">Bir eylem zarının sağında yazan yeteneği, koşuluna bağlı olarak &lt;color=#ff5622ff&gt;zar oynandığında&lt;/color&gt; etkinleşebilir.
+Çoğu yetenek, saldırı hedefe &lt;color=#ff5622ff&gt;isabet ettiğinde&lt;/color&gt; veya zar &lt;color=#ff5622ff&gt;karşı zarla girdiği clash'i kazandığında&lt;/color&gt; etkinleşir.</text>
+
+	
+	<text id="ui_manuals_subsubtitle_2_2_3">Light</text>
+	<text id="ui_manuals_subsubtitle_2_2_3_1">Savaş sırasında &lt;color=#ff5622ff&gt;‘Combat Page’leri&lt;/color&gt; kullanmak için ‘Light’ adlı bir kaynağa ihtiyaç vardır.
+    Bir karakterin o an sahip olduğu Light miktarı, üzerindeki sarı simgelerin sayısıyla gösterilir.</text>
+
+	
+	<text id="ui_manuals_subsubtitle_2_4_5">E.G.O</text>
+	<text id="ui_manuals_subsubtitle_2_4_5_1">
+    - Takımınızın genel Emotion Level'i 3'e ulaştığında bir E.G.O Page seçilebilir.
+    - Seçilen E.G.O Page'ler, tüm Librarian'ların erişebileceği ayrı bir ‘ele’ yerleştirilir.
+    (Bu ortak eli görüntülemeyi kolaylaştırmak için özel bir düğme görünür.)
+    - Kullanıldıktan sonra E.G.O Page'in tekrar kullanılabilmesi için Emotion Point biriktirilerek yeniden şarj edilmesi gerekir.</text>
+
+	<text id="ui_manuals_subsubtitle_2_4_4_1">Karakterlerin Emotion Level'leri yükseldikçe, bağlı oldukları takımların genel Emotion Level'i de artar.
+Takımınızın Emotion Level'i yükseldiğinde, bir sonraki Sahnenin başında kullanmak üzere bir Abnormality Page seçebilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_2_3_3_5">Combat Page'leri Otomatik Seçme</text>
+
+	<text id="ui_manuals_subsubtitle_2_1_1">Reception'a Hazırlık 1</text>
+	<text id="ui_manuals_subsubtitle_2_1_2">Reception'a Hazırlık 2</text>
+
+	<text id="ui_manuals_subsubtitle_2_4_3_1">İki tür Abnormality Page vardır: &lt;color=#ff5622ff&gt;Uyanış (Mavi)&lt;/color&gt; ve &lt;color=#ff5622ff&gt;Çöküş (Kırmızı)&lt;/color&gt;.
+
+Uyanış Page'leri genellikle kullanıcı için yalnızca faydalı etkilerden oluşur.
+Çöküş Page'leri ise &lt;color=#ff5622ff&gt;dezavantajlarla&lt;/color&gt; birlikte gelen güçlü etkiler sunar.
+
+Her Floor, seçilebilecek farklı bir Abnormality Page seti sunar ve her tür Page'in sunulma olasılığı, takımın biriktirdiği &lt;color=#ff5622ff&gt;Pozitif ve Negatif Emotion Point oranına&lt;/color&gt; bağlıdır.</text>
+	
+	<text id="ui_manuals_subsubtitle_2_1_2_1">Adım 1: Reception için kullanılacak bir Floor seçin.</text>
+	<text id="ui_manuals_subsubtitle_2_1_1_1">Bir Librarian'ı seçerek bilgilerini görüntüleyebilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_2_1_1_4">Bir Guest'i seçerek bilgilerini görüntüleyebilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_2_1_2_2">Adım 2: ‘Sahneyi Başlat’ düğmesine basarak Reception'ı başlatın.</text>
+	<text id="ui_manuals_subsubtitle_2_1_2_3">Bu, Reception sırasında kullanılabilecek Floor sayısını gösterir.
+Floor'ların tükenmesi Reception'ın sona ereceği anlamına gelir.</text>
+	<text id="ui_manuals_subsubtitle_2_1_2_4">Kalan Savaş Sayısı</text>
+	<text id="ui_manuals_subsubtitle_2_1_1_2">Buraya tıklayarak seçili Librarian'ın Key Page'ini başka biriyle değiştirebilirsiniz.</text>
+	<text id="ui_manuals_subsubtitle_2_1_2_5">Book kaybetmeden Reception'ı iptal edin ve Library ekranına dönün.</text>
+	<text id="ui_manuals_subsubtitle_2_1_1_3">Buraya tıklayarak Librarian'ın kullanacağı Combat Page listesini değiştirebilirsiniz.</text>
+
+
+	<text id="ui_manuals_subsubtitle_2_3_5_1">Karşılıklı iki karakterden yalnızca birinin oynayacağı zar olduğunda &lt;color=#ff5622ff&gt;‘tek taraflı saldırı’&lt;/color&gt; gerçekleşir.
+Bu durum, bir karakter kendisini hedef almayan bir düşmanı hedef aldığında meydana gelir.
+
+Tek taraflı saldırılarda yalnızca Saldırı zarları oynanır. Savunma zarları, Sahne sona erene veya bir düşman tek taraflı saldırı girişiminde bulunana kadar saklanır.</text>
+
+	<text id="ui_manuals_subsubtitle_2_3_6_1">Bir çarpışmadaki her iki karakterin de oynayacağı zar olduğunda &lt;color=#ff5622ff&gt;‘clash’&lt;/color&gt; gerçekleşir.
+Bu genellikle iki karakterin Hız zarları birbirini hedef aldığında meydana gelir.
+(Saklanan Savunma zarları veya Karşı zarları da clash'e yol açabilir)
+
+Bir clash'te, eylemlerin sonuçları atılan zar değerlerinin karşılaştırılmasıyla belirlenir. &lt;color=#ff5622ff&gt;Saldırı zarları&lt;/color&gt; yalnızca clash'i kazanarak attığı değer kadar hasar verebilir. &lt;color=#ff5622ff&gt;Savunma zarları&lt;/color&gt; arasındaki etkileşimler sonraki sayfadaki kurallara (Clashing Ⅱ) göre işler.</text>
+
+
+
+</localize>

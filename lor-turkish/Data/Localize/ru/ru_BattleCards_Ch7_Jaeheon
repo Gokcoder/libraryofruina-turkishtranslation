@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardDescRoot>
+  <cardDescList>
+    <BattleCardDesc ID="703701">
+      <LocalizedName>Saldırgan Çekişler</LocalizedName>
+      <Ability>[Savaş Başlangıcı] Bir sonraki Sahne en düşük HP'ye sahip Librarian'a 'Kırmızı İşaret' verir</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703702">
+      <LocalizedName>Şansın Yok</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kazanıldığında] Bu Sahne 1 Feeble uygula</Behaviour>
+      <Behaviour ID="1">[Clash Kazanıldığında] Bu Sahne 1 Disarm uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703703">
+      <LocalizedName>İtiş</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703704">
+      <LocalizedName>Sakatlama</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703705">
+      <LocalizedName>İpleri Çekme</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kaybedildiğinde] Kukla bir sonraki Sahne 1 Kukla İpi kaybeder</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703706">
+      <LocalizedName>İnce İpler</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[Clash Kaybedildiğinde] Çevik Kukla bir sonraki Sahne 1 Kukla İpi kaybeder</Behaviour>     
+    </BattleCardDesc>
+    <BattleCardDesc ID="703707">
+      <LocalizedName>Dayanıklı İpler</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kaybedildiğinde] Ağır Kukla bir sonraki Sahne 1 Kukla İpi kaybeder</Behaviour>     
+    </BattleCardDesc>
+    <BattleCardDesc ID="703708">
+      <LocalizedName>Eşsiz İpler</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[Clash Kaybedildiğinde] Kukla Angelica bir sonraki Sahne 1 Kukla İpi kaybeder</Behaviour>     
+    </BattleCardDesc>
+    <BattleCardDesc ID="703709">
+      <LocalizedName>İpleri Germe</LocalizedName>
+      <Ability>[Kullanıldığında] Bir sonraki Sahne tüm Kuklalara 1 Kukla İpi ver</Ability>
+      <Behaviour ID="0">[İsabette] Bir sonraki Sahne 1 Bind uygula</Behaviour>     
+      <Behaviour ID="1">[İsabette] Bir sonraki Sahne 1 Bind uygula</Behaviour>     
+    </BattleCardDesc>
+    <BattleCardDesc ID="703710">
+      <LocalizedName>Gigigig</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703711">
+      <LocalizedName>Gıcırtı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703712">
+      <LocalizedName>Manken</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703713">
+      <LocalizedName>Otomatik Hareket</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703714">
+      <LocalizedName>Kukla Barikatı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703715">
+      <LocalizedName>Bastırılmış Et</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703716">
+      <LocalizedName>Sert Hareket</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703717">
+      <LocalizedName>Grgh..</LocalizedName>
+      <Ability>[Kullanıldığında] 3 Light yenile; 1 Page çek</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703718">
+      <LocalizedName>Gh..Gigi..Gig</LocalizedName>
+      <Ability>[Kullanıldığında] 1 Light yenile; 1 Page çek</Ability>
+    </BattleCardDesc>
+     <BattleCardDesc ID="703719">
+      <LocalizedName>Uu…Ghghgh…</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kazanıldığında] Rakibin sonraki zarını yok et</Behaviour>     
+    </BattleCardDesc>
+    <BattleCardDesc ID="703720">
+      <LocalizedName>Kuklacılık</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703721">
+      <LocalizedName>Kuklacılık</LocalizedName>
+      <Ability>Hız 5 veya daha yüksekse, bu Page'deki tüm zarlar +1 Güç kazanır</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703722">
+      <LocalizedName>Kuklacılık</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703723">
+      <LocalizedName>Kuklacılık</LocalizedName>
+      <Ability>Hız 5 veya daha yüksekse, bu Page'deki tüm zarlar +2 Güç kazanır</Ability>
+      <Behaviour ID="0">[İsabette] 4 Stagger hasarı ver</Behaviour>     
+      <Behaviour ID="1">[İsabette] 4 Stagger hasarı ver</Behaviour>     
+      <Behaviour ID="2">[İsabette] 4 Stagger hasarı ver</Behaviour>     
+    </BattleCardDesc>
+
+  </cardDescList>
+</BattleCardDescRoot>

@@ -1,0 +1,452 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>r_corp_ep2</GroupName>
+  <Character ID="R_Corp_Rudolph_2_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Reindeer, onları çabucak silip süpürelim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bunu daha önce de yaşamıştık, değil mi?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Tahmin edilebilir bir taktikti. Bizim için hızlı bir zafer oldu.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bizi bir daha köşeye sıkıştırmalarına izin veremem…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Sınırıma ulaşmak üzereyim… Bunu aceleyle bitirmeliyim…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Her şey zihinsel güç meselesi…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Sanırım geçen seferkiyle aynı olacağını düşünüp dikkatsiz davrandınız.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Reindeer. Az kaldı, başarıyoruz.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Acele edin! Bu iş çok uzun sürerse dezavantajlı duruma düşeceğiz.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Reindeer_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Ah… Yine bir operasyon daha.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Umarım bu sefer onlara üstünlük sağlarız…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Endişelenmenin bir anlamı yok. Başka çaremiz yok.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Eh, hayatta kalmak için elimizden gelenin en iyisini yapmalıyız.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Bunu çabucak bitirelim.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bir dakika daha sürseydi işler sarpa sarabilirdi.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Yok edilmeyeceğiz, değil mi…?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Bilmem. Üstler bir çaresine bakar.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Artık geri dönelim mi, Rudolph efendim?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bu sefer kazanabileceğimi sanmıştım…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Umarım diğerleri… bunun icabına bakar…</BattleDialog>
+      <BattleDialog ID="DEATH_2">Bu gerçekten son mu…?</BattleDialog>
+      <BattleDialog ID="DEATH_3">…O canavarları yenmemizin hiçbir yolu yoktu…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Dayanmalıyız… Buna katlanmak zorundayız.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bu, ürkütücü bir şekilde geçen sefere benziyor…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Gerginleşmemem gerektiğini biliyorum…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Nasıl… böyle bir güce sahip olabiliyorlar…?</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">İyi bir silah, yanlış ellerde işe yaramaz.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Henüz bir sorunum yok, o yüzden şimdilik devam edeceğim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">…Katlanmak gitgide zorlaşıyor. Hemen bitirmeliyiz…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Görünüşe göre diğerleri yine yorulmaya başladı.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Maxim_2_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bu sefer buradan canlı çıkacağız!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Şu anki görevimiz ortalığı kasıp kavurmak!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Düşünmeyi onları yere serdikten sonraya saklayın!</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Haha! Bizi küçümsemenin bedelini böyle öderler!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Kaç kişimiz kaldı?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">İlk seferki kadar çetin cevizler.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Lanet olsun! O fena ezildi.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Ezici güç karşısında tekniklerin hiçbir anlamı yok!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">İleri atıl, yol kendi kendine açılacaktır!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Gergedanın boynuzu gibi tek başına ilerle!</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Rhinoceros_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Atılgan ve gözü pek ol! Cesur ol!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Düşman kim olursa olsun, Rhino'ların ayakları altında ezilecek!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Şimdi kim mıhlanmak istiyor?!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Bir gergedanın yolunda hiçbir şey duramaz!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Kaptan. Hemen başlıyor muyuz?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Kazandık!</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">İkinci kez kazanabileceğinizi mi sandınız? Çok yazık!</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Bu bizi bir süreliğine imha edilmekten kurtaracaktır.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Ne eğlenceli tiplerdi ama!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bu bizi alt etmeye yetmeyecek…!</BattleDialog>
+      <BattleDialog ID="DEATH_1">…Guh… Ayakta kalmalıyım…!</BattleDialog>
+      <BattleDialog ID="DEATH_2">Bir daha böyle yenilmeyeceğim…!</BattleDialog>
+      <BattleDialog ID="DEATH_3">Kahretsin… Hiçbir şey değişmedi…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bana isabet etseydi beni bayıltabilirdi.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bunu görmeye alışkınım!</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Umarım bu, Pack'imizin yok olmasına yol açmaz!</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Umurumda değil! Yapacak işim var!</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Ne kadar da cılız bir bedenin var!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Saldırıların işe yaramıyor!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Seninle işim henüz bitmedi!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Yoluma çıktın… Ne büyük aptallık! Haha!</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Myo_2_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Zıp zıp~! Rabbit'ler! Bir daha kaybetmek istemiyorsanız elinizden gelenin en iyisini yapın!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bizi tekrar görmek nasıl bir his?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Bu sefer her birinizi tek tek çiğneyeceğim.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">İkinci öğün için teşekkürler, gayet doyurucuydu.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Oh be~ Gerçekten yorucuydu. Artık geri dönelim mi?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bir Tavşan düştü.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Şu deli herifler…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Daha fazla ateş gücü kullanın!</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Hâlâ çiğnenecek çok ot var!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Beni yine aynı şekilde alt edebileceğini mi sandın? Mümkün değil.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Kalanları da otlayıp dönelim!</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Myo_Meet_Gebura_2_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Tekrar merhaba. Beni bir kez daha görmek nasıl bir his?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Doğru. Geçmiş geçmişte kaldı.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Kulaklarınızı bir kez daha dikin, Tavşanlar.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…Her zamanki gibi yapacağız.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bir Tavşan daha çayırlara döndü.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Hâlâ bizzat Red Mist için çalışıyorsun… Bundan daha güçlü olmalısın.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bunca yıldır boş boş oturmadım.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bir Tavşanın intikamının ne kadar acımasız olabileceğini göstereceğim.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Gebura_Meet_Myo_2_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">…Ne dememi bekliyorsun? Tekrar tanıştığımıza memnun oldum mu?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Tekrar kazanamamam için hiçbir sebep yoktu. …Geri dönelim.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Lanet olsun… …Ama bunu kabullenmek zorundayım.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bunu bir kez yaptık. İkinci kez de yapabiliriz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Panik yapmayın. Bu iş henüz bitmedi.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Fedakârlıklarının boşa gitmesini istemezsiniz, değil mi?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Kazanamamamız için hiçbir sebep yok. Herkes sakin kalsın.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT" />
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">…Nereye gittiğini sanıyorsun?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Rabbit_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Artık kalmayana kadar kemirmemiz gerek!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Tavşanlar yine otları otlamaya geldi.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Lezzetli bir öğünün tadını çıkarmaya hazır mısınız?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Bu sefer işler farklı olacak! Tavşanlar açlıktan ölüyor.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Savaşları kazandıran şey ateş gücüdür!</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Haha! Son gülen Tavşanlar oldu!</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Ne, çiğneyecek taze otumuz şimdiden bitti mi?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Dönme vakti, Tavşanlar!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Ahaha… Gerçekten öleceğiz…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Tavşanların bununla tek başına başa çıkabileceğini mi sanıyorsun?</BattleDialog>
+      <BattleDialog ID="DEATH_2">Hepimiz öleceğiz…</BattleDialog>
+      <BattleDialog ID="DEATH_3">Bu görev en başından başarısızlığa mahkûmdu…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Ne kadar da şanssızsın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Burası tam bir delilik!</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">İki kez ezilmeyeceğiz, değil mi?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">İşler pek tekin görünmemeye başladı, ha.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Otlanacak bir tutam ot daha eksildi.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Ciddileştiğimizde olanlar bunlar!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Daha fazlasını da yapabilirim! Biraz hızlanalım mı?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Kaptan! Görünüşe göre neredeyse başardık.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Nicolai_2_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">…Bu son şansımız. Odaklanın.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bir yenilgiyi daha hazmetmemeliyiz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Ölü kalmak istemiyorsanız ciddileşin.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Acınası. Tamamen hazırlıksızdınız.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Birinin artık buna bir son vermesinin zamanı geldi…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Dikkatimizin dağılmasına izin veremeyiz, bunu anlayın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…Tetikte kalın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Hazırlık neredeyse tamamlandı… Dayanın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Tetikte olun!</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Amatörler. Aynı numaraya iki kez kanacağımızı mı sandınız?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Tüm gücümüzle saldıracağız!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bastırın!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Paniklediğinizi açıkça görebiliyorum.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Nicolai_Meet_Gebura_2_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Myo. Bunun moralini bozmasına izin verme.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…Bir zamanlar Red Mist olarak bilinirdi diyorsun. Bunu daha önce fark etmemiştim.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Birinin artık buna bir son vermesinin zamanı geldi…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Dikkatimizin dağılmasını göze alamayacağımızı anlayın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…Gözünüzü dört açın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Hazırlık neredeyse tamamlandı… Dayanın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Tetikte kalın!</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Amatörler. Aynı numarayı ikinci kez yutacağımızı mı sandınız?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Tüm gücümüzle saldıracağız!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bastırın!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Paniklediğini açıkça görebiliyorum.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Rudolph_2_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bu sefer de başarısız olursak… Bir şansımız daha olmayacak.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…Görünüşe göre hayatta kalan tek kişiler biziz.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Benim için yolun sonu.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bizi bir daha köşeye sıkıştırmalarına izin veremem…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Sınırıma yaklaşmak üzereyim… Bunu çabucak bitirmeliyim…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Her şey zihinsel güce bakar…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bunun da geçen seferki gibi olacağını düşünüp tedbiri elden bıraktınız herhalde.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Az kaldı.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Acele edin! Bu iş çok uzarsa dezavantajlı duruma düşeceğiz.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Rudolph_2_2_Meet_Gebura">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Evet. Tanıdığın biri olsa bile bu yüzden tereddüt etmemelisin.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Böyle bir yerde bir Color ile karşılaşmayı beklemiyordum…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Benim için yolun sonu.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bizi bir daha köşeye sıkıştırmalarına izin veremem…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Sınırıma yaklaşmak üzereyim… Bunu çabucak bitirmeliyim…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Her şey zihinsel güce bakar…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bunun da geçen seferki gibi olacağını düşünüp tedbiri elden bıraktınız herhalde.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Az kaldı.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Acele edin! Bu iş çok uzarsa dezavantajlı duruma düşeceğiz.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Maxim_2_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Sonuna kadar kasıp kavuralım!</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Eh, en azından hayatta kaldık.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Yenilgiyi bir kez daha tatmak…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Sonuna kadar yanımda kaldığın için teşekkürler.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">İlk seferki kadar çetin cevizler.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Lanet olsun! Şu fena ezildi.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Ezici güç karşısında tekniklerin hiçbir boka yaramaz!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Dümdüz atıl, yol kendiliğinden açılacaktır!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Gergedan boynuzu gibi tek başına ilerle!</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Maxim_2_2_Meet_Gebura">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Savaşta Red Mist ile yüzleşmek bir onurdur!</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Haha! Belki de sandığımdan bile daha güçlüymüşüz, ha?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Yenilgiyi bir kez daha tatmak…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Sonuna kadar yanımda kaldığın için teşekkürler.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">İlk seferki kadar çetin cevizler.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Lanet olsun! Şu fena ezildi.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Ezici güç karşısında tekniklerin hiçbir boka yaramaz!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Dümdüz atıl, yol kendiliğinden açılacaktır!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Gergedan boynuzu gibi tek başına ilerle!</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Myo_2_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Ah… Kuru otları pek sevmem.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Üçüncü yemek için teşekkürler, gayet doyurucuydu.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Oh be~ Yorucuydu. Artık dönelim mi?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Khf… Sanırım bir daha… başka bir otlakta otlayamayacağım.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Her zamanki gibi halledeceğiz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Acı bir veda.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Geri adım atmayacağım…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Şu hasta herifler…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Ateş gücünü artırın!</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Daha çiğnenecek çok ot var!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Beni yine aynı şekilde alt edeceğini mi sandın? Şansın yok.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Kalanları da otlayıp geri dönelim!</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Myo_Meet_Gebura_2_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bu son savaşımız, o yüzden elimden gelenin en iyisini yapacağım.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">İkimiz de elimizden gelenin en iyisini yaptık.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Bir kahramanın ellerinde ölmek.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Her zamanki gibi halledeceğiz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Acı bir veda.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Geri adım atmayacağım…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Hâlâ bizzat Red Mist için çalışıyorsun… Bundan daha güçlü olmalıydın.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bunca yıldır boş boş oturmadım.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bir Rabbit'in intikamının ne kadar acımasız olabileceğini sana göstereceğim.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">…Teşekkür ederim.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Nicolai_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">…Bu son şansımız. Odaklanın.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">İki kez kaybetme lüksümüz yok.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Ölü kalmak istemiyorsanız ciddiye alın.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Acınası. Hiç hazırlanmamışsınız.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Artık birinin buna bir son verme vakti geldi…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Dikkatimizin dağılmasına izin veremeyiz, bunu anlayın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…Tetikte kalın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Hazırlık neredeyse tamamlandı… Dayanın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Gardınızı düşürmeyin!</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Amatörler. Aynı numarayı iki kez kullanabileceğinizi mi sandınız?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Tüm gücümüzle saldıracağız!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bastırın!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Paniklediğinizi açıkça görebiliyorum.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Nicolai_2_Meet_Gebura">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Myo. Bunun moralini bozmasına izin verme.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…Geri dönelim.</BattleDialog>
+    </Type>
+    <Type ID="DEATH" />
+    <Type ID="COLLEAGUE_DEATH" />
+    <Type ID="KILLS_OPPONENT" />
+  </Character>
+  <Character ID="R_Corp_Gebura_Meet_Myo_2_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Hepiniz birden saldırsanız da hiçbir şeyi değiştirmeyecek.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…Hadi geri dönelim artık.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Lanet olsun… …Ama bunu kabullenmek zorundayım.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bunu bir kez yaptık. İkinci kez de yapabiliriz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Panik yapmayın. Bu henüz bitmedi.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Fedakarlıklarının boşa gitmesini istemezsiniz, değil mi?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Kazanamamamız için hiçbir sebep yok. Hepiniz sakin kalın.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">…Bu son sefer olacak.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Bayyard</GroupName>
+  <Character ID="Named">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Library burası olmalı… Tetikte olun.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Hızlı vurun, sert bastırın!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Yabanın nefesini kimse durduramayacak!</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Benden zayıf birinin önünde diz çökmeyeceğim!</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Hahaha! İyi direndin.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Gelecekte onlara… kim önderlik edecek…?</BattleDialog>
+      <BattleDialog ID="DEATH_1">İnsan ne zaman boyun eğeceğini iyi bilmeli…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Düşmanın sizi alt etmesine izin vermeyin!</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Asıl mesele geri çekilmek yerine dimdik durmaktır.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Sarsılmaz bir inançla yolumuza devam etmeliyiz.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Haha! Arkadaşımın anlattığı onca korkutucu hikâyeye rağmen… Basitmiş!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">İş bitene kadar dikkati elden bırakmayın. Anlaşıldı mı?!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Beni durduramadınız!</BattleDialog>
+    </Type>
+  </Character>
+
+  <Character ID="Bayyard">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Sayıları pek fazla değil!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Önden gidip işlerini bitireceğim!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Library… Ününe bakılırsa pek kolay bir iş olacak gibi görünmüyor.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Eh, daha önce benzer işlerin üstesinden geldik…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Sorun çıkmaz. Hadi gidelim!</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Güzel. Geri dönme vakti!</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bu beni sarsmaya bile yetmez!</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Dönüş yolunda birer bira içmeye ne dersiniz?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Bu arada, kazandığımız Book'lara ne ad veriliyor?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Bilgi içeren Book'lar… Umarım işimize yararlar.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Zayıflığımı kabullenmek de önemli.</BattleDialog>
+      <BattleDialog ID="DEATH_1">Kahretsin… Yeterince yetenekli değilmişim…</BattleDialog>
+      <BattleDialog ID="DEATH_2">Beni dert etmeyin…</BattleDialog>
+      <BattleDialog ID="DEATH_3">Böyle yok olup gitmek…</BattleDialog>
+      <BattleDialog ID="DEATH_4">Elimden geleni yaptım… Hiç pişman değilim.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Geri durmayacağım!</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bu hiç iyi görünmüyor.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Durum tatsızlaştı…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">…Burada pes edemeyiz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Bu iş henüz bitmedi.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Haha! Ne heyecan ama!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Aldığımız en zorlu talep bu olmayacak!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Şimdi ileri atılıyoruz!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Sonunda düştüler!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Savunmandaki açıkları net görüyorum!</BattleDialog>
+    </Type>
+  </Character>
+  
+</BattleDialogRoot>

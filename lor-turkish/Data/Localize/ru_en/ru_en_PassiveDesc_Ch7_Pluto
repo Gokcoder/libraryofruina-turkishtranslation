@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PassiveDescRoot>
+  <PassiveDesc ID="1309011">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Bedelleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1309012">
+    <Name>Dünün Sözü</Name>
+    <Desc>İkinci Sahnede, yardımcı Librarian'ların görünümünü, istatistiklerini ve Combat Page'lerini kopyalayan 4 Gölge oluşturur. Tüm Gölgeler yenildiğinde bir sonraki aşamaya geçer.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1309013">
+    <Name>Büyülü Bariyer</Name>
+    <Desc>Durum etkilerine karşı bağışıktır. Yansıtmalardan hasar almaz. (Yalnızca ilk aşamada aktiftir)</Desc>
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="1309014">
+    <Name>İşler İlginçleşiyor</Name>
+    <Desc>Stagger dirençleri değişir. Her 5 Sahnede bir Toplu Saldırı Page'i kullanır. Toplu Saldırıdaki zarların hedeflerine hasar veremediği sayı ile orantılı olarak Stagger hasarı alır.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="1309021">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Bedelleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1309022">
+    <Name>Gölge</Name>
+    <Desc>Kopyaladığı Librarian ile aynı HP, Stagger Resist, direnç ve pasif yeteneklere sahiptir. Onun Combat Page'lerini kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1309023">
+    <Name>GERÇEK OLAN BENİM!!!</Name>
+    <Desc>Her 2 Sahnede bir güçlü bir Combat Page kullanır.</Desc>
+  </PassiveDesc>
+</PassiveDescRoot>

@@ -1,0 +1,1108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardAbilityDescRoot>
+  <BattleCardAbility ID="angela_guard">
+    <Desc>Bu Page'in Maliyeti değiştirilemez. [Kullanıldığında] 3 Light yenile; 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="angela_galaxy">
+    <Desc>[Kullanıldığında] Mevcut HP'si en düşük dostun 6 HP ve Stagger Resist'ini iyileştir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="angela_heaven">
+    <Desc>Bu Page'in Maliyeti değiştirilemez</Desc>
+    <Desc>[Kullanıldığında] 1 Light yenile; 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="angela_teddy">
+    <Desc>[Clash Başlangıcı] Bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="angela_final_ego">
+    <Desc>Kullanılamaz.
+9 benzersiz E.G.O Page kullandıktan sonra, belirli koşullar sağlandığında ele özel bir Page eklenir.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="angela_final_card">
+    <Desc>[Kullanıldığında] Kullanıcının tüm HP'sini feda et</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="final_heart_eager">
+    <Desc>[Kullanıldığında] Kendine 40 hasar ver; diğer tüm dostların HP'si tamamen iyileşir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="final_detection_lie">
+    <Desc>[Clash Başlangıcı] Page'deki tüm zarları kaldır ve Yalan içeren bir Page'deki zarları kopyala</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="final_remove_error">
+    <Desc>Bu Page'deki ve onunla Clash'e giren Page'deki zarlar Güç kazanımından veya kaybından etkilenmez</Desc>
+    <Desc>[İsabet Anında] Hedef Pinocchio ise onu öldür, ardından Sahne sonunda tüm dostların HP ve Stagger Resist'ini tamamen iyileştir,</Desc>
+    <Desc>ve bir sonraki Sahne 2 Strength kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="final_netzach_orchestra2_oneside">
+    <Desc>Tek taraflı saldırıda Page'in etkisi tüm düşmanlara uygulanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremenCard">
+    <Desc>[Savaş Başlangıcı] Diğer tüm dostlara 1 Strength ver; Page sonrasında bu yeteneği kaybeder</Desc>
+    <Desc />
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremen2_concert">
+    <Desc>[Savaş Başlangıcı;][Dost Hedef] Hedef bir dostsa, bu Sahne 2 Haste ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremen2_musictherapy">
+    <Desc>[Savaş Başlangıcı;][Dost Hedef] Hedef bir dostsa, 20 HP iyileşir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremen2_canselectfriend">
+    <Desc>[Savaş Başlangıcı;][Dost Hedef] Hedef bir dostsa, tüm dostlar 1 Strength kazanır ve 20 HP iyileşir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="philip_negative1atk">
+    <Desc>[Kullanıldığında] Bu Page'deki tüm Saldırı zarları '[İsabet Anında] 1 Negatif Emotion Puanı kazan' özelliği kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="philip_powerup2bytargetburn8">
+    <Desc>[Kullanıldığında] Hedefte 8 veya daha fazla Burn varsa +2 Güç kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Seven_Engagement">
+    <Desc>[Kullanıldığında] Kullanıcının eline 'En Garde' ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Seven_EnGarde">
+    <Desc>[Kullanıldığında] Bir sonraki Sahne hedefe ve kendine 1 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="limit1">
+    <Desc>Bu Page'den elde aynı anda yalnızca bir kopya bulunabilir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dmgUpbybleedingbuf">
+    <Desc>Hasar, hedefteki Bleed miktarı kadar artar</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="myoCard">
+    <Desc>Yalnızca 20+ Charge ile kullanılabilir. [İsabet Anında] Bir sonraki Sahne 3 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="rudolphCard">
+    <Desc>Yalnızca 20+ Charge ile kullanılabilir.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="maximCard">
+    <Desc>Yalnızca 20+ Charge ile kullanılabilir.</Desc>
+    <Desc>[Kullanıldığında] Bu Page'deki tüm zarların Gücünü +10 artırmak için 20 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nicolaiCard2">
+    <Desc>Yalnızca 20+ Charge ile kullanılabilir. Bu Page ile bir düşmanı alt ettiğinde ele bir 'Disposal' kopyası ekle ve Maliyetini 1 azalt.</Desc>
+    <Desc>Hedefin HP'si %50 veya altındaysa iki kat hasar ver.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="deerCard">
+    <Desc>[Kullanıldığında] Kendine 4 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="rhinoCard">
+    <Desc>[Savaş Başlangıcı] Bu Sahne 2 Protection kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCardWarpOnly">
+    <Desc>[Kullanıldığında] 2 Page çekmek için 3 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energyAndCharge">
+    <Desc>[Kullanıldığında] 1 Light yenile ve 3 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge8">
+    <Desc>[Kullanıldığında] 8 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge10">
+    <Desc>[Kullanıldığında] 10 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="otherAlly2strength1thisRound">
+    <Desc>[Savaş Başlangıcı] Diğer 2 dosta 1 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="copyMostCost">
+    <Desc>[Kullanıldığında] Eldeki en pahalı Page'i kopyala ve ele ekle.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costdown">
+    <Desc>Bu Page'in Maliyeti, eldeki diğer 'Rapid Gashes' sayısı kadar azalır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="myoBerserk">
+    <Desc>[Kullanıldığında] Destedeki tüm Menzilli Page'leri Yakın Dövüş Page'lerine dönüştür. Ele bir 'Feral Knives' kopyası ekle. Bir sonraki Sahne'den itibaren bu karakterin oynadığı tüm zarlar +1 Güç kazanır.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2speed6exhaust">
+    <Desc>[Kullanıldığında] Hız 6 veya daha yüksekse, bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1speed6exhaust">
+    <Desc>[Kullanıldığında] Hız 6 veya daha yüksekse, bu Page'deki tüm zarlar +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cryingChildArea">
+    <Desc> Kullanıcı Sahne sonunda Stagger olur</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vibrateActivatePlayer">
+    <Desc>[Kullanıldığında] Hız hedefin Titreşim değerine eşitse, bu Page'deki tüm zarlar +4 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vibrateAddition">
+    <Desc>Bu Page Rezonans etkinleştirirse 2 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vibrateAdditionEnergy">
+    <Desc>Bu Page Rezonans etkinleştirirse 1 Page çek</Desc>
+    <Desc>[Kullanıldığında] 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vibrateActivate">
+    <Desc>[Kullanıldığında] Hız hedefin Titreşim değerine eşitse, bu Page'deki tüm zarlar +4 Güç kazanır ve hedef tüm Titreşimini kaybeder</Desc>
+    <Desc />
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1thisRound">
+    <Desc>[Savaş Başlangıcı] Bu Sahne boyunca Saldırı zarlarının Gücünü +1 artır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="blackbind">
+    <Desc>[Savaş Başlangıcı] Hedef Angelica ise ona 1 Strength, Endurance ve Protection ver. Aksi halde 'Dark Presence' ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="atkcombo_zelkova">
+    <Desc>[Savaş Başlangıcı] Angelica ile aynı karakter hedefleniyorsa, bu Page'deki tüm Saldırı zarları onunkine aktarılır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="atkcombo_allas">
+    <Desc>[Savaş Başlangıcı] Angelica ile aynı karakter hedefleniyorsa, bu Page'deki tüm Saldırı zarları onunkine aktarılır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="atkcombo_logic">
+    <Desc>[Savaş Başlangıcı] Angelica ile aynı karakter hedefleniyorsa, bu Page'deki tüm Saldırı zarları onunkine aktarılır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerup2highspeed">
+    <Desc>[Kullanıldığında] Hız hedeftekinden yüksekse +2 Güç kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="whitebind">
+    <Desc>[Savaş Başlangıcı] Hedef Roland ise ona 1 Strength, Endurance ve Protection ver. Aksi halde 'Ashen Presence' ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_lance">
+    <Desc>[Kullanıldığında] Clash değilse zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_durandalstrong">
+    <Desc>[Kullanıldığında] Hedefte Bind varsa zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_durandal">
+    <Desc>[Kullanıldığında] Hedefte Bind varsa zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_durandalweak">
+    <Desc>Bu Page 15+ hasar veremezse, kullanıcı 15 Stagger hasarı alır ve bir sonraki Sahne 1 Strength kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_area">
+    <Desc>Üçüncü zar, kalan her silah için yeniden kullanılır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_afterimage">
+    <Desc>[Oynandığında] Kendisindeki tüm durum etkilerini temizle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2">
+    <Desc>[Kullanıldığında] Bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaStartBuf">
+    <Desc>[Savaş Başlangıcı] Hedef Vermilion Cross ise ona 3 Strength ve Protection ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaMinionStrong">
+    <Desc>Bu Page kullanılırken karakterin tüm Hız zarları 3 Hız kaybeder</Desc>
+    <Desc>Bu Page bir düşmana isabet ederse, rastgele başka bir düşman üzerinde tekrar kullan. (Zaten isabet almış düşmanları tekrar hedeflemez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaMinionDefense">
+    <Desc>Sahne sonunda bu Page'den herhangi bir Counter zarı kalırsa, Elena bir sonraki Sahne hedeflenemez hale gelir</Desc>
+    <Desc />
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheon_string">
+    <Desc>[Savaş Başlangıcı] Sonraki Sahne 1 Kukla İpi ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheon_link">
+    <Desc>Yönlendirilemez. [Savaş Başlangıcı] Hedefin ve sirk ile ilgili düşmanların eline 'Kızıl İpler' Page'leri ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_string">
+    <Desc>Bu Page eldeyken 'Kızıl İpler' durumu kazan. Kullanıldığında elden çıkmaz.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_summonandhide">
+    <Desc>Sonraki Sahne Ms. Mermaid ve Mr. Knife ortaya çıkar. Sonraki 2 Sahne boyunca savaştan ayrılır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_summon">
+    <Desc>[Savaş Başlangıcı] Oswald ölmediyse sonraki Sahne Mx. Bunny ortaya çıkar</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_distract">
+    <Desc>[Savaş Başlangıcı] Hedef Sahne sonunda Stagger durumundaysa onu müttefike dönüştür</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_vulnerable">
+    <Desc>[Savaş Başlangıcı] Hedefin dirençleri bu Sahne için "Ölümcül" olarak değişir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_climax">
+    <Desc>[Kullanıldığında] Hedeflere rastgele şu durumlardan birini uygula: 2 Fragile, 2 Disarm, 2 Feeble, 2 Protection, 2 Strength, 2 Endurance</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_boom">
+    <Desc>[Savaş Başlangıcı] Kullanıcı sonraki Sahne ölür</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Pluto_UC_Protect">
+    <Desc>[İsabet Ettiğinde] Sonraki Sahne hedefin eline 'Adaletsiz Karşılık: Savunma' ekle.</Desc>
+    <Desc>Aynı anda yalnızca bir adet 'Adaletsiz Karşılık: Savunma' bulundurulabilir.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Pluto_UC_Atk">
+    <Desc>[İsabet Ettiğinde] Sonraki Sahne hedefin eline 'Adaletsiz Karşılık: Saldırı' ekle.</Desc>
+    <Desc>Aynı anda yalnızca bir adet 'Adaletsiz Karşılık: Saldırı' bulundurulabilir.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Pluto_UC_Light">
+    <Desc>[İsabet Ettiğinde] Sonraki Sahne hedefin eline 'Adaletsiz Karşılık: Light' ekle.</Desc>
+    <Desc>Aynı anda yalnızca bir adet 'Adaletsiz Karşılık: Light' bulundurulabilir.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="UC_Protect">
+    <Desc>Bu Page Sahne sonunda eldeyse rastgele başka bir Page at ve sonraki Sahne o Page'in Bedeli kadar Protection kazan</Desc>
+    <Desc>[Oynandığında] Bu Page'i tüket</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="UC_Atk">
+    <Desc>Bu Page Sahne sonunda eldeyse destenin en üstüne karıştır ve sonraki Sahne verilen hasarı 1 artır</Desc>
+    <Desc>[Oynandığında] Bu Page'i tüket</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="UC_Light">
+    <Desc>Bu Page Sahne sonunda eldeyse 1 Light yenile, ardından bir kopya 'Prangalar' ekle ve at</Desc>
+    <Desc>[Oynandığında] Bu Page'i tüket</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="shackles">
+    <Desc>[Oynandığında] Bu Page'i tüket</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tanyaSpeed">
+    <Desc>[Kullanıldığında] Hız hedefin Hızından yüksekse bu Page'deki tüm zarlar +6 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tanyaAll">
+    <Desc>Yönlendirilemez. Bu Page tüm düşmanlara karşı kullanılır.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="quickness1">
+    <Desc>[Kullanıldığında] Sonraki Sahne 1 Haste kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="quickness2">
+    <Desc>[Kullanıldığında] Sonraki Sahne 2 Haste kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance2">
+    <Desc>[Kullanıldığında] Sonraki Sahne 2 Endurance kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance1friend">
+    <Desc>[Kullanıldığında] Sonraki Sahne tüm müttefiklere 1 Endurance ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance2friend">
+    <Desc>[Kullanıldığında] Sonraki Sahne tüm müttefiklere 2 Endurance ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection2">
+    <Desc>[Kullanıldığında] Sonraki Sahne 2 Protection kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection3">
+    <Desc>[Kullanıldığında] Sonraki Sahne 3 Protection kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection3start">
+    <Desc>[Savaş Başlangıcı] 3 Protection kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection1friend">
+    <Desc>[Kullanıldığında] Sonraki Sahne tüm müttefiklere 1 Protection ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy1">
+    <Desc>[Kullanıldığında] 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy1hp">
+    <Desc>[Kullanıldığında] HP %50 veya altındaysa 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy2">
+    <Desc>[Kullanıldığında] 2 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy4">
+    <Desc>[Kullanıldığında] 4 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy1paralysis1">
+    <Desc>[Kullanıldığında] 1 Light yenile; sonraki Sahne kendine 1 Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength1">
+    <Desc>[Kullanıldığında] Sonraki Sahne 1 Strength kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength2">
+    <Desc>[Kullanıldığında] Sonraki Sahne 2 Strength kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength3">
+    <Desc>[Kullanıldığında] Sonraki Sahne 3 Strength kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverHp1">
+    <Desc>[Kullanıldığında] 1 HP iyileştir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discard_lowest">
+    <Desc>[Kullanıldığında] En düşük Bedelli bir Page at</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardAndEnergy">
+    <Desc>[Kullanıldığında] En düşük Bedelli bir Page at ve 2 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardall">
+    <Desc>[Kullanıldığında] Tüm Page'leri at</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="gyeongmi">
+    <Desc>[Kullanıldığında] Page'deki tüm zarları kaldır ve eldeki rastgele bir Page'in zarlarını kopyala</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="gyeongmiRemake">
+    <Desc>[Kullanıldığında] Bu Page'deki tüm zarları, eldeki orijinal Bedeli 4 veya daha düşük rastgele bir Page'in zarlarıyla değiştir. (Counter zarları hariç)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="power_2">
+    <Desc>[Kullanıldığında] Bu Page'deki tüm zarlar 2 Güç kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawDiscard">
+    <Desc>Bu Page atıldığında bir Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="limit3">
+    <Desc>Aynı anda bu Page'den en fazla 3 adet tutulabilir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="exhaust">
+    <Desc>Bu Page kullanıldığında tüketilir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="gainNegative1">
+    <Desc>[Kullanıldığında] 1 Negatif Emotion Puanı kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="otherAlly2protection2">
+    <Desc>[Kullanıldığında] Sonraki Sahne rastgele diğer iki müttefike 2 Protection ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCard">
+    <Desc>[Kullanıldığında] 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCard2">
+    <Desc>[Kullanıldığında] 2 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costDown1self">
+    <Desc>[Kullanıldığında] Bu Page'in Bedelini 1 azalt (En fazla 2 kez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cardPowerDown1target">
+    <Desc>[Clash Başlangıcında] Hedefin tüm zarlarının Gücünü 1 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cardPowerDown2target">
+    <Desc>[Clash Başlangıcında] Hedefin tüm zarlarının Gücünü 2 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cardPowerDown4target">
+    <Desc>[Clash Başlangıcında] Hedefin tüm zarlarının Gücünü 4 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tomerry1">
+    <Desc>[Kullanıldığında] HP %25 veya altındaysa bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tomerry2">
+    <Desc>[Kullanıldığında] Kendine 7 hasar ver; bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tomerryReady">
+    <Desc>[Kullanıldığında] Sonraki Sahne 5 Strength kazan; sonraki Sahne güçlü bir saldırı için hazırlanır; hazırlanırken ekstra Stagger hasarı alır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="slashUp1thisRound">
+    <Desc>[Savaş Başlangıcı] Bu Sahne boyunca Slash zarlarının Gücünü +1 artır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="slashUp2thisRound">
+    <Desc>[Savaş Başlangıcı] Bu Sahne boyunca Slash zarlarının Gücünü +2 artır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="slashUp3thisRound">
+    <Desc>[Savaş Başlangıcı] Bu Sahne boyunca Slash zarlarının Gücünü +3 artır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleedingSlash1thisRound">
+    <Desc>[Combat Start] Bu Sahne yapılan her başarılı Slash saldırısında, sonraki Sahne 1 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="enemy1weak1thisRound">
+    <Desc>[Combat Start] Rastgele bir düşmana 1 Feeble uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="enemy2weak1thisRound">
+    <Desc>[Combat Start] Rastgele iki düşmana 1 Feeble uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ally1strength1thisRound">
+    <Desc>[Combat Start] Rastgele bir müttefike 1 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ally2strength1thisRound">
+    <Desc>[Combat Start] Rastgele iki müttefike 1 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2speed6">
+    <Desc>[On Use] Hız 6 veya üzerindeyse, bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2speed7">
+    <Desc>[On Use] Hız 7 veya üzerindeyse, bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1Hp">
+    <Desc>[On Use] HP %25 veya altındaysa, bu Page'deki tüm zarlar +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2Hp">
+    <Desc>[On Use] HP %25 veya altındaysa, bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="clashPowerUp">
+    <Desc>[Start of Clash] Kendine 5 hasar ver; bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="onlypage">
+    <Desc>[Exclusive Page]</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="sweeperUnique">
+    <Desc>[On Use] 4 Sahne boyunca 'Persistence' kazan.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ally2protection1thisRound">
+    <Desc>[Combat Start] Rastgele iki müttefike 1 Protection ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDown2thisRound">
+    <Desc>[Combat Start] Kullanıcının bu Sahne oynadığı tüm zarlar 2 Güç kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="sweeperOnly">
+    <Desc>[On Use] Bu Page'in tüm Saldırı zarları '[On Hit] 2 HP yenile' etkisini kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="addRecoverHp2Atkalldice">
+    <Desc>[On Use] Bu Page'deki tüm Saldırı zarları '[On Hit] 2 HP yenile' etkisini kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="addRecoverHp3Atkalldice">
+    <Desc>[On Use] Bu Page'deki tüm Saldırı zarları '[On Hit] 3 HP yenile' etkisini kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1highlander">
+    <Desc>[On Use] Singleton ise, bu Page'deki tüm zarlar +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2fullCard">
+    <Desc>[On Use] Elde 7 veya daha fazla Page varsa, bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDown3thisRound">
+    <Desc>[Combat Start] Kullanıcının bu Sahne oynadığı tüm zarlar 3 Güç kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCard3highlander">
+    <Desc>[On Use] Singleton ise, 3 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpSkill">
+    <Desc>[Exclusive Page], [On Use] Tüm Charge'ı harca; başarılı olma şansı %(Charge x 9.9) olur.</Desc>
+    <Desc>[Success] Bu Page'deki tüm zarlar +8 Güç kazanır;
+[Failure] Kendine 20 hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="power1costCharge">
+    <Desc>[On Use] Bu Page'deki tüm zarların Gücünü +1 artırmak için 3 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="power3costCharge">
+    <Desc>[On Use] Bu Page'deki tüm zarların Gücünü +3 artırmak için 3 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpOvercharge">
+    <Desc>[On Use] 10 Charge kazan ve sonraki Sahne Hareketsiz kal</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge3">
+    <Desc>[On Use] 3 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge4">
+    <Desc>[On Use] 4 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge5">
+    <Desc>[On Use] 5 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge6">
+    <Desc>[On Use] 6 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge2energy1">
+    <Desc>[On Use] 2 Charge kazan ve 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCardWarp">
+    <Desc>[On Use] Sonraki Sahne 1 Haste kazan; 2 Page çekmek için 3 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2smoke">
+    <Desc>[On Use] Bu Page'deki tüm zarların Gücünü +2 artırmak için 2 Smoke kullan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeOnly1">
+    <Desc>[On Use] 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeOnly2">
+    <Desc>[On Use] 2 Smoke kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf1">
+    <Desc>[On Use] 1 Smoke kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf2">
+    <Desc>[On Use] 2 Smoke kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf3">
+    <Desc>[On Use] 3 Smoke kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf4">
+    <Desc>[On Use] 4 Smoke kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf7">
+    <Desc>[On Use] 7 Smoke kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf8">
+    <Desc>[On Use] 8 Smoke kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf4draw">
+    <Desc>[On Use] 4 Smoke kazan ve 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energySmoke">
+    <Desc>[On Use] 2 Smoke kazan. 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energySmoke2">
+    <Desc>[On Use] 2 Smoke kazan. 2 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="philipEgo">
+    <Desc>Yalnızca Emotion Level 3 ve üzerinde kullanılabilir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burningGirl">
+    <Desc>[On Use] 1 Ember kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="pinocchio">
+    <Desc>[Start of Clash] Page'deki tüm zarları kaldır ve rakibin Page'indeki zarları kopyala</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="freischutz">
+    <Desc>Diğer tüm karakterleri hedefler</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ozma_forgotten">
+    <Desc>[On Play] Bu Sahne boyunca Hareketsiz kalır; hedeflenemez.</Desc>
+    <Desc>Bu Sahne sonunda Maks. HP'nin %40'ını iyileştir ve Light'ı tamamen yenile.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oz_emerald">
+    <Desc>Bu Page'in Bedeli değiştirilemez</Desc>
+    <Desc>[On Play;][Target Enemy] Hedefin Hız zarlarındaki rastgele 2 Combat Page'i iptal et.</Desc>
+    <Desc>Bu Sahne hedefe yapılan her başarılı vuruşta 1 Light yenile. (En fazla iki kez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oz_control">
+    <Desc>Bu Page'in Bedeli değiştirilemez</Desc>
+    <Desc>[On Play] Eldeki tüm Page'lerin Bedelini 0'a düşür.</Desc>
+    <Desc>Kullanıldığında, Bedelleri bu etki uygulanmadan önceki değerine sıfırlanır.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="emotion_small_beak">
+    <Desc>[On Play;][Return to Hand] Maks. HP'nin %5'i kadar hasar al; 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="emotion_martyr">
+    <Desc>[On Play] Bu Sahne boyunca saldırılarla 4-6 ekstra Stagger hasarı ver, ancak başarılı bir saldırıdan sonra 1-3 hasar al</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="emotion_bless">
+    <Desc>[On Play;][Target Ally;][Return to Hand] Hedef bu Sahne 6 HP yeniler ve 1 Endurance kazanır (Yalnızca müttefikler, Sahne başına bir kez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="emotion_bless_upgraded">
+    <Desc>[On Play;][Target Ally;][Return to Hand] Hedef bu Sahne 12 HP yeniler ve 2 Endurance kazanır (Yalnızca müttefikler, Sahne başına bir kez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Wizard_potion">
+    <Desc>[On Play;][Target Ally] 'Sıvı Cesaret' durumunu ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Wizard_poket">
+    <Desc>[On Play;][Target Ally] 'Talaş Dolu İpek Çuval' durumunu ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Wizard_heart">
+    <Desc>[On Play;][Target Ally] 'Kurşundan Kalp' durumunu ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Wizard_home">
+    <Desc>[On Play;][Target Ally] 'Ulaşılamayan Yuva' durumunu ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Wizard_change">
+    <Desc>[On Play;][Target Ally] 'Dönüşüm' durumunu ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="selfbleeding5powerup3">
+    <Desc>[Kullanıldığında] Bu Sahne kendine 5 Bleed uygula; bu Page'deki tüm zarlar +3 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="selfbleeding3powerup2">
+    <Desc>[Kullanıldığında] Bu Sahne kendine 3 Bleed uygula; bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="selfbleeding1">
+    <Desc>[Kullanıldığında] Sonraki Sahne kendine 1 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="selfbleeding2">
+    <Desc>[Kullanıldığında] Sonraki Sahne kendine 2 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="selfbleeding1energy1">
+    <Desc>[Kullanıldığında] Sonraki Sahne kendine 1 Bleed uygula; 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="alliespower1">
+    <Desc>[Kullanıldığında] Sonraki Sahne müttefiklere 1 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="penetrateup1recoverplayerpoint1">
+    <Desc>[Savaş Başlangıcında] Bu Sahne boyunca Pierce zarlarının Gücünü +1 artır</Desc>
+    <Desc>[Kullanıldığında] 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="penetrateUp2thisRound">
+    <Desc>[Savaş Başlangıcında] Bu Sahne boyunca Pierce zarlarının Gücünü +2 artır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="quick1discard">
+    <Desc>Atıldığında 1 Haste kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="quickall1discard">
+    <Desc>Atıldığında sonraki Sahne tüm müttefiklere 1 Haste ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardlowest1draw">
+    <Desc>[Kullanıldığında] En düşük Maliyetli bir Page at; 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="sakura">
+    <Desc>[Kullanıldığında] Elde 4 veya daha fazla Page varsa rastgele 4 Page at ve bu Page'deki Saldırı zarlarının minimum değerini +3 artır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="liuUnique">
+    <Desc>[Kullanıldığında] Bu Page'deki tüm zarlar her 2 Emotion Level için +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costDown1emotion3">
+    <Desc>Emotion Level 3 veya üzerindeyken Maliyeti 1 azalır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dmgUp1thisRound">
+    <Desc>[Savaş Başlangıcında] Bu Sahne boyunca Saldırı zarları +1 hasar verir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="gainPositive1">
+    <Desc>[Kullanıldığında] 1 Pozitif Emotion Point kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="lowelonly">
+    <Desc>[Kullanıldığında] Bu Page'deki tüm zarları kaldır. Ele yalnızca sonraki Sahne kullanılabilen bir Mass Attack Page'i ekle.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="lowelCreated">
+    <Desc>Yalnızca bu Sahne kullanılabilir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance1emotion">
+    <Desc>[Kullanıldığında] Sonraki Sahne 1 Endurance kazan. Emotion Level 3 veya üzerindeyken bunun yerine 2 Endurance kazan.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="AddBullet1">
+    <Desc>[Kullanıldığında] Ele rastgele bir Mühimmat ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="AddBullet2">
+    <Desc>[Kullanıldığında] Ele rastgele 2 Mühimmat ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="AddBullet1AndDraw">
+    <Desc>[Kullanıldığında] Ele rastgele bir Mühimmat ekle; 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discard1">
+    <Desc>[Kullanıldığında] En düşük Maliyetli bir Page at</Desc>
+    <Desc>Bir Mühimmat atıldıysa bu Page'deki tüm Saldırı zarları +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discard2draw1">
+    <Desc>[Kullanıldığında] Elden en düşük Maliyetli 2 Page at ve 1 Page çek</Desc>
+    <Desc>Atılan her Mühimmat için bu Page'deki tüm zarlar +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discard4bullet">
+    <Desc>[Kullanıldığında] Elden en fazla dört adet 0 Maliyetli Page at</Desc>
+    <Desc>Bu şekilde atılan her Mühimmat için bu Page'deki Saldırı zarları +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="thumbBullet1">
+    <Desc>Kullanıldığında veya atıldığında tükenir; [Tükendiğinde] Bu Sahne boyunca kullanıcının Ranged Combat Page'leriyle Clash yapan zarlar 1 Güç kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="thumbBullet2">
+    <Desc>Kullanıldığında veya atıldığında tükenir; [Tükendiğinde] Bu Sahne Ranged Combat Page'lerle isabet ettirildiğinde sonraki Sahne 1 Paralysis ve Disarm uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="thumbBullet3">
+    <Desc>Kullanıldığında veya atıldığında tükenir; [Tükendiğinde] Bu Sahne Ranged Combat Page'lerle isabet ettirildiğinde 2 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="negatePower">
+    <Desc>Bu Page'deki ve onunla Clash yapan Page'deki zarlar Güç kazanımından veya kaybından etkilenmez</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dmgUpFriend3">
+    <Desc>[Kullanıldığında] Sonraki Sahne tüm müttefikler Saldırı zarlarıyla +2 hasar verir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="badaCard">
+    <Desc>[Clash Başlangıcında] Rakibin Page'indeki tüm zarların Gücünü 2 azaltmak için 3 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="badaCardRemake">
+    <Desc>[Kullanıldığında] Bu Page'deki tüm zarların Gücünü +2 artırmak için 4 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="chargeProtection">
+    <Desc>[Kullanıldığında] Bu Sahne ve sonraki Sahne tüm müttefiklere 1 Protection vermek için 2 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="chargeEnergy">
+    <Desc>[Kullanıldığında] 3 Light yenilemek için 4 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokePowerUp">
+    <Desc>[Kullanıldığında] Hedefte 2 veya daha fazla Smoke varsa bu Page'deki tüm Saldırı zarları +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nullifyPower">
+    <Desc>[Kullanıldığında] Sonraki Sahne hedefin zar Gücü hiçbir etkiden etkilenemez</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="gloriaCard">
+    <Desc>Yalnızca 'Blade Unlocked' durumundayken kullanılabilir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="estherCard">
+    <Desc>Yalnızca 'Blade Unlocked' durumundayken kullanılabilir</Desc>
+    <Desc>Bununla Clash yapan rakibin tüm zarlarının Gücünü 12 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hubertCard">
+    <Desc>Yalnızca 'Blade Unlocked' durumundayken kullanılabilir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength1friendKill">
+    <Desc>Öldürmede sonraki Sahne tüm müttefiklere 1 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cardPowerDown1targetHighlander">
+    <Desc>[Clash Başlangıcında] Singleton ise hedefin tüm zarlarının Gücünü 1 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="draw1CardAndHighlanderEnergy">
+    <Desc>[Kullanıldığında] 1 Page çek. Singleton ise ayrıca 2 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="indexRelease1">
+    <Desc>[Kullanıldığında] Ele 'Unlock-Ⅱ' ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="indexRelease2">
+    <Desc>[Kullanıldığında] Ele 'Unlock-Ⅲ' ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawAndEnergy">
+    <Desc>[Kullanıldığında] 1 Light yenile ve 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burnPlus">
+    <Desc>[Savaş Başlangıcında] Bu Sahne Combat Page'lerle Burn uygularken 1 ek yük uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="punchDraw">
+    <Desc>[Kullanıldığında] Sonraki Sahne'nin başında destedeki tüm 'Single-Point Stab' kopyalarını çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="fireIlsum">
+    <Desc>[Kullanıldığında] Elde 'Burning Flash' varsa onu at ve 1 Page çek, ardından atılan Page'deki Saldırı zarlarını buna ekle</Desc>
+    <Desc />
+  </BattleCardAbility>
+  <BattleCardAbility ID="kaliNormalAttackJ">
+    <Desc>Bu Page ile 8 veya daha fazla hasar verildiyse 1 Page çek ve diğer tüm 'Upstanding Slash'lerin Maliyetini 1 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="kaliNormalAttackH">
+    <Desc>Bu Page ile 8 veya daha fazla hasar verildiyse 2 Light yenile ve diğer tüm 'Level Slash'lerin Maliyetini 1 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="kaliNormalAttackZ">
+    <Desc>Bu Page ile 8 veya daha fazla hasar verildiyse 1 Page çek ve diğer tüm 'Spear'ların Maliyetini 1 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="kaliEgoAwaken">
+    <Desc>[Kullanıldığında] 6 Light yenile; Stagger Resist'i tamamen yenile. Sonraki Sahne Red Mist'in E.G.O'sunu tezahür ettir.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="kaliSuperAttack">
+    <Desc>[İsabet Halinde] Hedefin başka bir rastgele Hız zarına yerleştirilmiş bir Combat Page'i yok et.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="kali">
+    <Desc>Hedef yenildiyse veya Stagger olduysa bu Page'i rastgele bir düşmana karşı tekrar kullan.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection3friendThisRound">
+    <Desc>[Kullanıldığında] Bu Sahne tüm müttefiklere 3 Protection ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawUntil4">
+    <Desc>[Kullanıldığında] Elde 4 Page olana kadar çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="fairy3atkCard">
+    <Desc>[İsabet Halinde] Hedefe 3 Fairy uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="fairy5atkCard">
+    <Desc>[İsabet Halinde] Hedefe 5 Fairy uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="usett_adddice">
+    <Desc>Savunma zarının doğal atışı Maksimum ise zar sırasına bir Pierce zarı (Atış: 4-5) ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleedingPlus">
+    <Desc>[Savaş Başlangıcında] Bu Sahne Combat Page'lerle Bleed uygularken 1 ek yük uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="breakDmg2thisRoundHit">
+    <Desc>[Savaş Başlangıcı] Bu Sahne boyunca Blunt vuruşlarında 2 ek Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="purpleSpecialDice">
+    <Desc>[Kullanıldığında] Bu Page'teki Saldırı zarlarının türleri, hedefin en zayıf olduğu türlere dönüşür</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="slashStance">
+    <Desc>[Oynandığında] Slash Duruşuna geç ve bu Sahne boyunca Slash zarlarının Gücünü +1 artır. Duruş her 2 Sahnede bir değiştirilebilir</Desc>
+    <Desc />
+  </BattleCardAbility>
+  <BattleCardAbility ID="penetrateStance">
+    <Desc>[Oynandığında] Pierce Duruşuna geç ve bu Sahne boyunca Pierce zarlarının Gücünü +1 artır. Duruş her 2 Sahnede bir değiştirilebilir</Desc>
+    <Desc />
+  </BattleCardAbility>
+  <BattleCardAbility ID="hitStance">
+    <Desc>[Oynandığında] Blunt Duruşuna geç ve Blunt zarlarının Gücünü +1 artır. Duruş her 2 Sahnede bir değiştirilebilir</Desc>
+    <Desc />
+  </BattleCardAbility>
+  <BattleCardAbility ID="defeneseStance">
+    <Desc>[Oynandığında] Savunma Duruşuna geç ve Savunma zarlarının Gücünü +1 artır. Duruş her 2 Sahnede bir değiştirilebilir</Desc>
+    <Desc />
+  </BattleCardAbility>
+  <BattleCardAbility ID="nodice">
+    <Desc>Bu Page'te Counter olmayan zar bulunmadığı için herhangi bir eylem başlatmaz.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nodiceAndDraw">
+    <Desc>Bu Page'te Counter olmayan zar bulunmadığı için herhangi bir eylem başlatmaz.</Desc>
+    <Desc>[Savaş Başlangıcı] 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="allyBuf">
+    <Desc>[Savaş Başlangıcı] Rastgele başka bir müttefike 1 Strength, 2 Protection ve 2 Stagger Protection ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="shyaoAreaStrength">
+    <Desc>[Kullanıldığında] Sonraki Sahne 2 Strength ve Endurance kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="shyaoSelfBurn">
+    <Desc>[Savaş Başlangıcı] Bu Sahne boyunca Burn'den 10 daha az hasar al</Desc>
+    <Desc>[Kullanıldığında] Kullanıcıda Burn varsa 4 HP iyileş ve sonraki Sahne 2 Protection kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dragonAnger">
+    <Desc>'Reverse Scale' etiketli zar bir Clash'te kaybederse kendine 70 Stagger hasarı ver ve sonraki Sahne 4 Strength ve Endurance kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanEnemyBuf1">
+    <Desc>Yalnızca 31 veya daha fazla HP'ye sahip bir Hand varken kullanılır</Desc>
+    <Desc>[Savaş Başlangıcı] Hedef bir Hand ise ona 3 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanEnemyBuf2">
+    <Desc>Yalnızca 31 veya daha fazla HP'ye sahip bir Hand varken kullanılır</Desc>
+    <Desc>[Savaş Başlangıcı] Hedef bir Hand ise ona 3 Protection ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanEnemyBuf3">
+    <Desc>Yalnızca 31 veya daha fazla HP'ye sahip bir Hand varken kullanılır</Desc>
+    <Desc>[Savaş Başlangıcı] Hedef ve onunla Clash yapan tüm zarlar bu Sahne boyunca Güç kazanımı veya kaybından etkilenmez</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanEnemyBuf4">
+    <Desc>[Savaş Başlangıcı] Hedef bir Hand ise HP'sini 40 iyileştir. Aksi halde hedefin HP'sini 5 iyileştir.</Desc>
+    <Desc />
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanEnemyBuf5">
+    <Desc>[Savaş Başlangıcı] Diğer tüm müttefiklerin HP'sini 80 iyileştir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanInstantEnergy">
+    <Desc>[Oynandığında] 3 Light yenile; sonraki Sahne o kadar Light kaybet</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanSword">
+    <Desc>Bu Page'in Maliyeti kullanıcının Maksimum Light'ına eşittir.</Desc>
+    <Desc>[Kullanıldığında] Bu Page'teki tüm zarlar Emotion Level kadar Güç kazanır; tüm Light'ı yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDownAndEnergy">
+    <Desc>[Kullanıldığında] 1 Light yenile; bu Page'teki tüm zarlar 2 Güç kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy3AndDraw1">
+    <Desc>[Kullanıldığında] 3 Light yenile; 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanSpecial1">
+    <Desc>Sahne başına yalnızca 1 Prescript Page'i kullanılabilir</Desc>
+    <Desc>[Oynandığında;][Müttefik Hedef] 1 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanSpecial2">
+    <Desc>Sahne başına yalnızca 1 Prescript Page'i kullanılabilir</Desc>
+    <Desc>[Oynandığında;][Müttefik Hedef] 1 Protection ve Stagger Protection ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanSpecial3">
+    <Desc>Sahne başına yalnızca 1 Prescript Page'i kullanılabilir</Desc>
+    <Desc>[Oynandığında;][Müttefik Hedef] Hedef 1 Page çeker</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanSpecial4">
+    <Desc>Sahne başına yalnızca 1 Prescript Page'i kullanılabilir</Desc>
+    <Desc>[Oynandığında;][Müttefik Hedef] Hedef 1 Light yeniler</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="awlofnight1">
+    <Desc>[Kullanıldığında] Hasarı, kullanıcının Haste'i ile hedefin Bind'ının toplamı kadar artır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="areaTextExhaust">
+    <Desc>[Toplu Saldırı]</Desc>
+    <Desc>Bu Page kullanıldığında tükenir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="handCountDmgUp">
+    <Desc>[Kullanıldığında] Eldeki her Page için hasarı +1 artır; eldeki tüm Page'leri at</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardRandomAndEnergy">
+    <Desc>[Kullanıldığında] Elden rastgele 1 Page at; 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardAllEnergy1">
+    <Desc>Atıldığında diğer tüm müttefikler 1 Light yeniler</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerup2byselfsmoke9">
+    <Desc>[Kullanıldığında] Kullanıcıda 9+ Smoke varsa bu Page'teki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costdecrease1allcardExhaust">
+    <Desc>[Tek Kullanımlık;][Kullanıldığında] Eldeki tüm Page'lerin Maliyetini 1 düşür</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="selfstunwithabil">
+    <Desc>[Oynandığında] Bu Sahne Hareketsiz kal.
+Sonraki Sahne 3 Strength kazan.
+Ele bir 'Pinpoint Breakthrough' kopyası ekle.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="fixedCost">
+    <Desc>Bu Page'in Maliyeti değiştirilemez</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="rolandDrawUtil">
+    <Desc>Bu Page'in Maliyeti değiştirilemez</Desc>
+    <Desc>[Kullanıldığında] 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="blackSilenceSpecial">
+    <Desc>Bu Page, Black Silence'ın 9 Combat Page'inin tamamı kullanıldıktan sonra kullanılabilir</Desc>
+    <Desc>Vuruşta sonraki Sahne 5 Bleed, 3 Bind ve 3 Fragile uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hanaSpecial">
+    <Desc>Sahne boyunca kullanılan Four Trigrams Page'ine ('Geon', 'Gon', 'Gam' ve 'Ri') bağlı olarak ek etkiler kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="debufHalf">
+    <Desc>[Savaş Başlangıcı] Kendindeki durum etkilerinin miktarını yarıya indir (Yukarı yuvarlanır)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardAllAndPower2">
+    <Desc>[Kullanıldığında] Eldeki tüm Page'leri at; bu Page'teki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hanaDiscardDraw">
+    <Desc>[Kullanıldığında] Rastgele 1 Page at; sonraki Sahnenin başında 2 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hanaQuick">
+    <Desc>[Kullanıldığında] Sonraki Sahne 1 Haste kazan; Hız 7 veya üzerindeyse bu Page'teki tüm zarlar +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hanaPassive1">
+    <Desc>Sahne başına Four Trigrams'dan yalnızca biri kullanılabilir. Bir kez kullanıldığında, Four Trigrams'ın tamamı kullanılana kadar tekrar kullanılamaz.</Desc>
+    <Desc>[Oynandığında] 1 Strength kazan ve bu Sahne boyunca saldırılarla 2 daha fazla hasar ve Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hanaPassive2">
+    <Desc>Sahne başına Four Trigrams'dan yalnızca biri kullanılabilir. Bir kez kullanıldığında, Four Trigrams'ın tamamı kullanılana kadar tekrar kullanılamaz.</Desc>
+    <Desc>[Oynandığında] 1 Endurance kazan ve bu Sahne boyunca saldırılardan %30 daha az hasar ve Stagger hasarı al</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hanaPassive3">
+    <Desc>Sahne başına Four Trigrams'dan yalnızca biri kullanılabilir. Bir kez kullanıldığında, Four Trigrams'ın tamamı kullanılana kadar tekrar kullanılamaz.</Desc>
+    <Desc>[Oynandığında] 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hanaPassive4">
+    <Desc>Sahne başına Four Trigrams'dan yalnızca biri kullanılabilir. Bir kez kullanıldığında, Four Trigrams'ın tamamı kullanılana kadar tekrar kullanılamaz.</Desc>
+    <Desc>[Oynandığında] 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elieenalliespower2">
+    <Desc>[Kullanıldığında] Sonraki Sahne müttefik Gear Worshipper'lara 2 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elieenallieshp10">
+    <Desc>[Kullanıldığında] Müttefik Gear Worshipper'ların HP'sini 10 iyileştir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elieenalliesquickness2">
+    <Desc>[Kullanıldığında] Sonraki Sahne müttefik Gear Worshipper'lara 2 Haste ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="plutoCard">
+    <Desc>Bu Page elden atıldığında 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="contract1">
+    <Desc>[Koşullar] Maliyeti değiştirilmiş bir Page kullan
+</Desc>
+    <Desc>[Şartlar] Eldeki Page'lerin Maliyetini rastgele belirle; belirli bir Maliyetteki Page'leri kullanmak cezaya yol açar
+</Desc>
+    <Desc>[Oynandığında] İmzasız Sözleşme'ye sahip bir müttefiki hedef alarak birbirinizin elindeki Sözleşmeleri tüketin ve bir sonraki Sahnenin başında Sözleşmeleri takas edin.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="contract2">
+    <Desc>[Koşullar] Bir Sahnenin sonunda elinde 1, 2 ve 3 Maliyetli birer Page bulundur
+</Desc>
+    <Desc>[Şartlar] Belirli bir Maliyetteki Page'ler Güç kazanır; diğerleri Güç kaybeder
+</Desc>
+    <Desc>[Oynandığında] İmzasız Sözleşme'ye sahip bir müttefiki hedef alarak birbirinizin elindeki Sözleşmeleri tüketin ve bir sonraki Sahnenin başında Sözleşmeleri takas edin.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="contract3">
+    <Desc>[Koşullar] Savunma zarları kullanarak 4 Clash kazan
+</Desc>
+    <Desc>[Şartlar] Haste kazan; Clash'lere katılmak zorundasın
+</Desc>
+    <Desc>[Oynandığında] İmzasız Sözleşme'ye sahip bir müttefiki hedef alarak birbirinizin elindeki Sözleşmeleri tüketin ve bir sonraki Sahnenin başında Sözleşmeleri takas edin.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="contract4">
+    <Desc>[Koşullar] Bir Sahnenin sonunda herhangi bir miktarda Strength'e sahip ol
+</Desc>
+    <Desc>[Şartlar] Her Sahne Strength kazan; tek bir Saldırı zarına sahip Page'ler kullanmak zorundasın
+</Desc>
+    <Desc>[Oynandığında] İmzasız Sözleşme'ye sahip bir müttefiki hedef alarak birbirinizin elindeki Sözleşmeleri tüketin ve bir sonraki Sahnenin başında Sözleşmeleri takas edin.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="contract5">
+    <Desc>[Koşullar] Bir Sahnenin sonunda Emotion Level 2'de ol
+</Desc>
+    <Desc>[Şartlar] Her Sahne Light'ı tamamen yenile; hepsini kullanmak zorundasın
+</Desc>
+    <Desc>[Oynandığında] İmzasız Sözleşme'ye sahip bir müttefiki hedef alarak birbirinizin elindeki Sözleşmeleri tüketin ve bir sonraki Sahnenin başında Sözleşmeleri takas edin.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smoke2addatk">
+    <Desc>[Kullanıldığında] Hedefte 5+ Smoke varsa, bu Page'deki Saldırı zarları '[Vurduğunda] 2 Smoke uygula' etkisini kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength2quickness2friendbytargetsmoke">
+    <Desc>[Kullanıldığında] Hedefte 5+ Smoke varsa, sonraki Sahne rastgele bir müttefike 2 Haste ve Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="unitePower">
+    <Desc>[Unity]</Desc>
+    <Desc>[Savaş Başlangıcı] Bu Sahne boyunca, Unity Page kullanan diğer tüm müttefikler tüm zarlar için +1 Güç kazanır (Üst üste birikmez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="uniteAttack">
+    <Desc>[Unity]</Desc>
+    <Desc>[Savaş Başlangıcı] Bu Sahne boyunca, Unity Page kullanan diğer tüm müttefikler Page'e bir Slash zarı (4-8) ekler (Üst üste birikmez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="uniteDefense">
+    <Desc>[Unity]</Desc>
+    <Desc>[Savaş Başlangıcı] Bu Sahne boyunca, Unity Page kullanan diğer tüm müttefikler Page'in en başına gelen bir Blok zarı (6-9) kazanır (Üst üste birikmez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="resonanceControl">
+    <Desc>[Savaş Başlangıcı] Bu Sahne boyunca, hedefte 4+ Titreşim varsa 'Resonance' pasif yeteneği etkinleşir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaDistortedArea">
+    <Desc>Üçüncü Sahne ve sonrasında kullanılabilir</Desc>
+    <Desc>[Kullanıldığında] Eline bir 'Grand Finale' kopyası ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="plutoArea">
+    <Desc>Üçüncü Sahne ve sonrasında kullanılabilir</Desc>
+    <Desc>Bu Page kullanıldığında tükenir ve 4 Sahne sonra ele geri döner</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaNewArea">
+    <Desc>Üçüncü Sahne ve sonrasında kullanılabilir</Desc>
+    <Desc>Bu Page kullanıldığında tükenir ve 4 Sahne sonra ele geri döner</Desc>
+    <Desc>Kullanıcı bu Perde boyunca 20+ HP yenilediyse, bu Page'in Maliyeti 2 azalır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheonArea">
+    <Desc>Üçüncü Sahne ve sonrasında kullanılabilir</Desc>
+    <Desc>Bu Page kullanıldığında tükenir ve 4 Sahne sonra ele geri döner</Desc>
+    <Desc>[Kullanıldığında] 'Puppeteer’s Strings' etkisine sahip tüm müttefikler 20 HP ve Stagger Resist yeniler</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswaldArea">
+    <Desc>Üçüncü Sahne ve sonrasında kullanılabilir</Desc>
+    <Desc>Bu Page kullanıldığında tükenir ve 4 Sahne sonra ele geri döner</Desc>
+    <Desc>[Kullanıldığında] Sonraki Sahne hedeflere şu durumlardan birini rastgele uygula: 2 Fragile, 2 Silahsızlandırma, 2 Zayıflık, 2 Protection, 2 Stagger Protection</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremenArea">
+    <Desc>Üçüncü Sahne ve sonrasında kullanılabilir</Desc>
+    <Desc>Bu Page kullanıldığında tükenir ve 4 Sahne sonra ele geri döner</Desc>
+    <Desc>[Kullanıldığında] Bu Sahne tüm düşmanlara 2 Fragile uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="eileenArea">
+    <Desc>Üçüncü Sahne ve sonrasında kullanılabilir</Desc>
+    <Desc>Bu Page kullanıldığında tükenir ve 4 Sahne sonra ele geri döner</Desc>
+    <Desc>Saldırı en az bir kez isabet ettiyse, diğer tüm müttefikler Sahne sonunda 1 Light yeniler</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="philipSpecial">
+    <Desc>[Kullanıldığında] Emotion Level 3+ iken, bir sonraki Sahnenin başında eline bir 'Scorching Desperation' kopyası ekle ve tüm düşmanlara 1 Burn uygula</Desc>
+    <Desc>'Scorching Desperation' Sahne sonunda tükenir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="philipArea">
+    <Desc>Sahne sonunda tükenir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costDownAndPowerUp">
+    <Desc>Bu Page eldeyken, bir Saldırı zarına karşı kaybedilen her Clash için Maliyeti azalır</Desc>
+    <Desc>[Savaş Başlangıcı] Bu Sahne boyunca Saldırı zarlarının Gücünü +1 artır</Desc>
+    <Desc>[Kullanıldığında] 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nextCostDown">
+    <Desc>[Kullanıldığında] 1 Page çek; 1 Light yenile; sonraki Sahne tüm Page'lerin Maliyetini 1 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverNextRound">
+    <Desc>[Savaş Başlangıcı] Bir sonraki Sahnenin başında 50 HP yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="binahArea">
+    <Desc>[Kullanıldığında] Bu Sahne tüm müttefiklere 3 Protection ve Stagger Protection ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="singingMachineEgo">
+    <Desc>Her başarılı vuruşta, rastgele bir müttefik 3 Stagger hasarı alır ve sonraki Sahne 1 Strength kazanır</Desc>
+    <Desc>Bir düşmanı yendiğinde, tüm müttefikler 2 Strength kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="buterflyEgo">
+    <Desc>Bu Page'deki her zar 8 kez atılır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="freischutzEgo2">
+    <Desc>[Kullanıldığında] Sonraki 3 Sahne boyunca Der Freischütz ile senkronize ol</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="redshoesEgo">
+    <Desc>[Savaş Başlangıcı] Bu Sahne boyunca düşmanlar Saldırı zarları attıktan sonra Bleed birikimlerini kaybetmez</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="wrathEgo">
+    <Desc>Diğer tüm karakterleri hedefler</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="voidEgo">
+    <Desc>[Kullanıldığında] Elde hiç Page yoksa, bu Sahne ve sonraki Sahne tüm düşmanlara 4 Zayıflık, Silahsızlandırma, Bind ve Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="redHoodEgo">
+    <Desc>[Kullanıldığında] Sonraki 3 Sahne boyunca Little Red Riding Hooded Mercenary ile senkronize ol</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cancelChangeEgo">
+    <Desc>[Kullanıldığında] Bir sonraki Sahnenin başında Senkronizasyonu iptal et</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="wolfEgo">
+    <Desc>Bu Page'deki zarlar vuruşta hasar veya Stagger hasarı vermez</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nothingEgo">
+    <Desc>Vurduğunda, verilen hasar kadar HP yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="wizardEgoDice">
+    <Desc>[Kullanıldığında] Sonraki Sahne, bu Perde ölen tüm müttefikleri bir Sahneliğine dirilt. Dirilen müttefiklerin 4 Light'ı olur ve Emotion Level dışındaki tüm durumları sıfırlanır. Karakterler bu etkiyle iki kez diriltilemez.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bigBirdEgo">
+    <Desc>[Combat Start] Düşmanlar bu Sahne boyunca Power artışı veya kaybından etkilenmez</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smallBirdEgo">
+    <Desc>[On Use] Eldeki rastgele 2 Page'in maliyetini kullanılana kadar 1 azaltır (Birikmez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bossBirdSecondEgo">
+    <Desc>[On Use] Kullanıcının HP'si %50 veya altındaysa bu Page'deki tüm zarlar +8 Power kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="clockEgo">
+    <Desc>[On Use] Sonraki Sahne için 1 Hız zarı kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oneBadManyGoodEgo">
+    <Desc>[On Use] Tüm müttefikler 15 HP ve Stagger Resist yeniler</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="blueStarEgo">
+    <Desc>Bu Page herhangi bir hedefi yenerse 30 Stagger Resist yeniler</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="whiteNightEgo">
+    <Desc>[On Use] Önümüzdeki 3 Sahne boyunca WhiteNight ile senkronize olur. Senkronizasyon aktifken diğer tüm müttefikler Apostle'lara dönüşür.</Desc>
+    <Desc>Apostle'lar kontrol edilemez veya yenilemez. Bir Apostle'ın HP'si 1'e düşerse Senkronizasyon sonlanana kadar hareket edemez.</Desc>
+    <Desc>Senkronizasyon sonlandığında Apostle'lar tekrar Librarian'lara dönüşür.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="whiteNightCard1">
+    <Desc>[Combat Start] Diğer tüm müttefiklere 1 Strength verir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="whiteNightCard2">
+    <Desc>[Combat Start] Tüm müttefikler 6 HP ve Stagger Resist yeniler</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="whiteNightArea">
+    <Desc>[On Use] Mevcut her düşman başına 8 HP ve Stagger Resist yeniler</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bloodEgo">
+    <Desc>[On Hit] Hedefteki Strength, Endurance, Protection ve Stagger Protection etkilerini temizler</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="heartEgo">
+    <Desc>[On Use] Mevcut HP'nin yarısını kaybeder; sonraki Sahne tüm müttefiklere 1 Strength verir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="pinochioego">
+    <Desc>[On Use] Kullanıcının tüm Page'lerinin maliyeti sonraki Sahne boyunca 1 artar</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="silentEgo">
+    <Desc>[On Hit] Rastgele üç düşmana şu durum etkilerinden rastgele biri uygulanır: 1 Paralysis, 1 Feeble, 1 Disarm, 1 Bind, 1 Fragile (Her biri için ayrı belirlenir)</Desc>
+    <Desc />
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheonPassive">
+    <Desc>[On Play;][Target Ally] Hedefe 'Puppeteer’s Strings' verir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="reBurnAttackCard">
+    <Desc>[On Use] Kullanıcının sahip olduğu rastgele bir 'Blazing Strike' kopyasının maliyetini 1 azaltır; kendine 2 Burn uygular</Desc>
+    <Desc />
+  </BattleCardAbility>
+</BattleCardAbilityDescRoot>

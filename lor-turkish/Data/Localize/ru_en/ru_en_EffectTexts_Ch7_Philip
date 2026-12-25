@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleEffectTextRoot>
+  <effectTextList>
+    <BattleEffectText ID="Philip_OverHit">
+      <Name>Aşırı Isınmış</Name>
+      <Desc>Stagger dirençleri "Zayıf" olarak değişir. Saldırı zarlarıyla 3 daha fazla hasar ver.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Philip_AddBurn">
+      <Name>Şiddetli Ruh</Name>
+      <Desc>Sahne başında 2 Strength kazan. Bu Sahne Burn uygularken 2 yığın daha fazla uygula.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Philip_Baby_Died">
+      <Name>Yitmiş Zihin</Name>
+      <Desc>Tüm zarlar {0} Güç kaybeder.</Desc>
+    </BattleEffectText>
+  </effectTextList>
+</BattleEffectTextRoot>

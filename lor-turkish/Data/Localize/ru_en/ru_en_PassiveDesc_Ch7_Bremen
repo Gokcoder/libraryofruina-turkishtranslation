@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PassiveDescRoot>
+  <PassiveDesc ID="1304011">
+    <Name>Hav hav! Ü-ürü-üü? A-ii~!</Name>
+    <Desc>Başarılı bir Blunt saldırısında 1-2 ilave Stagger hasarı verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1304012">
+    <Name>Üçlü Yönetim</Name>
+    <Desc>İlk üç Hız zarı, belirli başlara ait Combat Page'leri kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1304013">
+    <Name>Kontrolsüz Performans</Name>
+    <Desc>Stagger edilemez. İkinci Sahne'den itibaren her 3 Sahne'de bir şu eylemi gerçekleştirir: bir Mass Attack Page kullanır, ardından bir sonraki Sahne'de tüm dirençleri "Fatal" olarak değişir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1304014">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahne'nin başında eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Bunların Maliyeti 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1304015">
+    <Name>En Baştan</Name>
+    <Desc>Her Sahne'de bir baş aktif hale gelir. Her baş farklı Combat Page'ler kullanır.
+Belirli Sahne'lerde, hedefin kendisine karşı bir Clash kazandıktan sonra bir Combat Page kopyası elde etmesini sağlayan 'İşaretli' durum etkisini uygulayan özel Combat Page'ler kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1304016">
+    <Name>Kırık Çene</Name>
+    <Desc>Stagger olduğunda, o an aktif olan başa ait Hız zarı kırılır ve karakter bir sonraki Sahne'de Stagger durumundan çıkar.
+Tüm başlar yok edildiğinde savaş bir sonraki aşamaya geçer.</Desc>
+  </PassiveDesc>
+
+  
+
+  <PassiveDesc ID="1404011">
+    <Name>Savaş Meydanının Marşı</Name>
+    <Desc>Bu karakter hayattayken bir müttefike rastgele bir olumlu durum etkisi verir. (Strength, Endurance veya Haste) Verilen miktar, bu karakterin sahip olduğu Light miktarına eşittir.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1404012">
+    <Name>Beklemmt Kararlılık</Name>
+    <Desc>Stagger olduğunda tüm Light'ını kaybeder.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1404013">
+    <Name>Savaş Mezarının Erlöschend Ağıtı</Name>
+    <Desc>Öldüğünde: tüm düşmanlar bir sonraki Sahne'de 3 Strength, Endurance ve Haste kazanır.</Desc>
+  </PassiveDesc>
+</PassiveDescRoot>

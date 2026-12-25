@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>The Blue Reverberation2 Hokma</GroupName>
+  <Character ID="H_P_Pluto">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Hazırsanız… başlayacağım.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Başkasının eliyle gösterilen bir dünyaya kanmasanız iyi olur.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Umarım bu yüzden birbirimize kırgınlık beslemeyiz.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Yine… aldatıldım.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH" />
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Gözlerinizin gördüğüne bu kadar kolay güvenmemelisiniz.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bağışlayın. Kötü bir niyetim yoktu.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Yükümlülüklerimi yerine getiriyorum.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Hedef giderek yaklaşıyor gibi görünüyor.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_P_Hokma">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Çabalarsak dayanacağımızdan eminim.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY" />
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Sonuna kadar inancımızı korumamız gerekecek.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Gerisini kalan Librarian'ların halledeceğine güvenebilirsin.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Kendini suçlama ve huzur içinde dinlen.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Telaşa kapılmak akıllıca değil. Sakin ol ve nefesini topla.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Sanırım hepimiz geri dönüşü olmayan bir yolda yürüyoruz.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_P_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Haklısınız, Hokma Efendi… Bununla başa çıkmanın bir yolu var mı?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY" />
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Üzgün olmadığımı söylemek isterdim… ama gerçeği biliyorum…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Diğer herkes iyi mi?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Benim için endişelenmeyin. Neler yapabileceğimi biliyorum.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Eğer pes edersek, işte o zaman gerçekten biter…</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Bunun üstesinden başarıyla gelebildiğimize sevindim.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_P_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Onunla sıradan bir şekilde başa çıkabileceğimizi sanmıyorum…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY" />
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Size daha fazla yardım edemediğim için üzgünüm…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Kendime inanmalı… ve ilerlemeliyim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Ara sıra kendimizi yoklamalıyız.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Durumu… Her an tersine çevirebileceğimize inanıyorum.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">…Bu sefer gerçekten bitti, değil mi?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_P_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Kazanabileceğimize inanmak zorundayız…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY" />
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Ne kadar da… sinsi bir numara.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Neredeyse başardık… Az kaldı…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Neden bu kadar aceleci davranmak zorundaydın ki…!</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Endişelenmeye başladım… Sizce başarabilir miyiz?</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Ucuz atlattık… Onu durduramasaydık ne olurdu?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_P_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Sabırsızlık bize zarar verir… Hazırlanacağım.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY" />
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bu gidişle… sonumuz pek iyi olmayacak…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Daha fazla odaklanmamız gerekebilir.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Yalanlar… gösteriyor, ha.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bizi zor durumda bırakmaya çalışıyor… Herkes dikkatli olsun.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Bunların ne kadarına güvenebileceğimden emin olamıyorum.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

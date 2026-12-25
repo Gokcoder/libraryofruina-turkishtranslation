@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Stray Dogs</GroupName>
+  <Character ID="Gyeong-mi">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Korkaklar gibi teker teker göndermeyin de hepiniz birden karşıma çıkın!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Önden yolladığımız herifler pek bir işe yaramamış anlaşılan. Ne baş belası iş.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Hah! Korkudan titreyin bakalım. Tüm gücümle dalıyorum!</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Demek burada bulacağımız söylenen şu ‘kitaplar’… Alması bu kadar kolay mıydı?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">O Walter denen orospu çocuğu tam bir sünepeymiş. Şu eziklere nasıl yenilmeyi başarmış be!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bu bir rüya olmalı… Kaybetmem imkânsız!!!</BattleDialog>
+      <BattleDialog ID="DEATH_1">O orospu çocukları bana kesin pis bir numara çekti…!</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Ne diye en önde paldır küldür koşup geberdin ki.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Acınası, bir avuç inek eziğe madara olmuş.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bir iki tanesinin ölmesi umurumda değil.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Gücümü mü ayarlayayım? Hiç denemedim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Geber! Hepsini gebertip yok edelim!!!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Biraz stres atmak için şunun kafasını pelteye çevirmeyi çok isterdim.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Zulu">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">İlk giren herifler şimdiden dağılmış mı?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Sizin gibi enayilerle uğraşmak hiç de zor değil.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Fırsatınız varken tırsıp sıvışsanız iyi edersiniz.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Gidip biraz daha beslenin isterseniz. Tam da sandığım kadar çürük çıktınız.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Vaktimiz biraz dar ama bu kitaplardaki kaliteli istihbarat hoşlarına gidecektir.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Hayır… Buraya kadar bir çuval bok gibi gebermek için gelmedim…!</BattleDialog>
+      <BattleDialog ID="DEATH_1">Hepsini ezmem gerek… Burada bitmesini istemiyorum!!!</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Biri daha gitti. …Hiç iyi hissettirmiyor.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Sünepe korkakların kendini öldürtmesine alıştım artık ama…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bu kadar vasat kalacaksan arkada dursaydın bari.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Başından yoluma çıkmasaydın keşke.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">En azından biraz eğlenceli hale getirin şunu… Zavallı piçler.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Başka çarem yok. Kendim ölmek istemiyorsam başkalarını öldürmek zorundayım.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Dino">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Şimdi bir avuç veletle mi dövüşeceğiz yani? Hevesim kaçtı…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Ah… Zavallı herifler. Görünüşe göre çaresizce silinip gitmişler.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Hedefi şaşarsa kemiklerini yerinden çıkarabilir, o yüzden kıpırdamadan dur.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Burayı ele geçirirken terlemedik bile…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Valla bu kitapları dişli düşmanları yenerek aldığımızı kimseye söylemeye utanırım.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Yanlış hesapladım. O piçleri küçümsememeliydim…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Bu adil değil… Hiç adil değil!!!</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Pekâlâ, herkes hayatta kalamaz herhalde.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Lanet olsun, az önce kim öldü? …Böyle bir durumla karşılaşmayız diye umuyordum.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Zavallı herif… Böyle bir yerde ölmek ha.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Kitap kurdu sahanın bir ucundan öbür ucuna uçuyor.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Benden zayıf olduğunu fark ettiğin an geri çekilmeliydin.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bu herif o kadar yumuşak ki sanki havaya tekme atıyorum.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

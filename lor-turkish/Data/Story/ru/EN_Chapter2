@@ -1,0 +1,1737 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScenarioRoot>
+  <Chapter ID="2">
+    <Title>Bölüm 2-Şehir Miti-‘Güneş batmadan önce, şarkının sonundaki dehşeti düşünecek vakitleri yok.’</Title>
+  </Chapter>
+  <Group>
+    <GroupName>Prolog</GroupName>
+    <Episode>
+      <EpisodeName>1. Kısım</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Zwei Association - Güney Şubesi, 6. Bölüm</PlaceName>
+        <Dialog ID="0" Model="월터">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch2_prol_ep1_walter1</VoiceFile>
+          <Content>Hana Association'dan veya Zwei 1. Bölüm'den Distortion hakkında yeni bir rapor geldi mi?</Content>
+        </Dialog>
+        <Dialog ID="1" Model="이사도라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch2_prol_ep1_isadora1</VoiceFile>
+          <Content>Henüz yok, efendim. Şimdilik hepsi durumu gözlemliyor.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="이사도라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch2_prol_ep1_isadora2</VoiceFile>
+          <Content>Ancak birkaç olası şüpheli belirlediler.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="이사도라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch2_prol_ep1_isadora3</VoiceFile>
+          <Content>Şu ana kadar iki Şehir Vebası, ‘Düşlerin Çamaşırhanesi’ ve ‘Dünün Sözü’; bir de Şehir Efsanesi, ‘Dişliler Kilisesi’ var.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="월터">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch2_prol_ep1_walter2</VoiceFile>
+          <Content>Soruşturma pek iyi gitmiyor, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="5" Model="이사도라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch2_prol_ep1_isadora4</VoiceFile>
+          <Content>Ha, bir de yakın zamanda Şehir Miti ilan edilen ‘Library’ de olası kaynaklar listesinde.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="월터">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch2_prol_ep1_walter3</VoiceFile>
+          <Content>Hah, demek üst kademeler bile hiçbir şey bilmiyor, öyle mi? Artık rastgele tahminler savurduklarına göre.</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Library'nin İçi</PlaceName>
+        <Dialog ID="7" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland1</VoiceFile>
+          <Content>Artık kitapları düzenlemeye alışmaya başladım.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch2_prol_ep1_angela1</VoiceFile>
+          <Content>Söyle bakalım, bana neden bu kadar uysalca yardım ediyorsun?</Content>
+        </Dialog>
+        <Dialog ID="9" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland2</VoiceFile>
+          <Content>Ne? İş birliği yapmazsam beni öldüreceğini söylediğin zamanı hatırlıyor musun? Çünkü ben gayet iyi hatırlıyorum.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland3</VoiceFile>
+          <Content>Ayrıca buradan kendi başıma çıkamıyorum da.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch2_prol_ep1_angela2</VoiceFile>
+          <Content>Yine de, korkuyla hareket ediyor gibi görünmüyorsun?</Content>
+        </Dialog>
+        <Dialog ID="12" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch2_prol_ep1_angela3</VoiceFile>
+          <Content>Korku ve dehşete kapılıp yerde sürünen pek çok insan gördüm.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch2_prol_ep1_angela4</VoiceFile>
+          <Content>Geçmiş gözlemlerime dayanarak, bana sırf ölmekten korktuğun için yardım ettiğinden şüpheliyim.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland4</VoiceFile>
+          <Content>Geçmişte ne haltlar karıştırıyordun sen…</Content>
+        </Dialog>
+        <Dialog ID="15" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland5</VoiceFile>
+          <Content>Dürüst olmak gerekirse, burası hakkında merak ettiğim birkaç şey de var.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch2_prol_ep1_angela5</VoiceFile>
+          <Content>Ne gibi?</Content>
+        </Dialog>
+        <Dialog ID="17" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland6</VoiceFile>
+          <Content>City hakkında kitaplar toplarken o tek mükemmel kitabı elde etmek istediğini söylemiştin, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="18" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland7</VoiceFile>
+          <Content>Bu yolculukta sana katılırsam eğlenceli deneyimler yaşayabileceğimi düşündüm.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland8</VoiceFile>
+          <Content>Zaten dışarıda yapacak pek bir şeyim yok. Yine dibe vurmuş, üç kuruşun peşinde koşan bitik bir Fixer'a dönüşürdüm.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland9</VoiceFile>
+          <Content>…Ve her şeyden çok çözmek istediğim bir şey var.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland10</VoiceFile>
+          <Content>Burada kalıp sana yardım edersem, belki bir gün bir cevap bulabilirim diye umuyorum.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch2_prol_ep1_angela6</VoiceFile>
+          <Content>Çıkarlarımızın örtüştüğünü görüyorum.</Content>
+        </Dialog>
+        <Dialog ID="23" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch2_prol_ep1_angela7</VoiceFile>
+          <Content>Elbette, ben seni ne kadar kullanıyorsam sen de benden yararlanmakta özgürsün.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch2_prol_ep1_angela8</VoiceFile>
+          <Content>Yine de dikkatli olmaya çalış. Dikkatsiz bir girişim gerçekten ölümüne sebep olabilir.</Content>
+        </Dialog>
+        <Dialog ID="25" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland11</VoiceFile>
+          <Content>Amaan, sözlerin fazlasıyla acımasız.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland12</VoiceFile>
+          <Content>Seni bu kadar keskin yapan ne?</Content>
+        </Dialog>
+        <Dialog ID="27" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch2_prol_ep1_angela9</VoiceFile>
+          <Content>…Geçmişimi daha fazla kurcalamasan iyi edersin. Bu sefer uzuvlarını yavaş yavaş eritesim var zaten.</Content>
+        </Dialog>
+        <Dialog ID="28" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland13</VoiceFile>
+          <Content>Tamam, peki…</Content>
+        </Dialog>
+        <Dialog ID="29" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland14</VoiceFile>
+          <Content>Şey, bir sorum var hanımefendi. Soru kabul ediyor musunuz, hanımefendi?</Content>
+        </Dialog>
+        <Dialog ID="30" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch2_prol_ep1_angela10</VoiceFile>
+          <Content>Şimdi ne var? Uygun bir soru olduğundan emin ol. Seni çoktan uyardım.</Content>
+        </Dialog>
+        <Dialog ID="31" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland15</VoiceFile>
+          <Content>Buradaki Librarian'ların olayı ne? Pek gerçek insan gibi “hissettirmiyorlar”…</Content>
+        </Dialog>
+        <Dialog ID="32" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland16</VoiceFile>
+          <Content>Ama makine ya da yapay yaratıklar gibi de durmuyorlar.</Content>
+        </Dialog>
+        <Dialog ID="33" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch2_prol_ep1_angela11</VoiceFile>
+          <Content>Abnormality'ler denen varlıklar ve çalışanlar; ikisi de bir zamanlar şu an bulunduğumuz yerde yükselen tesis tarafından sonuna kadar sömürüldü…</Content>
+        </Dialog>
+        <Dialog ID="34" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch2_prol_ep1_angela12</VoiceFile>
+          <Content>Bu anlamda tıpkı benim gibiler.</Content>
+        </Dialog>
+        <Dialog ID="35" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch2_prol_ep1_angela13</VoiceFile>
+          <Content>İnsanlardan türetildiler, kullanıldılar ve işe yaramaz hale geldiklerinde terk edildiler.</Content>
+        </Dialog>
+        <Dialog ID="36" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland17</VoiceFile>
+          <Content>Bilmem, şu an onlara yaptığın şey de hâlâ sömürü gibi görünüyor…</Content>
+        </Dialog>
+        <Dialog ID="37" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch2_prol_ep1_angela14</VoiceFile>
+          <Content>Parçalanmışlardı. Sabit bir formu bile koruyamıyorlardı ve varlıkları her an yok olabilecek kadar kırılgandı. Onları fiziksel bir bedene ve bir kitaba bağladığım için zar zor bir arada duruyorlar.</Content>
+        </Dialog>
+        <Dialog ID="38" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch2_prol_ep1_angela15</VoiceFile>
+          <Content>Şimdi onlar için yapabileceğim tek şey, beni ve Librarian'ları özgür kılacak o tek kitabı bulmak.</Content>
+        </Dialog>
+        <Dialog ID="39" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland18</VoiceFile>
+          <Content>Librarian'ları serbest mi bırakacaksın?</Content>
+        </Dialog>
+        <Dialog ID="40" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch2_prol_ep1_angela16</VoiceFile>
+          <Content>Biliyorsun, herhangi birimizin buradan ayrılmasının tek yolu bu.</Content>
+        </Dialog>
+        <Dialog ID="41" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch2_prol_ep1_angela17</VoiceFile>
+          <Content>Bedenini yeniden inşa etmek için de aynı türden bir güç kullandım.</Content>
+        </Dialog>
+        <Dialog ID="42" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_prol_ep1_roland19</VoiceFile>
+          <Content>Hımm…</Content>
+        </Dialog>
+        <Dialog ID="43" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_prol_ep1_angela18</VoiceFile>
+          <Content>Sadece şunu aklında tut.</Content>
+        </Dialog>
+        <Dialog ID="44" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_prol_ep1_angela19</VoiceFile>
+          <Content>Guest'lerimizden sayısız Book topladıkça, sonunda her şeyi içeren o tek mutlak Book'a ulaşacağız.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>Pierre’in Etli Turtaları</GroupName>
+    <Episode>
+      <EpisodeName>Bölüm 1</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Pierre’in Bistrosu</PlaceName>
+        <Dialog ID="0" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Baş Şef</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre1</VoiceFile>
+          <Content>Hayır, bu değil, şu da olmaz… Bana ilham verecek olanı bir türlü bulamıyorum!</Content>
+        </Dialog>
+        <Dialog ID="1" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre’in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack1</VoiceFile>
+          <Content>Selam, Pierre~ Bu sefer sana taze olanlardan getirdim.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre’in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack2</VoiceFile>
+          <Content>Biraz fazla hırpalandılar ama hâlâ nefes alıyorlar.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre’in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack3</VoiceFile>
+          <Content>Ne o, yeni bir yemek geliştirmekle mi meşgulsün?</Content>
+        </Dialog>
+        <Dialog ID="4" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Baş Şef</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre2</VoiceFile>
+          <Content>Hoş geldin, Jack~!</Content>
+        </Dialog>
+        <Dialog ID="5" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Baş Şef</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre3</VoiceFile>
+          <Content>Yemekler bir yana, bugünlerde malzemelerimiz aşırı derecede azaldı.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Baş Şef</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre4</VoiceFile>
+          <Content>Neyse ki yanımda güvenilir dostum Jack var, bu yüzden bir süre bunun için endişelenmeme gerek kalmayacak.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre’in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack4</VoiceFile>
+          <Content>Ne oldu?</Content>
+        </Dialog>
+        <Dialog ID="8" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Baş Şef</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre5</VoiceFile>
+          <Content>‘The Musicians of Bremen’ artık bize malzeme satmayacaklarını söylüyor.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre’in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack5</VoiceFile>
+          <Content>O ucubelerin ne yapacağı zaten hiç belli olmazdı.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre’in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack6</VoiceFile>
+          <Content>Peki ya ‘Little Piggy's’?</Content>
+        </Dialog>
+        <Dialog ID="11" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Baş Şef</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre6</VoiceFile>
+          <Content>Aynı hikâye, bizimle ticareti kestiler… </Content>
+        </Dialog>
+        <Dialog ID="12" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Baş Şef</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre7</VoiceFile>
+          <Content>Bu işi eski usul halletmemiz gerekecek. Sen ve ben, birlikte.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre’in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack7</VoiceFile>
+          <Content>Çok isterdim ama artık her zamanki yerimize gidemeyiz.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre’in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack8</VoiceFile>
+          <Content>Şey, ımm… Artık o bölgeyi ‘Zwei Association’ koruyor.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Baş Şef</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre8</VoiceFile>
+          <Content>O zaman yeni tedarik zincirlerinin öncüsü olmalıyız!</Content>
+        </Dialog>
+        <Dialog ID="16" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Baş Şef</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre9</VoiceFile>
+          <Content>Hazır elimiz değmişken, yeni malzemelerle daha deneysel olmak istiyorum. Çok uzun zamandır sadece genç olanları kullanıyorum.</Content>
+        </Dialog>
+        <Dialog ID="17" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre’in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack9</VoiceFile>
+          <Content>Ah, ne yazık… Yaptığın o el böreklerini özleyeceğim…</Content>
+        </Dialog>
+        <Dialog ID="18" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre10</VoiceFile>
+          <Content>Ne kadar talihsiz olsa da buna katlanmak zorundasın. Bize kaliteli et sağlayan birkaç tedarikçimizi kaybettiğimizden beri geleneksel yemeklere bağlı kalmak yetmeyecek. Gurmeler malzemelerimizin kalitesindeki düşüşü mutlaka fark edecektir.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre’in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack10</VoiceFile>
+          <Content>‘Sekiz Şef’ten biri olmayı hedefliyordun, değil mi Pierre?</Content>
+        </Dialog>
+        <Dialog ID="20" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre11</VoiceFile>
+          <Content>Aynen öyle! Sekiz Şef, üzerimizde parlayan City'nin Yıldızları arasında en parlak olanlarıdır.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre12</VoiceFile>
+          <Content>Bize her zaman çarpıcı ve sansasyonel lezzetler sunmayı başarırlar.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre’in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack11</VoiceFile>
+          <Content>Ne tür yeni malzemeler arıyorsun?</Content>
+        </Dialog>
+        <Dialog ID="23" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre’in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack12</VoiceFile>
+          <Content>Yaşlı olanları bulmak daha kolaydır ama etleri biraz yumuşak olur. Herkesin favorisi değildir gerçi, ama seveni vardır.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre13</VoiceFile>
+          <Content>Ödün vermek istemiyorum. Bizi diğer restoranlardan ayıran bir tat arıyorum.</Content>
+        </Dialog>
+        <Dialog ID="25" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre14</VoiceFile>
+          <Content>Library'yi hiç duydun mu? Orada canavarların yaşadığını duydum.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre15</VoiceFile>
+          <Content>Şimdilik hâlâ bir Şehir Efsanesi olabilir ama Outskirts'e kadar gitmedikçe canavar eti bulmak normalde zordur.</Content>
+        </Dialog>
+        <Dialog ID="27" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre’in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack13</VoiceFile>
+          <Content>Oho… İşte bu umut verici…</Content>
+        </Dialog>
+        <Dialog ID="28" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre16</VoiceFile>
+          <Content>Öyle değil mi? Geçenlerde o Library'den bir davetiye aldım, biliyor musun?</Content>
+        </Dialog>
+        <Dialog ID="29" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre17</VoiceFile>
+          <Content>Gurmeleri o kadar çarpıcı ve yenilikçi bir yemekle şaşırtacağım ki Sekiz Şef'e bile rakip olabilecek.</Content>
+        </Dialog>
+        <Dialog ID="30" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre18</VoiceFile>
+          <Content>Yani Jack, sen sadece bana güven ve beni takip et, anlaşıldı mı?</Content>
+        </Dialog>
+        <Dialog ID="31" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre’in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack14</VoiceFile>
+          <Content>Peki bugün getirdiğim malzemelerle ne yapacağız?</Content>
+        </Dialog>
+        <Dialog ID="32" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre19</VoiceFile>
+          <Content>Ah, onları reçel yapalım.</Content>
+        </Dialog>
+        <Dialog ID="33" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre20</VoiceFile>
+          <Content>Onları canlı canlı kavanozlayacağız, o yüzden anestezi ve baskılayıcı serumu bağla ve yoğurma makinesinde beklet.</Content>
+        </Dialog>
+        <Dialog ID="34" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre’in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack15</VoiceFile>
+          <Content>Et reçeli güzeldir…</Content>
+        </Dialog>
+        <Dialog ID="35" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre21</VoiceFile>
+          <Content>Seveceğini biliyordum!</Content>
+        </Dialog>
+        <Dialog ID="36" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre22</VoiceFile>
+          <Content>Ha, daha önce de söylediğim gibi, baş aşağı değil önce ayaklarından sokmalısın. Onları olabildiğince uzun süre canlı tutmamız lazım, biliyorsun.</Content>
+        </Dialog>
+        <Dialog ID="37" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre23</VoiceFile>
+          <Content>Çok çabuk ölürlerse o kadar lezzetli olmuyor.</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Library'nin İçi</PlaceName>
+        <Dialog ID="38" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch2_Pierre_ep1_angela1</VoiceFile>
+          <Content>Görünüşe göre Backstreet'lerde yamyamlık diye bir şey varmış?</Content>
+        </Dialog>
+        <Dialog ID="39" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland1</VoiceFile>
+          <Content>Evet, buna meraklı epey sapık manyak var.</Content>
+        </Dialog>
+        <Dialog ID="40" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland2</VoiceFile>
+          <Content>Ama Backstreet'lerde bile bir nevi tabu sayılır. Etrafta insan etinin ne kadar lezzetli olduğunu söyleyip gezemezsin kesinlikle.</Content>
+        </Dialog>
+        <Dialog ID="41" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland3</VoiceFile>
+          <Content>Aslında insan etini en çok tüketenler zengin kesim.</Content>
+        </Dialog>
+        <Dialog ID="42" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland4</VoiceFile>
+          <Content>Ancak… 23. Bölge'nin Backstreet'leri bir istisna.</Content>
+        </Dialog>
+        <Dialog ID="43" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland5</VoiceFile>
+          <Content>Oradaki insanlar sadece nihai lezzetin peşinde koşmayı umursuyor ve bunun için her şeyi yapmaya hazırlar.</Content>
+        </Dialog>
+        <Dialog ID="44" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Pierre_ep1_angela2</VoiceFile>
+          <Content>Backstreet'lerin her bir kısmının kendine özgü özellikleri var gibi görünüyor.</Content>
+        </Dialog>
+        <Dialog ID="45" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland6</VoiceFile>
+          <Content>Çoğunlukla Nest ve Wing'in belirlediği politikalara bağlı.</Content>
+        </Dialog>
+        <Dialog ID="46" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland7</VoiceFile>
+          <Content>Gerçi Backstreet'lerin çoğu zaten kendi hâline terk edilmiş durumda.</Content>
+        </Dialog>
+        <Dialog ID="47" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Pierre_ep1_angela3</VoiceFile>
+          <Content>İnsan eti özellikle lezzetli falan mıymış?</Content>
+        </Dialog>
+        <Dialog ID="48" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland8</VoiceFile>
+          <Content>Ne bileyim ben. Hiç denemedim, denemek de istemem.</Content>
+        </Dialog>
+        <Dialog ID="49" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland9</VoiceFile>
+          <Content>O herifler sıradan insanları kaçırıp hemen ardından pişiriyorlar.</Content>
+        </Dialog>
+        <Dialog ID="50" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland10</VoiceFile>
+          <Content>Gurmeler böylesi bir gaddarlığın lezzete lezzet kattığını düşünüyor gibi…</Content>
+        </Dialog>
+        <Dialog ID="51" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland11</VoiceFile>
+          <Content>Daha da kötüsü, insanları diri diri pişirmenin ve olabildiğince acı çektirmenin tadı mükemmelleştirmenin anahtarı olduğuna inanıyorlar.</Content>
+        </Dialog>
+        <Dialog ID="52" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Pierre_ep1_angela4</VoiceFile>
+          <Content>İnsanların insanları yemesi. Ne görülesi bir manzara.</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Kütüphane Girişi</PlaceName>
+        <Dialog ID="53" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre24</VoiceFile>
+          <Content>Mmm~ Bu yepyeni bir koku.</Content>
+        </Dialog>
+        <Dialog ID="54" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre'in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack16</VoiceFile>
+          <Content>Bu kokudan pek hoşlandığımı sanmıyorum.</Content>
+        </Dialog>
+        <Dialog ID="55" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre25</VoiceFile>
+          <Content>Bak şimdi Jack, yeni fikirleri doğuran şey tam da bu tarz yabancılıklardır, anlıyor musun?</Content>
+        </Dialog>
+        <Dialog ID="56" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre'in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack17</VoiceFile>
+          <Content>Sen öyle diyorsan.</Content>
+        </Dialog>
+        <Dialog ID="57" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Pierre_ep1_angela5</VoiceFile>
+          <Content>Hoş geldiniz, sevgili Guest'ler.</Content>
+        </Dialog>
+        <Dialog ID="58" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Pierre_ep1_angela6</VoiceFile>
+          <Content>Ben Angela, unvanımın da adını taşıdığı yerin müdürü ve Librarian'ıyım.</Content>
+        </Dialog>
+        <Dialog ID="59" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Mutfak Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre26</VoiceFile>
+          <Content>Vaaaay~ Ne kadar da harika görünen bir malzeme, üstelik şu parlaklığa bak…</Content>
+        </Dialog>
+        <Dialog ID="60" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre'in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack18</VoiceFile>
+          <Content>Dışarıdan kesinlikle taze, birinci sınıf bir malzeme gibi görünüyor ama… Pierre?</Content>
+        </Dialog>
+        <Dialog ID="61" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Baş Şef</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre27</VoiceFile>
+          <Content>Evet, biliyorum. Ne yazık ki insan değil.</Content>
+        </Dialog>
+        <Dialog ID="62" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Baş Şef</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre28</VoiceFile>
+          <Content>Ama! Bu yüzden daha da heyecanlıyım. Tadın nasıl acaba?</Content>
+        </Dialog>
+        <Dialog ID="63" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch2_Pierre_ep1_angela7</VoiceFile>
+          <Content>Korkarım bana hiçbir zarar veremezsiniz.</Content>
+        </Dialog>
+        <Dialog ID="64" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre'in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack19</VoiceFile>
+          <Content>Denemeden asla bilemeyiz.</Content>
+        </Dialog>
+        <Dialog ID="65" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Baş Şef</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre29</VoiceFile>
+          <Content>Sakin ol, Jack. Görgü kurallarına uymalıyız. Bizi buraya davet eden harika kişi o, anlıyor musun?</Content>
+        </Dialog>
+        <Dialog ID="66" Model="잭">
+          <Teller>Jack</Teller>
+          <Title>Pierre'in Yardımcı Şefi</Title>
+          <VoiceFile>ch2_Pierre_ep1_jack20</VoiceFile>
+          <Content>Ah, evet… Kabalığım için özür dilerim, hanımefendi.</Content>
+        </Dialog>
+        <Dialog ID="67" Model="피에르">
+          <Teller>Pierre</Teller>
+          <Title>Baş Şef</Title>
+          <VoiceFile>ch2_Pierre_ep1_pierre30</VoiceFile>
+          <Content>Pekâlâ, Bayan Angela? Artık içeri girebilir miyiz?</Content>
+        </Dialog>
+        <Dialog ID="68" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch2_Pierre_ep1_angela8</VoiceFile>
+          <Content>Umarım burada Book'unuzu bulursunuz.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Bölüm 1 - Son</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library'nin İçi</PlaceName>
+        <Dialog ID="0" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland12</VoiceFile>
+          <Content>Öf, ne kaçık tipler ama. Böyleleriyle hiç muhatap olmamak en iyisi.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch2_Pierre_ep1_angela9</VoiceFile>
+          <Content>En azından senden daha görgülüydüler.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland13</VoiceFile>
+          <Content>O zaman hâlâ saf olan Bayan Librarian'ımıza bir bilgelik sözü gelsin!</Content>
+        </Dialog>
+        <Dialog ID="3" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland14</VoiceFile>
+          <Content>Backstreet'lerde kibar ve görgülü birine rastlarsan, canını kurtarmak için kaç.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland15</VoiceFile>
+          <Content>Her deli kibar değildir ama kibar insanlar genelde deli olur.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch2_Pierre_ep1_angela10</VoiceFile>
+          <Content>Bunun kibarlıkla bir ilgisi olduğundan emin değilim.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland16</VoiceFile>
+          <Content>İşte bir bilgelik sözü daha!</Content>
+        </Dialog>
+        <Dialog ID="7" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Pierre_ep1_roland17</VoiceFile>
+          <Content>Her insan topluluğunda mutlaka deliler vardır, bu yüzden hangisinin daha kaçık olduğunu görmek için insanları ölçütlere göre gruplara ayırmanın hiçbir anlamı yok.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch2_Pierre_ep1_angela11</VoiceFile>
+          <Content>Ne saçmalık.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>Streetlight Office</GroupName>
+    <Episode>
+      <EpisodeName>Bölüm 1</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Streetlight Office</PlaceName>
+        <Dialog ID="0" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu1</VoiceFile>
+          <Content>Ahh~ Office'imiz müşteriler arasında neden bu kadar popüler değil ki.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu2</VoiceFile>
+          <Content>Üstelik Office'imiz, Zwei Association tarafından resmi olarak bağlı kuruluş ilan edildi.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu3</VoiceFile>
+          <Content>Ve Streetlight Office'in güvence altına aldığı bölgelerde suç oranı, sözleşme yürürlükte olduğu sürece olağanüstü bir şekilde %0'da kalır!!!</Content>
+        </Dialog>
+        <Dialog ID="3" Model="마스">
+          <Teller>Mars</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_mars1</VoiceFile>
+          <Content>Gerçi en fazla iki blokluk bir alanı kapsıyoruz.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="마스">
+          <Teller>Mars</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_mars2</VoiceFile>
+          <Content>Hem beklersek elbet iş alırız.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu4</VoiceFile>
+          <Content>Tabii, tabii, sen ömrünün sonuna kadar beklemeye devam et. Ben ciddi ciddi başka bir Office'e geçmeyi düşünüyorum.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="마스">
+          <Teller>Mars</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_mars3</VoiceFile>
+          <Content>Daha büyük bir Office'te çalışacak kapasiten olduğunu hiç düşünmezdim.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu5</VoiceFile>
+          <Content>Senin aksine, benim tecrübeyle edindiğim bir sürü iş bağlantım var, anlıyor musun?</Content>
+        </Dialog>
+        <Dialog ID="8" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu6</VoiceFile>
+          <Content>Senin annen efsanevi bir Fixer falan olmakla çok meşguldür herhalde, oysa benim hemen yardım edebilecek arkadaşlarım var.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="마스">
+          <Teller>Mars</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_mars4</VoiceFile>
+          <Content>Tabii, ne harika bir Fixer'sın ama~</Content>
+        </Dialog>
+        <Dialog ID="10" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu7</VoiceFile>
+          <Content>He he. Çok teşekkürler, harika olduğumu biliyorum~</Content>
+        </Dialog>
+        <Dialog ID="11" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu8</VoiceFile>
+          <Content>Hey!!! Buzdolabındaki pastayı sen yedin, değil mi!!!!!</Content>
+        </Dialog>
+        <Dialog ID="12" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san1</VoiceFile>
+          <Content>Millet, size bir işim var.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san2</VoiceFile>
+          <Content>…Yine mi kavga ediyorsunuz…</Content>
+        </Dialog>
+        <Dialog ID="14" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu9</VoiceFile>
+          <Content>Bu şerefsiz bana sormadan pastayı yemiş!!</Content>
+        </Dialog>
+        <Dialog ID="15" Model="마스">
+          <Teller>Mars</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_mars5</VoiceFile>
+          <Content>Son kullanma tarihi dündü, ben de icabına baktım, hepsi bu.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu10</VoiceFile>
+          <Content>Aaaaaaaaaah!!!!! O BENİM pastamdı, tarihi geçmiş olsa bile icabına KENDİM bakardım!!!</Content>
+        </Dialog>
+        <Dialog ID="17" Model="마스">
+          <Teller>Mars</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_mars6</VoiceFile>
+          <Content>Neyse patron, şu iş neydi?</Content>
+        </Dialog>
+        <Dialog ID="18" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu11</VoiceFile>
+          <Content>Konuyu değiştirme!!!</Content>
+        </Dialog>
+        <Dialog ID="19" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san3</VoiceFile>
+          <Content>Sana başka bir pasta alırım, o yüzden bir anlığına sakinleş, tamam mı?</Content>
+        </Dialog>
+        <Dialog ID="20" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu12</VoiceFile>
+          <Content>Ama… O sınırlı üretim bir pastaydı…</Content>
+        </Dialog>
+        <Dialog ID="21" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san4</VoiceFile>
+          <Content>Hâlâ pek emin değilim ama bu işi Association'daki bir arkadaşımdan aldım.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu13</VoiceFile>
+          <Content>Doğrudan Zwei'ın altında çalışan şu Associate Fixer'ı mı kastediyorsun?</Content>
+        </Dialog>
+        <Dialog ID="23" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san5</VoiceFile>
+          <Content>Evet, o. Hana Association henüz bu talebi resmî olarak ele alınması gereken bir konu olarak görmüyor.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san6</VoiceFile>
+          <Content>‘Kütüphane’yi duydunuz mu?</Content>
+        </Dialog>
+        <Dialog ID="25" Model="마스">
+          <Teller>Mars</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_mars7</VoiceFile>
+          <Content>Hakkında birkaç hikâye duyduk. Rat'lerin bundan bahsettiğine kulak misafiri olmuştuk.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu14</VoiceFile>
+          <Content>Oradaki kitapların muazzam bir değeri varmış, öyle bir şeyler diyorlardı.</Content>
+        </Dialog>
+        <Dialog ID="27" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san7</VoiceFile>
+          <Content>Anlıyorum. Az önce bahsettiğim arkadaşımdan o kütüphaneye bir davetiye aldım.</Content>
+        </Dialog>
+        <Dialog ID="28" Model="마스">
+          <Teller>Mars</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_mars8</VoiceFile>
+          <Content>Ama kayıt dışı bir işse bu talepten pek fazla ödeme alamayabiliriz.</Content>
+        </Dialog>
+        <Dialog ID="29" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu15</VoiceFile>
+          <Content>Üstelik resmî kariyerimize de işlenmeyecek.</Content>
+        </Dialog>
+        <Dialog ID="30" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san8</VoiceFile>
+          <Content>Durum böyle işte… Association bu konuda temkinli kalmaya çalışıyor.</Content>
+        </Dialog>
+        <Dialog ID="31" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu16</VoiceFile>
+          <Content>Gerçekten hakkında hiçbir şey bilmediğimiz bir yerin içine mi dalacağız?</Content>
+        </Dialog>
+        <Dialog ID="32" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san9</VoiceFile>
+          <Content>Her şey yolunda giderse Urban Legend seviyesinde bir talebe denk bir ödemeyle ödüllendirilmemizi sağlayacağına söz verdi…</Content>
+        </Dialog>
+        <Dialog ID="33" Model="마스">
+          <Teller>Mars</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_mars9</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="34" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu17</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="35" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san10</VoiceFile>
+          <Content>Sonuçta kötü bir fikirdi değil mi…?</Content>
+        </Dialog>
+        <Dialog ID="36" Model="마스">
+          <Teller>Mars</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_mars10</VoiceFile>
+          <Content>Hadi yapalım şunu!</Content>
+        </Dialog>
+        <Dialog ID="37" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu18</VoiceFile>
+          <Content>Sanırım başka şansımız yok. Hâlâ çok belirsiz ama o paraya ihtiyacımız var. Son zamanlarda pek işimiz de yoktu zaten.</Content>
+        </Dialog>
+        <Dialog ID="38" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san11</VoiceFile>
+          <Content>Teşekkürler millet! Her zamanki gibi bunun da üstesinden geleceğiz.</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Kütüphane İçi</PlaceName>
+        <Dialog ID="39" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Yöneticisi</Title>
+          <VoiceFile>ch2_Streetlight_ep1_angela1</VoiceFile>
+          <Content>Zwei? Hana?</Content>
+        </Dialog>
+        <Dialog ID="40" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland1</VoiceFile>
+          <Content>Fixer Association'larından bahsediyorlar. Fixer işine atılmak için sadece bir Office kurmaktan fazlası gerekir.</Content>
+        </Dialog>
+        <Dialog ID="41" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland2</VoiceFile>
+          <Content>City genelinde toplam on iki Fixer Association'ı vardır ve her biri farklı türden işlerden sorumludur.</Content>
+        </Dialog>
+        <Dialog ID="42" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland3</VoiceFile>
+          <Content>Davalar ve talepler türlerine göre ayrılır ve bu Association'lardan birine gönderilir.</Content>
+        </Dialog>
+        <Dialog ID="43" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Yöneticisi</Title>
+          <VoiceFile>ch2_Streetlight_ep1_angela2</VoiceFile>
+          <Content>Association'lar Office'leri yönetiyor ve onlara iş dağıtıyor, anlıyorum.</Content>
+        </Dialog>
+        <Dialog ID="44" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland4</VoiceFile>
+          <Content>Aynen öyle. Bazen Association aynı anda birden fazla Office'e belge gönderebilir ya da işi doğrudan Associate Fixer'lara yaptırabilir.</Content>
+        </Dialog>
+        <Dialog ID="45" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland5</VoiceFile>
+          <Content>Ve aralarında Hana Association, tüm Fixer'ların genel kontrolünü elinde tutar. Fixer'ları derecelendirir, Office'lere yetki verir falan.</Content>
+        </Dialog>
+        <Dialog ID="46" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_angela3</VoiceFile>
+          <Content>Office'lerin de dereceleri var mı?</Content>
+        </Dialog>
+        <Dialog ID="47" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland6</VoiceFile>
+          <Content>Esasen evet. Association'ların gönderdiği talepler de derecelendirilir.</Content>
+        </Dialog>
+        <Dialog ID="48" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_angela4</VoiceFile>
+          <Content>Her şeyi derecelendirmeye bayılıyorlar, değil mi.</Content>
+        </Dialog>
+        <Dialog ID="49" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland7</VoiceFile>
+          <Content>Böylece anlamak daha kolay oluyor.</Content>
+        </Dialog>
+        <Dialog ID="50" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_angela5</VoiceFile>
+          <Content>Neyi anlamak?</Content>
+        </Dialog>
+        <Dialog ID="51" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland8</VoiceFile>
+          <Content>Bir insan olarak ne kadar değerli olduğumu…</Content>
+        </Dialog>
+        <Dialog ID="52" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland9</VoiceFile>
+          <Content>Düşünsene, City'de kim özgüvenle “İşte benim değerim bu!” diyebilir ki?</Content>
+        </Dialog>
+        <Dialog ID="53" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland10</VoiceFile>
+          <Content>Herkes kendi işine bakmakla meşgul, kimse oturup birbirinin değeri hakkında derin sohbetler etmeyecek.</Content>
+        </Dialog>
+        <Dialog ID="54" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland11</VoiceFile>
+          <Content>Öte yandan birbirinin derecesini ve bağlı olduğu yeri bilmek bir sürü laftan tasarruf ettirir. Konuştuğun kişinin senden üstte mi altta mı olduğunu hemen anlarsın.</Content>
+        </Dialog>
+        <Dialog ID="55" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_angela6</VoiceFile>
+          <Content>İnsanlar bir noktada bunun üzerine düşünmeyi ya da öğrenmeye çalışmayı bırakmış gibi görünüyor.</Content>
+        </Dialog>
+        <Dialog ID="56" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland12</VoiceFile>
+          <Content>Bahse girerim City'deki hayatı biraz deneyimledikten sonra aynı şeyi söylemeyeceksin.</Content>
+        </Dialog>
+        <Dialog ID="57" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland13</VoiceFile>
+          <Content>Dışarıda istesen de istemesen de bir sürü insanla muhatap olmak zorundasın.</Content>
+        </Dialog>
+        <Dialog ID="58" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland14</VoiceFile>
+          <Content>İnsanlar City'ye uyum sağlamanın yollarını arıyordu, bu da onlardan sadece biri.</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Kütüphane Girişi</PlaceName>
+        <Dialog ID="59" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu19</VoiceFile>
+          <Content>Sanırım gerçekten çaresiziz. Böyle bir işi kabul edeceğimiz aklıma gelmezdi…</Content>
+        </Dialog>
+        <Dialog ID="60" Model="마스">
+          <Teller>Mars</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep1_mars11</VoiceFile>
+          <Content>Sızlanmayı kes, iş bulabildiğimize şükretmeliyiz.</Content>
+        </Dialog>
+        <Dialog ID="61" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu20</VoiceFile>
+          <Content>Biliyorum! Bunu illa söylemek zorunda mısın?!</Content>
+        </Dialog>
+        <Dialog ID="62" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san12</VoiceFile>
+          <Content>Hadi ama, sakin olun bakalım.</Content>
+        </Dialog>
+        <Dialog ID="63" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san13</VoiceFile>
+          <Content>En iyi arkadaş mısınız, yoksa azılı düşman mı, belli değil.</Content>
+        </Dialog>
+        <Dialog ID="64" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu21</VoiceFile>
+          <Content>Pardon da! Lütfen beni bu şapşalla bir tutma!</Content>
+        </Dialog>
+        <Dialog ID="65" Model="마스">
+          <Teller>Mars</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep1_mars12</VoiceFile>
+          <Content>Ben de buna hiç meraklı değilim zaten.</Content>
+        </Dialog>
+        <Dialog ID="66" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san14</VoiceFile>
+          <Content>Tamam, tamam. Bu iş bittikten sonra Juli'nin restoranında ziyafet çekelim. Hesaplar benden.</Content>
+        </Dialog>
+        <Dialog ID="67" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu22</VoiceFile>
+          <Content>Evet!</Content>
+        </Dialog>
+        <Dialog ID="68" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_angela7</VoiceFile>
+          <Content>Selamlar, sevgili guest'ler. Görünüşe göre birbirinizi oldukça iyi tanıyorsunuz.</Content>
+        </Dialog>
+        <Dialog ID="69" Model="마스">
+          <Teller>Mars</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_mars13</VoiceFile>
+          <Content>Sen kimsin?</Content>
+        </Dialog>
+        <Dialog ID="70" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu23</VoiceFile>
+          <Content>Hazırlanın.</Content>
+        </Dialog>
+        <Dialog ID="71" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_angela8</VoiceFile>
+          <Content>Bu kadar tetikte olmanıza gerek yok. Sınavınız henüz başlamadı.</Content>
+        </Dialog>
+        <Dialog ID="72" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_angela9</VoiceFile>
+          <Content>Ben Angela, unvanımın da belirttiği üzere Library'nin direktörü ve librarian'ıyım.</Content>
+        </Dialog>
+        <Dialog ID="73" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san15</VoiceFile>
+          <Content>Tanıştığıma memnun oldum. Ben Streetlight Office'ten San.</Content>
+        </Dialog>
+        <Dialog ID="74" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san16</VoiceFile>
+          <Content>Buraya invitation aracılığıyla getirildik. Bu konuda sormak istediğim bir şey var.</Content>
+        </Dialog>
+        <Dialog ID="75" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_angela10</VoiceFile>
+          <Content>Nedir?</Content>
+        </Dialog>
+        <Dialog ID="76" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san17</VoiceFile>
+          <Content>Aslında bu invitation'ı doğrudan sizden değil, başka birinden aldım. Yine de katılmaya uygun muyuz?</Content>
+        </Dialog>
+        <Dialog ID="77" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_angela11</VoiceFile>
+          <Content>Evet, elbette. Invitation nihayetinde size ulaştı, sevgili guest, ve kendi iradenizle adınızı imzaladınız. Her şey olması gerektiği gibi işledi.</Content>
+        </Dialog>
+        <Dialog ID="78" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san18</VoiceFile>
+          <Content>Anlıyorum.</Content>
+        </Dialog>
+        <Dialog ID="79" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_angela12</VoiceFile>
+          <Content>Umarım bu yerde kendi book'unuzu bulursunuz.</Content>
+        </Dialog>
+        <Dialog ID="80" Model="마스">
+          <Teller>Mars</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_mars14</VoiceFile>
+          <Content>Hımm, sandığımdan daha iyi biriymiş.</Content>
+        </Dialog>
+        <Dialog ID="81" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu24</VoiceFile>
+          <Content>O sana insan gibi mi göründü?</Content>
+        </Dialog>
+        <Dialog ID="82" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu25</VoiceFile>
+          <Content>Yani, insan görünümündeydi ama onda bir şeyler tuhaf hissettiriyordu…</Content>
+        </Dialog>
+        <Dialog ID="83" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_lulu26</VoiceFile>
+          <Content>Yine de tam olarak kelimelere dökemiyorum…</Content>
+        </Dialog>
+        <Dialog ID="84" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san19</VoiceFile>
+          <Content>O… muhtemelen bir makine.</Content>
+        </Dialog>
+        <Dialog ID="85" Model="마스">
+          <Teller>Mars</Teller>
+          <Title>Streetlight Fixer</Title>
+          <VoiceFile>ch2_Streetlight_ep1_mars15</VoiceFile>
+          <Content>Bir insana bu kadar benzeyen bir makine görmeyi beklemiyordum…</Content>
+        </Dialog>
+        <Dialog ID="86" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san20</VoiceFile>
+          <Content>İşimize odaklanalım.</Content>
+        </Dialog>
+        <Dialog ID="87" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_san21</VoiceFile>
+          <Content>Tekrar söylüyorum, tehlikede olduğunuzu hissettiğiniz anda geri çekilmelisiniz.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Bölüm 1 - Son</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library'nin İçi</PlaceName>
+        <Dialog ID="0" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland15</VoiceFile>
+          <Content>Hâlâ çaylaklar.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland16</VoiceFile>
+          <Content>Fixer'ların birbirleriyle bu kadar sıkı bağlar kurması iyi bir fikir değil.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland17</VoiceFile>
+          <Content>Neyse, sanırım bu onlara bir ders olur.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_angela13</VoiceFile>
+          <Content>Bütün bunlara alışkınmışsın gibi konuşuyorsun.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland18</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="5" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland19</VoiceFile>
+          <Content>Ah, ben o aşamayı çoktan geçtim, hatta daha fazlasını bile.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland20</VoiceFile>
+          <Content>Bağ kurmak tek başına kötü değil elbette, ama beraberinde getirdiği risk çok fazla.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland21</VoiceFile>
+          <Content>Gerçek Fixer'lar işleri ne zaman keseceğini bilir.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep1_angela14</VoiceFile>
+          <Content>Yani insanlarla arana yeterince mesafe koymaktan mı bahsediyorsun, böylece onları kaybettiğinde canın yanmaz?</Content>
+        </Dialog>
+        <Dialog ID="9" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep1_roland22</VoiceFile>
+          <Content>Aynen öyle. Ölümle yüzleşmeye zihnen bile hazır olmayan insanların, en başta öldürmeyi içeren bir işe başvurması oldukça ironik.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Bölüm 2</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Streetlight Office</PlaceName>
+        <Dialog ID="0" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_san1</VoiceFile>
+          <Content>…Çok üzgünüm. İşin ters gitmesi tamamen benim hatam.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu1</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="2" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_san2</VoiceFile>
+          <Content>Bundan sonra Library'den elimizi çekiyoruz.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_san3</VoiceFile>
+          <Content>Bu zaten en başından beri bizim kapsamımızın dışındaydı. Zwei'a raporu çoktan gönderdim.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu2</VoiceFile>
+          <Content>Ne? Peki ya Mars? Onun ölümü boşuna mıydı yani?!</Content>
+        </Dialog>
+        <Dialog ID="5" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_san4</VoiceFile>
+          <Content>Gerçekten çok üzgünüm… İstediğin kadar beni suçlayabilirsin.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_san5</VoiceFile>
+          <Content>Yanlış karar verdim. Bizim mesleğimiz asayişi sağlamak; keşif ya da çatışma değil.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu3</VoiceFile>
+          <Content>Buzdolabında bir pasta var… Sen mi aldın, patron?</Content>
+        </Dialog>
+        <Dialog ID="8" Model="산">
+          <Teller>San</Teller>
+          <Title>Streetlight Operatörü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_san6</VoiceFile>
+          <Content>Pasta mı? Hayır, ben henüz pasta falan almadım…</Content>
+        </Dialog>
+        <Dialog ID="9" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu4</VoiceFile>
+          <Content>…Ben biraz dışarı çıkacağım.</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Backstreet'lerde Bir Yer</PlaceName>
+        <Dialog ID="10" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu5</VoiceFile>
+          <Content>Ühühühüüü!!!!! Seni aptal salak…</Content>
+        </Dialog>
+        <Dialog ID="11" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu6</VoiceFile>
+          <Content>Başkalarına pasta almak hiç senin tarzın değil ki…</Content>
+        </Dialog>
+        <Dialog ID="12" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu7</VoiceFile>
+          <Content>Annenin harika bir Fixer olduğunu söylemiştin…</Content>
+        </Dialog>
+        <Dialog ID="13" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu8</VoiceFile>
+          <Content>Onun hediyesi diye o aptalca devasa kılıcınla hava atmaya bayılırdın… </Content>
+        </Dialog>
+        <Dialog ID="14" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu9</VoiceFile>
+          <Content>Bir gün tıpkı annen gibi olacağınla o kadar övünürdün ki… </Content>
+        </Dialog>
+        <Dialog ID="15" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>None</VoiceFile>
+          <Content>(!!!)</Content>
+        </Dialog>
+        <Dialog ID="16" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu10</VoiceFile>
+          <Content>Mars’ın kitabı… Orada ölen insanlara olan şey bu mu…?</Content>
+        </Dialog>
+        <Dialog ID="17" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu11</VoiceFile>
+          <Content>Onunla oyun oynamalarına izin vermeyeceğim… Asla izin vermeyeceğim…</Content>
+        </Dialog>
+        <Dialog ID="18" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu12</VoiceFile>
+          <Content>Bunu açarsam San kesin beni durdurmaya çalışır… </Content>
+        </Dialog>
+        <Dialog ID="19" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu13</VoiceFile>
+          <Content>Oraya tek başıma gideceğim. Bana yardım edecek arkadaşlarım da var… </Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="20" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland1</VoiceFile>
+          <Content>Vay be, açıkçası bu yürek burkucu. Bunu görmemeliydim.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch2_Streetlight_ep2_angela1</VoiceFile>
+          <Content>Fixer'ların bağlara tutunmaması gerektiğine dair nutuk atan birinden bunu duymak komik.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland2</VoiceFile>
+          <Content>O başka, bu başka.</Content>
+        </Dialog>
+        <Dialog ID="23" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland3</VoiceFile>
+          <Content>Yine de her kayba tepki vermek enerji israfı. Herkes sırtında taşıyacağı yüklerle yaşar.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland4</VoiceFile>
+          <Content>Benim de payıma düşen talihsiz olaylar var, başkalarının da.</Content>
+        </Dialog>
+        <Dialog ID="25" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland5</VoiceFile>
+          <Content>Ve dinleyenin rızası olmadan bunları ortaya dökmek kabalıktır. Bilmek zorunda olmadıkları bir şeyi öğrenmekten rahatsız olurlar.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland6</VoiceFile>
+          <Content>Zaten sırtlarında ağır bir duygusal yük taşıyorlar; onlara kendi acıklı hikâyeni anlatmak, kendi yükünün ne kadar ağır olduğunu gösteriş yaparcasına sergilemek gibi gelir. Biraz sempati duyabilirler ama aynı zamanda hoşnutsuz da olurlar.</Content>
+        </Dialog>
+        <Dialog ID="27" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland7</VoiceFile>
+          <Content>İster mutlu ol ister üzgün, duygularını aşırı belli etme ve birbirinize uygun sözlerle veda edin. Bunların hepsi birbirimizin iyiliği için.</Content>
+        </Dialog>
+        <Dialog ID="28" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch2_Streetlight_ep2_angela2</VoiceFile>
+          <Content>Bana kalırsa bu daha da yorucu geliyor.</Content>
+        </Dialog>
+        <Dialog ID="29" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland8</VoiceFile>
+          <Content>Hem her şeyden önce, duygularımın Librarian'lık işimden dikkatimi dağıtmasına izin vermemeliyim.</Content>
+        </Dialog>
+        <Dialog ID="30" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland9</VoiceFile>
+          <Content>Soğukkanlı kalmalı ve City hakkındaki kitapları toplamana yardım etmeliyim.</Content>
+        </Dialog>
+        <Dialog ID="31" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_angela3</VoiceFile>
+          <Content>Haklısın. Benim için işe yaramaz hale geldiğin an seni ortadan kaldıracağım.</Content>
+        </Dialog>
+        <Dialog ID="32" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland10</VoiceFile>
+          <Content>O zaman hayatta kalabilmek adına işe yarar bir hizmetkâr olma görevime geri döneyim, hanımefendi.</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Kütüphane Girişi</PlaceName>
+        <Dialog ID="33" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_angela4</VoiceFile>
+          <Content>Selamla—</Content>
+        </Dialog>
+        <Dialog ID="34" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu14</VoiceFile>
+          <Content>Kapa çeneni. Aşağılık bir hurda parçasından gelecek selamlamaya ihtiyacım yok.</Content>
+        </Dialog>
+        <Dialog ID="35" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu15</VoiceFile>
+          <Content>Mars'ın kitabı için buradayım. Kitabını alacağım, buradaki tüm canavarları öldüreceğim ve senin de kafanı uçuracağım.</Content>
+        </Dialog>
+        <Dialog ID="36" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_angela5</VoiceFile>
+          <Content>Korkarım üçüncü söylediğini yerine getirmen pek kolay olmayacak, sevgili misafir.</Content>
+        </Dialog>
+        <Dialog ID="37" Model="루루">
+          <Teller>Lulu</Teller>
+          <Title>Streetlight Fixer'ı</Title>
+          <VoiceFile>ch2_Streetlight_ep2_lulu16</VoiceFile>
+          <Content>Kapa çeneni dedim.</Content>
+        </Dialog>
+        <Dialog ID="38" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_angela6</VoiceFile>
+          <Content>Ah… Umarım burada aradığın kitabı bulursun.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Bölüm 2-Son</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Kütüphane Girişi</PlaceName>
+        <Dialog ID="0" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_angela7</VoiceFile>
+          <Content>Suçluluk ya da herhangi bir yoğun duygu hissediyor musun?</Content>
+        </Dialog>
+        <Dialog ID="1" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland11</VoiceFile>
+          <Content>Hiçbir şey hissetmiyorum desem yalan olur ama…</Content>
+        </Dialog>
+        <Dialog ID="2" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland12</VoiceFile>
+          <Content>Bu ucuz trajedilerden çok gördüm zaten. Kendim de defalarca kurbanı oldum.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_angela8</VoiceFile>
+          <Content>Kendini “bitik bir Fixer” olarak tanıtan birine göre epey deneyimli konuşuyorsun.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland13</VoiceFile>
+          <Content>Kendime göre sebeplerim var. Ne oldu, merak mı ettin?</Content>
+        </Dialog>
+        <Dialog ID="5" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_angela9</VoiceFile>
+          <Content>Bunun kaba bir davranış olduğunu söylemiştin, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="6" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland14</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="7" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_angela10</VoiceFile>
+          <Content>Hem gerçekten bilmek isteseydim, seni kolayca bir kitaba dönüştürüp hikâyeni okuyabilirdim.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland15</VoiceFile>
+          <Content>Hop, dur bakalım, henüz oralara gitmeyelim…</Content>
+        </Dialog>
+        <Dialog ID="9" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland16</VoiceFile>
+          <Content>Peki ya sen? Baş kütüphanecimizin ne düşündüğünü merak ediyorum.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_angela11</VoiceFile>
+          <Content>Ben mi? Kayıtsızım. Ben de ilişkileri ve önceden yazılmış ölümleri defalarca, tekrar tekrar gördüm.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_angela12</VoiceFile>
+          <Content>Bu yüzden bu sefer, insanların hiçbir zorlama olmadan kendi kaderlerini özgürce seçebilecekleri bir sistem yürütmeye çalışıyorum.</Content>
+        </Dialog>
+        <Dialog ID="12" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland17</VoiceFile>
+          <Content>Yani, tamam, hepsi davetiyelerdeki uyarıları okuyup isimlerini imzalayarak o şartları kabul ediyor ama…</Content>
+        </Dialog>
+        <Dialog ID="13" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland18</VoiceFile>
+          <Content>Yine de biraz kirli, biliyorsun. Sen öldürülemezsin, ben de ne zaman ölsem dirilebiliyorum. </Content>
+        </Dialog>
+        <Dialog ID="14" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch2_Streetlight_ep2_angela13</VoiceFile>
+          <Content>Yine mi aynı konu. Yöntemimin adil olduğunu söylediğini sanıyordum?</Content>
+        </Dialog>
+        <Dialog ID="15" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch2_Streetlight_ep2_roland19</VoiceFile>
+          <Content>Evet, evet. Haksız değilsin. City'deki çoğu şeyden çok daha kibar ve adil.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+</ScenarioRoot>

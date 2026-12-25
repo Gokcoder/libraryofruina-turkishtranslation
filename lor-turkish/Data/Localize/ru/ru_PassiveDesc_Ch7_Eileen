@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PassiveDescRoot>
+  <PassiveDesc ID="1302011">
+    <Name>Düşünce Dişlisi: Hedef</Name>
+    <Desc>Önceki Sahne'de Eileen'e saldıran son düşmanı hedeflemeye öncelik verir.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1302012">
+    <Name>Düşünce Dişlisi: Öngörü</Name>
+    <Desc>Her Sahne'de bir kez, tek taraflı bir saldırıya Kaçınma zarıyla [Zar: 5-10] karşılık verir. (Her iki karakterin de Combat Page kullandığı Clash'lerde oynanmaz)</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1302013">
+    <Name>Et Dişlisi: Üretim</Name>
+    <Desc>Aşama her değiştiğinde, yenilen her Dişli Müridi için bir Dişli Müridi ortaya çıkar.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1302014">
+    <Name>Et Dişlisi: Ölüm</Name>
+    <Desc>Bir Dişli Müridi öldükten sonraki Sahne'de 'Düşünce Dişlisi: Beyin Yıkama' Combat Page'ini kullanır.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1302015">
+    <Name>İnananların Şevki</Name>
+    <Desc>Bir aşamanın sonunda hayatta olan Müritler, HP ve Stagger Resist değerlerini tamamen yeniler.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1302016">
+    <Name>Et Dişlisi: Rol</Name>
+    <Desc>Bir Dişli Müridi her yenildiğinde Eileen 125 Stagger hasarı alır.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1302017">
+    <Name>İnananların İnancı</Name>
+    <Desc>Eileen'in HP'si 350'ye ulaştığında, aşama değişene kadar bu eşiğin altına düşmez; aynı durum 150 HP'de de geçerlidir. Eileen'in HP'si bir eşiğe ulaştıktan sonra savaş bir sonraki aşamaya geçer.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="1402011">
+    <Name>Tütsüleyen Duman</Name>
+    <Desc>Her Sahne, tüm müttefikler bu karakterin sahip olduğu Smoke miktarı kadar Smoke kazanır.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1402012">
+    <Name>Aerosol Yayılımı</Name>
+    <Desc>Hayatta olduğu sürece müttefikler 'Puffy Brume' etkisini kazanır.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1402013">
+    <Name>Aşırı Oksit Yükü</Name>
+    <Desc>Öldüğünde müttefiklere 10 Smoke uygulanır ve müttefikler 'Puffy Brume' etkisini kaybeder.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="1402014">
+    <Name>Prognoz</Name>
+    <Desc>Her 5 Sahne'de bir: Ele bir 'Düşünce Dişlisi: Geliş' kopyası eklenir ve aynı Sahne içinde kullanılır.</Desc>
+  </PassiveDesc>
+ 
+</PassiveDescRoot>

@@ -1,0 +1,1622 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleEffectTextRoot>
+  <effectTextList>
+    <BattleEffectText ID="OldLady_Lonely">
+      <Name>Yalnızlık</Name>
+      <Desc>Hızı 2 azaltır. Sahne başında 1-2 hasar alır. (Birikmez)</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="RedShoes_Kirakira">
+      <Name>Kırmızı Ayakkabıların Cazibesi</Name>
+      <Desc>&lt;Glitter&gt; kullanan hedeflere saldırmaya öncelik verir. +2-4 hasar verir.</Desc>
+    </BattleEffectText>
+    
+    <BattleEffectText ID="TheDreamingCurrent_Sea">
+      <Name>Gökkuşağı Denizi</Name>
+      <Desc>{0} Sahne boyunca Hızı 3 azaltır. Sahne başında mevcut HP'nin %10'unu kaybeder ve 1 Light yeniler.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Bloodbath_Hands">
+      <Name>Solgun Eller</Name>
+      <Desc>Karakter {0} kez vurulduktan sonra 3-10 ek Stagger hasarı verilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="TheSnowQueen_Chu">
+      <Name>Buz Kıymıkları</Name>
+      <Desc>{0} adet daha Buz Kıymığı almak, karakteri iki Sahne boyunca Hareketsiz bırakır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="HappyTeddyBear_Hug">
+      <Name>Teddy’nin Sevgisi</Name>
+      <Desc>&lt;Nostalgic Embrace of the Old Days&gt; kullanan bir hedefe karşı Clash kaybedildiğinde, %{0} ihtimalle zar değeri kadar Stagger hasarı alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="TheDreamingCurrent_candy">
+      <Name>Şeker</Name>
+      <Desc>&lt;Candy&gt; kullanan hedeflere %{0} ek hasar verir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="ChildofGalaxy_Token">
+      <Name>Çakıl Taşı</Name>
+      <Desc>{0} Sahne boyunca, Sahne başında maksimum HP'nin %10'unu yeniler. Bir müttefik her öldüğünde maksimum HP'nin %20'si kadar hasar alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Stun">
+      <Name>Hareketsiz</Name>
+      <Desc>Sahne boyunca eylemde bulunamaz.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Break">
+      <Name>Stagger Durumunda</Name>
+      <Desc>Sahne boyunca eylemde bulunamaz. Page yenilenmesi ve Light yenilenmesi gerçekleşmez.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Burn">
+      <Name>Burn</Name>
+      <Desc>Sahne sonunda {0} hasar alır ve Burn yükünün 1/3'ü eksilir. (Aşağı yuvarlanır)</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Paralysis">
+      <Name>Paralysis Etkisinde</Name>
+      <Desc>Sahne boyunca karakter herhangi bir Combat Page oynadığında, üzerindeki en fazla {0} rastgele zarın maksimum atış değeri 3 azalır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Bleeding">
+      <Name>Bleed Etkisinde</Name>
+      <Desc>Sahne boyunca karakter her Saldırı zarı attığında {0} hasar alır ve Bleed yükünün 1/3'ü eksilir. (Yukarı yuvarlanır)</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Vulnerable">
+      <Name>Fragile</Name>
+      <Desc>Bu Sahne saldırılardan {0} ek hasar alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Weak">
+      <Name>Zayıflık</Name>
+      <Desc>Sahne boyunca Saldırı zarlarının Gücünü {0} azaltır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Disarm">
+      <Name>Silahsız</Name>
+      <Desc>Sahne boyunca Savunma zarlarının Gücünü {0} azaltır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Binding">
+      <Name>Bind Etkisinde</Name>
+      <Desc>Sahne boyunca tüm Hız değerlerini {0} azaltır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Protection">
+      <Name>Protection Etkisinde</Name>
+      <Desc>Bu Sahne saldırılardan {0} daha az hasar alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Strength">
+      <Name>Strength Etkisinde</Name>
+      <Desc>Sahne boyunca Saldırı zarlarının Gücünü {0} artırır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Endurance">
+      <Name>Endurance Etkisinde</Name>
+      <Desc>Sahne boyunca Savunma zarlarının Gücünü {0} artırır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Quickness">
+      <Name>Haste</Name>
+      <Desc>Sahne boyunca tüm Hız değerlerini {0} artırır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Blurry">
+      <Name>Bulanık</Name>
+      <Desc>Bulanık etkisi olmayan başka hedefler bulunduğu sürece bu karakter düşman tarafından hedeflenemez. Sahne sonunda kalkar.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Burn_Keyword">
+      <Name>Burn X</Name>
+      <Desc>Sahne sonunda X hasar alır ve yükün 1/3'ü eksilir. (Aşağı yuvarlanır)</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Paralysis_Keyword">
+      <Name>Paralysis X</Name>
+      <Desc>Sahne boyunca Page kullanırken en fazla X zarın maksimum atış değeri 3 azalır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Bleeding_Keyword">
+      <Name>Bleed X</Name>
+      <Desc>Sahne boyunca bir Saldırı zarı her atıldığında X hasar alır ve yükün 1/3'ü eksilir. (Yukarı yuvarlanır)</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Vulnerable_Keyword">
+      <Name>Fragile X</Name>
+      <Desc>Sahne boyunca saldırılardan X ek hasar alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Weak_Keyword">
+      <Name>Zayıflık X</Name>
+      <Desc>Sahne boyunca Saldırı zarları X Güç kaybeder.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Disarm_Keyword">
+      <Name>Silahsızlanma X</Name>
+      <Desc>Sahne boyunca Savunma zarları X Güç kaybeder.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Binding_Keyword">
+      <Name>Bind X</Name>
+      <Desc>Sahne boyunca tüm Hız değerlerini X azaltır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Protection_Keyword">
+      <Name>Protection X</Name>
+      <Desc>Sahne boyunca saldırılardan X daha az hasar alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Strength_Keyword">
+      <Name>Strength X</Name>
+      <Desc>Sahne boyunca Saldırı zarları +X Güç kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Endurance_Keyword">
+      <Name>Endurance X</Name>
+      <Desc>Sahne boyunca Savunma zarları +X Güç kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Quickness_Keyword">
+      <Name>Haste X</Name>
+      <Desc>Sahne boyunca tüm Hız zarlarının değerini X artırır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="bstart_Keyword">
+      <Name>Savaş Başlangıcı</Name>
+      <Desc>Bir Sahnenin savaş aşaması başladığında ve karakterler hedeflerine yaklaşmadan önce etkinleşir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_Keyword">
+      <Name>Özel Page</Name>
+      <Desc>Yalnızca belirli Key Page'lerle kullanılabilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="counter_Keyword">
+      <Name>Counter</Name>
+      <Desc>Zar yalnızca tek taraflı bir saldırı alındığında oynanır (İki karakter de Combat Page kullandığında ve rakibin daha fazla zarı olduğunda uygulanmaz)</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="FairyFestival_Recovery">
+      <Name>Hazır Et</Name>
+      <Desc>1 HP kaldığında Peri Kraliçesi tarafından yenir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="SpiderBud_Cocoon">
+      <Name>Koza</Name>
+      <Desc>Örümcek Yavruları tarafından hedeflenir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Philip_Attack">
+      <Name>Kavurucu Kılıç</Name>
+      <Desc>Başarılı bir vuruşta hedefe 4 Burn uygular.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Philip_Defense">
+      <Name>Tüy Kalkan</Name>
+      <Desc>Darbe aldıktan sonra saldırgana 2 Burn uygular. Saldırılardan -5 hasar alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Philip_Strong">
+      <Name>Alevli Darbe</Name>
+      <Desc>Bu Sahne +2 Hız zarı kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Philip_Ready">
+      <Name>Alevli Darbe Hazırlığı</Name>
+      <Desc>{0} Sahne sonra Alevli Darbe kullanacak.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="QueenOfHatred_Sign">
+      <Name>Kötü Karakter</Name>
+      <Desc>Nefret Kraliçesi'nin hedefi olur.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="QueenOfHatred_Hatred">
+      <Name>Nefret Edilen</Name>
+      <Desc>Nefret Kraliçesi'nin *tüm* Page'lerinin hedefi olur.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="KnightOfDespair_Blessing">
+      <Name>Gözyaşları</Name>
+      <Desc>Bir Hız zarı kazanır. Özel Combat Page'ler kullanır. Dirençler değişir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Gaho">
+      <Name>Kutsama</Name>
+      <Desc>Önceki Sahnede en fazla hasar veren hasar türüne karşı dirençler bu Sahne için "Dayanıklı" olarak değişir. (Fiziksel ve Stagger hasarı için ayrı ayrı uygulanır)</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Ability/BloodBath_Hand">
+      <Name>Solgun Eller</Name>
+      <Desc>'Solgun Eller' Abnormality Page'ine sahip Librarian'dan gelen her üçüncü vuruşta 3-10 ek Stagger hasarı alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="SweepersSkill">
+      <Name>İnatçı</Name>
+      <Desc>Ölümcül hasar aldığında %80 olasılıkla bir miktar HP ile dirilir. Karakter her dirildiğinde bu olasılık yarıya düşer.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="SlashPowerUp">
+      <Name>Slash Güç Artışı</Name>
+      <Desc>Bu Sahne için Slash zarları +{0} Güç kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="PenetratePowerUp">
+      <Name>Pierce Güç Artışı</Name>
+      <Desc>Bu Sahne için Pierce zarları +{0} Güç kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="HitPowerUp">
+      <Name>Blunt Güç Artışı</Name>
+      <Desc>Bu Sahne için Blunt zarları +{0} Güç kazanır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Queenbee_Spore">
+      <Name>Sporlar</Name>
+      <Desc>Sahnenin başında {0} hasar alır ve yığın yarıya düşer. (Aşağı yuvarlanır)
+Karakter her Saldırı zarı attığında {0} hasar alır.
+Karakter bu rahatsızlıkla ölürse sonraki Sahne bir İşçi Arı ortaya çıkar.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Queenbee_Punish">
+      <Name>Misilleme</Name>
+      <Desc>'İşçi Arı' Abnormality Page'ine sahip olmayan Librarian'lardan +2-4 hasar alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Snowwhite_Vine">
+      <Name>Sarmaşıklar</Name>
+      <Desc>'Sarmaşıklar' Abnormality Page'ine sahip bir Librarian bu karaktere saldırdığında Pierce zarları +1-2 Güç kazanır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Burning_Match">
+      <Name>Alev Alev</Name>
+      <Desc>Bir Hız zarı kazanır; Zar Gücü +2; karakter her zar attığında Maks. HP'sinin %5'ini kaybeder.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="TeddyLove">
+      <Name>Şefkat</Name>
+      <Desc>Bu karaktere saldıran bir rakibin tüm zarları bu etkinin yığın sayısı kadar Güç kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="FairyMeat">
+      <Name>Taze Et</Name>
+      <Desc>'Kanat Çırpışı' bu karaktere karşı +2 Güç kazanır ve vuruşta 10 HP yeniler.</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="AreaCard_Keyword">
+      <Name>Toplu Saldırı</Name>
+      <Desc>Her düşmanı hedefler. Başarılı bir vuruş hedefin Combat Page'ini veya eylem zarlarını yok eder.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="AreaDiceAll_Keyword">
+      <Name>Toplam</Name>
+      <Desc>Saldırı, hedefin Combat Page'indeki zar atışlarının toplamından &gt; ise hedef hasar alır ve Page'i yok edilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="AreaDiceEach_Keyword">
+      <Name>Bireysel</Name>
+      <Desc>Zar atışı hedefin mevcut zarından büyükse hedef hasar alır ve zar yok edilir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="FairyMeal">
+      <Name>Doyumsuzluk</Name>
+      <Desc>Mevcut toplam hasar: {0}.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="OnlyOne_Keyword">
+      <Name>Singleton</Name>
+      <Desc>Bir karakterin Savaş Kitaplığı'nda aynı Page'den birden fazla yoksa o karakter 'Singleton' sayılır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="RedHood_Angry">
+      <Name>Öfke</Name>
+      <Desc>2 Sahne sürer. Her Sahne +2 Strength kazanır ve Toplu Saldırı Page'leri kullanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="RedHood_Rage">
+      <Name>Kontrolsüz Öfke</Name>
+      <Desc>Kalıcı olarak devam eder. Her Sahne +5 Strength ve Haste kazanır ve Toplu Saldırı Page'leri kullanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="RedHood_Hunt">
+      <Name>Av</Name>
+      <Desc>'Av' Abnormality Page'ine sahip Librarian'ın yaptığı saldırılardan +2-6 hasar alır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="WarpCharge">
+      <Name>Charge</Name>
+      <Desc>Belirli Combat Page'lerin özelliklerini etkiler. Tek seferde en fazla 10 Charge biriktirilebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Lumberjack_Heart">
+      <Name>Sıcak Kalp</Name>
+      <Desc>Tüm zarların maks. atış değeri +{0} artar.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="GalaxyBoy_Stone">
+      <Name>Dostluk Nişanesi</Name>
+      <Desc>Sahnenin başında Maks. Can değerinin %10'unu yeniler.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Smoke">
+      <Name>Smoke</Name>
+      <Desc>%{0} daha fazla hasar alır. En fazla 10 birikebilir. Karakterde 9+ Smoke varsa Zar Gücü +1 olur. Sahne sonunda 1 Smoke kaybeder.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Smoke_buf">
+      <Name>Smoke</Name>
+      <Desc>%{0} daha fazla hasar verir. En fazla 10 birikebilir. Karakterde 9+ Smoke varsa Zar Gücü +1 olur. Sahne sonunda 1 Smoke kaybeder.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Smoke_Keyword">
+      <Name>Smoke</Name>
+      <Desc>Alınan hasarı artırır. 9+ Smoke'ta tüm zarlar +1 Güç kazanır. En fazla 10 birikir. Her Sahne sonunda -1 Smoke.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Butterfly_Seal">
+      <Name>Mühürlü</Name>
+      <Desc>{0} Hız Zarı kullanılamaz hale gelir. Önce en soldaki zar mühürlenir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Freischutz_Bullet">
+      <Name>Büyülü Mermi</Name>
+      <Desc>Her 7. Yakın Dövüş veya Menzilli page, müttefikler dahil rastgele karakterleri hedef alır.</Desc>
+      
+    </BattleEffectText>
+
+    <BattleEffectText ID="CB_BigBadWolf_Stealth">
+      <Name>Gölgelerde Pusuya Yatmış</Name>
+      <Desc>Kurt tarafından hedeflenmeyen Librarian'lar hareket edemez.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wolf_Claw">
+      <Name>Vahşet Pençeleri</Name>
+      <Desc>Bu Sahne için +2 Strength kazanır; hedeflenemez; düşmanlarla Clash yapamaz; her başarılı vuruşta sonraki Sahne 1 Bleed uygular.</Desc>
+    </BattleEffectText>
+    
+    <BattleEffectText ID="Crying_Weak">
+      <Name>Dışa Vurulmuş Zihin</Name>
+      <Desc>Tüm dirençler "Ölümcül" olarak değişir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="BurningGirl_Burn">
+      <Name>Kor</Name>
+      <Desc>Saldırı zarları “[İsabet Anında] 1 Burn uygula” etkisini kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="BurningGirl_Ember">
+      <Name>Köz</Name>
+      <Desc>'Matchlight' içeren page'lerin ilk zarının maks. atış değeri, her birikim için 1 artar. Zar, isabet anında Köz birikimi kadar Burn uygular. 4 veya daha fazla Köz birikimi varsa, ilk zarı attıktan sonra %25 şansla patlayarak kendine maks. atış değerine eşit hasar verir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="SingingMachine_Rhythm">
+      <Name>Ritim</Name>
+      <Desc>Bu etki aktifken Sahnenin başında 1 Strength kazanır ve saldırılardan +2-5 Stagger hasarı alır. Sahne sonunda 1 Ritim kaybeder.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Porccubus_Happy">
+      <Name>Heyecan</Name>
+      <Desc>Darbe alındığında Heyecan 3 birikime ulaşırsa, 2-7 hasar ve Stagger hasarı alır ve bu durumu kaybeder.</Desc>
+    </BattleEffectText>
+
+		<BattleEffectText ID="onlypage_yujin_Keyword">
+			<Name>Yujin’in Özel Page’i</Name>
+			<Desc>Yalnızca Yujin’in Key Page destesine yerleştirilebilir.</Desc>
+		</BattleEffectText>
+		<BattleEffectText ID="onlypage_sweeper_Keyword">
+			<Name>Sweeper’ların Özel Page’i</Name>
+			<Desc>Yalnızca Sweeper’ların Key Page destelerine yerleştirilebilir.</Desc>
+		</BattleEffectText>
+		<BattleEffectText ID="onlypage_warp_Keyword">
+			<Name>Rose, Lesti ve Sen’in Özel Page’i</Name>
+			<Desc>Yalnızca Rose, Lesti ve Sen’in Key Page destelerine yerleştirilebilir.</Desc>
+		</BattleEffectText>
+		<BattleEffectText ID="onlypage_philip_Keyword">
+			<Name>Kararsız Crying Children’ın Özel Page’i</Name>
+			<Desc>Yalnızca Crying Children'ın Kararsız Page'inin destesine yerleştirilebilir.</Desc>
+		</BattleEffectText>
+		<BattleEffectText ID="onlypage_lowel_Keyword">
+			<Name>Lowell’ın Özel Page’i</Name>
+			<Desc>Yalnızca Lowell’ın Key Page destesine yerleştirilebilir.</Desc>
+		</BattleEffectText>
+    <BattleEffectText ID="onlypage_chulsan_Keyword">
+      <Name>Cecil ve Mei’nin Özel Page’i</Name>
+      <Desc>Yalnızca Cecil ve Mei’nin Key Page destelerine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="HodFinal_CopiousBleeding">
+      <Name>Derin Yara</Name>
+      <Desc>Darbe alındığında Derin Yara 5 birikime ulaşırsa, Maks. Can değerinin %25'i kadar hasar alır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="CardBuf_Latitia_Heart">
+      <Name>Laetitia’nın Hediyesi</Name>
+      <Desc>{0} Sahne içinde patlar</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Latitia_Heart">
+      <Name>Küt Küt</Name>
+      <Desc>Bir 'Hediye' page'i her patladığında 1 birikim kazanır. 3 birikimde karakter ölür ve sonraki Sahne bir Küçük Cadı’nın Arkadaşı ortaya çıkar.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Latitia_Gift">
+      <Name>Hediye Sahibi</Name>
+      <Desc>Karakter, Hediyeyi veren rakip dışında biriyle Clash yaparsa, Clash'in başında 2-7 hasar alır ve %40 şansla sonraki Sahne 2 Bleed alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="BlackSwan_Nettle">
+      <Name>Isırgan Giysi</Name>
+      <Desc>Sahnenin başında bu durum etkisinin miktarına eşit Protection kazanır. Darbe alındığında 1 birikim kaybedilir.</Desc>
+    </BattleEffectText>
+
+
+    <BattleEffectText ID="HodFinal_BlackSwanDeadBro">
+      <Name>Kayıp Aile</Name>
+      <Desc>Sahnenin başında bu durumun miktarı 4 veya daha yüksekse, özel bir Combat Page kullanır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Laetitia_Gift_Keyword">
+      <Name>Küçük Hediye</Name>
+      <Desc>Zayıf, 1 Maliyetli bir Combat Page. Düşmanlar bunu diğer page'lere göre öncelikli kullanır. Kullanıldığında tükenir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="onlypage_thumb">
+      <Name>Thumb’ın Özel Page’i</Name>
+      <Desc>Yalnızca Thumb Üyelerinin destelerine yerleştirilebilir. (Soldato, Kalo, Katriel ve Denis’in Key Page'leri)</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_thumb2">
+      <Name>Kalo, Katriel ve Denis’in Özel Page’i</Name>
+      <Desc>Yalnızca Kalo, Katriel ve Denis’in Key Page destelerine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_boris">
+      <Name>Boris’in Özel Page’i</Name>
+      <Desc>Yalnızca Boris’in Key Page destesine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="bullet_keyword">
+      <Name>Mühimmat</Name>
+      <Desc>Kullanıldığında veya atıldığında Menzilli Combat Page'lere bonus etkiler verir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="DmgUp">
+      <Name>Hasar Artışı</Name>
+      <Desc>Karakterin oynadığı tüm Saldırı zarları bu Sahne boyunca +{0} hasar verir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Universe_DecreaseMaxBp">
+      <Name>Delinen Sınır</Name>
+      <Desc>Maksimum Stagger Resist %{0} azalır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Universe_Enlightenment">
+      <Name>Dizginlenemez Bilgi</Name>
+      <Desc>Eldeki 'Aydınlanma' nedeniyle Maksimum Stagger Resist %50 azalır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Alriune_Attacker">
+      <Name>Kefaret Defne Çelengi</Name>
+      <Desc>Yalnızca bu karakter Alriune'a (ve onun gücünü kullanan birine) hasar verebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Alriune_Debuf">
+      <Name>Aroma</Name>
+      <Desc>Sahne başında {0} Stagger hasarı alır ve birikimi yarıya iner. (Aşağı yuvarlanır)</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="ResistWeakBP">
+      <Name>Stagger Direnci Düşüşü</Name>
+      <Desc>Bu Sahne boyunca tüm Stagger hasar dirençleri "Ölümcül" olarak değişir.</Desc>
+    </BattleEffectText>
+    
+    <BattleEffectText ID="Orchestra_Enthusiastic">
+      <Name>Coşkulu Hayranlık</Name>
+      <Desc>Kontrol edilemez. Stagger durumuna geçtiğinde bu durum kaldırılır ve karakter sonraki Sahne Stagger'dan çıkar.
+	  Yalnızca aklı başında Librarian'lardan Stagger hasarı alır; yalnızca bu duruma sahip diğer Librarian'lardan fiziksel hasar alır. Abnormality'nin saldırılarından hasar almaz (Final hariç)</Desc>
+    </BattleEffectText>
+	<BattleEffectText ID="PowerUpOrchestraEgo">
+      <Name>Pianissimo</Name>
+      <Desc>Angela bu karaktere karşı bir Clash'te +2 Güç kazanır.</Desc>
+	</BattleEffectText>
+    <BattleEffectText ID="AllPowerUp">
+      <Name>Güç Artışı</Name>
+      <Desc>Zar Gücü +{0}</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="DecreaseSpeedTo1">
+      <Name>Sabit Hız: 1</Name>
+      <Desc>Bu Sahne boyunca Hız 1'e sabitlenir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Alriune_Flower">
+      <Name>Taçyaprak</Name>
+      <Desc>Karakter 'Baharın Doğuşu' Abnormality Page'ine sahip Librarian'dan 4 darbe alırsa tüm karakterler 3-7 Stagger hasarı alır ve karakter sonraki Sahne hedeflenemez olur.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="NoTargeting">
+      <Name>Hedeflenemez</Name>
+      <Desc>Bu karakter hedeflenemez.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Orchestra_Affect">
+      <Name>Coşkulu Hayranlık</Name>
+      <Desc>Müttefikler dahil rastgele karakterleri hedefler. Saldırılarla +2-4 hasar verir.</Desc>
+    </BattleEffectText>
+
+
+    <BattleEffectText ID="TakeBreakDamage2">
+      <Name>Stagger Zaafı</Name>
+      <Desc>Bu Sahne boyunca saldırılardan +2 Stagger hasarı alır.</Desc>
+    </BattleEffectText>
+
+
+    <BattleEffectText ID="onlypage_nemo">
+      <Name>Nemo’nun Özel Page'i</Name>
+      <Desc>Yalnızca Nemo’nun Key Page destesine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_bada">
+      <Name>Bada’nın Özel Page'i</Name>
+      <Desc>Yalnızca Bada’nın Key Page destesine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_martina">
+      <Name>Martina'nın Özel Page'i</Name>
+      <Desc>Yalnızca Martina'nın Key Page destesine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="NullifyPower">
+      <Name>Güç Etkisizleştirme</Name>
+      <Desc>Bu Sahne boyunca Güç ile ilgili etkilerden etkilenmez.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Alriune_Petal">
+      <Name>Taçyaprak</Name>
+      <Desc>Üç taçyaprak açtığında o Sahne bir Toplu Saldırı Page'i kullanılır.</Desc>
+    </BattleEffectText>
+    
+    <BattleEffectText ID="BigBird_Charm">
+      <Name>Büyülenmiş</Name>
+      <Desc>Kontrol edilemez. Hız 1'e sabitlenir. Büyük Kuş'u hedef alarak ‘Gözü Kamaşmış’ kullanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="BigBird_Eye">
+      <Name>Göz Hapsinde</Name>
+      <Desc>{0} Sahne boyunca yalnızca bu durumu veren karakteri hedefleyebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="BigBird_Sleep">
+      <Name>Uykuda</Name>
+      <Desc>Bu Sahne boyunca Stagger durumuna geçer.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Lumberjack_Cut">
+      <Name>Sıcak Bir Kalp</Name>
+      <Desc>Savaş aşamasının başında karakterin 3 veya daha fazla Light'ı varsa Saldırı zarlarının Gücünü 1-2 artırır.</Desc>
+    </BattleEffectText>
+    
+    <BattleEffectText ID="SnowQueen_Debuf">
+      <Name>Ürperti</Name>
+      <Desc>Her Sahne başında 1 Ürperti kaybolur.
+Sahne başında karakterde 4 veya daha fazla Ürperti varsa 2 Bind ve Zayıflık kazanır.
+Karakterde 6 veya daha fazla Ürperti varsa Hareketsiz kalır ve sonraki Sahne başında üzerindeki tüm Ürperti kaldırılır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Vibrate">
+      <Name>Titreşim</Name>
+      <Desc>???</Desc>
+    </BattleEffectText>
+    
+    <BattleEffectText ID="BloodyTree_Emotion_Damage">
+      <Name>İnce, Kanlı Kanatlar</Name>
+      <Desc>Bu karakter savaşa girdiğinde; kendisi, hedef ve ‘İnce, Kanlı Kanatlar’ Abnormality Page'ine sahip Librarian hariç tüm karakterler 1-10 hasar alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="SnowQueen_Emotion_Shard">
+      <Name>Buz Kıymığı</Name>
+      <Desc>Sahne sonunda birikim 3 veya daha yüksekse karakter sonraki Sahne boyunca Hareketsiz kalır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="SnowQueen_Emotion_Stun">
+      <Name>Donmuş</Name>
+      <Desc>Bu Sahne boyunca hareket edemez. Düşmansa sonraki Sahne 6 Bind kazanır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="HokmaFirstCounter">
+      <Name>Uykuda</Name>
+      <Desc>{0} Sahne içinde uyanacak. Bir Cennet Dikeni veya Toprağa Gömülen Cennet Stagger durumundaysa bu sayaç azalmaz.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="HokmaFirstCounter2">
+      <Name>Uykuda</Name>
+      <Desc>{0} Sahne içinde bir Diken uyanacak veya ortaya çıkacak. Toprağa Gömülen Cennet Stagger durumundaysa bu sayaç azalmaz.</Desc>
+    </BattleEffectText>
+	
+    
+     <BattleEffectText ID="Mountain_WeakResist">
+      <Name>Stagger Direnci Düşüşü</Name>
+      <Desc>Bu Sahne boyunca tüm Stagger hasar dirençleri "Ölümcül" olarak değişir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="WayBackHome_Target">
+      <Name>Sarı Tuğlalı Yol</Name>
+      <Desc>Eve Giden Yol ve Korkak Kedi tarafından hedeflenir.
+Korkak Kedi bu karaktere saldırırken +5 Güç kazanır.
+'Arkadaşlar! Hadi Eve Gidelim~!' saldırılarının tamamı bu duruma sahip hedefe isabet etmezse, Eve Giden Yol'un son saldırısı iptal edilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="WayBackHome_Coward_Strength">
+      <Name>Cesaret</Name>
+      <Desc>Bu Sahne Eve Giden Yol'a yapılan saldırı sayısı kadar Strength kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="WayBackHome_Super_Cancel">
+      <Name>Ulaşılamayan Ev</Name>
+      <Desc>'Ev'i hedefleyen Page her iptal edildiğinde sayaç artar.\nBu değer 3'e ulaşırsa, sonraki Sahne güçlü bir Combat Page kullanılır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="WayBackHome_Emotion_Target">
+      <Name>Basamak Taşı</Name>
+      <Desc>Abnormality Page'ine sahip Librarian, bir hedefe doğru sırayla her saldırdığında 3 ek hasar verir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="WayBackHome_Emotion_Protected">
+      <Name>Birlikte Yürünen Yol</Name>
+      <Desc>Bir müttefik başlangıçta bu karakteri hedefleyen bir saldırıyı karşılarsa, Page'i 1-2 Güç kazanır</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="DangoCreature_Emotion_Healed">
+      <Name>Bölünme</Name>
+      <Desc>Bu Perde boyunca iyileştirilen toplam HP miktarı.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="IndexRelease">
+      <Name>Kilidi Açılmış Kılıç</Name>
+      <Desc>Zar Gücü +1</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="IndexReleaseCount">
+      <Name>Kilit Açma</Name>
+      <Desc>Bu Perde kullanılan farklı Combat Page sayısı: {0}</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="IndexOnlyCardCount">
+      <Name>Toplu Saldırı Sayacı</Name>
+      <Desc>Her 4 Sahne'de bir Toplu Saldırı kullanır; başka Proxy yoksa her 2 Sahne'de bir kullanır. ({0} Sahne sonra kullanılacak)</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="IndexReleaseCard2_Keyword">
+      <Name>Unlock-Ⅱ</Name>
+      <Desc>Slash (2-6), Pierce (1-3) zarlarına sahip Combat Page; ‘[On Use] Bu Page'i tüket ve ele 'Unlock-Ⅲ' ekle’</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="IndexReleaseCard3_Keyword">
+      <Name>Unlock-Ⅲ</Name>
+      <Desc>Slash (3-7), Pierce (2-4) zarlarına sahip Combat Page; ‘[On Use] 1 Light yenile ve 1 Page çek’</Desc>
+    </BattleEffectText>
+    
+    <BattleEffectText ID="onlypage_esther_Keyword">
+      <Name>Esther’in Özel Page'i</Name>
+			<Desc>Yalnızca Esther’in Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_hubert_Keyword">
+      <Name>Hubert’in Özel Page'i</Name>
+			<Desc>Yalnızca Hubert’in Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_gloria_Keyword">
+      <Name>Gloria’nın Özel Page'i</Name>
+			<Desc>Yalnızca Gloria’nın Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+    
+       <BattleEffectText ID="Decay">
+      <Name>Erozyon</Name>
+      <Desc>Sahne sonunda {0} hasar alır ve 1 Erozyon yükü kaybeder. Darbe aldığında, bu durumun miktarına eşit ek hasar ve Stagger hasarı alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="ServantOfWrath_Wand">
+      <Name>Baston</Name>
+      <Desc>Bu karaktere karşı 'You Shall Fall…!' Combat Page'i kullanıldığında, o Page'deki tüm zarlar bu durumun miktarıyla orantılı Güç kazanır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Nihil_Hatred">
+      <Name>Kötü Karakter</Name>
+      <Desc>Karakter bu etkiye sahipken, Sahne başında 3 Fragile kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Nihil_Meaningless">
+      <Name>Hiçlik</Name>
+      <Desc>Karakter bu etkiye sahipken, Sahne başında 7 Feeble, Disarm ve Fragile kazanır</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Angry_Angry">
+      <Name>Gazap</Name>
+      <Desc>Kontrol edilemez; müttefikler dahil rastgele karakterleri hedefler. Sahne başında 2 Strength kazanır, 2 Light yeniler ve 2 ek Page çeker. (Belirli bir Abnormality Page'inin koşulları sağlanırsa dezavantaj geçersiz kılınır.)</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Angry_Friend">
+      <Name>Yoldaş</Name>
+      <Desc>İlgili Abnormality Page'ine sahip bir Librarian bu karakteri yenerse, tüm Librarian'lar 3 Light yeniler, 10 HP ve Stagger Resist iyileştirir ve yeni bir 'Yoldaş' belirlenebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Nihil_MagicalPower">
+      <Name>Büyülü Kızlar</Name>
+      <Desc>Dört Büyülü Kız Page'inin tümü eldeyken, Librarian her Sahne 1-2 Strength kazanır ve Feeble, Disarm ya da Bind etkilerinden etkilenmez.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Nihil_Nihil">
+      <Name>Nihil</Name>
+      <Desc>Sahne başında diğer tüm karakterlere 5 Feeble, Disarm ve Bind uygular. 'Açgözlülük', 'Nefret' ve 'Gazap' Abnormality Page'lerinin olumsuz etkileri şu şekillerde geçersiz kılınır:\nAçgözlülük: Etkiyi yalnızca Librarian etkinleştirebilir.\nNefret: Bir Clash kaybedildiğinde artık ek Stagger hasarı almaz.\nGazap: Librarian'ın kontrolünü geri kazanır.</Desc>
+    </BattleEffectText>
+     <BattleEffectText ID="onlypage_chun_Keyword">
+      <Name>Chun’un Özel Page'i</Name>
+      <Desc>Yalnızca Chun’un Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="CardBuf_burnUp_Keyword">
+      <Name>Gökleri Yaran Öfkeli Alev</Name>
+      <Desc>Bu Page kullanılırken, Combat Page'lerle iki kat daha fazla Burn uygular.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="BurnSpread_Keyword">
+      <Name>Orman Yangınının Gücü</Name>
+      <Desc>Bu karakter sonraki {0} Sahne içinde Stagger olursa, tüm müttefiklerine bu karakterin sonraki Sahne başında sahip olduğu Burn miktarının yarısı kadar Burn uygulanır. (Aşağı yuvarlanır)</Desc>
+    </BattleEffectText>
+
+
+    <BattleEffectText ID="Silence_StopTime">
+      <Name>Sessizlik</Name>
+      <Desc>Hazırlık aşaması için zaman kısıtlaması bu Sahne için geçerli olmaz.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Silence_TraceCount">
+      <Name>Biriken Zaman</Name>
+      <Desc>Şimdiye kadar yenilen Zaman Kalıntısı sayısı.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Silence_TimeOut">
+      <Name>Durdurulamaz Zaman</Name>
+      <Desc>Özel örüntü {0} Sahne içinde gerçekleşecek.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Silence_PowerClash">
+      <Name>Akıp Giden Zaman</Name>
+      <Desc>Bir *Clash* sırasında +3 Güç kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Silence_PowerAtk">
+      <Name>Akıp Giden Zaman</Name>
+      <Desc>*Tek taraflı saldırı* sırasında +3 Güç kazanır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="SmallBird_Punishment">
+      <Name>Cezalandırıcı</Name>
+      <Desc>Bu Sahne oynanan ilk Combat Page'in ilk zarı +2-4 Güç kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Smallbird_Beak">
+      <Name>Cezalandırıcı Gaga</Name>
+      <Desc>Hasar +{0}</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Clock_Thirteen">
+      <Name>On Üçüncü Çan</Name>
+      <Desc>Kullanılan Page sayısı: {0}\nHer 13. Page +1-2 Güç kazanır.\nPage'deki zarlar şu etkiyi kazanır: ‘[On Hit] Hedefin Maksimum HP'sinin %(Zar değeri) kadarına eşit ek hasar ver’.</Desc>
+    </BattleEffectText>
+  
+    <BattleEffectText ID="RedMist">
+      <Name>Red Mist</Name>
+      <Desc>Zar Gücü +{0}. En fazla 5'e kadar birikebilir.</Desc>
+    </BattleEffectText>
+
+<BattleEffectText ID="onlypage_redmist_Keyword">
+      <Name>Red Mist’in Özel Page'i</Name>
+      <Desc>Yalnızca The Red Mist'in Key Page'inin destesine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+
+<BattleEffectText ID="BinahFairy">
+      <Name>Peri</Name>
+      <Desc>Karakter her zar attığında {0} hasar alır. Sahne sonunda {0} hasar alır ve Peri yığını yarıya iner. (Aşağı yuvarlanır)</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="RedMistEgoReady">
+      <Name>E.G.O Tezahür Ediyor</Name>
+      <Desc>{0} Sahne içinde E.G.O tezahür edecek</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="RedMistEgo">
+      <Name>E.G.O Tezahür Etti</Name>
+      <Desc>'Great Split: Horizontal' kullanılabilir. Zar Gücü +2. Karakter her Sahne 40+ hasar veremezse Stagger hasarı alır.
+Stagger durumuna düşüldüğünde bu etki devre dışı kalır.</Desc>
+    </BattleEffectText>
+
+<BattleEffectText ID="Fairy_Keyword">
+      <Name>Peri X</Name>
+      <Desc>Her zar atıldığında X hasar alır. Sahne sonunda X hasar alır ve yığın yarıya iner. (Aşağı yuvarlanır)</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Sin_Abnormality">
+      <Name>Günah</Name>
+      <Desc>Sahne başında Günah miktarı belirli bir eşiği aşarsa Yargı Kuşu özel bir Combat Page kullanır. Günah, müttefiklere saldırıp hasar vererek aktarılabilir. (Sayfa başına bir kez)</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Sin_AbnormalityCard">
+      <Name>Günah</Name>
+      <Desc>Günah miktarı 5 veya daha fazla olursa Maks. Canın %10'una eşit hasar alır ve tüm yığınlar kaldırılır. Günah, başka bir karaktere saldırıp hasar vererek aktarılabilir. (Sayfa başına bir kez)</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="onlypage_rhino_Keyword">
+      <Name>Rhino Takımı'nın Özel Sayfası</Name>
+      <Desc>Yalnızca Rhino ve Maxim'in Key Page'lerinin destelerine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_reindeer_Keyword">
+      <Name>Reindeer Takımı'nın Özel Sayfası</Name>
+      <Desc>Yalnızca Reindeer ve Rudolph'un Key Page'lerinin destelerine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_myo_Keyword">
+      <Name>Myo'nun Özel Sayfası</Name>
+      <Desc>Yalnızca Myo'nun Key Page'inin destesine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_maxim_Keyword">
+      <Name>Maxim'in Özel Sayfası</Name>
+      <Desc>Yalnızca Maxim'in Key Page'inin destesine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_rudolph_Keyword">
+      <Name>Rudolph'un Özel Sayfası</Name>
+      <Desc>Yalnızca Rudolph'un Key Page'inin destesine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_nicolai_Keyword">
+      <Name>Nikolai'nin Özel Sayfası</Name>
+      <Desc>Yalnızca Nikolai'nin Key Page'inin destesine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="WarpChargeR">
+      <Name>Charge+</Name>
+      <Desc>Belirli Combat Page'lerin özelliklerini etkiler. Aynı anda en fazla 20 Charge depolanabilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="NicolaiTarget">
+      <Name>İşaret</Name>
+      <Desc>Saldırılardan %50 daha fazla hasar ve Stagger hasarı alır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="MyoBerserk">
+      <Name>Vahşi Mod</Name>
+      <Desc>Zar Gücü +1</Desc>
+    </BattleEffectText>
+
+	  
+   
+    <BattleEffectText ID="RedHoodFinal_Berserk">
+      <Name>Öfke</Name>
+      <Desc>2 Sahne sürer. Her Sahne 2 Strength kazanır ve Toplu Saldırı sayfaları kullanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="RedHoodFinal_Rage">
+      <Name>Yoldan Çıkmış Öfke</Name>
+      <Desc>Kalıcı olarak devam eder. Her Sahne 4 Strength kazanır ve Toplu Saldırı sayfaları kullanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="RedHoodFinal_Mark">
+      <Name>Av İşareti</Name>
+      <Desc>Paralı Asker'in saldırılarından %50 daha fazla hasar alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="RedHoodFinal_Scar">
+      <Name>Yara İzleri</Name>
+      <Desc>Sahne başında Yara İzleri miktarı kadar Bleed kazanır. Sahne başında miktar 6 veya daha yüksekse Maks. Canın %20'sine eşit hasar alır ve tüm yığınlar kaldırılır. Kurt tarafından saldırıya uğradığında mevcut Yara İzleri miktarına eşit ek hasar alır. Kurt'un zarları, 4 veya daha fazla Yara İzi olan hedeflere karşı +2 Güç kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Nothing_Skin">
+      <Name>Kabuk</Name>
+      <Desc>Bu Sahne boyunca, önceki Sahne yenilen karakterin tüm dirençlerini ve Combat Page'lerini kopyalar.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Nothing_Fear">
+      <Name>Dehşet</Name>
+      <Desc>Sahne başında karakterin elinde 3 veya daha fazla 'Dehşet' kopyası varsa, eldeki her kopya için 10 hasar ve Stagger hasarı alır ve o Sahne boyunca Hareketsiz kalır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Nothing_Mimic">
+      <Name>Taklit</Name>
+      <Desc>Belirli Combat Page'lerin özelliklerini etkiler. En fazla 10 yığına ulaşabilir. Her Sahne sonunda 1 Taklit kaybedilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Nosferatu_Blood">
+      <Name>Kan</Name>
+      <Desc>Kan miktarına bağlı olarak farklı Combat Page'ler kullanır. Karakter Maks. Canının %5'inden fazla hasar aldığında 1 Kan kaybeder.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Nosferatu_Blight">
+      <Name>Su Korkusu</Name>
+      <Desc>2 Sahne sürer. Sahne başında Maks. Canın %5'ini kaybeder ve 1 Strength, 1 Haste ve 5 Bleed kazanır. Karakterin Canı %50 veya altındaysa kontrol edilemez hale gelir ve %25 olasılıkla müttefiklere saldırır.</Desc>
+    </BattleEffectText>
+  
+    
+    <BattleEffectText ID="egoChange_Keyword">
+      <Name>Senkronize</Name> 
+      <Desc>Combat Page'leri benzersiz olanlarla değiştirir. Durum devre dışı kaldığında deste ve el normale döner. Diğer Senkronize E.G.O veya E.G.O Tezahürü ile birlikte kullanılamaz.</Desc>
+    </BattleEffectText>
+    
+    
+    <BattleEffectText ID="onlypage_purpleTear_Keyword">
+      <Name>The Purple Tear'ın Özel Sayfası</Name>
+      <Desc>Yalnızca The Purple Tear'ın Key Page'inin destesine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+    
+    <BattleEffectText ID="StanceChange_Keyword">
+      <Name>Duruş Değiştir</Name>
+      <Desc>Desteden ve elden tüm sayfaları kaldırır ve desteyi yeni duruş için oluşturulmuş desteyle değiştirir. Ardından eldeki sayfa sayısı duruş değiştirmeden önceki miktara eşit olana kadar sayfa çeker.</Desc>
+    </BattleEffectText>
+    
+    <BattleEffectText ID="StanceSlash">
+      <Name>Slash Duruşu</Name>
+      <Desc>Slash Zar Gücü +2. Saldırılarla %50 ek hasar verir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="StancePenetrate">
+      <Name>Pierce Duruşu</Name>
+      <Desc>Pierce Zar Gücü +2. Combat Page'ler kullanarak durum etkisi uygularken iki katı kadar yığın uygular.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="StanceHit">
+      <Name>Blunt Duruşu</Name>
+      <Desc>Blunt Zar Gücü +2. Saldırılarla %50 ek Stagger hasarı verir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="StanceDefense">
+      <Name>Savunma Duruşu</Name> 
+      <Desc>Savunma Zarı Gücü +2. Tüm durum etkilerini kaldırır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="DefensePowerUp">
+      <Name>Savunma Gücü Artışı</Name>
+      <Desc>Savunma zarları bu Sahne için +{0} Güç kazanır</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="Lumberjack_Heart_Final">
+      <Name>Sıcak Kalp</Name>
+      <Desc>Sahnenin başında 'Sıcak Kalp' miktarı kadar Light yeniler. (Temel Light yenilenmesi yoktur) Her Sahnenin sonunda 1 Sıcak Kalp kaybedilir. En fazla 3 birikir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Lumberjack_Meat_Final">
+      <Name>Kalp Parçaları</Name>
+      <Desc>Roland'ın oynadığı belirli Combat Page'lerin Gücünü artırır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Lumberjack_Piece_Final">
+      <Name>Zihin Parçaları</Name>
+      <Desc>Bu durumun miktarı 4'e ulaşırsa sonraki Sahne 1 Sıcak Kalp kazanılır ve bu durumun 4 yükü silinir. Her Sahnenin sonunda 1 Zihin Parçası kaybedilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="WayBackHome_Super_Cancel_Final">
+      <Name>Ulaşılamayan Ev</Name>
+      <Desc>'Ev'i hedef alan Page iptal edildiğinde sayaç artar.\nBu sayaç 2'ye ulaşırsa sonraki Sahne güçlü bir Combat Page kullanılır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="WayBackHome_Coward_Final">
+      <Name>Korkaklık</Name>
+      <Desc>Bu Sahne Eve Giden Yol'a yapılan saldırı sayısı kadar Feeble kazanır.</Desc>
+    </BattleEffectText>
+    
+    
+    <BattleEffectText ID="Ozma_Oblivion">
+      <Name>Unutuş</Name>
+      <Desc>Tüm Combat Page'ler özel olanlarla değişir. İsabet ettiğinde orijinal desteden rastgele bir Combat Page geri kazanılır. Kalan Page sayısı: {0}</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Ozma_AwakenPumpkin_Strength">
+      <Name>Güneyin Jack'i</Name>
+      <Desc>Her Sahne 2 Strength kazan</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Ozma_AwakenPumpkin_Endurance">
+      <Name>Batının Jack'i</Name>
+      <Desc>Her Sahne 2 Endurance kazan</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Ozma_AwakenPumpkin_Quickness">
+      <Name>Kuzeyin Jack'i</Name>
+      <Desc>Her Sahne 2 Haste kazan</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Ozma_AwakenPumpkin_BreakDmg">
+      <Name>Doğunun Jack'i</Name>
+      <Desc>Saldırılarla +3 Stagger hasarı verir</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Ozma_LibrarianToPumpkin">
+      <Name>Kayıp Anılar</Name>
+      <Desc>Tüm Combat Page'ler özel olanlarla değişir. Tüm nitelikler değişir. Bu karakterin diğer pasif yetenekleri etkinleşmez.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Ozma_PumpkinToLibrarian">
+      <Name>Kusursuz Jack</Name>
+      <Desc>Balkabağına dönüşen Librarian'ın Key Page'ini ve Combat Page'lerini kullanır. Her Sahne 2 Strength, 2 Endurance, 2 Haste ve Stagger hasarını 3 artıran bir güçlendirme kazanır.</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="Wizard_Lumberjack">
+      <Name>Sıcak Kalpli Oduncu</Name>
+      <Desc>Bu karakterin aşamasında tek bir Sahnede düşmanlara 30 veya daha fazla hasar verdikten sonra kendisi dahil tüm müttefiklerin Light'ını tamamen yeniler.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_Scarecrow">
+      <Name>Bilgelik Arayan Korkuluk</Name>
+      <Desc>Bu karakterin aşaması başladığında ele bir kopya 'Bilgelik' ile 4 özel Combat Page eklenir ve Hız Zarı sayısı 5'e çıkar.\nAşamanın sonuna kadar tüm Librarian'lar eski hallerine döndürülemezse Hız Zarı sayısı 1'e düşer.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_Lion">
+      <Name>Korkak Kedi</Name>
+      <Desc>Bu karakterin aşaması başladığında ele bir kopya 'Cesaret' eklenir. Hız Zarı sayısı 5'e çıkar.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_WaybackHome">
+      <Name>Eve Giden Yol</Name>
+      <Desc>Ele 4 özel Combat Page eklenir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_Ozma">
+      <Name>Ozma</Name>
+      <Desc>Ele bir kopya 'Balkabağına Dönüştür' ile 3 özel Combat Page eklenir.\nBu karakterin aşaması başladığında 'Balkabağına Dönüştür'ün Bedeli 0'a düşer ve bir Hız Zarı en hızlı hale gelir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_Scarecrow_Debuf">
+      <Name>Talaş Dolu İpek Çuval</Name>
+      <Desc>Hız Zarı sayısı 1'e düşer.</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="Wizard_Lumberjack_Original">
+      <Name>Sıcak Kalpli Oduncu</Name>
+      <Desc>Eski haline döndürülmelidir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_Lion_Original">
+      <Name>Korkak Kedi</Name>
+      <Desc>Eski haline döndürülmelidir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_WaybackHome_Original">
+      <Name>Eve Giden Yol</Name>
+      <Desc>Eski haline döndürülmelidir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_Ozma_Original">
+      <Name>Ozma</Name>
+      <Desc>Eski haline döndürülmelidir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Wizard_Lumberjack_LightOfF">
+      <Name>Kurşun Kalp</Name>
+      <Desc>Daha az Light ile başlanır ve maksimum Light kapasitesi azalır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_Scarecrow_Fail">
+      <Name>Talaş Dolu İpek Çuval</Name>
+      <Desc>Savaşın sonuna kadar Hız Zarı sayısı 1'e düşer.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_Lion_Courage">
+      <Name>Cesaret</Name>
+      <Desc>Üzerindeki tüm Feeble, Disarm ve Fragile etkilerini temizler. 10 Strength ve 5 Haste kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_Lion_Coward">
+      <Name>Korkaklık</Name>
+      <Desc>Savaşın sonuna kadar her Sahne kendine 5 Feeble, Disarm ve Fragile uygulanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_Ozma_Support">
+      <Name>Jack'e Yardım</Name>
+      <Desc>Saldırı zarları bu Sahne +2 Güç kazanır.</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="Ozma_revive">
+      <Name>Yaşam Tozu</Name>
+      <Desc>'Yaşam Tozu' Abnormality Page'inin etkisiyle dirilebilir</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_potion">
+      <Name>Sıvı Cesaret</Name>
+      <Desc>Saldırılarla +6 hasar verir; saldırılardan +3 hasar alır</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_poket">
+      <Name>Talaş Dolu İpek Çuval</Name>
+      <Desc>Clash kazanıldığında 8 Stagger Resist yeniler; Clash kaybedildiğinde 4 Stagger hasarı alır</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_heart">
+      <Name>Kurşun Kalp</Name>
+      <Desc>Her Sahne 5 HP kaybeder ve fazladan 1 Light yeniler</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_home">
+      <Name>Ulaşılamayan Ev</Name>
+      <Desc>Clash kaybedildiğinde kendine 4 Stagger hasarı verir ve sonraki zara +2 Güç ekler</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_change">
+      <Name>Dönüşüm</Name>
+      <Desc>Bir Clash'te saldırı başarılı olduğunda %50 şansla rakibin bir sonraki zarını yok et; bir Clash'te darbe alındığında %50 şansla kendi bir sonraki zarını yok et.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Wizard_emerald">
+      <Name>Zümrüt</Name>
+      <Desc>Bu karaktere vuran her karakter bu Sahne için 1 Light yeniler. (Karakter başına en fazla 2)</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="onlypage_xiao_Keyword">
+      <Name>Xiao’ya Özel Page</Name>
+      <Desc>Yalnızca Xiao’nun Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_chunMiris_Keyword">
+      <Name>Chun ve Miris’e Özel Page</Name>
+      <Desc>Yalnızca Chun ve Miris’in Key Page destelerine eklenebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="BreakProtection_Keyword">
+      <Name>Stagger Protection X</Name>
+      <Desc>Bu Sahne boyunca saldırılardan X daha az Stagger hasarı al.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="BreakProtection">
+      <Name>Stagger Protection</Name>
+      <Desc>Bu Sahne boyunca saldırılardan {0} daha az Stagger hasarı al.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="NullifyPowerReady">
+      <Name>Pú Láo</Name>
+      <Desc>Pú Láo etkisi {0} Sahne sonra etkinleşerek zar Gücündeki değişiklikleri geçersiz kılacak</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="BurnDown">
+      <Name>Burn Hasar Kalkanı</Name>
+      <Desc>Bu Sahne boyunca Burn etkisinden 10 daha az hasar al</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="Sin_Abnormality_Final">
+      <Name>Günah Mührü</Name>
+      <Desc>Sahne başında 'Günah Mührü' miktarı belirli bir eşiği aşarsa Roland özel bir Combat Page kullanır. Günah Mührü, başka bir karaktere (Roland hariç) saldırıp hasar vererek aktarılabilir. (Page başına bir kez)</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="SmallBird_Punish_Final">
+      <Name>Cezalandırılan</Name>
+      <Desc>Roland'ın saldırılarından +8 hasar al.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="SmallBird_Vigil_Final">
+      <Name>Teyakkuz</Name>
+      <Desc>Bu Sahne'de daha düşük Hıza sahip müttefiklere saldırılma sayısı kadar Strength kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Final_BigBird_Charm">
+      <Name>Büyülenmiş</Name>
+      <Desc>{0} Sahne sürer. Kontrol edilemez. Hız 1'e sabitlenir. Roland'ı hedef alan özel bir Combat Page kullanır. Müttefiklerden darbe aldığında fiziksel hasar almaz. Karakter Stagger olduğunda kaldırılır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Final_BigBird_Darkness">
+      <Name>Karanlık</Name>
+      <Desc>{0} Sahne boyunca Güç ile ilgili etkilerden etkilenmez</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Final_BigBird_Darkness_Keyword">
+      <Name>Karanlık</Name>
+      <Desc>2 Sahne süren ve Güç ile ilgili etkileri geçersiz kılan bir durum.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="ApocalypseBird_Sin">
+      <Name>Ağır Suçluluk</Name>
+      <Desc>Darbe alındığında {0} ek Stagger hasarı al. Sahne sonunda miktar 5 veya üzerindeyse Maks. Can'ın %10'u kadar hasar al ve tüm birikimleri kaldır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="ApocalypseBird_Charm">
+      <Name>Dehşete Düşmüş</Name>
+      <Desc>Tüm dirençler "Ölümcül" olarak değişir. Sahne başında 4 Paralysis kazan.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="ApocalypseBird_BigEye">
+      <Name>Kıyamet Kuşu'nun Yumurtası - Büyük Gözler</Name>
+      <Desc>Güç ile ilgili etkilerden etkilenmez.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="ApocalypseBird_LongArm">
+      <Name>Kıyamet Kuşu'nun Yumurtası - Uzun Kollar</Name>
+      <Desc>Bu etki aktifken durum rahatsızlıklarına karşı bağışıktır. Sahne başında tüm durum rahatsızlıklarını temizler.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="ApocalypseBird_SmallBeak">
+      <Name>Kıyamet Kuşu'nun Yumurtası - Küçük Gaga</Name>
+      <Desc>Librarian'ın elindeki rastgele 2 Page'in bedeli bu Sahne için 1 artar</Desc>
+    </BattleEffectText>
+
+
+    <BattleEffectText ID="ApocalypseBird_Apocalypse">
+      <Name>Canavar</Name>
+      <Desc>Bu karakterin hedef aldığı veya bu karaktere saldıran karakterlerin zarları Güç kazanımından veya kaybından etkilenmez. Söz konusu zarların minimum ve maksimum değerleri 3 azalır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="ApocalypseBird_Peace">
+      <Name>Davetsiz Misafir</Name>
+      <Desc>{0} Sahne sürer. Bu karakterin yaptığı tüm saldırılar 2-4 daha az fiziksel hasar ve Stagger hasarı verir. Darbe alındığında 1-2 ek hasar alır.</Desc>
+    </BattleEffectText>
+  
+    <BattleEffectText ID="onlypage_yan_Keyword">
+      <Name>얀샋ㄷ요무’ya Özel Page</Name>
+			<Desc>Yalnızca 얀샋ㄷ요무’nun Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="YanArea_Ready">
+      <Name>Çarpıtılmış Kılıç</Name>
+      <Desc>{0} Sahne sonra Çarpıtılmış Kılıç kullanacak.</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="WhiteNight_Hokma">
+      <Name>Gerçek Kurtuluş</Name>
+      <Desc>Baş Librarian ölürse, tüm Librarian'lar onunla birlikte ölür.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="PlagueDoctor_Bless">
+      <Name>Kutsama</Name>
+      <Desc>Seni iyileştireceğim, sahip olduğun tüm hastalık ve yaralardan arındıracağım.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="WhiteNight_Awe">
+      <Name>Hürmet</Name>
+      <Desc>Sahne sonunda {0} Stagger hasarı al ve bu durumun 1 birikimini kaybet.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="WhiteNight_ApostlePowerUp">
+      <Name>Vahiy</Name>
+      <Desc>Havarilerin saldırı zarları bu duruma sahip bir karakterle karşılaştığında +2 Güç kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="WhiteNight_BeApostle">
+      <Name>Çağrı</Name>
+      <Desc>Bu karakter Sahne sonunda ölecek; bu gerçekleştiğinde bir Koruyucu Havari ortaya çıkacak.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="WhiteNight_SuspendedAnimation">
+      <Name>Askıya Alınmış</Name>
+      <Desc>Can 2 veya altına düşerse, diriltilene kadar Stagger olur.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="WhiteNight_Protection">
+      <Name>Dikenli Taç</Name>
+      <Desc>Bu savaş boyunca kalıcı olarak 100 Protection ve 100 Stagger Protection kazan.</Desc> 
+    </BattleEffectText>
+    <BattleEffectText ID="WhiteNight_WeakResist">
+      <Name>Savunmasız</Name>
+      <Desc>Tüm dirençler "Ölümcül" olarak değişir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Emotion_PlagueDoctor_Blessed">
+      <Name>Kutsanmış</Name>
+      <Desc>Bu Sahne'de Vaftiz edildi.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Emotion_PlagueDoctor_Bless_Stack">
+      <Name>Vaftizci</Name>
+      <Desc>Bu Reception'da {0} kez 'Vaftiz' kullanıldı. (En fazla 12 keze kadar sayar)</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Emotion_BlueStar_MartyrBuf">
+      <Name>Şehit</Name>
+      <Desc>Bu Sahne boyunca başarılı bir saldırıda 4-6 bonus Stagger hasarı ver, ancak 1-3 hasar al.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Emotion_BlueStar_SoundBuf_Cool">
+      <Name>Nostaljik Bir Ses</Name>
+      <Desc>'Nostaljik Bir Ses' Abnormality Page'inin etkisi ('Yıldızın Sesini Duyabiliyorum!' durum etkisiyle gösterilir) {0} Sahne içinde etkinleşecek.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Emotion_BlueStar_SoundBuf">
+      <Name>Yıldızın Sesini Duyabiliyorum!</Name>
+      <Desc>Bu Sahne boyunca saldırılarla +2-4 Stagger hasarı ver.</Desc>
+    </BattleEffectText>
+
+
+    
+    <BattleEffectText ID="onlypage_hana_Keyword">
+      <Name>Mirinae, Harold ve Olivier'e Özel Page</Name>
+      <Desc>Yalnızca Mirinae, Harold ve Olivier'in Key Page destelerine eklenebilir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="HanaPassive1">
+      <Name>Geon</Name>
+      <Desc>1 Strength kazan ve bu Sahne boyunca saldırılarla 2 daha fazla hasar ve Stagger hasarı ver.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="HanaPassive2">
+      <Name>Gon</Name>
+      <Desc>1 Endurance kazan ve bu Sahne boyunca saldırılardan %30 daha az hasar ve Stagger hasarı al.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="HanaPassive3">
+      <Name>Gam</Name>
+      <Desc>1 Light yenile.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="HanaPassive4">
+      <Name>Ri</Name>
+      <Desc>1 Page çek.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="HanaSpecialCard1">
+      <Name>Bonus Etki</Name>
+      <Desc>Geon - 'Kullanıldığında: Bu Page'deki tüm zarlar +1 Güç kazanır'</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="HanaSpecialCard2">
+      <Name>Bonus Etki</Name>
+      <Desc>Gon - 'Savaş Başlangıcında: 2 Protection ve Stagger Protection kazan'</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="HanaSpecialCard3">
+      <Name>Bonus Etki</Name>
+      <Desc>Gam - 'Kullanıldığında: 1 Light yenile'\nRi - 'Kullanıldığında: 2 Page çek'</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="BlackSilenceSpecial">
+      <Name>Furioso</Name>
+      <Desc>The Black Silence'ın kullanılan Combat Page sayısı: {0}</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="BlackSilenceCardCount">
+      <Name>The Black Silence</Name>
+      <Desc>Bu durumun miktarı 2 olduğunda, bir sonraki oynanan Combat Page'deki tüm zarlar +2 Güç kazanır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="RolandAndOlivier">
+      <Name>Düello</Name>
+      <Desc>Bonus Maks. Can ve Maks. Stagger Resist kazan.</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="DanteGraspInformation">
+      <Name>Bilgi Değerlendirmesi</Name>
+      <Desc>{0} bu Sahne boyunca "Normal" olarak değişir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="DanteWeakPointDetection">
+      <Name>Açığa Çıkan Zayıflık</Name>
+      <Desc>Bir "Weak" direnç bu Perde boyunca "Fatal" olarak değişir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Engard_Keyword">
+      <Name>En Garde</Name>
+      <Desc>Slash (6-10) zarına sahip 2 Maliyetli bir Combat Page; 'Kullanıldığında tükenir; [Kullanıldığında] Sonraki Sahne hedefe ve kendine 1 Strength ver'</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="Giveuptheflesh_Keyword">
+      <Name>Kemiklerini Almak İçin</Name>
+      <Desc>Slash (14-23) Counter zarına sahip 5 Maliyetli bir Combat Page; 'Kullanıldığında tükenir; [İsabet Ettiğinde] 5 Paralysis ve 3 Bleed uygula; aynı anda 2 adet tutulamaz'</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="onlypage_kim">
+      <Name>Bamboo-hatted'a Özel Page</Name>
+      <Desc>Yalnızca Bamboo-hatted Kim'in Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Vibrate_Re">
+      <Name>Titreşim</Name>
+      <Desc>En fazla 7'ye kadar birikebilir</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="onlypage_argalia_Keyword">
+      <Name>Argalia'ya Özel Page</Name>
+      <Desc>Yalnızca Argalia'nın Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_elena_Keyword">
+      <Name>Elena'ya Özel Page</Name>
+      <Desc>Yalnızca Elena'nın Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_pluto_Keyword">
+      <Name>Pluto'ya Özel Page</Name>
+      <Desc>Yalnızca Pluto'nun Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_philip2_Keyword">
+      <Name>Philip'e Özel Page</Name>
+      <Desc>Yalnızca Philip'in Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_tanya_Keyword">
+      <Name>Tanya'ya Özel Page</Name>
+      <Desc>Yalnızca Tanya'nın Key Page destesine eklenebilir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Librarian_PuppetThread">
+      <Name>Kuklacının İpleri</Name>
+      <Desc>Sahne başında 1 Strength veya Endurance kazan. Can 1'in altına düşemez. Can 1'e ulaşırsa veya 'Kukla İpleri' pasif yeteneğine sahip müttefik mevcut değilse, bu durum Sahne sonunda kaldırılır.</Desc>
+    </BattleEffectText>
+
+
+    
+    <BattleEffectText ID="HeavySmoke">
+      <Name>Boğucu Pus</Name>
+      <Desc>En fazla 3'e kadar birikebilir. Karakter, bir sonraki Sahne başında sahip olduğu her Boğucu Pus yükü için rastgele bir durum rahatsızlığı (Bleed, Paralysis, Feeble, Disarm, Bind veya Fragile) alır ve tüm Boğucu Pus yüklerini kaybeder.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="HeavySmoke_buf">
+      <Name>Boğucu Pus</Name>
+      <Desc>En fazla 3'e kadar birikebilir. Karakter, bir sonraki Sahne başında sahip olduğu her Boğucu Pus yükü için rastgele bir durum rahatsızlığı (Bleed, Paralysis, Feeble, Disarm, Bind veya Fragile) alır ve tüm Boğucu Pus yüklerini kaybeder.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="HeavySmoke_Keyword">
+      <Name>Boğucu Pus</Name>
+      <Desc>En fazla 3'e kadar birikir. Karakter, bir sonraki Sahne başında bu etkinin her yükü için rastgele bir rahatsızlık (Bleed, Paralysis, Feeble, Disarm, Bind veya Fragile) alır. Tüm yükler silinir.</Desc>
+    </BattleEffectText>
+
+    
+   <BattleEffectText ID="SpiritLink">
+      <Name>Ruh Bağı</Name>
+      <Desc>Stagger Resist 1'in altına düşmez.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="BlackEnergy">
+      <Name>Karanlık Varlık</Name>
+      <Desc>1 Sahne sürer. Angelica ile çarpışırken Zar Gücü +1.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="WhiteEnergy">
+      <Name>Kül Rengi Varlık</Name>
+      <Desc>1 Sahne sürer. Roland ile çarpışırken Zar Gücü +1.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="BlackMark">
+      <Name>Karanlık İşaret</Name>
+      <Desc>Roland tarafından hedef alındı. Roland'ın Saldırı zarları bu karaktere karşı +3 Güç kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="BlackFrantic">
+      <Name>Cinnet</Name>
+      <Desc>Sahne başında mevcut Stagger Resist'in %50'sini kaybeder (Yalnızca bir kez). Her Sahne 2 Strength ve Haste kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="WhiteLoss">
+      <Name>Yasa Boğulmuş</Name>
+      <Desc>Her Sahne 3 Bind, Paralysis ve Fragile alır.</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="Roland_4th_Lie">
+      <Name>Yalanlar</Name>
+      <Desc>Orijinal Maliyeti 3 veya daha az olan tüm Combat Page'lerin Maliyetlerini rastgele değiştirir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Roland_4th_Weapon">
+      <Name>Silah Kırma</Name>
+      <Desc>Roland'ın Yara İzi etkilerini yok sayar. Saldırı zarları Roland'a karşı +1 Güç kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Roland_4th_DmgReduction_Hit">
+      <Name>Yara İzleri - Ezilmeler</Name>
+      <Desc>Blunt saldırılarından 2-5 daha az hasar alır. Bir Blunt saldırısı isabet ettiğinde, gelen hasarı %25 ihtimalle 0'a düşürür.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Roland_4th_DmgReduction_Penetrate">
+      <Name>Yara İzleri - Delinmeler</Name>
+      <Desc>Pierce saldırılarından 2-5 daha az hasar alır. Bir Pierce saldırısı isabet ettiğinde, gelen hasarı %25 ihtimalle 0'a düşürür.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Roland_4th_DmgReduction_Slash">
+      <Name>Yara İzleri - Kesikler</Name>
+      <Desc>Slash saldırılarından 2-5 daha az hasar alır. Bir Slash saldırısı isabet ettiğinde, gelen hasarı %25 ihtimalle 0'a düşürür.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Roland_4th_Blood">
+      <Name>Kan</Name>
+      <Desc>Bu Sahne Savunma zarları 1-2 Güç kazanır. Bir Savunma zarı Clash'te kaybederse, 3-6 Stagger hasarı alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Roland_4th_Gaze">
+      <Name>Kem Bakış</Name>
+      <Desc>Bu Sahne 1 Strength kazanır. Bir Saldırı zarı hasar veremezse, 3-6 Stagger hasarı alır. Bu etki her tetiklendiğinde kazanılan Strength 1 artar.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Roland_4th_Curiosity">
+      <Name>Merak</Name>
+      <Desc>Bu Sahne boyunca, isabette hedefin elindeki rastgele iki Page'i destesine geri karıştırır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Roland_4th_Kiss">
+      <Name>Öpücük</Name>
+      <Desc>Bind'a sahip Librarian'ları hedef almaya öncelik verir. Bu Sahne boyunca, Clash kazanıldığında rakibe Buz Kıymığı uygular. Sahne sonunda, 3 veya daha fazla Buz Kıymığına sahip karakterler bir sonraki Sahne için Hareketsiz kalır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Roland_4th_NonTargetable">
+      <Name>Harekete Hazır</Name>
+      <Desc>{0} Sahne boyunca hareket etmez, hedef alınamaz ve durum etkilerinden hasar almaz. Karakter {0} Sahne sonra yeniden harekete geçtiğinde, tüm durum etkileri temizlenir.</Desc>
+    </BattleEffectText>
+
+
+      
+   <BattleEffectText ID="Arrest">
+     <Name>Kısıtlama</Name>
+     <Desc>Bu durum Sahne sonunda kaybolmaz. Philip bu durumdan 3 veya daha fazla yüke sahip bir karaktere vurursa, o karakter bir sonraki Sahne için Hareketsiz kalır.</Desc>
+   </BattleEffectText>
+   <BattleEffectText ID="Arrest_buf">
+     <Name>Kısıtlama</Name>
+     <Desc>Bu durum Sahne sonunda kaybolmaz.</Desc>
+   </BattleEffectText>
+   <BattleEffectText ID="Arrest_Keyword">
+     <Name>Kısıtlama</Name>
+     <Desc>Bu durum Sahne sonunda kaybolmaz.</Desc>
+   </BattleEffectText>
+
+
+    
+    <BattleEffectText ID="Tanya_Killed">
+      <Name>Şiddetli Kum Fırtınası</Name>
+      <Desc>Perde boyunca saldırılarla +3 hasar verir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Jaeheon_Killed">
+      <Name>Dizginsiz Et</Name>
+      <Desc>Perde boyunca, Sahne başında 1-3 Haste kazanır ve tüm zarlar +1 Güç kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Jaeheon_String">
+      <Name>Kukla İpleri</Name>
+      <Desc>En düşük Hıza sahip {0} Hız zarı kontrol edilemez hale gelir ve saldırılar için müttefikleri hedef alır. (En fazla 3'e kadar birikebilir) Jae-heon ölürse kaldırılır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Oswald_String">
+      <Name>Kızıl İpler</Name>
+      <Desc>{0} Sahne içinde, iki veya daha fazla karakter bu duruma sahipse ölürler ve Mx. Bunny ortaya çıkar. Bir Librarian bu duruma sahipse, Sahne başında 10 Haste kazanır. Oswald veya Jae-heon ölürse kaldırılır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Oswald_Vulnerable">
+      <Name>Savunmasızlık</Name>
+      <Desc>Bu Sahne için tüm dirençler "Ölümcül" olarak değişir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="RolandWeak">
+      <Name>Bitkin</Name>
+      <Desc>Roland'ın Combat Page'leri zayıflar.</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="DeadInBattle">
+      <Name>Savaş Dışı</Name>
+      <Desc>Bu Perde savaşa katılamaz</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="ClawCounter">
+      <Name>İptal Edici</Name>
+      <Desc>Zar değeri 30 veya daha yüksek olan bir saldırıyı bir kez engelleyebilir</Desc>
+    </BattleEffectText>
+
+
+    
+    
+    <BattleEffectText ID="KeterFinal_Eager">
+      <Name>Özlem</Name>
+      <Desc>Bu karakter saldırı halindeyken, bu durumun miktarına eşit Strength kazanır. Bu karakter Stagger olduğunda veya Aspiration'ın saldırıya geçtiği Sahne sona erdiğinde Özlem miktarı sıfırlanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_FerventBeats">
+      <Name>Hararetli Atışlar</Name>
+      <Desc>Karakter {0} Sahne içinde ölür. Her Sahnenin başında 4 Strength, Endurance, Haste ve Protection kazanır.
+Stagger hasar dirençleri "Etkisiz" olarak değişir.
+Aspiration saldırı halinde değilken, bu karakter özel Combat Page'ler kullanır.
+Bu etki etkinleştiğinde, 'Tutku' etkisi kaldırılır.
+Aspiration'ın saldırı hamlesi bittiğinde bu etki kaldırılır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_Lung1">
+      <Name>Tutku - İnanç</Name>
+      <Desc>Sahne başında, Aspiration'ın sahip olduğu 'Özlem' miktarının yarısına (yukarı yuvarlanır) eşit Strength ve Endurance kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_Lung2">
+      <Name>Tutku - Acı</Name>
+      <Desc>Bir müttefik yenildiğinde, Aspiration'a 4 Özlem verir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_Lung3">
+      <Name>Tutku - Çaba</Name>
+      <Desc>İsabette, Aspiration'a 1 Özlem verir. Karakter Sahne sonuna kadar hiç hasar veremezse, Aspiration 2 Özlem kaybeder.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_Lung4">
+      <Name>Tutku - Bekleyiş</Name>
+      <Desc>Sahne sonunda, Aspiration'a 3 Özlem verir.</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="KeterFinal_FailLying">
+      <Name>Neden Kötü ki?</Name>
+      <Desc>Yalan ortaya çıktı. 4 Zayıflık ve Silahsızlanma alır ve Stagger hasar direnci "Ölümcül" olarak değişir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_SuccessLying">
+      <Name>Lalala~</Name>
+      <Desc>Yalan yakalanmadı. 4 Strength ve Endurance kazanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_ChangeCostAll">
+      <Name>Yalanlar Şarkısı</Name>
+      <Desc>Sahne başında, tüm karakterlerin elindeki orijinal Maliyeti 3 veya daha az olan tüm Combat Page'lerin Maliyetleri rastgele değiştirilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_ChangeLibrarianHands">
+      <Name>Merak Şarkısı</Name>
+      <Desc>Sahnenin başında, tüm Librarian'lar ellerindeki tüm Combat Page'leri çekme destesine karıştırır ve ardından 3 adet çeker.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_DoubleEmotion">
+      <Name>Light Tohumu</Name>
+      <Desc>Bu Perde boyunca Emotion iki kat daha hızlı yükselir.</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="KeterFinal_SilenceGirl_Nail">
+      <Name>Çiviler</Name>
+      <Desc>Hammer'dan {0} ek hasar al. Sahnenin sonunda 1 Çivi kaybet.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_SilenceGirl_Gaze_Attack">
+      <Name>Kaygı</Name>
+      <Desc>Bu Sahne boyunca, bu karakterin dahil olduğu çatışmalarda oynanan tüm zarlar Power kazanımından veya kaybından etkilenmez. Saldırılarla +1~2 hasar verir. Karakter bu sahnede Saldırı zarlarıyla hiç hasar veremezse, 15 Stagger hasarı alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_SilenceGirl_Gaze_Defense">
+      <Name>Korku</Name>
+      <Desc>Bu Sahne boyunca, bu karakterin dahil olduğu çatışmalarda oynanan tüm zarlar Power kazanımından veya kaybından etkilenmez. Saptırmada +1~2 Stagger hasarı verir. Karakter bu sahnede Block zarlarıyla hiç saptırma hasarı veremezse, 15 Stagger hasarı alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_SilenceGirl_Gaze_Attacked">
+      <Name>Kendini Suçlama</Name>
+      <Desc>Bu Sahne boyunca, bu karakterin dahil olduğu çatışmalarda oynanan tüm zarlar Power kazanımından veya kaybından etkilenmez. Saldırılardan 1~2 daha az Stagger hasarı alır. Karakter bu Sahnede hiç hasar almazsa, 15 Stagger hasarı alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_SilenceGirl_Light">
+      <Name>Cılız Parıltı</Name>
+      <Desc>Bu aşamanın sonuna kadar 9 farklı E.G.O Page kullanmazsan……</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_SilenceGirl_Hand_Target">
+      <Name>Hedef Sabitlendi</Name>
+      <Desc>Bu karakterin saldırıları yönlendirilemez.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="KeterFinal_Light">
+      <Name>Sıcak Bir Light</Name>
+      <Desc>İleriye doğru bir adım atacak gücü hissediyorsun.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_Cogito">
+      <Name>Light'ın Son Parçası</Name>
+      <Desc>Yeni bir E.G.O Page kullanılabilir!</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="KeterFinal_Angela_Ego">
+      <Name>Light Parçaları</Name>
+      <Desc>Kullanılan farklı E.G.O Page sayısı: {0}</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="CardBuf_KeterFinal_SilenceGirl_CostDown">
+      <Name>Maliyet Düşüşü</Name>
+      <Desc>Maliyet -{0}, Page Zar Power'ı -{0}. Atıldığında veya kullanıldığında sıfırlanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="CardBuf_KeterFinal_SilenceGirl_CostUp">
+      <Name>Maliyet Artışı</Name>
+      <Desc>Maliyet +{0}, Page Zar Power'ı +{0}. Atıldığında veya kullanıldığında sıfırlanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="KeterFinal_SilenceGirl_BlackHand_Attacked">
+      <Name>İnanç</Name>
+      <Desc>Zar Power'ı +10</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="KeterFinal_SilenceGirl_Sin_Ready">
+      <Name>Yaklaşan Çöküş</Name>
+      <Desc>{0} Sahne sonra, Suçluluk taşıyan karakterlere karşı güçlü bir Combat Page kullanır. Bu karakter Stagger olursa saldırı bir Sahne gecikir.</Desc>
+    </BattleEffectText>
+    
+    <BattleEffectText ID="QuietKid_Hammer_Buf">
+      <Name>Çiviler</Name> 
+      <Desc>Bir Blunt saldırısıyla vurulduğunda, karakter bu durumun her bir birikimi için 5 hasar alır ve ardından bu durum kaldırılır.</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="HeartofAspiration_Heart">
+      <Name>Tutku</Name>
+      <Desc>Maks. HP'yi %15 artırır. (Mevcut HP buna göre artar) 1-2 Hız kazanır.</Desc>
+    </BattleEffectText>
+    
+    <BattleEffectText ID="Teddy_Head">
+      <Name>Eski Günlerin Nostaljik Kucaklayışı</Name>
+      <Desc>Bir Clash kazanıldığında, %20 ihtimalle zar değerine eşit ek Stagger hasarı verir. Aynı hedefle birden fazla kez Clash'e girmek bu ihtimali artırır.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="oneinch_penetrate">
+      <Name>Nokta Atışı Yarma</Name>
+      <Desc>Blunt (5-10), Pierce (15-24) zarlarına sahip 2 Maliyetli bir Combat Page; ‘[Kullanıldığında] Bu Page'i Exhaust et; aynı anda 2 adet tutulamaz'</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="ExhaustOnUse_Keyword">
+      <Name>Tek Kullanımlık</Name>
+      <Desc>Page kullanıldığında Exhaust olur. Exhaust edilen Page'ler Perde sonuna kadar oyundan kaldırılır.</Desc>
+    </BattleEffectText>
+
+    
+    <BattleEffectText ID="Exhaust_Keyword">
+      <Name>Exhaust</Name>
+      <Desc>Page bu Perde boyunca oyundan kaldırılacak.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Instant_Keyword">
+      <Name>Oynandığında</Name>
+      <Desc>Page'in etkisi, bir Hız zarına yerleştirildiğinde hemen devreye girer.</Desc>
+    </BattleEffectText>
+
+
+    <BattleEffectText ID="Freischutz_Request">
+      <Name>Talep Edilen Hedef</Name>
+      <Desc>'Talep' Abnormality Page'ine sahip karakterden +3-5 hasar al.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="CardBuf_NihilClown_Card">
+      <Name>Anlamsız Çırpınış</Name>
+      <Desc>Bu sembole sahip Page ile bir Clash kaybedildiğinde 1 'Nafileliğe Doğru Adım' kazan.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Buf_NihilClown_Card">
+      <Name>Nafileliğe Doğru Adımlar</Name>
+      <Desc>Bu değer 4'e ulaştığında, sonraki Sahne 'Nafile' kazan.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="NihilClown_Card">
+      <Name>Nafile</Name>
+      <Desc>Her Sahne 5 Protection kazan. Durum etkilerine karşı bağışıklık kazan.\nVurulduğunda, saldırgana sonraki Sahne 1 Erosion ve Fragile uygulanır. (Sahne başına iki kez)</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Nosferatu_BloodHope">
+      <Name>Kan</Name>
+      <Desc>Her Sahnenin sonunda 3 birikim Kan kaybedilir.\n0 Kan iken: Sahnenin başında 4-8 Stagger Resist kaybeder. \n1+ Kan iken: Bir Saldırı zarı atarken 2-7 HP kaybeder ve hasarı 3-7 artırır.\n15+ Kan iken: 2 Strength kazanır. Kan miktarı sonraki Sahnenin başında sıfırlanır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="ApocalypseBird_BigEyeEffect">
+      <Name>Büyük Kuş Tarafından Büyülenmiş</Name>
+      <Desc>&lt;'Büyük Gözler'&gt; Abnormality Page'ine sahip karakteri hedef alır. Saldırılarla +2-4 hasar verir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="Matan_Flame">
+      <Name>Kara Alev</Name>
+      <Desc>Key Page'in "Dayanıklı/Etkisiz" dirençleri "Zayıf/Ölümcül" olarak değişir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="onlypage_bayyard">
+      <Name>Bayard’a Özel Page</Name>
+      <Desc>Yalnızca Bayard’ın Key Page destesine koyulabilir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="onlypage_cor">
+      <Name>Yae’ye Özel Page</Name>
+      <Desc>Yae’nin Key Page destesine yalnızca Yae’nin Key Page destesine koyulabilir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="onlypage_awl">
+      <Name>Allen’a Özel Page</Name>
+      <Desc>Yalnızca Allen’ın Key Page destesine koyulabilir.</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="onlypage_usett">
+      <Name>The Udjat’a Özel Page</Name>
+      <Desc>Yalnızca bir Udjat Key Page'inin destesine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_mirae">
+      <Name>Irina'nın Özel Page'i</Name>
+      <Desc>Yalnızca Irina'nın Key Page'inin destesine yerleştirilebilir.</Desc>
+    </BattleEffectText>
+
+    
+  </effectTextList>
+</BattleEffectTextRoot>

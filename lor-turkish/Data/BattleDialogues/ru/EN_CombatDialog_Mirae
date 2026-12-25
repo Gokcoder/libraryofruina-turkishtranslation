@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Mirae</GroupName>
+  <Character ID="Named">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">İşler karıştı. Çözmeye başlayalım mı?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bu aralar tuhaf şeyler oluyor… Ne zahmetli iş.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Bakalım… Herhangi bir sorun çıkmaz, değil mi?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bu kadar bilgi yeterli. Geri dönelim mi?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Ah canım… Korkarım ki şartları karşılayamayacaksınız.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Buraya kadarmış, ha…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Özellikle baş belası bir vakaya bulaşmışız…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Şimdilik sorun yok. Odağınızı koruyun.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Her şeyden önce kendi canımı kurtarmalıyım.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Kusura bakma~ İşimiz hep böyle işler.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Başka türden bilgiler de toplayabilirim… Fena sayılmaz.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Haha. Yaşlanmış olabilirim ama henüz işim bitmedi…</BattleDialog>
+    </Type>
+  </Character>
+
+  <Character ID="Mirae">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bu iş can sıkıcı bir hal aldı…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">İşimiz genelde hep aynı oluyor…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Sanırım büyük bir sorun çıkmaz, değil mi?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Irina Hanım? Bence dikkatli olmamız gerek.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Doğru… Yakın zamanda City'nin Yıldızı seviyesine yükseltildiğini duymuştum.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Gereken her şeyi kaydettim. Dönme vakti.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Burası epey tuhaf bir yermiş… Acaba bir Singularity falan mı?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Son zamanlarda elimize çok garip vakalar düşüyor…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">En azından bir vaka daha kapandı.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bu yerin… amacı ne? Hiç…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Bunu yaşamaya… hep hazır olduğumu sanırdım…</BattleDialog>
+      <BattleDialog ID="DEATH_2">Bu talebin fazla ağır gelebileceği konusunda sizi uyarmıştım…</BattleDialog>
+      <BattleDialog ID="DEATH_3">Lanet olsun… Kendinize iyi bakın…</BattleDialog>
+      <BattleDialog ID="DEATH_4">Bu işten bıktım artık…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Kesinlikle takviyeye ihtiyacımız vardı.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Görünüşe göre müşterimiz yalan söylemiyormuş.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">…Durum epey ciddi, değil mi?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Belki de şimdilik geri çekilip yeniden toparlanmalıyız…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Bunu tek başımıza çözebileceğimizi sanmıyorum.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Kalanları da bir an önce halledelim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Görünüşe göre neredeyse bitti.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Çantada keklik olduğunu söyleyemem.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Bunun hakkında not edilecek çok şey var…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Bir saniye bile tereddüt etmek ölüm fermanı olur.</BattleDialog>
+    </Type>
+  </Character>
+  
+  
+</BattleDialogRoot>

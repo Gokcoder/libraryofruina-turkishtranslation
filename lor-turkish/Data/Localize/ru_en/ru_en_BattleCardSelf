@@ -1,0 +1,295 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardAbilityDescRoot>
+  <BattleCardAbility ID="energy1">
+    <Desc>[Kullanımda] 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy2">
+    <Desc>[Kullanımda] 2 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy4">
+    <Desc>[Kullanımda] 4 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy1paralysis1">
+    <Desc>[Kullanımda] 1 Light yenile; sonraki Sahne kendine 1 Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawAndEnergy">
+    <Desc>[Kullanımda] 1 Light yenile ve 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverHp1">
+    <Desc>[Kullanımda] 1 HP iyileş</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="quickness1">
+    <Desc>[Kullanımda] Sonraki Sahne 1 Haste kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="quickness2">
+    <Desc>[Kullanımda] Sonraki Sahne 2 Haste kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance2">
+    <Desc>[Kullanımda] Sonraki Sahne 2 Endurance kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance1emotion">
+    <Desc>[Kullanımda] Sonraki Sahne 1 Endurance kazan. Emotion Level 3 veya üzerindeyse bunun yerine 2 Endurance kazan.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection2">
+    <Desc>[Kullanımda] Sonraki Sahne 2 Protection kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection3">
+    <Desc>[Kullanımda] Sonraki Sahne 3 Protection kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength1">
+    <Desc>[Kullanımda] Sonraki Sahne 1 Strength kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength2">
+    <Desc>[Kullanımda] Sonraki Sahne 2 Strength kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength3">
+    <Desc>[Kullanımda] Sonraki Sahne 3 Strength kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection3start">
+    <Desc>[Savaş Başlangıcı] 3 Protection kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection1friend">
+    <Desc>[Kullanımda] Sonraki Sahne tüm müttefiklere 1 Protection ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance1friend">
+    <Desc>[Kullanımda] Sonraki Sahne tüm müttefiklere 1 Endurance ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance2friend">
+    <Desc>[Kullanımda] Sonraki Sahne tüm müttefiklere 2 Endurance ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discard_lowest">
+    <Desc>[Kullanımda] En düşük Maliyetli bir Page at</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardall">
+    <Desc>[Kullanımda] Tüm Page'leri at</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardAndEnergy">
+    <Desc>[Kullanımda] En düşük Maliyetli bir Page at ve 2 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawDiscard">
+    <Desc>Bu Page atıldığında bir Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCard">
+    <Desc>[Kullanımda] 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCard2">
+    <Desc>[Kullanımda] 2 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="power_2">
+    <Desc>[Kullanımda] Bu Page'deki tüm zarlar 2 Güç kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2fullCard">
+    <Desc>[Kullanımda] Elde 7 veya daha fazla Page varsa bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2speed6">
+    <Desc>[Kullanımda] Hız 6 veya üzerindeyse bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tomerry1">
+    <Desc>[Kullanımda] HP %25 veya altındaysa bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1Hp">
+    <Desc>[Kullanımda] HP %25 veya altındaysa bu Page'deki tüm zarlar +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2Hp">
+    <Desc>[Kullanımda] HP %25 veya altındaysa bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="clashPowerUp">
+    <Desc>[Clash Başlangıcı] Kendine 5 hasar ver; bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="otherAlly2protection2">
+    <Desc>[Kullanımda] Sonraki Sahne rastgele iki diğer müttefike 2 Protection ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="gainNegative1">
+    <Desc>[Kullanımda] 1 Negatif Emotion Puanı kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costDown1self">
+    <Desc>[Kullanımda] Bu Page'in Maliyetini 1 düşür (En fazla 2 kez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tomerry2">
+    <Desc>[Kullanımda] Kendine 7 hasar ver; bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ally2protection1thisRound">
+    <Desc>[Savaş Başlangıcı] Rastgele iki müttefike 1 Protection ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="enemy1weak1thisRound">
+    <Desc>[Savaş Başlangıcı] Rastgele bir düşmana 1 Feeble uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="enemy2weak1thisRound">
+    <Desc>[Savaş Başlangıcı] Rastgele iki düşmana 1 Feeble uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ally1strength1thisRound">
+    <Desc>[Savaş Başlangıcı] Rastgele bir müttefike 1 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ally2strength1thisRound">
+    <Desc>[Savaş Başlangıcı] Rastgele iki müttefike 1 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy1hp">
+    <Desc>[Kullanımda] HP %50 veya altındaysa 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="sweeperUnique">
+    <Desc>[Kullanımda] 4 Sahne boyunca 'Persistence' kazan.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="sweeperOnly">
+    <Desc>[Kullanımda] Bu Page'in tüm Saldırı zarları '[Vuruşta] 2 HP iyileş' etkisini kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpSkill">
+    <Desc>[Özel Page], [Kullanımda] Tüm Charge'ı harca; başarılı olma ihtimali %(Charge x 9.9) olur.</Desc>
+    <Desc>[Başarılı] Bu Page'deki tüm zarlar +8 Güç kazanır;\n[Başarısız] Kendine 20 hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="power3costCharge">
+    <Desc>[Kullanımda] Bu Page'deki tüm zarların Gücünü +3 artırmak için 3 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpOvercharge">
+    <Desc>[Kullanımda] 10 Charge kazan ve sonraki Sahne Hareketsiz kal</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge3">
+    <Desc>[Kullanımda] 3 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge4">
+    <Desc>[Kullanımda] 4 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge5">
+    <Desc>[Kullanımda] 5 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge6">
+    <Desc>[Kullanımda] 6 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge2energy1">
+    <Desc>[Kullanımda] 2 Charge kazan ve 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCardWarp">
+    <Desc>[Kullanımda] Sonraki Sahne 1 Haste kazan; 2 Page çekmek için 3 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="badaCard">
+    <Desc>[Clash Başlangıcı] Rakibin Page'indeki tüm zarların Gücünü 2 azaltmak için 3 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="badaCardRemake">
+    <Desc>[Kullanımda] Bu Page'deki tüm zarların Gücünü +2 artırmak için 4 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="chargeProtection">
+    <Desc>[Kullanımda] Bu Sahne ve sonraki Sahne tüm müttefiklere 1 Protection vermek için 2 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="chargeEnergy">
+    <Desc>[Kullanımda] 3 Light yenilemek için 4 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf2">
+    <Desc>[Kullanımda] 2 Smoke kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf3">
+    <Desc>[Kullanımda] 3 Smoke kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf4">
+    <Desc>[Kullanımda] 4 Smoke kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf7">
+    <Desc>[Kullanımda] 7 Smoke kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf8">
+    <Desc>[Kullanımda] 8 Smoke kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energySmoke">
+    <Desc>[Kullanımda] 2 Smoke kazan. 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energySmoke2">
+    <Desc>[Kullanımda] 2 Smoke kazan. 2 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2smoke">
+    <Desc>[On Use] Bu Page'deki tüm zarların Gücünü +2 artırmak için 2 Smoke harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerup2byselfsmoke9">
+    <Desc>[On Use] Kullanıcının 9+ Smoke'u varsa, bu Page'deki tüm zarlar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="philipEgo">
+    <Desc>Yalnızca Emotion Level 3 ve üzerinde kullanılabilir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="liuUnique">
+    <Desc>[On Use] Bu Page'deki tüm zarlar, her 2 Emotion Level başına +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costDown1emotion3">
+    <Desc>Emotion Level 3 veya daha yüksekken Maliyeti 1 azalır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="gainPositive1">
+    <Desc>[On Use] 1 Pozitif Emotion Point kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="AddBullet1">
+    <Desc>[On Use] Eline rastgele 1 Ammunition ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="AddBullet2">
+    <Desc>[On Use] Eline rastgele 2 Ammunition ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discard1">
+    <Desc>[On Use] En düşük Maliyetli bir Page'i elinden at</Desc>
+    <Desc>Bir Ammunition atıldıysa, bu Page'deki tüm Saldırı zarları +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discard2draw1">
+    <Desc>[On Use] Elinden en düşük Maliyetli 2 Page'i at ve 1 Page çek</Desc>
+    <Desc>Bu Page'deki tüm zarlar, atılan her Ammunition için +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="negatePower">
+    <Desc>Bu Page'deki ve onunla Clash'e giren Page'deki zarlar Güç artışı veya azalışından etkilenmez</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dmgUpFriend3">
+    <Desc>[On Use] Sonraki Sahne tüm müttefikler Saldırı zarlarıyla +2 hasar verir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="AddBullet1AndDraw">
+    <Desc>[On Use] Eline rastgele 1 Ammunition ekle; 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf4draw">
+    <Desc>[On Use] 4 Smoke kazan ve 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokePowerUp">
+    <Desc>[On Use] Hedefte 2 veya daha fazla Smoke varsa, bu Page'deki tüm Saldırı zarları +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nullifyPower">
+    <Desc>[On Use] Sonraki Sahne hedefin zar Gücü hiçbir etkiden etkilenemez</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cardPowerDown2target">
+    <Desc>[Start of Clash] Hedefin tüm zarlarının Gücünü 2 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cardPowerDown4target">
+    <Desc>[Start of Clash] Hedefin tüm zarlarının Gücünü 4 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="redshoesEgo">
+    <Desc>[Combat Start] Bu Sahne boyunca düşmanlar Saldırı zarlarını attıktan sonra Bleed yığını kaybetmez</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength1friendKill">
+    <Desc>Öldürmede, sonraki Sahne tüm müttefiklere 1 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cardPowerDown1targetHighlander">
+    <Desc>[Start of Clash] Singleton ise, hedefin tüm zarlarının Gücünü 1 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="draw1CardAndHighlanderEnergy">
+    <Desc>[On Use] 1 Page çek. Singleton ise, ayrıca 2 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1highlander">
+    <Desc>[On Use] Singleton ise, bu Page'deki tüm zarlar +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCard3highlander">
+    <Desc>[On Use] Singleton ise, 3 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discard4bullet">
+    <Desc>[On Use] Elinden 0 Maliyetli en fazla 4 Page at</Desc>
+    <Desc>Bu Page'deki Saldırı zarları, bu şekilde atılan her Ammunition için +1 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="voidEgo">
+    <Desc>[On Use] Elde hiç Page yoksa, bu Sahne ve sonraki Sahne tüm düşmanlara 4 Feeble, Disarm, Bind ve Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="slashUp2thisRound">
+    <Desc>[Combat Start] Bu Sahne boyunca Slash zarlarının Gücünü +2 artır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dmgUp1thisRound">
+    <Desc>[Combat Start] Bu Sahne boyunca Saldırı zarları +1 hasar verir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleedingSlash1thisRound">
+    <Desc>[Combat Start] Bu Sahne her başarılı Slash saldırısında, sonraki Sahne 1 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burnPlus">
+    <Desc>[Combat Start] Bu Sahne Combat Page'leri kullanarak Burn uygularken 1 ek yığın uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDown2thisRound">
+    <Desc>[Combat Start] Kullanıcının oynadığı tüm zarlar bu Sahne boyunca 2 Güç kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDown3thisRound">
+    <Desc>[Combat Start] Kullanıcının oynadığı tüm zarlar bu Sahne boyunca 3 Güç kaybeder</Desc>
+  </BattleCardAbility>
+</BattleCardAbilityDescRoot>

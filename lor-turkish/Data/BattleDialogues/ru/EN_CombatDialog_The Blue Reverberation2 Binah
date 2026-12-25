@@ -1,0 +1,144 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>The Blue Reverberation2 Binah</GroupName>
+  <Character ID="B_E_Elena">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bakalım… Tadına bakabileceğim damar kaldı mı?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bu susuzluğun acısını bastırmak… pek hoş bir manzara değil.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">En doyurucu öğünüm değildi.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bu susuzluğun… sonu…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Sadece boş bir kabuktu. İçinde bir damla bile kan kalmamıştı…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Ölüm adildir… Çünkü hepimizle dans eder.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Avlanmanın kaderi ayrım gözetmeksizin üzerimizde parlar.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Ne yazık… Aradığım tat bu değildi.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Sen de ben de yalnızca arzularımızı dindirmek için elimizdeki kadehi boşaltıyoruz, öyle değil mi?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Ah… Bununla beni durdurabileceğini mi sanıyorsun?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="B_E_Orange">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="B_E_Binah">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Korkunu dizginle. Dikkatini şimdiki ana yöneltmeni tavsiye ederim.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Görünüşe göre işimizi halletmiş bulunuyoruz.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Yalnızca savaşmaya devam edecek yetkinlikten yoksundun.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Epey uzun bir süre dayanmayı başardın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Elinden gelenin en iyisini yaptığına eminim. İyi iş çıkardın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Kimse seni suçlamayacaktır.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Bedenin ne kadar hafif kalmış olursa olsun, huzur içinde yat.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Bu sefer ebedi huzura kavuşmanı dilerim.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="B_E_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">O bir yana… Onlar bizim Guest'lerimiz—bu yüzden onları karşılamak için elimizden geleni yapmalıyız.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Elinize sağlık, herkes. …Diğer Floor'lar ne durumda acaba?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Böyle geri çekilemeyiz…!</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Sonuna kadar direneceğim…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Birimiz bile hayatta olduğu sürece bitmiş sayılmaz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Gerginleşme, gerginleşme…</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Bu işleri biraz daha kolaylaştıracaktır…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">O Bloodfiend… Book'a mı dönüştü?</BattleDialog> 
+    </Type>
+  </Character>
+  <Character ID="B_E_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Kontrolü altında bir Color var… Bu bizim için bela anlamına gelmiyor mu…?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Herkes iyi mi? Bir sorun varsa söyleyin.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Üzgünüm… Daha fazla devam edemeyeceğim…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Kalan personel daha dikkatli olmalı.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bunca emeğimizin meyvesinin boşa gitmesine izin veremeyiz…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Hâlâ iyiyim…</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Birazcık daha yavaş olsaydım işler ters gidebilirdi…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Bloodfiend'lerin… hepsi bu kadar güçlü mü?</BattleDialog> 
+    </Type>
+  </Character>
+  <Character ID="B_E_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bir Vermilion… Cross. O olmalı. Taşıdığı şu devasa haç…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…Bu konuda pek iyi hissetmiyorum.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Hâlâ devam edebilirim… Edebilirim…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Belki de gardımızı düşürdük.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Düşüncesizce bir şey yapmayın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bizi burada durdurmalarına izin veremeyiz.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Eski halinin sadece bir kabuğu olsa bile, o güç hâlâ yerinde…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Başım biraz dönüyor.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="B_E_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">…Yanındaki de kim?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Tamamen tükendim… Burayı toparlayıp yola koyulmalıyız.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Beni… indirdiler…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Başka bir yolu olabilir mi…?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Sadece iki kişiler diye onları küçümsememeliydim…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Onlara karşı üstünlük kurmanın bir yolunu düşünmeliyiz.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Sadece adını duyduğumuz bir Color'ı alt ettiğimizi düşünmek…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Kesinlikle… Bu sıradan birinin sahip olabileceği bir güç değil.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

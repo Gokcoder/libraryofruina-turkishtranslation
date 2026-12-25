@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>JCorpFixer</GroupName>
+  <Character ID="hanahuda">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Şansın yaver gidiyor diye böbürlenme. Düşüşü can yakar.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Hepiniz hazır mısınız?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Eğlenceli rakiplere benziyorlar.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Oldukça basitti. Yine de… fena sayılmayacak ödüller aldım.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Nasıl köşeye sıkıştım…?</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bu el tam bir fiyasko…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Zarlar atıldı. Artık çekilmek yok…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Eh, kerizlerle dolu bir masaya hayır demem.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Aynen böyle devam edeceğiz.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bahsi artıralım, ne dersiniz?</BattleDialog>
+    </Type>
+  </Character>
+
+  <Character ID="JCorpFixer">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Kazanmanın ve kaybetmenin bir bedeli olmasaydı… hayatın ne tadı kalırdı?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Titiz bir hazırlıktan sonra yeteneklerini sergilemek mi? Hiç bana göre değil!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Hadi başlayalım~! Hemen dahil olmazsanız oyun bitecek!</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Görünüşe göre bu oyunun kazananı… biziz! Değil mi?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Başarılı bir eldi! Öyle değil mi, Hanafuda?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Adil bir oyuna adil bir ödül, bunu sevdim!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bizi fena alt ettiler…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Demek bahsi görürken zorlandıklarında böyle hissediyorlarmış…</BattleDialog>
+      <BattleDialog ID="DEATH_2">Adil bir oyuna adil bir bedel… Bunu kabul ediyorum.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Hayır. Son gülen… ben olacağım.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Değerli bir iş arkadaşımı kaybedeceğimi söylüyordu… Doğruymuş.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bitmeden hiçbir şey bitmiş sayılmaz.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Vay canına, Gokō geldi~! Hadi bu eli geçmeye çalışın!</BattleDialog> 
+      <BattleDialog ID="KILLS_OPPONENT_1">Fufu… Bu iş çocuk oyuncağı olacak.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bu biraz fazla basit değil mi? Esnemek üzereyim!</BattleDialog>
+    </Type>
+  </Character>
+  
+  
+</BattleDialogRoot>

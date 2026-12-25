@@ -1,0 +1,990 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardAbilityDescRoot>
+  <BattleCardAbility ID="final_heart_addbreakdmg">
+    <Desc>[Clash Kazanıldığında] Zar değeri kadar ek Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="final_heart_hp20">
+    <Desc>[Vuruşta] 20 HP iyileş</Desc>
+    <Desc>[Clash Kaybedildiğinde] Kendine 20 hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="final_heart_hp30bleed10">
+    <Desc>[Vuruşta] 30 HP iyileş; gelecek Sahne 10 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="final_heart_areabuf">
+    <Desc>[Vuruşta] Gelecek Sahne diğer tüm müttefiklere 1 Strength ve Haste ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="final_heart_eager1atk">
+    <Desc>[Vuruşta] Bu Sahne Aspiration'a 1 Hankering ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="final_heart_eager1pw">
+    <Desc>[Clash Kazanıldığında] Gelecek Sahne Aspiration'a 1 Hankering ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="final_exhaust_target_card">
+    <Desc>[Clash Kazanıldığında] Hedef bir Librarian ise, bununla Clash'e giren Page bu aşama boyunca tükenir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="malkuthboss_whitesnow_far2">
+    <Desc>[Vuruşta] Gelecek Sahne 3 Feeble uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="malkuthboss_whitesnow_far3">
+    <Desc>[Vuruşta] Gelecek Sahne 3 Disarm uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="final_queenbee_paralyze">
+    <Desc>[Vuruşta] Gelecek Sahne 4 Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yesod_final_butterfly_ego_brk">
+    <Desc>[Vuruşta] Hedefe 3 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yesod_final_butterfly_ego_dmg">
+    <Desc>[Vuruşta] Hedefe 3 hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremen_chorus_atk">
+    <Desc>[Vuruşta] Gelecek Sahne 1 Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremen_ally2recover5atk">
+    <Desc>[Vuruşta] Rastgele iki müttefik için 5 HP iyileştir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremen_binding2weak1atk">
+    <Desc>[Vuruşta] 2 Bind ve 1 Feeble uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremen_ally2strength1pw">
+    <Desc>[Clash Kazanıldığında] Gelecek Sahne rastgele 2 müttefike 1 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremen2_ally2protectionpw">
+    <Desc>[Clash Kazanıldığında] Gelecek Sahne en düşük HP'ye sahip müttefike 2 Protection ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="greta_dmgUpbybleedingbufatk">
+    <Desc>[Vuruşta] Hasar, hedefteki Bleed miktarı kadar artar</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="greta_destroyDice">
+    <Desc>[Clash Kazanıldığında] Rakibin sahip olduğu tüm zarları yok et\n[Clash Kaybedildiğinde] Bu Page'deki tüm zarları yok et</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="philip_weak1binding1disarm1atk">
+    <Desc>[Vuruşta] Gelecek Sahne 1 Feeble, Disarm ve Bind uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="philip_areaburn10atk">
+    <Desc>[Vuruşta] 10 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="philip_arrest1atk">
+    <Desc>[Vuruşta] 1 Restraint uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="philip_vigor_atk2">
+    <Desc>[Vuruşta] Karşılıklı olarak 2 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="butterfly_brkdmg">
+    <Desc>[Vuruşta] Hedefe 5 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Seven_Fleche">
+    <Desc>[Clash Kazanıldığında] 4 Stagger hasarı ver; gelecek Sahne 1 Fragile uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Sword_getbonecuttingcardpl">
+    <Desc>[Clash Kaybedildiğinde] Kullanıcının eline 'To Claim Their Bones' ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="upgradeNext2atk">
+    <Desc>[Vuruşta] Sonraki zarın maksimum değerini +2 artır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="paralysis5bleeding3atk">
+    <Desc>[Vuruşta] Gelecek Sahne 5 Paralysis ve 3 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding3pw">
+    <Desc>[Clash Kazanıldığında] Gelecek Sahne 3 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="myoDice2">
+    <Desc>[Vuruşta] Elle seçilen hedefe karşı 15 ek hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="rudolphDice">
+    <Desc>[Vuruşta] 6 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="maximDice">
+    <Desc>[Vuruşta] 20 veya daha fazla hasar verildiyse hedefe 15 ek hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nicolaiDice1">
+    <Desc>[Clash Kazanıldığında] Rakibin tüm zarlarını yok et\n[Clash Kaybedildiğinde] Bu Page'deki sonraki zarı yok et</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nicolaiDice2">
+    <Desc>Hedefte 'Mark' varsa, hasarı ve Stagger hasarını doğal zar değeri kadar artır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="deerDice">
+    <Desc>[Vuruşta] 8 Stagger hasarı vermek için 3 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="charge1atk">
+    <Desc>[Vuruşta] 1 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="charge8atk">
+    <Desc>[Vuruşta] 8 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cryingChildPenalty">
+    <Desc>[Clash Kaybedildiğinde] Tüm müttefiklerin tüm dirençleri "Fatal" olur</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="gainEmotion1pw">
+    <Desc>[Clash Kazanıldığında] 1 Emotion Puanı kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="lowelDice">
+    <Desc>[Vuruşta] 3 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="liuBurnDice">
+    <Desc>[Vuruşta] 1 + (Kişisel Emotion Level) kadar Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="repeat3">
+    <Desc>Bu zar 3 kez atılır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="repeat4">
+    <Desc>Bu zar 4 kez atılır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="chargeDestroy">
+    <Desc>[Clash Kazanıldığında] Rakibin bir sonraki Saldırı zarını yok etmek için 2 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="charge2pw">
+    <Desc>[Clash Kazanıldığında] 2 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="charge1pl">
+    <Desc>[Clash Kaybedildiğinde] 1 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="charge2pl">
+    <Desc>[Clash Kaybedildiğinde] 1 Charge kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="breakCharge">
+    <Desc>[Vuruşta] 5 Stagger hasarı vermek için 2 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="breakChargeRemake">
+    <Desc>[Vuruşta] En fazla üç kez olmak üzere, 6 Stagger hasarı vermek için 2 Charge harca</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaBuf">
+    <Desc>[Vuruşta] Gelecek Sahne tüm müttefiklere 1 Strength ve Endurance ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="gloriaDice">
+    <Desc>[Vuruşta] Bu Sahne 1 Feeble uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="estherDice">
+    <Desc>[Vuruşta] Doğal zar değerinin 7 katı kadar ek hasar ve Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hubertDice">
+    <Desc>[Vuruşta] Gelecek Sahne 1 Feeble ve 8 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1targetHp50">
+    <Desc>Hedefin HP'si %50 veya daha düşükse +1 Güç ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDownNext2pwTargetHighlander">
+    <Desc>[Clash Kazanıldığında] Singleton ise, rakibin bir sonraki zarının Gücünü 2 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="shyaoDice1">
+    <Desc>[Vuruşta] 2 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="shyaoDice2">
+    <Desc>[Vuruşta] 2 Burn uygula; bu etkiyi her Emotion Level için tekrarla</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn1atk2times">
+    <Desc>[Vuruşta] 2 kez 1 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn1atk3times">
+    <Desc>[Vuruşta] 3 kez 1 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burnSpread">
+    <Desc>[Vuruşta] Hedefte 4 veya daha fazla Burn varsa, tüm düşmanlara 1 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="kaliAreaDice">
+    <Desc>[Vuruşta] Gelecek Sahne 5 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="kaliAttackBuf">
+    <Desc>[Vuruşta] Gelecek Sahne 3 Strength kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="fairy1atk">
+    <Desc>[Vuruşta] 1 Fairy uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="fairy2atk">
+    <Desc>[Vuruşta] 2 Fairy uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="fairy3atk">
+    <Desc>[On Hit] 3 Fairy uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="forbidReuseDice">
+    <Desc>Hedefin mevcut zarı yeniden kullanılamaz</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="sealTargetAtk">
+    <Desc>[On Hit] Sonraki Sahne için hedefin bir Hız zarını mühürle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="forbidCardAtk">
+    <Desc>[On Hit] Sonraki Sahne için hedefin orijinal Maliyeti 4 veya daha yüksek olan Page'lerinin Maliyetini 2 artır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="binahShockwaveDice2">
+    <Desc>[On Hit] Bu Sahne 1 Feeble uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDouble">
+    <Desc>Güç bu zarı x2 etkiler</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding3atkTwoRound">
+    <Desc>[On Hit] Sonraki Sahne ve ondan sonraki Sahne 3 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vulnerable1atkTwoRound">
+    <Desc>[On Hit] Sonraki Sahne ve ondan sonraki Sahne 1 Fragile uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="purpleAreaDice1">
+    <Desc>[On Hit] 5 hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="purpleAreaDice2">
+    <Desc>[On Hit] 5 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="purpleAreaDice3">
+    <Desc>[On Hit] Bu Sahne ve sonraki Sahne 3 Bleed ile 1 Fragile uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="shyaoDebufDice">
+    <Desc>[On Hit] Sonraki Sahne 1 Feeble ve Disarm uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burnBoth">
+    <Desc>[On Hit] Her iki tarafa da 3 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burnAll">
+    <Desc>[On Hit] Tüm düşmanlara 2 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dragonAngerDice">
+    <Desc>[Reverse Scale]</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="shyaoBurnAreaDice">
+    <Desc>[On Hit] 8 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn1AreaEachDice">
+    <Desc>[On Hit] 1 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn2AreaEachDice">
+    <Desc>[On Hit] 2 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanAreaDice">
+    <Desc>[On Hit] 2 Erosion uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanOnly1Dice">
+    <Desc>[On Hit] 2 Erosion uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanOnly2Dice">
+    <Desc>[On Clash Win] Rakibin sonraki zarını yok et</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding5pw">
+    <Desc>[On Clash Win] 5 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="lifeInsuranceAreaAtk">
+    <Desc>[On Hit] 2 Disarm, Bind ve Feeble uygula; 2 HP yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="light1smoke3atk">
+    <Desc>[On Hit] 1 Light yenile; 3 Smoke uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smoke2selfsmoke1atk">
+    <Desc>[On Hit] 2 Smoke uygula; 1 Smoke kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smoke3atkparalysis3atkbytagetsmoke5">
+    <Desc>[On Hit] 3 Smoke uygula; hedefte 5+ Smoke varsa sonraki Sahne 3 Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="breakdmgbyselfbreak">
+    <Desc>[On Hit] Tüm Stagger Resist'i harcayarak harcanan miktar kadar Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="blackSilenceSpecialDice">
+    <Desc>[On Clash Win] Rakibin tüm zarlarını yok et</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tanyaOnlyCardDice">
+    <Desc>[On Clash Win] Hedefin Page'indeki tüm zarlar 5 Güç kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="rolandcontinuousDice">
+    <Desc>[On Hit] Doğal atış 5 ise bu zarı yeniden kullan (En fazla 4 kez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="heavysmoke1atk">
+    <Desc>[On Hit] Sonraki Sahne 1 Suffocating Haze uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding5atkarea">
+    <Desc>[On Hit] Sonraki Sahne 5 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="heavysmoke3atkarea">
+    <Desc>[On Hit] Sonraki Sahne 3 Suffocating Haze uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="roland2phaseenemys1">
+    <Desc>[On Clash Win] Rakibin tüm zarlarını yok et
+[On Clash Lose] Bu Page'deki tüm zarları yok et</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="roland2phaseFar">
+    <Desc>[On Clash Win] Rakibin tüm zarlarını yok et
+[On Clash Lose] Bu Page'deki tüm zarları yok et</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="roland2phaseenemys2">
+    <Desc>[On Hit] Doğal atış 3 ise bu zarı yeniden kullan (En fazla 4 kez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaDownWithCond">
+    <Desc>[On Hit] Hedefte 6 veya daha fazla Vibration varsa 1 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaChangeVibrate">
+    <Desc>[On Hit] Hedefin Vibration değeri 4 olarak ayarlanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaDistortedDice2">
+    <Desc>Önceki zar isabet ettiyse bu zar %50 daha fazla hasar verir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaNewAreaDice">
+    <Desc>[On Hit] 3 HP yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheonAreaDice">
+    <Desc>[On Hit] Sonraki Sahne 1 Bind uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="resistance1atk">
+    <Desc>[On Hit] Kullanıcıda 2 veya daha az Resilience varsa 1 Resilience kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="immuneDestory">
+    <Desc>Bu zar yok edilemez</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaVibrateUp2">
+    <Desc>[On Hit] Hedef 2 Vibration kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaVibrateUp3">
+    <Desc>[On Hit] Hedef 3 Vibration kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaVibrateUp4">
+    <Desc>[On Hit] Hedef 4 Vibration kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaVibrateDown1">
+    <Desc>[On Hit] Hedef 1 Vibration kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaVibrateDown2">
+    <Desc>[On Hit] Hedef 2 Vibration kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaLoseDice">
+    <Desc>[On Clash Lose] Rakip 2 Vibration kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaStrengthPl">
+    <Desc>[On Clash Lose] Sonraki Sahne 3 Strength kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nullifyPowerAtk">
+    <Desc>[On Hit] Sonraki Sahne hedefin zar Gücü hiçbir etkiden etkilenemez</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vibrateDmg">
+    <Desc>[On Hit] Hedefin Vibration değeri kadar ek hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dmg3pw">
+    <Desc>[On Clash Win] 3 hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="quickness1pw">
+    <Desc>[On Clash Win] Sonraki Sahne 1 Haste kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="loselink1plwe">
+    <Desc>[On Clash Lose] Rakipte Ashen Presence varsa 'Soul Link' değerini 1 düşür</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bind1paralysis1atk">
+    <Desc>[On Hit] Sonraki Sahne 1 Bind ve Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vul1bleed1atk">
+    <Desc>[On Hit] Sonraki Sahne 1 Bleed ve Fragile uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="allstr1endu1atk">
+    <Desc>[On Hit] Sonraki Sahne tüm müttefiklere 1 Strength ve Endurance ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="loselink1plbe">
+    <Desc>[On Clash Lose] Hedefte Dark Presence varsa 'Soul Link' değerini 1 düşür</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dmg4break4atk">
+    <Desc>[On Hit] 4 hasar ve Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dmg10break10atk">
+    <Desc>[On Hit] 10 hasar ve Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bs3combodestroy">
+    <Desc>[On Hit] [On Clash Win] Rakibin sahip olduğu tüm zarları yok et
+[On Clash Lose] Bu Page'deki tüm zarları yok et
+    </Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_hammer_atk">
+    <Desc>[On Hit] 5 Stagger Resist yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_dagger_atk">
+    <Desc>[On Hit] Sonraki Sahne 3 Bleed ve Disarm uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_gaunlet_atk1">
+    <Desc>[On Hit] Sonraki Sahne 3 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_gaunlet_atk2">
+    <Desc>[İsabet Anında] Gelecek Sahne 1 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_lance_pw">
+    <Desc>[Clash Kazanıldığında] 6 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_attitude_atk1">
+    <Desc>[İsabet Anında] Gelecek Sahne 3 Bleed ve Zayıflık uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_attitude_atk2">
+    <Desc>[İsabet Anında] Gelecek Sahne 2 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_attitude_atk3">
+    <Desc>[İsabet Anında] Gelecek Sahne 1 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_dualblade_atk1">
+    <Desc>[İsabet Anında] Gelecek Sahne 1 Bind uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_dualblade_atk2">
+    <Desc>[İsabet Anında] 6 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_bfsword_pw">
+    <Desc>[Clash Kazanıldığında] Rakibin tüm zarlarını yok et</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_bfsword_atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 1 Bind uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_shotgun_atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 1 Bind uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_durandalstrong_atk">
+    <Desc>[İsabet Anında] 8 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_area_atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 2 Bleed, 1 Bind ve 1 Fragile uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_areastrong_atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 2 Fragile ve 1 Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="eileen_Stun">
+    <Desc>[İsabet Anında] Hedefi gelecek Sahne hareketsiz bırak</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeatkbyburnbuf">
+    <Desc>[İsabet Anında] Hedefte Burn varsa, hedefteki Smoke miktarı kadar Smoke uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dmgupbysmokebuf">
+    <Desc>[İsabet Anında] Hasar, hedefteki her Smoke yükü başına 0.5 artar</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smoke5atkandStun">
+    <Desc>[İsabet Anında] 5 Smoke uygula; hedefi gelecek Sahne hareketsiz bırak</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaAtkBuf">
+    <Desc>[İsabet Anında] Diğer tüm müttefiklere 3 Strength ve Endurance ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaAreaDice">
+    <Desc>[İsabet Anında] Verilen hasar miktarı kadar HP yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="forbidrecovery2atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 2 İyileşme Engeli uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheon_area_atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 1 Kukla İpi ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheon_string_pw">
+    <Desc>[Clash Kazanıldığında] Gelecek Sahne 1 Zayıflık uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheon_link_pw">
+    <Desc>[Clash Kazanıldığında] Gelecek Sahne 1 Zayıflık uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheon_guard_pw1">
+    <Desc>[Clash Kazanıldığında] Gelecek Sahne 1 Zayıflık uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheon_guard_pw2">
+    <Desc>[Clash Kazanıldığında] Gelecek Sahne 1 Silahsızlandırma uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheon_attackStrong_pw">
+    <Desc>[Clash Kazanıldığında] Gelecek Sahne 1 Zayıflık uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheon_bind_atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 1 Bind uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheon_control1_pl">
+    <Desc>[Clash Kaybedildiğinde] Kendine 20 Stagger hasarı ver; tüm Librarian'lar gelecek Sahne 1 Kukla İpleri yükü kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheon_control2_pl">
+    <Desc>[Clash Kaybedildiğinde] Kendine 20 Stagger hasarı ver; tüm Librarian'lar gelecek Sahne 1 Kukla İpleri yükü kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_string_pl">
+    <Desc>[Clash Kaybedildiğinde] Bu Page'i tüket ve Jae-heon'a 10 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_attack_atk">
+    <Desc>[İsabet Anında] 4 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_counter_atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 1 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_combo_atk1">
+    <Desc>[İsabet Anında] 2 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_combo_atk2">
+    <Desc>[İsabet Anında] 1 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_distract_atk">
+    <Desc>[İsabet Anında] 6 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_vulnerable_atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 1 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_climax_atk">
+    <Desc>[İsabet Anında] 8 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_boom_atk">
+    <Desc>[İsabet Anında] Kullanıcının mevcut HP'sinin %50'sine eşit hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_break8areaatk">
+    <Desc>[İsabet Anında] 8 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn1atk">
+    <Desc>[İsabet Anında] 1 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn2atk">
+    <Desc>[İsabet Anında] 2 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn3atk">
+    <Desc>[İsabet Anında] 3 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn4atk">
+    <Desc>[İsabet Anında] 4 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn6atk">
+    <Desc>[İsabet Anında] 6 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn10atk">
+    <Desc>[İsabet Anında] 10 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn2pw">
+    <Desc>[Clash Kazanıldığında] 2 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding1atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 1 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding2atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 2 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding3atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 3 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding4atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 4 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding6atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 6 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding1atk_pierre">
+    <Desc>[İsabet Anında] Gelecek Sahne 1 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding2atk_pierre">
+    <Desc>[İsabet Anında] Gelecek Sahne 2 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="pierre">
+    <Desc>[İsabet Anında] Hedefteki Bleed yükü kadar HP yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding2pw">
+    <Desc>[Clash Kazanıldığında] Gelecek Sahne 2 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="paralysis1atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 1 Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="paralysis2atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 2 Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="paralysis3atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 3 Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="paralysis4atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 4 Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="paralysis1pw">
+    <Desc>[Clash Kazanıldığında] Gelecek Sahne 1 Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vulnerable2pw">
+    <Desc>[Clash Kazanıldığında] Gelecek Sahne 2 Fragile uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="paralysis2pw">
+    <Desc>[Clash Kazanıldığında] Gelecek Sahne 2 Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vulnerable1atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 1 Fragile uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vulnerable2atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 2 Fragile uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vulnerable3atk">
+    <Desc>[İsabet Anında] Gelecek Sahne 3 Fragile uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vulnerable4atk">
+    <Desc>[İsabette] Sonraki Sahne 4 Fragile uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vulnerable5atk">
+    <Desc>[İsabette] Sonraki Sahne 5 Fragile uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="weak1atk">
+    <Desc>[İsabette] Sonraki Sahne 1 Feeble uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="weak2atk">
+    <Desc>[İsabette] Sonraki Sahne 2 Feeble uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="binding1pw">
+    <Desc>[Clash Kazanıldığında] Sonraki Sahne 1 Bind uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="binding2pw">
+    <Desc>[Clash Kazanıldığında] Sonraki Sahne 2 Bind uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="binding1atk">
+    <Desc>[İsabette] Sonraki Sahne 1 Bind uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="binding2atk">
+    <Desc>[İsabette] Sonraki Sahne 2 Bind uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="binding3atk">
+    <Desc>[İsabette] Sonraki Sahne 3 Bind uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="quickness1atk">
+    <Desc>[İsabette] Sonraki Sahne 1 Haste kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="disarm1atk">
+    <Desc>[İsabette] Sonraki Sahne 1 Disarm uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="disarm2atk">
+    <Desc>[İsabette] Sonraki Sahne 2 Disarm uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="disarm3atk">
+    <Desc>[İsabette] Sonraki Sahne 3 Disarm uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance1pw">
+    <Desc>[Clash Kazanıldığında] Sonraki Sahne 1 Endurance kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverHp1atk">
+    <Desc>[İsabette] 1 HP yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverHp2atk">
+    <Desc>[İsabette] 2 HP yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverHp3atk">
+    <Desc>[İsabette] 3 HP yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverHp6atk">
+    <Desc>[İsabette] 6 HP yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverHp2dfn">
+    <Desc>[Savunmada] 2 HP yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="damage2pw">
+    <Desc>[Clash Kazanıldığında] Rakibe 2 hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="damage3pw">
+    <Desc>[Clash Kazanıldığında] Rakibe 3 hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="damage2atk">
+    <Desc>[İsabette] Hedefe 2 hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="damage3atk">
+    <Desc>[İsabette] Hedefe 3 hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="damage5atk">
+    <Desc>[İsabette] Hedefe 5 hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="break2atk">
+    <Desc>[İsabette] Hedefe 2 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="break3atk">
+    <Desc>[İsabette] Hedefe 3 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="break5atk">
+    <Desc>[İsabette] Hedefe 5 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverHp4atk">
+    <Desc>[İsabette] 4 HP yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUpNext1pw">
+    <Desc>[Clash Kazanıldığında] Sonraki zara +1 Güç ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUpNext2pw">
+    <Desc>[Clash Kazanıldığında] Sonraki zara +2 Güç ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUpNext1pl">
+    <Desc>[Clash Kaybedildiğinde] Sonraki zara +1 Güç ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUpNext2pl">
+    <Desc>[Clash Kaybedildiğinde] Sonraki zara +2 Güç ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDown1target">
+    <Desc>Hedefin mevcut zarının Gücünü 1 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDownNext2pwTarget">
+    <Desc>[Clash Kazanıldığında] Rakibin sonraki zarının Gücünü 2 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="upgradeNext1pw">
+    <Desc>[Clash Kazanıldığında] Sonraki zarın maksimum değerini +3 artır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="downgradeNext1pw">
+    <Desc>[Clash Kazanıldığında] Rakibin sonraki zarının maksimum değerini 3 düşür</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy1pw">
+    <Desc>[Clash Kazanıldığında] 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy1atk">
+    <Desc>[İsabette] 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCard1atk">
+    <Desc>[İsabette] 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCard1pw">
+    <Desc>[Clash Kazanıldığında] 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCard2pw">
+    <Desc>[Clash Kazanıldığında] 2 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ruru1">
+    <Desc>[İsabette] 2 Burn uygula; kendine 3 hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ruru2">
+    <Desc>[İsabette] 3 Burn uygula; kendine 3 hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="weak5atk">
+    <Desc>[İsabette] 5 Feeble uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="disarm5atk">
+    <Desc>[İsabette] 5 Disarm uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="binding5atk">
+    <Desc>[İsabette] 5 Bind uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="weak1pw">
+    <Desc>[Clash Kazanıldığında] Sonraki Sahne 1 Feeble uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength1atk">
+    <Desc>[İsabette] Sonraki Sahne 1 Strength kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength1pw">
+    <Desc>[Clash Kazanıldığında] Sonraki Sahne 1 Strength kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength2atk">
+    <Desc>[İsabette] Sonraki Sahne 2 Strength kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="break3pw">
+    <Desc>[Clash Kazanıldığında] 3 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="increaseMaxLast2pw">
+    <Desc>[Clash Kazanıldığında] Son zarın maksimum zar değerini +2 artır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="carnival">
+    <Desc>Birbirinin eline 'Fascinating Fabric' ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerPerHand">
+    <Desc>Eldeki her Page için +1 Güç kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1targetParalysis">
+    <Desc>Hedefte Paralysis varsa +1 Güç ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="lovetownPower">
+    <Desc>Saldırı tek taraflıysa +10 Güç ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="lovetownNextPower">
+    <Desc>[Clash Kaybedildiğinde] Sonraki zara +6 Güç ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tomerryBuf">
+    <Desc>[İsabette] Sonraki Sahne tüm müttefiklere 3 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ally2strength1atk">
+    <Desc>[İsabette] Sonraki Sahne rastgele iki müttefike 1 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ally2recover3atk">
+    <Desc>[İsabette] Rastgele iki müttefikin 3 HP'sini yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yujin">
+    <Desc>Doğal zar Maksimumsa ve 4 veya üzerindeyse +45 Güç ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy1atkAndHp">
+    <Desc>[İsabette] HP %25 veya altındaysa 1 Light yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDown2targetDfn">
+    <Desc>Hedefin mevcut Savunma zarının Gücünü 2 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDown3targetDfn">
+    <Desc>Hedefin mevcut Savunma zarının Gücünü 3 azalt</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="weakDisarmBinding1atk">
+    <Desc>[İsabette] Sonraki Sahne 1 Feeble, Disarm ve Bind uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="weakDisarmBinding2atk">
+    <Desc>[İsabet Halinde] Sonraki Sahne 2 Güçsüzlük, Silahsızlanma ve Bind uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="match">
+    <Desc>[İsabet Halinde] 1 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="freischutz">
+    <Desc>Diğer tüm karakterleri hedefler</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection2atkMostHp">
+    <Desc>[İsabet Halinde] Sonraki Sahne en yüksek HP'ye sahip müttefike 2 Protection ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength1atkMostHp">
+    <Desc>[İsabet Halinde] Sonraki Sahne en yüksek HP'ye sahip müttefike 1 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverBreak3atk">
+    <Desc>[İsabet Halinde] 3 Stagger Resist yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverBreak5atk">
+    <Desc>[İsabet Halinde] 5 Stagger Resist yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength1atkAllFriend">
+    <Desc>[İsabet Halinde] Sonraki Sahne tüm müttefiklere 1 Strength ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="sweeperOnlyDice">
+    <Desc>[İsabet Halinde] Doğal zar 3 gelirse bu zarı yeniden kullan (En fazla 6 kez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUpDice4highlander">
+    <Desc>Singleton ise +4 Güç ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpSkillDice">
+    <Desc>Tek seferde 10 Charge harcandıysa +2 Güç ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smoke1atk">
+    <Desc>[İsabet Halinde] 1 Smoke uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smoke2atk">
+    <Desc>[İsabet Halinde] 2 Smoke uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smoke3atk">
+    <Desc>[İsabet Halinde] 3 Smoke uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smoke4atk">
+    <Desc>[İsabet Halinde] 4 Smoke uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smoke5atk">
+    <Desc>[İsabet Halinde] 5 Smoke uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smoke7atk">
+    <Desc>[İsabet Halinde] 7 Smoke uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf4atk">
+    <Desc>[İsabet Halinde] 4 Smoke kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleedingXsmoke">
+    <Desc>[İsabet Halinde] Hedefteki her 2 Smoke yükü için sonraki Sahne 1 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding3smoke">
+    <Desc>[İsabet Halinde] 3 Bleed uygulamak için 2 Smoke kullan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="debufsSmoke">
+    <Desc>[İsabet Halinde] Hedefte 7 veya daha fazla Smoke varsa 2 Paralysis ve 1 Güçsüzlük uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="debufsSmokeRemake">
+    <Desc>[İsabet Halinde] Hedefte 4 veya daha fazla Smoke varsa 2 Paralysis ve 1 Güçsüzlük uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawSmoke">
+    <Desc>[İsabet Halinde] Hedefte 3 veya daha fazla Smoke varsa 2 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protect1atk">
+    <Desc>[İsabet Halinde] Sonraki Sahne 1 Protection kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protect1pw">
+    <Desc>[Clash Kazanıldığında] Sonraki Sahne 1 Protection kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance2pw">
+    <Desc>[Clash Kazanıldığında] Sonraki Sahne 2 Endurance kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="usett_eye">
+    <Desc>[İsabet Halinde] Sonraki Sahne tüm müttefiklere 2 Protection ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="schorchedAreaDice">
+    <Desc>[İsabet Halinde] 5 Burn uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="teddyEgo">
+    <Desc>[Clash Kazanıldığında] Rakibin tüm zarlarını yok et</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="fairy_ego">
+    <Desc>[İsabet Halinde] 3 HP yenile; en düşük değer gelmediği sürece bu zarı yeniden kullan (En fazla 5 kez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="murderDice1">
+    <Desc>[İsabet Halinde] Hedefin mevcut Stagger Resist değerinin %10'u kadar Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="murderDice2">
+    <Desc>[İsabet Halinde] Hedefin mevcut Stagger Resist değerinin %50'si kadar Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="helperDice">
+    <Desc>[İsabet Halinde] Sonraki Sahne 2 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="singingMachineDice">
+    <Desc>[İsabet Halinde] En düşük değer gelene kadar bu zarı yeniden kullan (En fazla 2 kez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="buterflyDice">
+    <Desc>[İsabet Halinde] Hedefe 3 hasar veya 3 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="shyLookEgoDice">
+    <Desc>Stagger durumundaki hedeflere +10 hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="redshoesEgoDice2">
+    <Desc>Hedefin Bleed değerinin 2 katı kadar Güç kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="spiderBudEgoDice">
+    <Desc>[İsabet Halinde] Sonraki Sahne 3 Bind, Güçsüzlük ve Silahsızlanma uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="latitiaEgoDice">
+    <Desc>[İsabet Halinde] Hedefin eline 'Small Gift'in bir kopyasını ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="blackSwanEgoDice2">
+    <Desc>[İsabet Halinde] Hedef sonraki Sahne 3 Light kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="universeDice">
+    <Desc>[İsabet Halinde] Hedefe 10 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="galaxyEgoDice">
+    <Desc>[İsabet Halinde] Kullanıcının HP'sini doğal zar değeri kadar yenile</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="porccubusEgoDice">
+    <Desc>Hedefin Emotion Level'ı kadar Güç kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="porccubusEgoDice2">
+    <Desc>Bu zar 3 kez atılır.
+[İsabet Halinde] Sonraki Sahne 3 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="aliuneEgoDice">
+    <Desc>[İsabet Halinde] Hedef Stagger durumundaysa 8 hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="orchestraEgoDice1">
+    <Desc>[İsabet Halinde] Hedef sonraki Sahne 2 Light kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="orchestraEgoDice2">
+    <Desc>[İsabet Halinde] Hedefin Hızı sonraki Sahne 1'e sabitlenir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="orchestraEgoDice3">
+    <Desc>[İsabet Halinde] Bu Sahne 1 Güçsüzlük ve Silahsızlanma uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="greedEgoDice">
+    <Desc>[İsabet Halinde] 1 Light yenile; Sonraki Sahne 1 Strength kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="despairEgoDice">
+    <Desc>[İsabet Halinde] Hedefin bir Hız zarını sonraki Sahne için mühürle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="matanEgoDice1">
+    <Desc>[İsabet Halinde] Hedefin bir Hız zarını sonraki Sahne için mühürle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="mountainEgoDice">
+    <Desc>[İsabet Halinde] Bu Sahne 2 Güçsüzlük ve Silahsızlanma uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nosferatuEgoDice">
+    <Desc>[İsabet Halinde] 5 HP yenile; Sonraki Sahne 1 Strength kazan; Hedef sonraki Sahne 1 Strength ve 5 Bleed alır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nothingEgoDice">
+    <Desc>[İsabet Halinde] Sonraki Sahne 10 Bleed uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="scarecrowEgoDice">
+    <Desc>Hayatta olan her müttefik için +2 Güç kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="lumberjackEgoDice1">
+    <Desc>[Clash Kazanıldığında] Son zar +2 Güç kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="homeEgo">
+    <Desc>Saldırı en az bir kez isabet ederse, bu Sahnenin sonunda diğer tüm müttefikler 2 Light yeniler</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ozmaEgoDice">
+    <Desc>Saldırı en az bir kez isabet ederse, tüm müttefikler 1 Page çeker</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="longBirdEgo">
+    <Desc>[İsabet Halinde] Hedefin Maks. HP'sinin %10'u kadar hasar ver (Maks. 50)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bossBirdFirstEgoDice">
+    <Desc>[İsabet Halinde] Sonraki Sahne 1 Paralysis uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bossBirdSecondEgoDice">
+    <Desc>HP'si %50 veya daha az olan hedeflere %50 daha fazla hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bloodyTreeEgoDice">
+    <Desc>[İsabet Halinde] Hedefin bir Hız zarını sonraki Sahne mühürle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="clockEgoDice">
+    <Desc>[Clash Kazanıldığında] Rakibin sonraki zarını yok et</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="blueStarEgoDice">
+    <Desc>[İsabet Halinde] Kullanıcının mevcut Stagger Resist değerinin yarısı kadar hasar ve Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="blueStarEgoDiceRemake">
+    <Desc>[İsabet Halinde] Kullanıcının Stagger Resist değeri %50'nin üzerindeyse 10 hasar ve Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="wolfEgoDice1">
+    <Desc>Bu zar 4 kez atılır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="wolfEgoDice2">
+    <Desc>[Vuruşta] Bu Page'deki tüm zarlarla yapılan tüm geçerli atışların (kazanılan Clash'lar veya isabet eden vuruşlar) toplamı kadar hasar ver.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="snowqueenEgoDice">
+    <Desc>[Vuruşta] Sonraki Sahne 1 Bind ve Zayıflık uygula</Desc>
+  </BattleCardAbility>
+</BattleCardAbilityDescRoot>

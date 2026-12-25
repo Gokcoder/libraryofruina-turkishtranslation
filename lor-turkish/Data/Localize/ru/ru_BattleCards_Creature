@@ -1,0 +1,1132 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardDescRoot>
+  <cardDescList>
+    <BattleCardDesc ID="900101">
+      <LocalizedName>Depresyon</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[On Hit] 3 Paralysis uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900102">
+      <LocalizedName>Solgun Eller</LocalizedName>
+      <Ability>Tüm saldırılar isabet ederse hedefi Stagger et</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900103">
+      <LocalizedName>Batış</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900201">
+      <LocalizedName>Nabız Atışı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900202">
+      <LocalizedName>Arzu Ritimleri</LocalizedName>
+      <Ability>[On Hit] Müttefik 3 Strength ve Haste kazanır</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900203">
+      <LocalizedName>Coşkulu Ritimler</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900204">
+      <LocalizedName>Geri Çekilen Ritimler</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900301">
+      <LocalizedName>Kırık Umut</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900302">
+      <LocalizedName>Kor</LocalizedName>
+      <Ability>[On Use] 5 HP kaybet</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900303">
+      <LocalizedName>Dördüncü Kibrit Alevi</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900401">
+      <LocalizedName>Sevgi Gösterisi</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900402">
+      <LocalizedName>Ürkek Şefkat</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900403">
+      <LocalizedName>Eski Günlerin Nostaljik Kucaklayışı</LocalizedName>
+      <Ability>Diğer Page'leri kullanarak yapılan her Clash'ten sonra Maliyeti 1 azalt</Ability>
+      <Behaviour ID="0">[On Hit] Hedefi Stagger et</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900501">
+      <LocalizedName>Zincirlenmiş Öfke</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900502">
+      <LocalizedName>Metalik Çınlama</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900601">
+      <LocalizedName>Charge</LocalizedName>
+      <Ability>[On Use] Bir sonraki Sahne 4 Strength ve 1 Endurance kazan</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900602">
+      <LocalizedName>Temiz</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900603">
+      <LocalizedName>Dinlenme</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900701">
+      <LocalizedName>Bugünün İfadesi</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900702">
+      <LocalizedName>Utangaçlık</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">Hedef Stagger olmuşsa +5 Güç kazan</Behaviour>
+      <Behaviour ID="2">Hedef Stagger olmuşsa +5 Güç kazan</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900801">
+      <LocalizedName>Kanlı Arzu</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900802">
+      <LocalizedName>Takıntı</LocalizedName>
+      <Behaviour ID="0">Hedefte Bleed varsa +5 Güç kazan</Behaviour>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900803">
+      <LocalizedName>Taşan Arzu</LocalizedName>
+      <Behaviour ID="0">[On Hit] Hedefin Bleed yükü kadar HP yenile</Behaviour>
+      <Behaviour ID="1">[On Hit] Hedefin Bleed yükü kadar HP yenile</Behaviour>
+      <Behaviour ID="2">[On Hit] Hedefin Bleed yükü kadar HP yenile</Behaviour>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900901">
+      <LocalizedName>Delip Geç</LocalizedName>
+      <Behaviour ID="0">[On Hit] Hedefin eline 'Aydınlanma' ekle</Behaviour>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="900902">
+      <LocalizedName>Öteden Gelen Yankılar</LocalizedName>
+      <Ability>Hedefin elinde 'Aydınlanma' varsa 0 hasar verir</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900903">
+      <LocalizedName>Aydınlanma</LocalizedName>
+      <Ability>Eldeyken Maks. Stagger Resist değerini %50 azaltır</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901001">
+      <LocalizedName>Bekleyiş</LocalizedName>
+      <Ability>[On Use] 1 Light yenile</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901002">
+      <LocalizedName>Yıldız Yağmuru</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="901003">
+      <LocalizedName>Parıltı</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[On Hit] 2 Fragile uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901101">
+      <LocalizedName>Kraliçe’nin Fermanı</LocalizedName>
+      <Ability>[On Use] Bir müttefike 'Hazır Et' durumu ver</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901102">
+      <LocalizedName>Açlıktan Çırpınış</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="901103">
+      <LocalizedName>Avlanma</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="901104">
+      <LocalizedName>Kanat Çırpışı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="901105">
+      <LocalizedName>Oburluk</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="901201">
+      <LocalizedName>Geniş Sırıtış</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[On Hit] Hedefin eline bir 'Haz' kopyası ekle</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901202">
+      <LocalizedName>Kafanın Patlama Zamanı</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[On Hit] Hedefin eline 2 'Haz' kopyası ekle</Behaviour>
+      <Behaviour ID="1">[On Hit] Hedefin eline bir 'Haz' kopyası ekle</Behaviour>
+      <Behaviour ID="2">[On Hit] Hedefin eline bir 'Haz' kopyası ekle</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901203">
+      <LocalizedName>Güven Oyunu</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[On Hit] Hedefin eline 2 'Haz' kopyası ekle</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901204">
+      <LocalizedName>Haz</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="901301">
+      <LocalizedName>Yiyecek Yakalama</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[On Hit] Hedefe 'Koza' durumu uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901302">
+      <LocalizedName>Kırmızı Gözler</LocalizedName>
+      <Ability>[Kullanıldığında] Diğer müttefiklere 2 Protection ver</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901303">
+      <LocalizedName>İnce Ağ</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="901304">
+      <LocalizedName>Sokucu Dişler</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+
+	  <BattleCardDesc ID="901401">
+		  <LocalizedName>Titrek Hareket</LocalizedName>
+		  <Behaviour ID="0">[Clash Kaybedildiğinde] Sonraki Sahne kendine 1 Zayıflık uygula</Behaviour>
+		  <Behaviour ID="1">[Clash Kaybedildiğinde] Sonraki Sahne kendine 1 Silahsızlandırma uygula</Behaviour>
+	  </BattleCardDesc>
+	  <BattleCardDesc ID="901402">
+		  <LocalizedName>Sarsıcı Darbe</LocalizedName>
+	  </BattleCardDesc>
+	  <BattleCardDesc ID="901403">
+		  <LocalizedName>Bu Güzel Sesi Dinle!</LocalizedName>
+		  <Ability>'O Melodiye CAN ATIYORUM!' etkinken kullanılır; kullanıcı hasar veremezse kendi Stagger olur</Ability>
+	  </BattleCardDesc>
+	  <BattleCardDesc ID="901404">
+		  <LocalizedName>Şarkının Özlemini Çekiyorum!!</LocalizedName>
+		  <Ability>'O Melodiye CAN ATIYORUM!' etkinken kullanılır</Ability>
+		  <Behaviour ID="0">[İsabet Halinde] Hedef makinenin içine konur</Behaviour>
+	  </BattleCardDesc>
+
+    <BattleCardDesc ID="901501">
+      <LocalizedName>Yalan Söylemek Kötüdür!</LocalizedName>
+      <Ability>[Clash Başlangıcında] Tüm zarları Yalan içeren Page'deki zarlarla değiştir</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901502">
+      <LocalizedName>Öğren</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+
+ <BattleCardDesc ID="901601">
+      <LocalizedName>Arcana Vuruşları</LocalizedName>
+      <Ability>Hedefi işaretler</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901602">
+      <LocalizedName>Sevgiyle!</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="901603">
+      <LocalizedName>Adalet Adına!</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">Saldırı tek taraflıysa +5 Güç kazan</Behaviour>
+      <Behaviour ID="1">Saldırı tek taraflıysa +5 Güç kazan</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901604">
+      <LocalizedName>Sevgi ve Adalet Adına~</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kaybedildiğinde] Son zarın maksimum değerini 3 azalt</Behaviour>
+      <Behaviour ID="1">[Clash Kaybedildiğinde] Son zarın maksimum değerini 3 azalt</Behaviour>
+      <Behaviour ID="2">[İsabet Halinde] 3 Bind uygula, sonraki Sahne 2 Strength kazan</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901605">
+      <LocalizedName>Arcana Kölesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901606">
+      <LocalizedName>Nefretin Işığı</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[İsabet Halinde] Zar değeri kadar HP yenile</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901607">
+      <LocalizedName>Sevgi ve Nefret Adına</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901608">
+      <LocalizedName>Arcana Kölesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901609">
+      <LocalizedName>Arcana Vuruşları</LocalizedName>
+      <Ability>Hedefi işaretle</Ability>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="901701">
+      <LocalizedName>Gözyaşlarıyla Bilenmiş Kılıç</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">Bu zar, hedefin Maksimum HP'sinin %(Zar değeri x 2) kadarı hasar verir (Dirençleri yok sayar)</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901702">
+      <LocalizedName>Kederle Örülü Kılıç</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">Bu zar, hedefin Maksimum HP'sinin %(Zar değeri x 2) kadarı hasar verir (Dirençleri yok sayar)</Behaviour>
+      <Behaviour ID="2">Bu zar, hedefin Maksimum HP'sinin %(Zar değeri x 2) kadarı hasar verir (Dirençleri yok sayar)</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901703">
+      <LocalizedName>Solmuş İnanç</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="901704">
+      <LocalizedName>Yıpranmış Gurur</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="901705">
+      <LocalizedName>Kalp Delen Kılıç</LocalizedName>
+      <Ability>Bu saldırı hedefine hiç hasar veremezse kılıç Umutsuzluk Şövalyesi'ne saplanarak ona hasar verir</Ability>
+      <Behaviour ID="0">Bu zar, hedefin Maksimum HP'sinin %(Zar değeri x 2) kadarı hasar verir (Dirençleri yok sayar)</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901706">
+      <LocalizedName>Kalp Parçalayan Kılıç</LocalizedName>
+      <Ability>Bu saldırı hedefine hiç hasar veremezse kılıç Umutsuzluk Şövalyesi'ne saplanarak ona hasar verir</Ability>
+      <Behaviour ID="0">Bu zar, hedefin Maksimum HP'sinin %(Zar değeri x 2) kadarı hasar verir (Dirençleri yok sayar)</Behaviour>
+      <Behaviour ID="1">Bu zar, hedefin Maksimum HP'sinin %(Zar değeri x 2) kadarı hasar verir (Dirençleri yok sayar)</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901707">
+      <LocalizedName>Kalp Kıran Kılıç</LocalizedName>
+      <Ability>Bu saldırı hedefine hiç hasar veremezse kılıç Umutsuzluk Şövalyesi'ne saplanarak ona hasar verir</Ability>
+      <Behaviour ID="0">Bu zar, hedefin Maksimum HP'sinin %(Zar değeri x 2) kadarı hasar verir (Dirençleri yok sayar)</Behaviour>
+      <Behaviour ID="1">Bu zar, hedefin Maksimum HP'sinin %(Zar değeri x 2) kadarı hasar verir (Dirençleri yok sayar)</Behaviour>
+      <Behaviour ID="2">Bu zar, hedefin Maksimum HP'sinin %(Zar değeri x 2) kadarı hasar verir (Dirençleri yok sayar)</Behaviour>
+    </BattleCardDesc>
+
+
+    <BattleCardDesc ID="902001">
+      <LocalizedName>Teyakkuz</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="902002">
+      <LocalizedName>Saldırganlığı Artır</LocalizedName>
+      <Ability>Karakter Stagger olmazsa sonraki Sahne tüm müttefiklere 5 Strength ve Haste ver</Ability>
+      <Behaviour ID="0">[Clash Kazanıldığında] 1 Spor uygula</Behaviour>
+      <Behaviour ID="1">[Clash Kazanıldığında] 1 Spor uygula</Behaviour>
+      <Behaviour ID="2">[Clash Kazanıldığında] 1 Spor uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902003">
+      <LocalizedName>Sadakati Artır</LocalizedName>
+      <Ability>Karakter Stagger olmazsa sonraki Sahne tüm müttefiklere 5 Endurance ver</Ability>
+      <Behaviour ID="0">[Clash Kazanıldığında] 1 Spor uygula</Behaviour>
+      <Behaviour ID="1">[Clash Kazanıldığında] 1 Spor uygula</Behaviour>
+      <Behaviour ID="2">[Clash Kazanıldığında] 1 Spor uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902004">
+      <LocalizedName>Besin Tedarik Et</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] Kraliçe Arı 10 HP yeniler</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902005">
+      <LocalizedName>Garde du Corps</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] 1 Spor uygula</Behaviour>
+      <Behaviour ID="2">[İsabet Halinde] 1 Spor uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902006">
+      <LocalizedName>Larva Taşı</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[İsabet Halinde] 3 Spor uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902007">
+      <LocalizedName>Büyümeyi Teşvik Et</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] Hedefin Spor yükü kadar ek hasar ver</Behaviour>
+      <Behaviour ID="1">[İsabet Halinde] Hedefin Spor yükü kadar ek hasar ver</Behaviour>
+      <Behaviour ID="2">[İsabet Halinde] Hedefin Spor yükü kadar ek hasar ver</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902008">
+      <LocalizedName>Ölümün Kucağı</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] Hedefi Stagger durumuna sok</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="901801">
+      <LocalizedName>Soluklan</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kazanıldığında] Bu Page'deki tüm zarlar +2 Güç kazanır</Behaviour>
+      <Behaviour ID="1">[Clash Kazanıldığında] 6 HP iyileştir</Behaviour>
+      <Behaviour ID="2">[Clash Kazanıldığında] 6 Stagger Resist iyileştir</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901802">
+      <LocalizedName>Canavar Avı</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[Clash Kazanıldığında] Sonraki Sahne 5 Silahsızlandırma uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901803">
+      <LocalizedName>Oyuk Uçlu Mermi</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kazanıldığında] 3 Fragile uygula, 10 Stagger hasarı ver, hedefin tüm zarlarını yok et</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901804">
+      <LocalizedName>Tereddütsüz Vur</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] İsabet edilen her hedef için 1 Strength kazan</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901805">
+      <LocalizedName>Mermi Yağmuru</LocalizedName>
+      <Ability />
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="901806">
+      <LocalizedName>Acımasız Pençeler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901807">
+      <LocalizedName>Vahşi Dişler</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[İsabet Halinde] 10 HP iyileştir</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901808">
+      <LocalizedName>Kanlı Av</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901809">
+      <LocalizedName>Uluma</LocalizedName>
+      <Ability>Paralı Asker'e isabet ederse Paralı Asker'in Öfke göstergesini büyük ölçüde artırır</Ability>
+      <Behaviour ID="0">[İsabet Halinde] 5 Stagger hasarı ver</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="901901">
+      <LocalizedName>Bilgelik Hasadı</LocalizedName>
+      <Ability>Bilgelik ile Clash'e girilmiyorsa tüm zarlar +4 Güç kazanır; Bilgelik ile Clash'ten sonra sonraki Sahne zayıflar</Ability>
+      <Behaviour ID="0">[İsabet Halinde] Hedefin elinden bir Page em (Öncelik: Bilgelik), 5-10 HP iyileştir</Behaviour>
+      <Behaviour ID="1">[İsabet Halinde] Hedefin elinden bir Page em (Öncelik: Bilgelik), 5-10 HP iyileştir</Behaviour>
+      <Behaviour ID="2">[İsabet Halinde] Hedefin elinden bir Page em (Öncelik: Bilgelik), 5-10 HP iyileştir</Behaviour>
+      <Behaviour ID="3">[İsabet Halinde] Hedefin elinden bir Page em (Öncelik: Bilgelik), 5-10 HP iyileştir</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901902">
+      <LocalizedName>Bilgelik</LocalizedName>
+      <Ability>Bu Page kullanıldığında tükenir</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901903">
+      <LocalizedName>Toprağı Sür</LocalizedName>
+      <Ability />
+      <Behaviour ID="2">[İsabet Halinde] Sonraki Sahne 2 Silahsızlandırma ve 2 Bind uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901904">
+      <LocalizedName>Bilgelik Arayan Tırmık</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Bloklandığında/Kaçınıldığında] Rakibin eline bir adet 'Bilgelik' kopyası ekle</Behaviour>
+	  <Behaviour ID="1">[İsabet Halinde] Sonraki Sahne 2 Silahsızlandırma ve 2 Bind uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901905">
+      <LocalizedName>Bilgelik Mücadelesi</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[Bloklandığında/Kaçınıldığında] Rakibin eline bir adet 'Bilgelik' kopyası ekle</Behaviour>
+      <Behaviour ID="2">[Bloklandığında/Kaçınıldığında] Rakibin eline bir adet 'Bilgelik' kopyası ekle</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="902101">
+      <LocalizedName>Boş Göğüs</LocalizedName>
+      <Ability>Bu Page ile Clash'e giren karakter Stagger durumuna düşerse, anında öldür.</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902102">
+      <LocalizedName>Balta Darbesi</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="902103">
+      <LocalizedName>Gürültülü Çınlama</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[Clash Kaybedildiğinde] Sonraki Sahne 1 Sıcak Kalp kaybet</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902104">
+      <LocalizedName>Sıcak Nabız</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kaybedildiğinde] Sonraki Sahne 1 Sıcak Kalp kaybet</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902105">
+      <LocalizedName>Kalbimi Alma…</LocalizedName>
+      <Ability />
+      <Behaviour ID="2">[İsabet Halinde] Sonraki Sahne 1 Sıcak Kalp kazan</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902106">
+      <LocalizedName>Odun</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kaybedildiğinde] Son zar 2 Güç kaybeder</Behaviour>
+      <Behaviour ID="1">[Clash Kaybedildiğinde] Son zar 2 Güç kaybeder</Behaviour>
+      <Behaviour ID="2">[Clash Kaybedildiğinde] Son zar 2 Güç kaybeder</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902107">
+      <LocalizedName>Yardım Et!</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+	
+    <BattleCardDesc ID="902201">
+      <LocalizedName>Sessizlik</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="902202">
+      <LocalizedName>Yol Gösteren El</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] Sonraki Sahnenin sonuna kadar hedefin bir Hız zarını mühürle\n[Clash Kaybedildiğinde] Kendi bir Hız zarını mühürle</Behaviour>
+      <Behaviour ID="1">[İsabet Halinde] Hedefin mühürlü Hız zarı varsa +4 ek hasar ver</Behaviour>
+      <Behaviour ID="2">[İsabet Halinde] Hedefin mühürlü Hız zarı varsa +4 ek hasar ver</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902203">
+      <LocalizedName>Huzura Doğru</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] Sonraki Sahnenin sonuna kadar hedefin bir Hız zarını mühürle\n[Clash Kaybedildiğinde] Kendi bir Hız zarını mühürle</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902204">
+      <LocalizedName>Ağıt</LocalizedName>
+      <Behaviour ID="0">[İsabette] Hedef Stagger durumundaysa hedefin mevcut HP'sine eşit hasar ver</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902211">
+      <LocalizedName>Sükûnet</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="902212">
+      <LocalizedName>Öfkeden Kurtuluş</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="902213">
+      <LocalizedName>Acıdan Kurtuluş</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="902214">
+      <LocalizedName>Takıntıdan Kurtuluş</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="902301">
+      <LocalizedName>Sivri Pençeler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902302">
+      <LocalizedName>Grrr…</LocalizedName>
+      <Behaviour ID="1">[İsabette] 6 HP iyileş</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902303">
+      <LocalizedName>Seni Mideye İndireceğim!!</LocalizedName>
+      <Behaviour ID="0">[İsabette] Hedefi yut</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902304">
+      <LocalizedName>Kurt! Kurt!</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902311">
+      <LocalizedName>Acımasız Pençeler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902312">
+      <LocalizedName>Vahşi Dişler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902313">
+      <LocalizedName>Kanlı Av</LocalizedName>
+      <Behaviour ID="2">[İsabette] 10 HP iyileş</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902314">
+      <LocalizedName>Pusu</LocalizedName>
+      <Behaviour ID="0">[İsabette] 6 HP iyileş</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902315">
+      <LocalizedName>Uluma</LocalizedName>
+      <Behaviour ID="0">[İsabette] 10 Stagger hasarı ver</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="902501">
+      <LocalizedName>Mutluluk İçin</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902502">
+      <LocalizedName>Parıltılı Darbe</LocalizedName>
+      <Behaviour ID="0">[Clash Kazanıldığında] Hedefin tüm zarlarını yok et; [İsabette] Sonraki Sahne 2 Disarm ve Bind uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902503">
+      <LocalizedName>Zafer Sarhoşluğu</LocalizedName>
+      <Behaviour ID="0">[Clash Kazanıldığında] Rakibin sonraki zarının Gücünü 2 azalt</Behaviour>
+      <Behaviour ID="1">[Clash Kazanıldığında] Rakibin sonraki zarını yok et</Behaviour>
+      <Behaviour ID="2">[İsabette] Sonraki Sahne 2 Strength kazan</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902504">
+      <LocalizedName>Ezici Parıltı</LocalizedName>
+      <Behaviour ID="0">[Clash Kazanıldığında] Sonraki zar +2 Güç kazanır</Behaviour>
+      <Behaviour ID="1">[İsabette] Sonraki Sahne hedefin bir Hız zarını kır, 2 Feeble uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902505">
+      <LocalizedName>Altın Yol</LocalizedName>
+      <Behaviour ID="0">[İsabette] Hedefi Stagger et</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902511">
+      <LocalizedName>Açlık</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902512">
+      <LocalizedName>Doymazlık</LocalizedName>
+      <Behaviour ID="0">[Clash Kazanıldığında] Hedefin tüm zarlarını yok et; [İsabette] Bu Sahne 5 Fragile uygula</Behaviour>
+      <Behaviour ID="1">[İsabette] 7 HP iyileş, 3 Bleed uygula</Behaviour>
+      <Behaviour ID="2">[İsabette] 7 HP iyileş, 3 Bleed uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902513">
+      <LocalizedName>Tüketen Arzu</LocalizedName>
+      <Behaviour ID="0">[Clash Kaybedildiğinde] Son zar +2 Güç kazanır</Behaviour>
+      <Behaviour ID="1">[Clash Kaybedildiğinde] Son zar +2 Güç kazanır</Behaviour>
+      <Behaviour ID="2">[İsabette] 12 HP iyileş, 5 Bleed uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902514">
+      <LocalizedName>Saplantı</LocalizedName>
+      <Behaviour ID="0">[Clash Kaybedildiğinde] Sonraki zar +2 Güç kazanır</Behaviour>
+      <Behaviour ID="1">[İsabette] 7 Bleed uygula, sonraki Sahne 2 Strength kazan</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902515">
+      <LocalizedName>Kralın Yolu</LocalizedName>
+      <Behaviour ID="2">[İsabette] Hedefi anında öldür ve 25 HP iyileş</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902522">
+      <LocalizedName>Mutluluk Parçası</LocalizedName>
+      <Ability>Görkemli Mutluluk yok edildiğinde kazanılır, yalnızca bu Sahne kullanılabilir.</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902523">
+      <LocalizedName>Mutluluk Parçası</LocalizedName>
+      <Ability>Görkemli Mutluluk yok edildiğinde kazanılır, yalnızca bu Sahne kullanılabilir.</Ability>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="902411">
+      <LocalizedName>İşte Bir Hediye~</LocalizedName>
+      <Behaviour ID="0">[İsabette] Hedefin eline bir 'Hediye' kopyası ekle</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902412">
+      <LocalizedName>İncinme!</LocalizedName>
+      <Ability>[Kullanıldığında] En düşük HP'ye sahip müttefik 10 HP iyileşir</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902413">
+      <LocalizedName>Hadi Eğlenelim!</LocalizedName>
+      <Ability>[Kullanıldığında] Rastgele 2 müttefike 1 Strength ve 3 Protection ver</Ability>
+    </BattleCardDesc>
+  <BattleCardDesc ID="902414">
+    <LocalizedName>Bu Bir Hediye~</LocalizedName>
+    <Behaviour ID="0">[İsabette] Hedefin eline bir 'Hediye' kopyası ekle</Behaviour>
+  </BattleCardDesc>
+    <BattleCardDesc ID="902421">
+      <LocalizedName>H..e..d..i..y..e</LocalizedName>
+      <Behaviour ID="0">[İsabette] Hedefin eline bir 'Hediye' kopyası ekle</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902422">
+      <LocalizedName>A.l..B.u..n.u..</LocalizedName>
+      <Behaviour ID="0">[İsabette] Hedefin eline bir 'Hediye' kopyası ekle</Behaviour>
+      <Behaviour ID="1">[İsabette] Hedefin eline bir 'Hediye' kopyası ekle</Behaviour>
+      <Behaviour ID="2">[İsabette] Hedefin eline bir 'Hediye' kopyası ekle</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902423">
+      <LocalizedName>P..at..l..a..</LocalizedName>
+      <Ability>Kullanıcı bu Page'i kullandıktan sonra ölür</Ability>
+      <Behaviour ID="0">[İsabet Anında] Hedefin eline üç kopya 'Hediye' ekler</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902431">
+      <LocalizedName>#$@!#*#$@</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902432">
+      <LocalizedName>!?$%@!?!!</LocalizedName>
+      <Behaviour ID="0">[İsabet Anında] Bu Sahne 3 Fragile uygular</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902433">
+      <LocalizedName>Hediye Al</LocalizedName>
+      <Behaviour ID="1">[Clash Kazanıldığında] Sonraki zar +2 Güç kazanır</Behaviour>
+      <Behaviour ID="2">[İsabet Anında] Hedefin elinden bir kopya 'Hediye' tüketir</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902451">
+      <LocalizedName>Hediye</LocalizedName>
+      <Ability>2 Sahne sonra patlayarak 15 hasar verir ve 1 'Küt-küt' uygular. 3 yığın 'Küt-küt' birikirse Librarian ölür.</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902452">
+      <LocalizedName>Hediye</LocalizedName>
+      <Ability>2 Sahne sonra patlayarak 15 hasar verir ve 1 'Küt-küt' uygular. 3 yığın 'Küt-küt' birikirse Librarian ölür.</Ability>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="902601">
+      <LocalizedName>Tam Çiçeklenme</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Anında] Sonraki Sahne 1 Aroma uygular</Behaviour>
+      <Behaviour ID="1">[İsabet Anında] Sonraki Sahne 1 Aroma uygular</Behaviour>
+      <Behaviour ID="2">[İsabet Anında] Sonraki Sahne 1 Aroma uygular</Behaviour>
+      <Behaviour ID="3">[İsabet Anında] Sonraki Sahne 1 Aroma uygular</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902602">
+      <LocalizedName>Baharın Doğuşu</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Anında] Sonraki Sahne tüm müttefiklere 2 Strength verir</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902603">
+      <LocalizedName>Güzün Geçişi</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kazanıldığında] Hedefe 6 Stagger hasarı verir; 6 HP yeniler</Behaviour>
+      <Behaviour ID="1">[Clash Kazanıldığında] Hedefe 6 Stagger hasarı verir; 6 HP yeniler</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902604">
+      <LocalizedName>Kışın Başlangıcı</LocalizedName>
+      <Ability>[Kullanıldığında] Sonraki Sahne Defne Çelengi verir</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902605">
+      <LocalizedName>Görkemli Son</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902611">
+      <LocalizedName>Çiçek Yığını</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Anında] Sonraki Sahne 1 Aroma uygular</Behaviour>
+      <Behaviour ID="2">[İsabet Anında] Sonraki Sahne 1 Aroma uygular</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902612">
+      <LocalizedName>Kalpteki Çatlak</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[İsabet Anında] Hedefin Stagger hasar dirençleri sonraki Sahne için "Ölümcül" olarak değişir</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902613">
+      <LocalizedName>Saran Umutsuzluk</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Anında] Hedefi sonraki Sahne için hareketsiz bırakır</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="902701">
+      <LocalizedName>Göz Kamaştır</LocalizedName>
+      <Ability>[Kullanıldığında] Hedef sonraki Sahne Büyülenmiş olur</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902702">
+      <LocalizedName>Kurtuluş</LocalizedName>
+      <Ability>'Ninni' ile Clash yaparken zarlar Güç kaybeder.</Ability>
+      <Behaviour ID="0">[İsabet Anında] Hedef Büyülenmiş ise onu anında öldürür</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902703">
+      <LocalizedName>Devriye</LocalizedName>
+      <Ability>'Ninni' ile Clash yaparken zarlar Güç kaybeder.</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902704">
+      <LocalizedName>Göze Saplama</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Anında] Sonraki Sahne 4 Bind uygular</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902705">
+      <LocalizedName>Gagala</LocalizedName>
+      <Ability>Daha düşük Hıza sahip hedeflere karşı +3 Güç kazanır</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902706">
+      <LocalizedName>Yoğun Bakış</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[İsabet Anında] Hedefi sonraki Sahne bu karaktere saldırmaya zorlar (Hedef Büyülenmiş değilse)</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902707">
+      <LocalizedName>Sakar Koşu</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kaybedildiğinde] Sonraki Sahne 2 Bind kazanır</Behaviour>
+      <Behaviour ID="1">[Clash Kaybedildiğinde] Sonraki Sahne 2 Bind kazanır</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902708">
+      <LocalizedName>Gözü Kamaşmış</LocalizedName>
+      <Ability>Big Bird'ü hedefler</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902709">
+      <LocalizedName>Kuş Kafesi</LocalizedName>
+      <Ability>Page etkisi yalnızca Librarian'ları hedefler/onlara uygulanır</Ability>
+      <Behaviour ID="0">[İsabet Anında] Hedefin bir Hız zarını kırar ve hedefi sonraki Sahne hareketsiz bırakır</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902710">
+      <LocalizedName>Ninni</LocalizedName>
+      <Ability>[Kullanıldığında] Big Bird'e karşı kullanılırsa sonraki Sahne uykuya dalar ve Stagger durumuna geçer</Ability>
+    </BattleCardDesc>
+
+
+    <BattleCardDesc ID="980101">
+      <LocalizedName>Delici Bakış</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="980102">
+      <LocalizedName>Cılız Kanatlar</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="980103">
+      <LocalizedName>Kanlı Kanatlar</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="980104">
+      <LocalizedName>Kendi Cennetin</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Anında] [İsabet Anında] Bu Sahne 3 Fragile uygular</Behaviour>
+      <Behaviour ID="1">[İsabet Anında] Verilen hasar kadar HP yeniler</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980111">
+      <LocalizedName>Kemikli Dikenler</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="980112">
+      <LocalizedName>Kızıl Sivri Uçlar</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="980113">
+      <LocalizedName>Uzanan Dikenler</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="902901">
+      <LocalizedName>Buz Kıymıkları</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="902902">
+      <LocalizedName>İlk Öpücük</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] 3 Chill uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902903">
+      <LocalizedName>İkinci Öpücük</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] 1 Chill uygula</Behaviour>
+      <Behaviour ID="1">[İsabet Halinde] 1 Chill uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902904">
+      <LocalizedName>Dondurucu Bakış</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kazanıldığında] Bir sonraki Sahne 2 Strength kazan</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902905">
+      <LocalizedName>Üçüncü Öpücük</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] 1 Chill uygula</Behaviour>
+      <Behaviour ID="1">[Clash Kazanıldığında] 2 Chill uygula</Behaviour>
+      <Behaviour ID="2">[İsabet Halinde] Hedefin Chill değeri kadar bonus hasar ver</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902906">
+      <LocalizedName>Kar Fırtınası</LocalizedName>
+      <Behaviour ID="0">[İsabet Halinde] 3 Chill uygula</Behaviour>
+      <Behaviour ID="1">[İsabet Halinde] 3 Chill uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902911">
+      <LocalizedName>Kristalleşme</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kaybedildiğinde] Kendine 4 hasar ver</Behaviour>
+      <Behaviour ID="1">[Clash Kaybedildiğinde] Kendine 4 hasar ver</Behaviour>
+      <Behaviour ID="2">[Clash Kaybedildiğinde] Kendine 4 hasar ver</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902912">
+      <LocalizedName>Dondurucu Soğuk</LocalizedName>
+      <Ability />
+      
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="960301">
+      <LocalizedName>Yut</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] 7 HP yenile</Behaviour>
+      <Behaviour ID="1">[İsabet Halinde] 7 HP yenile</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960302">
+      <LocalizedName>Korkunç Çığlık</LocalizedName>
+      <Behaviour ID="0">[İsabet Halinde] Hedefe 4 Stagger hasarı ver</Behaviour>
+      <Behaviour ID="1">[İsabet Halinde] Hedefe 8 Stagger hasarı ver</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960303">
+      <LocalizedName>Kusma</LocalizedName>
+      <Behaviour ID="0">[İsabet Halinde] Bu Sahne 5 Fragile, 3 Feeble ve 3 Disarm uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960304">
+      <LocalizedName>Devrilme</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] Hedefe 10 Stagger hasarı ver ve 'Stagger Resist Düşüşü' uygula; 20 HP yenile</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960311">
+      <LocalizedName>Acılı Feryat</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] Hedefe 2 Stagger hasarı ver</Behaviour>
+      <Behaviour ID="1">[İsabet Halinde] Hedefe 2 Stagger hasarı ver</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="970321">
+      <LocalizedName>Hadi Gidelim, Birlikte…</LocalizedName>
+      <Ability>[Kullanımda] Bir sonraki Sahne iki Librarian'a 'Sarı Tuğlalı Yol' uygula</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970322">
+      <LocalizedName>Arkadaşlar! Eve Gidelim~!</LocalizedName>
+      <Ability>Yönlendirilemez</Ability>
+      <Behaviour ID="0">[İsabet Halinde] Hedefi Stagger durumuna sok. Saldırı 'Ev'e isabet ederse savaş kaybedilir</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970323">
+      <LocalizedName>Seni… Kötü Büyücü!</LocalizedName>
+      <Ability>Herhangi bir Librarian isabet alırsa, bir sonraki Sahne 'Ev' ortaya çıkar. Aksi halde kullanıcı bir sonraki Sahne Stagger durumuna girer ve 'Ev' ondan sonraki Sahne ortaya çıkar.</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970324">
+      <LocalizedName>Ebelemece!</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="970331">
+      <LocalizedName>Hırrr!</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="970332">
+      <LocalizedName>Raavr!</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="970333">
+      <LocalizedName>Grrr…</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="970334">
+      <LocalizedName>Teyakkuz</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] Bu Sahne 2 Fragile uygula</Behaviour>
+      <Behaviour ID="1">[İsabet Halinde] Bu Sahne 3 Fragile uygula</Behaviour>
+      <Behaviour ID="2">[İsabet Halinde] Bu Sahne 4 Fragile uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970335">
+      <LocalizedName>Kedi Gibi Ürkek</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kaybedildiğinde] Kendine 10 Stagger hasarı ver</Behaviour>
+      <Behaviour ID="1">[Clash Kaybedildiğinde] Kendine 10 Stagger hasarı ver</Behaviour>
+      <Behaviour ID="2">[Clash Kaybedildiğinde] Kendine 10 Stagger hasarı ver</Behaviour>
+    </BattleCardDesc>
+    
+     <BattleCardDesc ID="950411">
+      <LocalizedName>Grrhrrr!</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] Hedefe 1 Erosion uygula</Behaviour>
+      <Behaviour ID="1">[İsabet Halinde] Hedefe 1 Erosion uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950412">
+      <LocalizedName>AAAHH!!</LocalizedName>
+      <Ability>[Kullanımda] Kendine 10 hasar ver; bir sonraki Sahne 2 Strength kazan</Ability>
+      <Behaviour ID="0">[İsabet Halinde] Hedefe 2 Erosion uygula</Behaviour>
+      <Behaviour ID="1">[İsabet Halinde] Hedefe 2 Erosion uygula</Behaviour>
+      <Behaviour ID="2">[İsabet Halinde] Hedefe 1 Erosion uygula</Behaviour>
+    </BattleCardDesc>
+   <BattleCardDesc ID="950413">
+      <LocalizedName>Aaah!</LocalizedName>
+      <Ability />
+     <Behaviour ID="0">[İsabet Halinde] Hedefe 1 Erosion uygula</Behaviour>
+     <Behaviour ID="1">[İsabet Halinde] Hedefe 1 Erosion uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950414">
+      <LocalizedName>KÖTÜLÜĞÜN VÜCUT BULMUŞ HALLERİ!!!!</LocalizedName>
+      <Behaviour ID="0">[İsabet Halinde] Hedefe 2 Erosion uygula</Behaviour>
+      <Behaviour ID="1">[İsabet Halinde] Hedefe 2 Erosion uygula</Behaviour>
+      <Behaviour ID="2">[İsabette] Hedefe 6 Erozyon uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950421">
+      <LocalizedName>Kıpırdama</LocalizedName>
+      <Ability>[Kullanıldığında] Keşişin Asaları 8 HP ve Stagger Resist yeniler</Ability>
+      <Behaviour ID="1">[İsabette] 8 Stagger hasarı ver</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950422">
+      <LocalizedName>Huhuhu…</LocalizedName>
+      <Ability>[Kullanıldığında] Sonraki Sahne rastgele iki Keşişin Asası'na 2 Strength ve Endurance ver</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950423">
+      <LocalizedName>Lütfen Yol Verin</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="950424">
+      <LocalizedName>Sevgili Yoldaş…!</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabette] Hedefi Stagger'la ve ona 1 'Baston' uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950425">
+      <LocalizedName>Düşeceksin…!</LocalizedName>
+      <Ability>Hedefin Baston değerinin 3 katı kadar Güç kazan</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950426">
+      <LocalizedName>Kalkın, Hizmetkarlar!</LocalizedName>
+      <Ability>[Kullanıldığında] Sonraki Sahne üç Keşişin Asası çağır</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950431">
+      <LocalizedName>Çatırtı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="950432">
+      <LocalizedName>Kıtırtı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+
+  <BattleCardDesc ID="990201">
+    <LocalizedName>Kaçınılmaz Son</LocalizedName>
+    <Behaviour ID="0">Bu zar, hedefin Maks. HP'sinin %(Zar değeri x 2) kadarı hasar verir (Dirençleri yok sayar)</Behaviour>
+    <Behaviour ID="1">Bu zar, hedefin Maks. HP'sinin %(Zar değeri x 2) kadarı hasar verir (Dirençleri yok sayar)</Behaviour>
+    <Behaviour ID="2">Bu zar, hedefin Maks. HP'sinin %(Zar değeri x 2) kadarı hasar verir (Dirençleri yok sayar)</Behaviour>
+  </BattleCardDesc>
+  <BattleCardDesc ID="990202">
+    <LocalizedName>Zamanın Geri Tepmesi</LocalizedName>
+  </BattleCardDesc>
+  <BattleCardDesc ID="990203">
+    <LocalizedName>Saatlerin Tufanı</LocalizedName>
+  </BattleCardDesc>
+  <BattleCardDesc ID="990204">
+    <LocalizedName>Sessizlik</LocalizedName>
+    <Ability>[Kullanıldığında] Sonraki Sahne tüm Librarian'lar Maks. HP'lerinin %25'ini kaybeder; sonraki Sahne için süre sınırını kaldır</Ability>
+  </BattleCardDesc>
+
+
+  <BattleCardDesc ID="980211">
+    <LocalizedName>Gagalama</LocalizedName>
+  </BattleCardDesc>
+  <BattleCardDesc ID="980212">
+    <LocalizedName>Ceza!</LocalizedName>
+  </BattleCardDesc>
+  <BattleCardDesc ID="980221">
+    <LocalizedName>Şaplak</LocalizedName>
+    <Behaviour ID="0">[İsabette] Hedefin Page'indeki tüm zarları kır ve hedefi Stagger'la</Behaviour>
+  </BattleCardDesc>
+  <BattleCardDesc ID="980222">
+    <LocalizedName>Çınlama</LocalizedName>
+    <Behaviour ID="0">[İsabette] Sonraki Sahne 1 Paralysis ve Bind uygula</Behaviour>
+    <Behaviour ID="1">[İsabette] Sonraki Sahne 1 Paralysis ve Bind uygula</Behaviour>
+    <Behaviour ID="2">[İsabette] Sonraki Sahne 1 Paralysis ve Bind uygula</Behaviour>
+  </BattleCardDesc>
+  <BattleCardDesc ID="980223">
+    <LocalizedName>Guguk</LocalizedName>
+  </BattleCardDesc>
+  <BattleCardDesc ID="980224">
+    <LocalizedName>Orman Bekçisinin Kilidi</LocalizedName>
+    <Ability>'Ceza!' ile Clash yapıldığında bir zincir kırılır</Ability>
+  </BattleCardDesc>
+    
+  <BattleCardDesc ID="980311">
+    <LocalizedName>Yargı</LocalizedName>
+    <Ability>[Kullanıldığında] Hedefte 5+ Günah varsa hedefi anında öldür</Ability>
+    <Behaviour ID="0">[İsabette] Diğer tüm karakterler Maks. HP'lerinin %20'si kadar hasar alır</Behaviour>
+  </BattleCardDesc>
+  <BattleCardDesc ID="980312">
+    <LocalizedName>Dinmeyen Yargı</LocalizedName>
+    <Ability>[Kullanıldığında] 3+ Günah'a sahip hedefler anında öldürülür</Ability>
+    <Behaviour ID="0">Bu zar, hedefin Maks. HP'sinin %(Zar değeri x 2) kadarı hasar verir (Dirençleri yok sayar)</Behaviour>
+    </BattleCardDesc>   
+   <BattleCardDesc ID="980313">
+    <LocalizedName>Dik Bakış</LocalizedName>
+  </BattleCardDesc>
+  <BattleCardDesc ID="980321">
+    <LocalizedName>Korku Dolu Çırpınış</LocalizedName>
+  </BattleCardDesc>  
+  <BattleCardDesc ID="980322">
+    <LocalizedName>Delici Çığlık</LocalizedName>
+    <Behaviour ID="0">[İsabette] 5 Stagger hasarı ver</Behaviour>
+    <Behaviour ID="1">[İsabette] 5 Stagger hasarı ver</Behaviour>
+  </BattleCardDesc> 
+
+	
+  <BattleCardDesc ID="960411">
+    <LocalizedName>Asil İstirahat</LocalizedName>
+    <Ability>[Kullanıldığında] Sahada hiç Kızıl Yarasa yoksa sonraki Sahne bir tane çağır</Ability>
+    <Behaviour ID="0">[Saldırıya Uğramadığında] 5 HP yenile</Behaviour>
+	  <Behaviour ID="1">[Saldırıya Uğramadığında] 5 HP yenile</Behaviour>
+  </BattleCardDesc>
+  <BattleCardDesc ID="960412">
+    <LocalizedName>Zarif Akşam Yemeği</LocalizedName>
+    <Ability>[Kullanıldığında] Sonraki Sahne 1 Kan kazan</Ability>
+    <Behaviour ID="0">[İsabette] Sonraki Sahne 1 Kan kazan</Behaviour>
+    <Behaviour ID="1">[İsabette] Sonraki Sahne 1 Kan kazan</Behaviour>
+  </BattleCardDesc>   
+   <BattleCardDesc ID="960413">
+    <LocalizedName>Kızıl Ziyafet</LocalizedName>
+	<Ability>[Kullanıldığında] Sonraki Sahne diğer 2 müttefike 3 Protection ve Haste ver</Ability>
+    <Behaviour ID="1">[Clash Kazanıldığında] Rakibin bir sonraki zarının Gücünü 1 azalt</Behaviour>
+    <Behaviour ID="2">[İsabette] Sonraki Sahne 1 Kan kazan</Behaviour>
+  </BattleCardDesc>
+   <BattleCardDesc ID="960414">
+    <LocalizedName>Susuzluk</LocalizedName>
+	<Ability>[Kullanıldığında] Sonraki Sahne 2 Kan kazan</Ability>
+	<Behaviour ID="0">[İsabette] Hedefin Page'indeki tüm zarları yok et</Behaviour>
+	<Behaviour ID="1">[İsabette] 10 HP yenile; sonraki Sahne 2 Kan kazan</Behaviour>
+    <Behaviour ID="2">[İsabette] 10 HP yenile; sonraki Sahne 2 Kan kazan</Behaviour>
+  </BattleCardDesc>
+   <BattleCardDesc ID="960415">
+    <LocalizedName>Kan Şöleni</LocalizedName>
+    <Ability>[Kullanıldığında] Sonraki Sahne 5 Kan kaybet</Ability>
+	<Behaviour ID="0">[İsabette] Hedefe 'Su Korkusu' uygula ve tüm müttefiklerin HP'sini (7 + vurulan hedef sayısı) kadar yenile</Behaviour>
+  </BattleCardDesc>
+  <BattleCardDesc ID="960431">
+    <LocalizedName>Yaklaşan Varlık</LocalizedName>
+    <Behaviour ID="0">[Clash Kazanıldığında] 1 Feeble uygular</Behaviour>
+    <Behaviour ID="1">[Clash Kazanıldığında] 1 Feeble uygular</Behaviour>
+  </BattleCardDesc>  
+  <BattleCardDesc ID="960432">
+    <LocalizedName>Acımasız Hareket</LocalizedName>
+    <Ability>[Kullanıldığında] Sonraki Sahne 1 Blood kaybeder</Ability>
+    <Behaviour ID="0">[İsabet Halinde] Sonraki Sahne 1 Blood kazanır</Behaviour>
+    <Behaviour ID="1">[İsabet Halinde] Sonraki Sahne 1 Blood kazanır</Behaviour>
+  </BattleCardDesc>    
+  <BattleCardDesc ID="960433">
+    <LocalizedName>Şiddetli Hareket</LocalizedName>
+    <Ability>[Kullanıldığında] Sonraki Sahne 2 Blood kaybeder</Ability>
+    <Behaviour ID="0">[Clash Kazanıldığında] Rakibin sonraki zarının Gücünü 1 azaltır</Behaviour>
+    <Behaviour ID="1">[Clash Kazanıldığında] Rakibin sonraki zarının Gücünü 1 azaltır</Behaviour>
+    <Behaviour ID="2">[İsabet Halinde] 5 HP yeniler; Sonraki Sahne 3 Blood kazanır; 8 Fragile uygular</Behaviour>
+  </BattleCardDesc>    
+  <BattleCardDesc ID="960434">
+    <LocalizedName>Dayanılmaz Kuraklık</LocalizedName>
+    <Behaviour ID="0">[İsabet Halinde] Hedefin sayfasındaki tüm zarları yok eder</Behaviour>
+    <Behaviour ID="1">[İsabet Halinde] 8 HP yeniler; Sonraki Sahne 2 Blood kazanır</Behaviour>
+    <Behaviour ID="2">[İsabet Halinde] 8 HP yeniler; Sonraki Sahne 2 Blood kazanır</Behaviour>
+  </BattleCardDesc>  
+  <BattleCardDesc ID="960435">
+    <LocalizedName>Kan Şehveti</LocalizedName>
+    <Ability>[Kullanıldığında] Tüm müttefikler sonraki Sahne 1 Strength kazanır</Ability>
+    <Behaviour ID="0">[İsabet Halinde] 'Su Korkusu' uygular; sonraki Sahne 2 Feeble ve Fragile uygular</Behaviour>
+  </BattleCardDesc>  
+ <BattleCardDesc ID="960421">
+    <LocalizedName>Kan Emici</LocalizedName>
+    <Ability>Hız 5 veya daha yüksekse, bu sayfadaki tüm zarlar +2 Güç kazanır</Ability>
+	<Behaviour ID="2">[İsabet Halinde] Sonraki Sahne 1 Blood kazanır; 2 Bleed uygular</Behaviour>
+  </BattleCardDesc>  
+  <BattleCardDesc ID="960422">
+    <LocalizedName>Batan Dişler</LocalizedName>
+    <Ability>Hız 5 veya daha yüksekse, bu sayfadaki tüm zarlar +2 Güç kazanır</Ability>
+	<Behaviour ID="0">[İsabet Halinde] 2 Bleed uygular</Behaviour>
+	<Behaviour ID="1">[İsabet Halinde] 2 Bleed uygular</Behaviour>
+  </BattleCardDesc>    
+  <BattleCardDesc ID="960423">
+    <LocalizedName>Açgözlü Susuzluk</LocalizedName>
+    <Ability>Hız 5 veya daha yüksekse, bu sayfadaki tüm zarlar +2 Güç kazanır</Ability>
+	<Behaviour ID="1">[İsabet Halinde] 5 HP yeniler; Sonraki Sahne 3 Blood kazanır; 4 Fragile uygular</Behaviour>
+  </BattleCardDesc>
+
+    <BattleCardDesc ID="970411">
+      <LocalizedName>Yaşam Tozu</LocalizedName>
+      <Ability>[Kullanıldığında] Sonraki Sahne tüm 'Jack'leri uyandırır</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970412">
+      <LocalizedName>Solan Anılar</LocalizedName>
+      <Ability>[Kullanıldığında] Hedefe 'Unutuş' uygular</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970413">
+      <LocalizedName>Ezme</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[İsabet Halinde] Sonraki sahne 3 Paralysis ve Bind uygular</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970414">
+      <LocalizedName>Engelleme</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970415">
+      <LocalizedName>Yoksunların Izdırabı</LocalizedName>
+      <Behaviour ID="0">[İsabet Halinde] Bu Sahne 2 Feeble uygular</Behaviour>
+      <Behaviour ID="1">[İsabet Halinde] Bu Sahne 1 Feeble uygular</Behaviour>
+      <Behaviour ID="2">[İsabet Halinde] Bu Sahne 1 Feeble uygular</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970416">
+      <LocalizedName>Yoksunların Kederi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970421">
+      <LocalizedName>?!?!</LocalizedName>
+      <Ability>Hiçbir şey hatırlayamıyorum!</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970422">
+      <LocalizedName>Unutuş</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="990311">
+      <LocalizedName>Bir Yıldızın Sesi</LocalizedName>
+      <Ability>[Kullanıldığında] Tüm müttefikler 10 Stagger Resist yeniler</Ability>
+      <Behaviour ID="0">[İsabet Halinde] Hedefin Stagger dirençlerini sonraki Sahne için "Ölümcül" olarak değiştirir</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="990321">
+      <LocalizedName>Yıldız İçin…</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="990322">
+      <LocalizedName>İnancımız Asla Yanılmaz</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[İsabet Halinde] Sonraki Sahne 3 Paralysis uygular</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="990323">
+      <LocalizedName>Hepimiz Günahkârız</LocalizedName>
+      <Ability />
+       <Behaviour ID="2">[Clash Kazanıldığında] 5 Stagger Resist yeniler</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="990324">
+      <LocalizedName>Yıldızın Sesini Duyun!</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] 3 Stagger hasarı verir</Behaviour>
+      <Behaviour ID="1">[İsabet Halinde] 3 Stagger hasarı verir</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="990325">
+      <LocalizedName>Yakında Yıldızlar Olarak Buluşacağız!!!</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] Bu karakter ölür. Hedefin Stagger dirençlerini sonraki Sahne için "Ölümcül" olarak değiştirir</Behaviour>
+    </BattleCardDesc>
+  </cardDescList>
+</BattleCardDescRoot>

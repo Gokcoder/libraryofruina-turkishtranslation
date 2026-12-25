@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Full-Stop Office</GroupName>
+  <Character ID="Liwei">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Fazla gerilmeyin, ilerliyoruz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Arkadan beni koruyun. Önden gidiyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Iskalamayacağım… Peşinizden hızla geleceğim.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Kazansak bile bizi bırakacak mı… Blue Reverberation’ın neyin peşinde olduğuna dair hiçbir fikrim yok.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Haklı bir zafer. Herkes iyi mi?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Görünüşe göre hafife alınan benmişim…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Henüz değil… Henüz düşmek istemiyorum!</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Şimdi ne olacak?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Tetikte olun! Bu iş henüz bitmedi.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Durmamız gereken yer… burası mı?</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Amatör bunlar. Tahmin yürütmeme bile gerek kalmadı.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Hedefin etkisiz hale getirildiği doğrulandı. Sıradakine geçiyorum.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Sezgi her şeyi değiştirebilir.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Tamaki">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Endişelenmeyin ve savaşa odaklanın. Onları ben hallederim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Madem buraya kadar geldik, işler bir şekilde yoluna girer, değil mi?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Dikkatli olmak iyidir ama tetiği çekerken tereddüt etmemelisin.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bu kadarcık ateş gücüyle bizi durdurabileceğinizi mi sandınız?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Böyle bir silah doğru durumda işe yarayabiliyor.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Saçmalamayın! Henüz işim bitmedi…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Artık dayanamıyorum… Üzgünüm.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Berbat bir durum. Bu belaya bulaşmamızı hiç istememiştim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Keşke daha dikkatli nişan alsaydım…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Düzenimizin bozulmasına izin veremeyiz…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Sorunsuz ilerliyoruz. Odağımızı koruyalım.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Temiz bir bitirişti.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Suçlayabileceğin tek şey kendi yeteneklerin.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Stephan">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">İşte yine korkutucu bir dövüş daha…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bu aptalca maceraya ne diye atılıyoruz ki?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Mermim de neredeyse bitti… Kazanmamızın imkanı yok.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Tırnak yedirten bir deneyimdi. Kazandığımıza sevinmeli miyim…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Geri döndüğümüzde bizi yine de Blue Reverb karşılamayacak mı?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Hiç adil değil… Buraya kendi isteğimle gelmedim!</BattleDialog>
+      <BattleDialog ID="DEATH_1">O lanet olası mavi pislik hepimizi mahvetti…!</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Artık dayanabileceğimizden emin değilim… Devam etmemiz gerektiğine emin misin?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Aklımı kaçırmak üzereyim. Şurada bırakalım gitsin.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Lanet olsun… Çıkarın beni bu delilikten.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Daha dikkatli olmalıydın.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Geriye sadece birkaç tane kaldı, değil mi…? Lütfen öyle olduğunu söyle…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Artık burada kalmak istemiyorum.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

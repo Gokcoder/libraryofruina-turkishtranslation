@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PassiveDescRoot>
+  <PassiveDesc ID="1303011">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1303012">
+    <Name>Sert ve Hazır</Name>
+    <Desc>HP %30'un altına düşmez. HP %40 veya daha altına düşerse bir sonraki aşamaya geçer.</Desc>
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="1303013">
+    <Name>Ziyafet ve Öfke</Name>
+    <Desc>Aşama başladığında tüm Taze Etleri yen ve Etlerin sahip olduğu miktara göre HP yenile. Ayrıca 1 Strength kazan.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1303014">
+    <Name>Yenileyici Hücreler</Name>
+    <Desc>Perdenin başında 20 Resilience kazan. Her 5 Sahnede bir üzerindeki tüm olumsuz durumları temizle ve 10 Resilience kazan.</Desc>
+  </PassiveDesc>
+   <PassiveDesc ID="1303015">
+    <Name>Köpekbalığı Derisi</Name>
+    <Desc>Her Sahne 3 Protection kazan. Bleed etkisindeyken saldırılardan +3 ek hasar al.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1303016">
+    <Name>Durdurulamaz Vahşet</Name>
+    <Desc>Stagger edilemez. Stagger Resist 0'a düştüğünde bunun yerine 100 HP kaybeder ve sonraki Sahne 1 Strength kazanır.</Desc>
+  </PassiveDesc>
+
+   
+  <PassiveDesc ID="1403011">
+    <Name>Parlak Pullu Şövalye</Name>
+    <Desc>Hayattayken diğer tüm müttefikler 1 Protection ve Stagger Protection kazanır.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1403012">
+    <Name>Garde Perdue</Name> 
+    <Desc>Öldüğünde sonraki Sahne tüm müttefiklere 5 Fragile uygulanır.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1403013">
+    <Name>Yaraya Tuz Basmak</Name>
+    <Desc>Hedefte 5 veya daha fazla Bleed varsa, bu karakterin çarpışmada oynadığı ilk zar isabette 1 Fragile uygular.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1403014">
+    <Name>Deri Yenilenmesi</Name>
+    <Desc>Karakter bir Sahne boyunca hiçbir saldırıdan isabet almadıysa 10 HP yeniler ve 1 Strength kazanır.</Desc>
+  </PassiveDesc>
+
+</PassiveDescRoot>

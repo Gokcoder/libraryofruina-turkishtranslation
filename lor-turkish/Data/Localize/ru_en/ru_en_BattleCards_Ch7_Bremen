@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardDescRoot>
+  <cardDescList>
+    <BattleCardDesc ID="703411">
+      <LocalizedName>Hav HAV HAV!!</LocalizedName>
+      <Ability>[Combat Start] Bu Sahne boyunca 2 Feeble uygula</Ability>
+      <Behaviour ID="2">[On Clash Win] Sonraki Sahne rastgele bir düşmana 1 Feeble uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703412">
+      <LocalizedName>Havhır! HAV~!!!</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[On Hit] Sonraki Sahne 2 Bind ve Disarm uygula</Behaviour>
+      <Behaviour ID="1">[On Hit] Sonraki Sahne 2 Bind ve Disarm uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703413">
+      <LocalizedName>GUTGUTGUT!!!</LocalizedName>
+      <Ability>[Can Target Ally;][Combat Start] Hedef bir müttefikse, bu Sahne boyunca 2 Strength ver</Ability>
+      <Behaviour ID="0">[On Clash Win] Sonraki Sahne rastgele bir müttefike 1 Strength ver</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703414">
+      <LocalizedName>Üürüüü~!!!!</LocalizedName>
+      <Ability>[Combat Start] Tüm müttefiklere 1 Strength ver</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703415">
+      <LocalizedName>İİİİHİHİHH!!!</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[On Hit] Sonraki Sahne 'Tagged' ver</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703416">
+      <LocalizedName>İiiih~!!!</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[On Hit] Sonraki Sahne 1 Paralysis uygula</Behaviour>
+      <Behaviour ID="1">[On Hit] Sonraki Sahne 1 Paralysis uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703421">
+      <LocalizedName>Güçlü Tendon Akorları</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703422">
+      <LocalizedName>Ebedi Melodi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703423">
+      <LocalizedName>Müziğin Karanlık Tapınağı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703424">
+      <LocalizedName>Patlayıcı Tempo</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703425">
+      <LocalizedName>Trio</LocalizedName>
+      <Ability>[Combat Start] Rastgele bir müttefike 2 Strength, Endurance, Haste ve Protection ver; hedefe 2 Feeble, Disarm, Bind ve Fragile uygula</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703426">
+      <LocalizedName>Doruk Noktasında Koro</LocalizedName>
+      <Ability>[Combat Start] Sonraki Sahne elle belirlenen hedefe 10 Fragile ve 5 Paralysis uygula</Ability>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="707401">
+      <LocalizedName>Tehditkâr Gürültü</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707402">
+      <LocalizedName>Konçerto</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707403">
+      <LocalizedName>Hayalperest Ezgi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707404">
+      <LocalizedName>Müzik Terapisi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707405">
+      <LocalizedName>Wohlklang</LocalizedName>
+    </BattleCardDesc>
+  </cardDescList>
+</BattleCardDescRoot>

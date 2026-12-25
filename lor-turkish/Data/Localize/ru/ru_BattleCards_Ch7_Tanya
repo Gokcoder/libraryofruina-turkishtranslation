@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardDescRoot>
+  <cardDescList>
+    <BattleCardDesc ID="703601">
+      <LocalizedName>Yumruk Yumruğa</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703602">
+      <LocalizedName>Tekme ve Ezme</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703603">
+      <LocalizedName>Aşırı Hız</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703604">
+      <LocalizedName>Gözdağı</LocalizedName>
+    </BattleCardDesc>
+    
+    <BattleCardDesc ID="703611">
+      <LocalizedName>Kurt Akını</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703612"> 
+      <LocalizedName>Dayak</LocalizedName> 
+    </BattleCardDesc>
+  </cardDescList>
+</BattleCardDescRoot>

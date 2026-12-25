@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleEffectTextRoot>
+  <effectTextList>
+    <BattleEffectText ID="Jaeheon_PuppetThread">
+      <Name>Kukla İpleri</Name>
+      <Desc>Hız zarı +1. Ölünce 2 Sahne sonra dirilir. Bu durumun her bir yığını kaybedildiğinde karakter 8 hasar alır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Jaeheon_Mark">
+      <Name>Kırmızı İşaret</Name>
+      <Desc>Bir Sahne sürer. Kukla Angelica ve 'Kukla İpleri'nin eklediği fazladan Hız zarı tarafından hedeflenir.</Desc>
+    </BattleEffectText>
+  </effectTextList>
+</BattleEffectTextRoot>

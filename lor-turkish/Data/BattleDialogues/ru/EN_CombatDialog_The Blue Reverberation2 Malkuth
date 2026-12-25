@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>The Blue Reverberation2 Malkuth</GroupName>
+  <Character ID="M_P_Philip">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Artık konuşulacak bir şey kalmadı.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">…Sana karşı bir kinim yok.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Gördün mü? Tıpkı eski hâlim gibi.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Sadece geri dönüyorum…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH" />
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Benim aksime, sen hiç değişmemişsin.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Bir gün yanından ayrılacak olan şeye bağlanma…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="M_P_Malkuth">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Fazla gerilmeyin, her şeyi sakince adım adım halledin!</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Pek de tatmin edici bir zafer değildi.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Pes etmeyin arkadaşlar.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Sorun değil. Kendini suçlama.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bunu başarabiliriz… Bana güvenin!</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bu son direnişimiz… Sonuna kadar savaşacağız!</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Harika gidiyoruz!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Güzel… Böyle devam edelim!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Şimdilik rahat bir üstünlüğümüz var gibi görünüyor, değil mi?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="M_P_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Malkuth Hanım! Şimdi ne yapmalıyız…?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">İş bitti. …Toparlanıp geri dönme vakti.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Hayır… Daha faydalı olmalıyım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Korkmaya başlıyorum…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Dezavantajlı durumdayız. Kafamızı biraz daha çalıştıralım…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Onunla doğrudan yüzleşmek zorundayız…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">O meleksi heykelleri hâlâ duruyor.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bunu çabuk bitirmeliyiz…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Diğerleri iyi mi?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="M_P_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Çok değişmiş. Biz de öyle.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bu içimde buruk bir his bıraktı.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Kahretsin… Böyle olmaması gerekiyordu…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bu iş daha da tehlikeli bir hâl alacak… Daha dikkatli olmalıyız.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Onu hâlâ… kendi başımıza durdurabiliriz, değil mi?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bu Ensemble ve güçleri de neyin nesi böyle…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Kaybedecek vakit yok.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Onunla daha önce bir kez savaşmıştık…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">İşler oldukça yolunda gidiyor, öyle değil mi?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="M_P_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Sanırım artık onunla başa çıkmak eskisinden daha zor olacak…?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Ah… Hiç kolay bir dövüş değildi…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Yük olmak istemiyorum…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Sanırım buna farklı bir açıdan yaklaşmamız gerekiyor.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bu gidişle Floor'umuz…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Ne yapacağız… Ne yapacağız…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Şimdiye kadar gayet iyi gidiyorum!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Sadece gidişatı lehimize tutmaya devam etmeliyiz!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Hemen devamını getireceğim!</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="M_P_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Geçen seferkinden daha sakin görünüyor.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Gerçekten kazandık mı…?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Dayanmam… gerek…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Merak etmeyin, ben iyiyim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Üzgünüm. Arkanı kollamalıydım.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">…Gerisini bize bırak.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Pek de farklı görünmüyor…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Yine o heykeller…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Eğer Ensemble'daki herkes gerçekten bu kadar güçlüyse…</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

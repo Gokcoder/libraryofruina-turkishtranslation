@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardAbilityDescRoot>
+  
+  <BattleCardAbility ID="elieenalliespower2">
+    <Desc>[Kullanıldığında] Bir sonraki Sahnede müttefik Gear Worshipper'lara 2 Strength ver</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="elieenallieshp10">
+    <Desc>[Kullanıldığında] Müttefik Gear Worshipper'ların HP'sini 10 yenile</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="elieenalliesquickness2">
+    <Desc>[Kullanıldığında] Bir sonraki Sahnede müttefik Gear Worshipper'lara 2 Haste ver</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="eileen_Stun">
+    <Desc>[İsabet Ettiğinde] Bir sonraki Sahnede hedefi hareketsiz bırak</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="eileen_Text">
+  </BattleCardAbility>
+
+  
+  <BattleCardAbility ID="smokeSelf1">
+    <Desc>[Kullanıldığında] 1 Smoke kazan</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="smokeatkbyburnbuf">
+    <Desc>[İsabet Ettiğinde] Hedefte Burn varsa, hedefteki Smoke miktarı kadar Smoke uygula</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="smoke2addatk">
+    <Desc>[Kullanıldığında] Hedefte 5+ Smoke varsa, bu Page'deki Saldırı zarları '[İsabet Ettiğinde] 2 Smoke uygula' etkisini kazanır</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="dmgupbysmokebuf">
+    <Desc>[İsabet Ettiğinde] Hedefteki her Smoke yükü başına hasar 0.5 artar</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="strength2quickness2friendbytargetsmoke">
+    <Desc>[Kullanıldığında] Hedefte 5+ Smoke varsa, bir sonraki Sahnede rastgele bir müttefike 2 Haste ve Strength ver</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="smoke5atkandStun">
+    <Desc>[İsabet Ettiğinde] 5 Smoke uygula; bir sonraki Sahnede hedefi hareketsiz bırak</Desc>
+  </BattleCardAbility>
+ 
+</BattleCardAbilityDescRoot>

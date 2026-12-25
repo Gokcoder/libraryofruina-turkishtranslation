@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>The Carnival</GroupName>
+  <Character ID="Alpha">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Başlıyoruz? Zayıf görünmüyor. Dikkat?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Lezzetli görünüyor? Gerçi, insan değil.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Tadın Sweeper'lar kadar iğrenç mi?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Kitap yemek? Daha süslü ipek üretebilir?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Acele etmeli? Yerine getirilecek Prescript var.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Tadı pek iyi değildi.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Haddini aştın? İşin bitti.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Üzücü? Eski meslektaşımız öldü.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Henüz tehlikeli değil? Şimdilik iyi.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Saldırıları okuması kolaydı. Kolay mı?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Çabucak kurtulmalı. Baş belası olur?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Böyle ufak insanların beni alt etmesine izin vermeyeceğim.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Beta">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Fırsat şimdi. Saplayabilirim sanırım?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Güçlü görünüyor? Sorun olmaz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Tadın nasıl acaba? Sert ama lezzetli görünüyor.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Heyecanlı? Kazandık. Çok keyifli hissediyor?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Güçlüyüz?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Artık kumaş dokuyamıyor?</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Birimiz yenildi. Bir yol bulmalı?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bu gidişle kaybedeceğiz? Dikkatli ol.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Tedbirli olmalı? Başımız büyük belaya girebilir.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Yeni tür ipek üretmek için kitap yiyebilir miyiz?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Gücün gövdemde çizik bile bırakmaz?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Henüz bitmedi. Başa çıkacak kaç kişi daha var?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Gamma">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Zorbalık sevmez? Bütün gün sabit durup darbe alamam.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Yeni ipek için bunu yapmalı?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Gereksiz hareketi azalt. Zamana karşı yarış?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Ağır hasar almadık? Ama yorgun. Dinlenmek ister?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Geriye malları Index'e teslim etmek kaldı. Çabuk ol?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Olamaz? Bitmemiş işim var…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Kitaba dönüştü? Ölünce kitaba dönüşür.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Sorun yok. Dikkat etmezsek fena hırpalanabiliriz?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Taşkın ve saldırgan olmak tehlikeli?</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Birini yakaladım? Temiz bitti.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Kazanacağız gibi duruyor? Belli.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Birini indirdim. Gardı düşürmemeli?</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

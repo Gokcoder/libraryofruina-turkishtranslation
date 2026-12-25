@@ -1,0 +1,2013 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScenarioRoot>
+  <Chapter ID="101">
+    <Title>Sephirah Yan Hikâyeleri</Title>
+  </Chapter>
+  <Group>
+    <GroupName>Sohbetler</GroupName>
+    <Episode>
+      <EpisodeName>Sohbet 1</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="0" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland1-01</VoiceFile>
+          <Content>Selamlar. Neyin üstüne böyle ciddi ciddi konuşuyorsunuz bakalım?</Content>
+        </Dialog>
+        <Dialog ID="1" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Tek. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod1</VoiceFile>
+          <Content>Bu gerçekten de ciddi bir mesele…</Content>
+        </Dialog>
+        <Dialog ID="2" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Librarian - Edebiyat</Title>
+          <VoiceFile>ch8_Talk_ep1_Hod1</VoiceFile>
+          <Content>Doğru. Bu sorunun hemen çözülmesi gerekiyor.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Baş Librarian - Tarih</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth1-01</VoiceFile>
+          <Content>Başımız büyük dertte!</Content>
+        </Dialog>
+        <Dialog ID="4" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch8_Talk_ep1_Angela1</VoiceFile>
+          <Content>Neler olduğunu söyleyin yeter.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Baş Librarian - Tarih</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth2</VoiceFile>
+          <Content>Netzach kaçıp gitmiş!</Content>
+        </Dialog>
+        <Dialog ID="6" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Tek. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod2-01</VoiceFile>
+          <Content>Bu hafta Library'nin koridorlarını temizlemekten Sanat Floor'u sorumluydu.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland2-01</VoiceFile>
+          <Content>Ha?</Content>
+        </Dialog>
+        <Dialog ID="8" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Tek. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod3</VoiceFile>
+          <Content>Nerede olabileceğine dair bir tahminin var mı?</Content>
+        </Dialog>
+        <Dialog ID="9" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland3-01</VoiceFile>
+          <Content>Yok, tabii ki yok. İmkânı yok. Hıhım…</Content>
+        </Dialog>
+        <Dialog ID="10" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Librarian - Edebiyat</Title>
+          <VoiceFile>ch8_Talk_ep1_Hod2</VoiceFile>
+          <Content>Yardımcı librarian'ları da onunla birlikte ortadan kaybolmuş olmalı…</Content>
+        </Dialog>
+        <Dialog ID="11" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch8_Talk_ep1_Angela2</VoiceFile>
+          <Content>Temizlik mi? Size burayı temizlemenizi emrettiğimi hatırlamıyorum.</Content>
+        </Dialog>
+        <Dialog ID="12" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Tek. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod4-02</VoiceFile>
+          <Content>Her librarian'ın kendi odasını temizlemesinin yanı sıra, hepimizin kullandığı ortak alanlar olduğu için koridorları sırayla temizlemenin daha iyi olacağı sonucuna vardık.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch8_Talk_ep1_Angela3</VoiceFile>
+          <Content>Sizler her zaman gereğinden fazla yaygara koparmayı seviyorsunuz, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="14" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Librarian - Edebiyat</Title>
+          <VoiceFile>ch8_Talk_ep1_Hod3</VoiceFile>
+          <Content>Bunu bırakmamızı ister misin?</Content>
+        </Dialog>
+        <Dialog ID="15" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch8_Talk_ep1_Angela4</VoiceFile>
+          <Content>Hayır, benim için sakıncası yok.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Librarian - Edebiyat</Title>
+          <VoiceFile>ch8_Talk_ep1_Hod4</VoiceFile>
+          <Content>Çok şükür…</Content>
+        </Dialog>
+        <Dialog ID="17" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Baş Librarian - Tarih</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth3-02</VoiceFile>
+          <Content>Her neyse, bu yüzden merak edip duruyoruz! Netzach nereye saklandı acaba!</Content>
+        </Dialog>
+        <Dialog ID="18" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch8_Talk_ep1_Angela5</VoiceFile>
+          <Content>Of…</Content>
+        </Dialog>
+        <Dialog ID="19" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch8_Talk_ep1_Angela6</VoiceFile>
+          <Content>Pekâlâ, işte Netzach.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Librarian - Sanat</Title>
+          <VoiceFile>ch8_Talk_ep1_Netzach1-01</VoiceFile>
+          <Content>N…ne oluyor… Ne oldu…</Content>
+        </Dialog>
+        <Dialog ID="21" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch8_Talk_ep1_Angela7</VoiceFile>
+          <Content>Bu Library'nin neresinde olursanız olun, yerinizi tespit edip sizi başka bir yere taşımak benim için hiç zor değil.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Baş Librarian - Tarih</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth4-01</VoiceFile>
+          <Content>Netzaaaach~! Kararlaştırdığımız sıraya uymaya söz vermiştik!</Content>
+        </Dialog>
+        <Dialog ID="23" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Librarian - Edebiyat</Title>
+          <VoiceFile>ch8_Talk_ep1_Hod5</VoiceFile>
+          <Content>Çok kötüsün, sıran geldiğinde kaçıp gidiyorsun…</Content>
+        </Dialog>
+        <Dialog ID="24" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Tek. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod5</VoiceFile>
+          <Content>Leş gibi alkol kokuyorsun, arkandaki asistan librarian'ların da öyle…</Content>
+        </Dialog>
+        <Dialog ID="25" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Librarian - Sanat</Title>
+          <VoiceFile>ch8_Talk_ep1_Netzach2</VoiceFile>
+          <Content>…Açıklayabilirim, bunun mantıklı bir açıklaması var.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Baş Librarian - Tarih</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth5-02</VoiceFile>
+          <Content>Neymiş o açıklama?</Content>
+        </Dialog>
+        <Dialog ID="27" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Tek. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod6-02</VoiceFile>
+          <Content>O zaman hikâyeni dinleyelim.</Content>
+        </Dialog>
+        <Dialog ID="28" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland4-01</VoiceFile>
+          <Content>Tamam tamam, Netzach bir dahaki sefere kesinlikle dikkatli olacaktır. Bu kadar azar yeter.</Content>
+        </Dialog>
+        <Dialog ID="29" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Tek. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod7-02</VoiceFile>
+          <Content>Hayır. Söyleyeceklerini duymam gerek.</Content>
+        </Dialog>
+        <Dialog ID="30" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Baş Librarian - Tarih</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth6-03</VoiceFile>
+          <Content>Netzaaaaaach!</Content>
+        </Dialog>
+        <Dialog ID="31" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Librarian - Sanat</Title>
+          <VoiceFile>ch8_Talk_ep1_Netzach3-01</VoiceFile>
+          <Content>…Bakın, canım temizlik yapmak istemiyordu ama yine de yapacaktım.</Content>
+        </Dialog>
+        <Dialog ID="32" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Librarian - Sanat</Title>
+          <VoiceFile>ch8_Talk_ep1_Netzach4</VoiceFile>
+          <Content>Kendi kendime bunun hakkında söyleniyordum, sonra Roland gelip kaytarmak için güzel bir yer bulduğunu söyledi…</Content>
+        </Dialog>
+        <Dialog ID="33" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Librarian - Sanat</Title>
+          <VoiceFile>ch8_Talk_ep1_Netzach5</VoiceFile>
+          <Content>Biramdan biraz paylaşırsam yerini söyleyeceğini ve temizliği nasıl ekebile— Mh, mmh!!</Content>
+        </Dialog>
+        <Dialog ID="34" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland5</VoiceFile>
+          <Content>Vay canına, görünüşe göre hâlâ düzgün konuşamayacak kadar sarhoş.</Content>
+        </Dialog>
+        <Dialog ID="35" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland6</VoiceFile>
+          <Content>İçkiye bu kadar dayanıksız birine göre içmeyi amma çok seviyor. Hahaha…</Content>
+        </Dialog>
+        <Dialog ID="36" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Librarian - Edebiyat</Title>
+          <VoiceFile>ch8_Talk_ep1_Hod6</VoiceFile>
+          <Content>…Roland. Netzach'ın söyledikleri doğru mu?</Content>
+        </Dialog>
+        <Dialog ID="37" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland7</VoiceFile>
+          <Content>Haha… Yok canım, olamaz.</Content>
+        </Dialog>
+        <Dialog ID="38" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Tek. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod8-01</VoiceFile>
+          <Content>Netzach itiraf ettiğine göre, senden de hafifçe alkol kokusu alabiliyorum.</Content>
+        </Dialog>
+        <Dialog ID="39" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Baş Librarian - Tarih</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth7-04</VoiceFile>
+          <Content>İkiniz de beni hayal kırıklığına uğrattınız!</Content>
+        </Dialog>
+        <Dialog ID="40" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland8</VoiceFile>
+          <Content>Tamam, özür dilerim! Bugün koridorları temizlemede Netzach'a yardım edeceğim, o yüzden lütfen beni affedin!</Content>
+        </Dialog>
+        <Dialog ID="41" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch8_Talk_ep1_Angela8</VoiceFile>
+          <Content>Hm, hayır. Sadece bugünlük değil de bundan sonra temizlik listesinde onlara katılmaya ne dersin?</Content>
+        </Dialog>
+        <Dialog ID="42" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland9</VoiceFile>
+          <Content>Nee?</Content>
+        </Dialog>
+        <Dialog ID="43" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Librarian - Edebiyat</Title>
+          <VoiceFile>ch8_Talk_ep1_Hod7</VoiceFile>
+          <Content>Bu iyi bir fikir.</Content>
+        </Dialog>
+        <Dialog ID="44" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Tek. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod9</VoiceFile>
+          <Content>O hâlde bugünkü taşkınlığını affedebilirim.</Content>
+        </Dialog>
+        <Dialog ID="45" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Baş Librarian - Tarih</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth8-03</VoiceFile>
+          <Content>Temizlikte iyi şanslar o zaman!</Content>
+        </Dialog>
+        <Dialog ID="46" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Librarian - Sanat</Title>
+          <VoiceFile>ch8_Talk_ep1_Netzach6-01</VoiceFile>
+          <Content>…Sen de olay çıkarmaya pek meyillisin, değil mi Roland.</Content>
+        </Dialog>
+        <Dialog ID="47" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland10</VoiceFile>
+          <Content>Hıh.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Sohbet 2</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library – Sosyal Bilimler Floor'u</PlaceName>
+        <Dialog ID="0" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura1</VoiceFile>
+          <Content>O sinsi suratını gözümün önünden çek.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed1</VoiceFile>
+          <Content>Hadi ama~ Yine hırçınlaşıyorsun.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura2</VoiceFile>
+          <Content>Pöh… Sadece bir çelik kutu olduğun zamanları çok daha fazla seviyordum.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed2</VoiceFile>
+          <Content>Vay, sahiden mi? Bugün şanslı günümdeyim herhâlde, bizzat Gebura'dan iltifat alıyorum~</Content>
+        </Dialog>
+        <Dialog ID="4" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura3</VoiceFile>
+          <Content>Ha? O bir iltifat değildi, seni…</Content>
+        </Dialog>
+        <Dialog ID="5" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth1</VoiceFile>
+          <Content>Tamam, kesin şunu ikiniz de. Kavga etmekten bıkmadınız mı artık?</Content>
+        </Dialog>
+        <Dialog ID="6" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura4</VoiceFile>
+          <Content>…Bu turkuaz saçlı pislik ikide bir yüzüme kahve dayayıp duruyor.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura5</VoiceFile>
+          <Content>Bir fincan acı çekirdek suyunun nesini bu kadar seviyorlar anlamıyorum.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed3</VoiceFile>
+          <Content>Zamanla alışılan bir tat bu, bilirsin~</Content>
+        </Dialog>
+        <Dialog ID="9" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura6</VoiceFile>
+          <Content>Git kendin yalayıp yut o zaman. Alışmakla uğraşacak değilim.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed4</VoiceFile>
+          <Content>Bu kadar ekşi olma~ Bu sefer ikiniz için de tatlı bir şey getirdim, hatırım için bir dene lütfen~?</Content>
+        </Dialog>
+        <Dialog ID="11" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura7</VoiceFile>
+          <Content>Şu… mıkıyato mudur nedir, onu mu diyorsun?</Content>
+        </Dialog>
+        <Dialog ID="12" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed5</VoiceFile>
+          <Content>Hı-hı. Ta kendisi~</Content>
+        </Dialog>
+        <Dialog ID="13" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed6</VoiceFile>
+          <Content>Aslında adı macchiato ama…</Content>
+        </Dialog>
+        <Dialog ID="14" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura8</VoiceFile>
+          <Content>…Her neyse, bana göre hepsi aynı. O yutulabilirdi, hakkını vereyim.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth2</VoiceFile>
+          <Content>Gerçi pek hoşuma gitmemişti. Karamel tadı bana göre biraz fazla yoğundu…</Content>
+        </Dialog>
+        <Dialog ID="16" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sosyal Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed7</VoiceFile>
+          <Content>Bu yüzden bu sefer bir fincan Viyana kahvesi hazırladım~ Bu damak tadına daha çok uyacaktır.</Content>
+        </Dialog>
+        <Dialog ID="17" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth3</VoiceFile>
+          <Content>Düşünceli davrandığın için teşekkürler ama… sahiden, neden bize durmadan kahve önerip duruyorsun?</Content>
+        </Dialog>
+        <Dialog ID="18" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sosyal Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed8</VoiceFile>
+          <Content>Şey, bilirsin işte~ Kahvenin tadından anlayan en azından bir arkadaş edinmek hoş olur diye düşündüm, anlarsın ya?</Content>
+        </Dialog>
+        <Dialog ID="19" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth4</VoiceFile>
+          <Content>Yani, bir kahve arkadaşına bu kadar muhtaçsan seninle kahve içebilirim. Sadece Gebura konusunda garip bir şekilde ısrarcı görünüyordun.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura9</VoiceFile>
+          <Content>Evet, bunun altında ne yatıyor merak etmiyor değilim.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sosyal Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed9</VoiceFile>
+          <Content>Şey… Nasıl söylesem?</Content>
+        </Dialog>
+        <Dialog ID="22" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sosyal Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed10</VoiceFile>
+          <Content>Bak, Gebura’yla ilgili mesele şu ki…</Content>
+        </Dialog>
+        <Dialog ID="23" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sosyal Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed11</VoiceFile>
+          <Content>Tepkilerini izlemek eğlenceli geliyor?</Content>
+        </Dialog>
+        <Dialog ID="24" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura10</VoiceFile>
+          <Content>Ne?</Content>
+        </Dialog>
+        <Dialog ID="25" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth5</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="26" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sosyal Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed12</VoiceFile>
+          <Content>Ortam bir anda epey gerildi… Şaka yapıyordum sadece~</Content>
+        </Dialog>
+        <Dialog ID="27" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sosyal Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed13</VoiceFile>
+          <Content>Yani, arada bir toplanıp bir şeyler içebilmemiz güzel değil mi ama~?</Content>
+        </Dialog>
+        <Dialog ID="28" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sosyal Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed14</VoiceFile>
+          <Content>Hepimizi bir araya getirip kafa dağıtmamız için sıcak bir fincan kahveden daha iyi bir bahane olamaz~</Content>
+        </Dialog>
+        <Dialog ID="29" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth6</VoiceFile>
+          <Content>Doğru, böyle molalar olmasa normalde kendi Floor’larımıza kapanıp işimizi yapıyor olurduk…</Content>
+        </Dialog>
+        <Dialog ID="30" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura11</VoiceFile>
+          <Content>Madem amaç bu, illa kahveyi bahane etmeye gerek yok, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="31" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth7</VoiceFile>
+          <Content>Belki de elinde başka bahanesi yoktur?</Content>
+        </Dialog>
+        <Dialog ID="32" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sosyal Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed15</VoiceFile>
+          <Content>Tam on ikiden vurdun, Tiph~</Content>
+        </Dialog>
+        <Dialog ID="33" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura12</VoiceFile>
+          <Content>Boş ver. Madem öyle, Tiphereth’le birlikte takılmak için buraya daha sık gelebilirim.</Content>
+        </Dialog>
+        <Dialog ID="34" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth8</VoiceFile>
+          <Content>Aramızın o kadar samimi olduğunu sanmıyorum…</Content>
+        </Dialog>
+        <Dialog ID="35" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth9</VoiceFile>
+          <Content>Yine de tek yapman gereken sormakken buluşmamız için bahaneler uydurmaya çalışman bana saçma geliyor.</Content>
+        </Dialog>
+        <Dialog ID="36" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sosyal Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed16</VoiceFile>
+          <Content>Bunu duymaktan onur duydum~</Content>
+        </Dialog>
+        <Dialog ID="37" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Kütüphaneci - Sos. Bilimler</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed17</VoiceFile>
+          <Content>Neyse, kahvemize dönelim… Denemek ister misin?</Content>
+        </Dialog>
+        <Dialog ID="38" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Kütüphaneci - Doğa Bilimleri</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth10</VoiceFile>
+          <Content>Benim için hazırladığın bir fincanı geri çevirmek için hiçbir sebep yok!</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Sohbet 3</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Kütüphane – Felsefe Katı</PlaceName>
+        <Dialog ID="0" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Kütüphaneci - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_1</VoiceFile>
+          <Content>Burada oldukça sessiz görünüyorsun.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_1</VoiceFile>
+          <Content>Daha ne söylenebilir ki? Benim rolüm yalnızca gözlemlemek.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Kütüphaneci - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_2</VoiceFile>
+          <Content>Gözlemlemek, öyle mi…</Content>
+        </Dialog>
+        <Dialog ID="3" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_2</VoiceFile>
+          <Content>Tam olarak öyle. Kimileri bunun yalnızca bir tür ihmal olduğunu düşünebilir. Görüyorum ki sen de onlardan birisin.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Kütüphaneci - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_3</VoiceFile>
+          <Content>Yalnızca merak etmiştim. Birbirimizle konuşmak için pek fırsatımız olmadı.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_3</VoiceFile>
+          <Content>Neredeyse hiç olmadı, değil mi? Ne sen ne de ben kendi görev yerlerimizden ayrıldık.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_4</VoiceFile>
+          <Content>Yine de şimdi bunca kişi arasından beni sohbete ziyaret edecek vaktin var… Bu, eskisinden daha özgür olduğumuzun, anlarımızdan daha fazlasını ayırabildiğimizin işareti olmalı.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Kütüphaneci - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_4</VoiceFile>
+          <Content>Bu değişimi hoş karşılamıyor musun?</Content>
+        </Dialog>
+        <Dialog ID="8" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_5</VoiceFile>
+          <Content>Hislerimden pek emin değilim.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_6</VoiceFile>
+          <Content>Her şeye rağmen… Madem buradasın, sıcak bir fincan çay iç.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Kütüphaneci - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_5</VoiceFile>
+          <Content>…Zahmet olmazsa.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Kütüphaneci - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_6</VoiceFile>
+          <Content>Sahi, hiç başka çay türleri denemedin mi? Görünüşe göre içtiğin tek şey siyah çay.</Content>
+        </Dialog>
+        <Dialog ID="12" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_7</VoiceFile>
+          <Content>Belki öyledir. Siyah çayın o kadar çok çeşidi var ki başka içecekler tatmaya zahmet etmedim.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_8</VoiceFile>
+          <Content>Ah, gerçi o gök mavisi yeleli soylu delikanlı gece gündüz kahve içmem için ısrar edip duruyor.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Kütüphaneci - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_7</VoiceFile>
+          <Content>Çok şeyin değiştiği kesinlikle doğru. Önce sana yaklaşıp kahve önereceğini beklemezdim.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_9</VoiceFile>
+          <Content>Bir gün, kim bilir, hepimiz bir araya geliriz.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_10</VoiceFile>
+          <Content>Gerçekten de… Böyle bir buluşmanın ilk gerçekleştiği zamandan oldukça farklı olacaktır.</Content>
+        </Dialog>
+        <Dialog ID="17" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Kütüphaneci - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_8</VoiceFile>
+          <Content>Hepimizin gelişigüzel sohbet edip önemsiz hikâyeler paylaşacağı o gün gelecek mi, merak ediyorum doğrusu. Bundan oldukça şüpheliyim.</Content>
+        </Dialog>
+        <Dialog ID="18" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_11</VoiceFile>
+          <Content>Yine de içten içe bunu dört gözle bekliyorsun. Belki de herkes aynı duyguları paylaşıyordur.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Kütüphaneci - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_9</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="20" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Kütüphaneci - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_10</VoiceFile>
+          <Content>Fincanımı bitirdim, o hâlde artık müsaade isteyeyim. Misafirperverliğin için teşekkür ederim.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_12</VoiceFile>
+          <Content>Ne zaman istersen yine gel. Çay her daim hazır ve seni bekliyor olacak.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Sohbet 4</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Kütüphane – Felsefe Katı</PlaceName>
+        <Dialog ID="0" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_1-01</VoiceFile>
+          <Content>Anılarınız bütünüyle geri döndüğüne göre, ikinizin beni nasıl gördüğünü merak etmeden edemiyorum.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Kütüphaneci - Dil</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Gebura_1-01</VoiceFile>
+          <Content>Ne? Öyle şeyler artık umurumda değil.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_2-01</VoiceFile>
+          <Content>Beklediğimden çok daha soğukkanlısın.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Kütüphaneci - Dil</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Gebura_2-01</VoiceFile>
+          <Content>Hiç rahatsız olmadığımı söyleyemem ama artık temelde aynı kazandayız.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Kütüphaneci - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_1</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="5" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Kütüphaneci - Dil</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Gebura_3-01</VoiceFile>
+          <Content>Hadi ama Hod, biraz özgüvenli ol. Her zamankinden bile daha ufak görünüyorsun…</Content>
+        </Dialog>
+        <Dialog ID="6" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Kütüphaneci - Dil</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Gebura_4</VoiceFile>
+          <Content>Geçmişinden hatırladığın kişi değil o; en azından artık değil. Gelecekte ne olacağının garantisini veremem ama uzun bir süre boyunca bize zarar vermeyecektir.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Kütüphaneci - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_2</VoiceFile>
+          <Content>Ah… Şey. Haklısın…! Özür dilerim, Gebura.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_3-01</VoiceFile>
+          <Content>Etkileyici. Onun bu acınası hâliyle alay etmek her ne kadar eğlenceli olsa da…</Content>
+        </Dialog>
+        <Dialog ID="9" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_4-01</VoiceFile>
+          <Content>Gebura doğruyu söylüyor. Artık geçmişte muhatap olduğun o varlık değilim.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_5</VoiceFile>
+          <Content>Her şey bitmiş gibi göründüğünde, yeni bir yaşam nefesi bahşedilir… Elbette geçmişteki benliğimden de büsbütün kopmuş değilim.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_6</VoiceFile>
+          <Content>Size hiçbir zarar veremeyecek birine dönüşmüş olsam da gözlerinde hâlâ korku görebiliyorum.</Content>
+        </Dialog>
+        <Dialog ID="12" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_7-01</VoiceFile>
+          <Content>Seni bu denli korkutan nedir, çocuk. Artık seninle aynı şartlar altındayım.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Kütüphaneci - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_3</VoiceFile>
+          <Content>Sadece… gergindim; ne de olsa ilk kez yüz yüze oturup birbirimizle konuşuyoruz.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_8</VoiceFile>
+          <Content>Endişelenme. İkinizi buraya basit bir sebeple çağırdım… Birlikte çay içmek için.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_9-02</VoiceFile>
+          <Content>Soğumadan içmeni öneririm. En iyi, kokusu henüz sıcakken ve tadı çıkarılabilirken keyif verir.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Kütüphaneci - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_4-01</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="17" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Kütüphaneci - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_5_a</VoiceFile>
+          <Content>Çay berrakmış… Tadı biraz tatlı.</Content>
+        </Dialog>
+        <Dialog ID="18" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_10-01</VoiceFile>
+          <Content>Siyah çaya limon suyu ve bal ekledim. Bunu sizin için özel olarak hazırladım.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Kütüphaneci - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_6</VoiceFile>
+          <Content>Hiç bal gibi kokmuyordu, şeker koydunuz sandım.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_11</VoiceFile>
+          <Content>Çayla temas edince balın kokusu kaybolduğu içindir.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_12</VoiceFile>
+          <Content>Fazla şeker çayın tadını bulanıklaştırabilir. Yine de bu bir tercih meselesi sanırım.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Kütüphaneci - Dil</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Gebura_5-01</VoiceFile>
+          <Content>…Gerçekten de tatlıymış. Fena değil.</Content>
+        </Dialog>
+        <Dialog ID="23" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_13-01</VoiceFile>
+          <Content>Biliyor muydunuz? Siyah çayın farklı bölgelerde çeşitli isimleri vardır.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Kütüphaneci - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_7</VoiceFile>
+          <Content>Ah… Sanırım bunu duymuştum. Bazıları yaprakların rengine göre “siyah çay” diyor, bazıları da çayın kendi rengi kırmızı olduğu için “kırmızı çay” diyor.</Content>
+        </Dialog>
+        <Dialog ID="25" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Kütüphaneci - Dil</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Gebura_6</VoiceFile>
+          <Content>Özüne mi yoksa sonucuna mı değer verildiğinin farkı olsa gerek.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_14</VoiceFile>
+          <Content>Belki de bu şekilde bakabilirsiniz.</Content>
+        </Dialog>
+        <Dialog ID="27" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_15-01</VoiceFile>
+          <Content>Öyleyse sorayım, bu çayı nasıl adlandırmak istersiniz?</Content>
+        </Dialog>
+        <Dialog ID="28" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Kütüphaneci - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_8-01</VoiceFile>
+          <Content>…Bu zor bir soru.</Content>
+        </Dialog>
+        <Dialog ID="29" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Kütüphaneci - Dil</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Gebura_7-01</VoiceFile>
+          <Content>Bunda büyütecek ne var? Hangisine daha alışıksan onu söyle işte.</Content>
+        </Dialog>
+        <Dialog ID="30" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_16-02</VoiceFile>
+          <Content>Öyle diyorsanız öyle olsun.</Content>
+        </Dialog>
+        <Dialog ID="31" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Kütüphaneci - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_17_b</VoiceFile>
+          <Content>Sizinle sohbet etmek oldukça keyifli. Çayın kokusunu özlediğinizde yine gelin.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Sohbet 5</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Kütüphane – Doğa Bilimleri Katı</PlaceName>
+        <Dialog ID="0" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Kütüphaneci - Tek. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Yesod_1-01</VoiceFile>
+          <Content>“Elementlerin Kökeni”… “Etkin çekirdek yükü”…</Content>
+        </Dialog>
+        <Dialog ID="1" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Kütüphaneci - Tek. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Yesod_2-01</VoiceFile>
+          <Content>…Ah, doğru raf bu mu?</Content>
+        </Dialog>
+        <Dialog ID="2" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Kütüphaneci - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_1-01</VoiceFile>
+          <Content>Evet, orası. Kitapları sırasına göre dizin lütfen.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Kütüphaneci - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Hod_1-01</VoiceFile>
+          <Content>Bu da buraya… Malkuth? Şuradaki kitabı bana getirebilir misin?</Content>
+        </Dialog>
+        <Dialog ID="4" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Baş Kütüphaneci - Tarih</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Malkuth_1</VoiceFile>
+          <Content>Anlaşıldı! Burada çok zor görünen bir sürü kitap var~</Content>
+        </Dialog>
+        <Dialog ID="5" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Kütüphaneci - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Netzach_1</VoiceFile>
+          <Content>…Neden böyle bir işe yardım etmek için bu kattayız ki.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Kütüphaneci - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_2</VoiceFile>
+          <Content>Başka ne seçeneğim var ki! Birdenbire düzenlemem gereken kocaman bir kitap yığını çıktı ve boş kalan tek raflar ta yukarıda…</Content>
+        </Dialog>
+        <Dialog ID="7" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Patron Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_3</VoiceFile>
+          <Content>Ama kitaplarla oraya çıkmak… tek başıma altından kalkabileceğim bir iş değil.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Patron Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_4</VoiceFile>
+          <Content>Normalde Chesed ve Gebura’dan yardım alırdım ama bugün ikisi de meşgul görünüyordu.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Patron Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_5</VoiceFile>
+          <Content>Roland da ortalıkta yok. Nereye gitti o sırık!</Content>
+        </Dialog>
+        <Dialog ID="10" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Patron Librarian - Tek. Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Yesod_3-01</VoiceFile>
+          <Content>Ah, aslında bir süre önce Roland’ın yukarı çıktığını gördüm.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Patron Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_6-01</VoiceFile>
+          <Content>Orada bir işi vardır herhalde…</Content>
+        </Dialog>
+        <Dialog ID="12" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Patron Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Netzach_2</VoiceFile>
+          <Content>Sana çok boş vaktimiz varmış gibi göründük demek…</Content>
+        </Dialog>
+        <Dialog ID="13" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Patron Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_7</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="14" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Patron Librarian - Tarih</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Malkuth_2-01</VoiceFile>
+          <Content>Kendine gel, Netzach! Tiphereth ilk kez yanımıza gelip bizden yardım istedi, farkında mısın?</Content>
+        </Dialog>
+        <Dialog ID="15" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Patron Librarian - Tarih</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Malkuth_3-01</VoiceFile>
+          <Content>Eskiden Üst Katman’a nadiren gelirdi, o yüzden onu görmek zordu. Bu sefer bize gelmesine gerçekten sevindim, biliyor musun?</Content>
+        </Dialog>
+        <Dialog ID="16" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Patron Librarian - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Hod_2-01</VoiceFile>
+          <Content>Evet, senin departmanın en tepedeydi, bu yüzden onu görme fırsatın daha da az olmuştur.</Content>
+        </Dialog>
+        <Dialog ID="17" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Patron Librarian - Tarih</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Malkuth_4-02</VoiceFile>
+          <Content>Doğru. Biz de kendi işlerimizle meşguldük.</Content>
+        </Dialog>
+        <Dialog ID="18" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Patron Librarian - Tek. Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Yesod_4-01</VoiceFile>
+          <Content>Peki, üst katlardaki iki Patron Librarian’ı şu anda meşgul eden şey nedir?</Content>
+        </Dialog>
+        <Dialog ID="19" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Patron Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_8</VoiceFile>
+          <Content>Chesed’i bilirsin. Diğer katlardan Librarian’lar kahvesinin tadını çıkarmak için sürekli uğrar, o da her zaman seve seve ikram eder…</Content>
+        </Dialog>
+        <Dialog ID="20" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Patron Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_9</VoiceFile>
+          <Content>Gebura da bir süredir gözleri kapalı, kıpırdamadan oturuyor. Uyuyor mu yoksa meditasyon mu yapıyor, emin değilim.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Patron Librarian - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Hod_3</VoiceFile>
+          <Content>Gebura burada uyandığından beri sık sık meditasyon yapıyor. Belki de üzerinde düşüneceği çok şey vardır?</Content>
+        </Dialog>
+        <Dialog ID="22" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Patron Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_10</VoiceFile>
+          <Content>Belki. Sırf getir götür işlerinde yardım istemek için özel anlarını fazla sık bölmekten çekinirim…</Content>
+        </Dialog>
+        <Dialog ID="23" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Patron Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_11</VoiceFile>
+          <Content>Sizi görmezden geldiğim falan yok! İstemiyorsanız… yardım etmek zorunda değilsiniz.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Patron Librarian - Tarih</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Malkuth_5</VoiceFile>
+          <Content>Hiç merak etme. Netzach biraz mızmızdır ama el uzatmaktan geri durmaz.</Content>
+        </Dialog>
+        <Dialog ID="25" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Patron Librarian - Tek. Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Yesod_5-01</VoiceFile>
+          <Content>Roland’ın dediği gibi gerçekten de ileri düzey konulara sahip kitaplarla uğraşıyorsun. Bazılarını kavramak benim için bile oldukça zor.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Patron Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_12</VoiceFile>
+          <Content>Ne dedin sen? O sırık gibi sen de mi bana çocuk muamelesi yapıyorsun?</Content>
+        </Dialog>
+        <Dialog ID="27" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Patron Librarian - Tek. Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Yesod_6-01</VoiceFile>
+          <Content>Seni küçümsemek istemedim. Sadece…</Content>
+        </Dialog>
+        <Dialog ID="28" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_13</VoiceFile>
+          <Content>Tüm bunları anlamaya çalışırken çok zorlanacağımdan endişeleniyorsun, değil mi? Sizin aksinize ben hiç düzgün bir eğitim almadım.</Content>
+        </Dialog>
+        <Dialog ID="29" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Teknoloji Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Yesod_7-01</VoiceFile>
+          <Content>…Evet, durum bu. Sana acımak istemedim ama… bu senin için gerçekten sorun değil mi?</Content>
+        </Dialog>
+        <Dialog ID="30" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_14</VoiceFile>
+          <Content>Bana sorarsan biraz bozuldum. Üstelik öyle anlamak isteseydim, bu soru alay etmek gibi de algılanabilirdi.</Content>
+        </Dialog>
+        <Dialog ID="31" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_15</VoiceFile>
+          <Content>Buna takılmayacağım çünkü bana laf sokacak türden biri olmadığını biliyorum, Yesod.</Content>
+        </Dialog>
+        <Dialog ID="32" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Baş Librarian - Tarih</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Malkuth_6-01</VoiceFile>
+          <Content>Gerçekten mi? Hepimizden eşit derecede nefret ettiğini sanıyordum?</Content>
+        </Dialog>
+        <Dialog ID="33" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Netzach_3-01</VoiceFile>
+          <Content>Üst Katman Sendromu…</Content>
+        </Dialog>
+        <Dialog ID="34" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_16</VoiceFile>
+          <Content>…Bak, o konuda üzgünüm! O zamanlar olgun değildim… Ve kendi fikirlerimin her zaman doğru olduğunu sanıyordum.</Content>
+        </Dialog>
+        <Dialog ID="35" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_17</VoiceFile>
+          <Content>Ama artık öyle değil. Yaptığım işte hâlâ iyiyim ama artık sizin de hiç fena olmadığınızı kabul ediyorum.</Content>
+        </Dialog>
+        <Dialog ID="36" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_18</VoiceFile>
+          <Content>Yanlış anlamayın, bu geçmişi telafi etmek için hepinizle daha samimi olmak istediğim anlamına gelmiyor!</Content>
+        </Dialog>
+        <Dialog ID="37" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_19</VoiceFile>
+          <Content>Tek istediğim, benimle olan ilişkileriniz konusunda kendinizi bu kadar baskı altında hissetmemeniz. Şu anki halimiz gayet iyi.</Content>
+        </Dialog>
+        <Dialog ID="38" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Librarian - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Hod_4</VoiceFile>
+          <Content>Düşünce tarzın epey değişmiş olmalı.</Content>
+        </Dialog>
+        <Dialog ID="39" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_20-01</VoiceFile>
+          <Content>Hıh, daha olgun olmanın getirisi işte.</Content>
+        </Dialog>
+        <Dialog ID="40" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_21</VoiceFile>
+          <Content>Her neyse… Söylediklerine alınmadım, Yesod.</Content>
+        </Dialog>
+        <Dialog ID="41" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_22-01</VoiceFile>
+          <Content>Bana sorarsan, ne kadar çok çabaladığımı anlamış olmana aslında sevindim.</Content>
+        </Dialog>
+        <Dialog ID="42" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_23-01</VoiceFile>
+          <Content>Sonuçta buradaki tüm kitapları okuyan, ne hakkında olduklarını çözen ve onları etiketleyen benim.</Content>
+        </Dialog>
+        <Dialog ID="43" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Librarian - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Hod_5-03</VoiceFile>
+          <Content>Çok pozitif yaklaşıyorsun, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="44" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_24-01</VoiceFile>
+          <Content>Hiç de bile. Başka biri sorsaydı küplere binerdim.</Content>
+        </Dialog>
+        <Dialog ID="45" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_25-01</VoiceFile>
+          <Content>…Pekâlâ, şimdilik sonuncusu bu. Ve…</Content>
+        </Dialog>
+        <Dialog ID="46" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_26-01</VoiceFile>
+          <Content>Yardımınız için teşekkürler, millet.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Sohbet 6</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Kütüphane – Sanat Katı</PlaceName>
+        <Dialog ID="0" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Librarian - Sanat</Title>
+          <VoiceFile />
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="1" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_1-01</VoiceFile>
+          <Content>Tek başına sarhoş olmuş halde neyi derin derin düşünüyorsun böyle?</Content>
+        </Dialog>
+        <Dialog ID="2" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Patron Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_2-01</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="3" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Patron Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_2</VoiceFile>
+          <Content>…Konuşma havasında değil gibisin.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Patron Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_3</VoiceFile>
+          <Content>Sana pek nazik davranasım yok…</Content>
+        </Dialog>
+        <Dialog ID="5" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Patron Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_3</VoiceFile>
+          <Content>Yalnız geçirdiğin zamana müdahale edildiği için mi canın sıkkın, yoksa seni bağlayan geçmişin prangaları mı?</Content>
+        </Dialog>
+        <Dialog ID="6" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Patron Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_4-01</VoiceFile>
+          <Content>İkisi de sanırım. İkisinden de hoşlanmıyorum.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Patron Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_5-01</VoiceFile>
+          <Content>O zaman da şimdi de bana ait olan bir şeyden mahrum bırakılıyorum.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Patron Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_6-01</VoiceFile>
+          <Content>Ama… Bazen başkalarıyla içki içmekten keyif alıyorum.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Patron Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_4-01</VoiceFile>
+          <Content>Benim o “başkaları” arasında olmadığım varsayımıyla mı?</Content>
+        </Dialog>
+        <Dialog ID="10" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Patron Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_7</VoiceFile>
+          <Content>Sadece buna tamamen karşı olmadığımı söylüyorum.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Patron Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_8</VoiceFile>
+          <Content>…Kabul edeceğini sanmıyorum ama nezaketen sorayım. Bir şeyler içmek ister misin?</Content>
+        </Dialog>
+        <Dialog ID="12" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Patron Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_5</VoiceFile>
+          <Content>Cevabımın ne olacağını biliyorsun. Tahmin ettiğin gibi, pek bir şeyler içesim yok.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Patron Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_9-01</VoiceFile>
+          <Content>Ne için buradasın o zaman. Burada görülecek başka bir şey yok.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Patron Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_6</VoiceFile>
+          <Content>…Kendimi tanıtmak için diğerlerini ziyaret ettiğimi söyleyebiliriz.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Patron Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_10-01</VoiceFile>
+          <Content>Eskisi gibi değilsin.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Patron Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_7</VoiceFile>
+          <Content>Belki de değişim yaşıyorumdur; nihayetinde kimse tamamen değişmez değildir.</Content>
+        </Dialog>
+        <Dialog ID="17" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Patron Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_8</VoiceFile>
+          <Content>Evet. Lafı açılmışken… Görünüşe göre Patron Librarian'ların çoğu düşüncelerini toparlayıp kararını vermiş.</Content>
+        </Dialog>
+        <Dialog ID="18" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Patron Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_9</VoiceFile>
+          <Content>Peki ya sen?</Content>
+        </Dialog>
+        <Dialog ID="19" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Patron Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_11</VoiceFile>
+          <Content>Henüz bilmiyorum. Bir şeye kesin olarak karar vermekten de korkuyorum.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Patron Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_12-01</VoiceFile>
+          <Content>Ya seçtiğim şey hakiki olmayan bir cevap çıkarsa… Ne yapacağımı bilemem.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Patron Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_10</VoiceFile>
+          <Content>Hiç kimse her zaman doğru yolu seçemez. İnsan yalnızca yürüdüğü yolun doğru olduğuna inanmalıdır.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Patron Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_11</VoiceFile>
+          <Content>Hakikatin doğası böyledir; inanca benzer.</Content>
+        </Dialog>
+        <Dialog ID="23" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Patron Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_12</VoiceFile>
+          <Content>Seçtiğin yollar, şu an durduğun yer… Kendi gözlerinle gördüğün, duyduğun ve dokunduğun her şey hakikate giden yolu oluşturur.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Kütüphaneci - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_13</VoiceFile>
+          <Content>Hakikate doğru ilerlediğine dair inancını korumalısın.</Content>
+        </Dialog>
+        <Dialog ID="25" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Kütüphaneci - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_13-01</VoiceFile>
+          <Content>…Güzel sözlerin için sağ ol, artık her neyle ilgiliydiyse.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Kütüphaneci - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_14</VoiceFile>
+          <Content>Gerçi söylediklerin benim kafamın basacağı türden şeyler değil. Hiçbir zaman da olmadı.</Content>
+        </Dialog>
+        <Dialog ID="27" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Kütüphaneci - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_15-01</VoiceFile>
+          <Content>En azından kararını verdin mi?</Content>
+        </Dialog>
+        <Dialog ID="28" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Kütüphaneci - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_14-01</VoiceFile>
+          <Content>Belki evet, belki hayır. Herkes bir kanıya vardığında ben de düşüncelerimi dile getiririm elbet.</Content>
+        </Dialog>
+        <Dialog ID="29" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Kütüphaneci - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_15_b-01</VoiceFile>
+          <Content>Sanırım vaktini daha fazla almamalıyım. Kısa ama keyifli bir sohbetti.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Sohbet 7</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Kütüphane – Sanat Katı</PlaceName>
+        <Dialog ID="0" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Kütüphaneci - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Chessed_1</VoiceFile>
+          <Content>Hey, Netzach~ Bir sorumuz var da…</Content>
+        </Dialog>
+        <Dialog ID="1" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Kütüphaneci - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Chessed_2-01</VoiceFile>
+          <Content>Aa? Gebura ve Roland da buradaymış~ Hep birlikte ne yapıyorsunuz bakalım burada?</Content>
+        </Dialog>
+        <Dialog ID="2" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Kütüphaneci - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_1-01</VoiceFile>
+          <Content>Belli değil mi? Hepsi kaytarıyor. Hem bu ne böyle… İçki mi?</Content>
+        </Dialog>
+        <Dialog ID="3" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Kütüphaneci - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_2-02</VoiceFile>
+          <Content>Kendinize gelin! Şu umutsuz ayyaşın çıkardığı dağınıklığa bakın!</Content>
+        </Dialog>
+        <Dialog ID="4" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Kütüphaneci - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Netzach_1-01</VoiceFile>
+          <Content>Naber, Tiphereth.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Kütüphaneci - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_3-01</VoiceFile>
+          <Content>Sana selam verecek havada değilim! Angela'nın kulağına gittiğinde hiç hoşuna gitmeyeceğine eminim, ha?</Content>
+        </Dialog>
+        <Dialog ID="6" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Roland_1</VoiceFile>
+          <Content>Bir keresinde bizi fena hesaba çekmişti, orası doğru…</Content>
+        </Dialog>
+        <Dialog ID="7" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Kütüphaneci - Dil</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Gebura_1</VoiceFile>
+          <Content>Netzach'la ayaküstü sohbet ediyorduk ki şu siyah takım elbiseli gizlice içeri süzüldü.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Roland_2</VoiceFile>
+          <Content>Hngh… Sadece bir kadeh içmeye gelmiştim, hepsi bu…</Content>
+        </Dialog>
+        <Dialog ID="9" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Roland_3</VoiceFile>
+          <Content>Neyse, burada buluşmak için sözleştiniz mi yoksa? Tek seferde bu kata ne çok kişi geldi. Amma da popülermişsin, Netz~</Content>
+        </Dialog>
+        <Dialog ID="10" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Kütüphaneci - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_4-01</VoiceFile>
+          <Content>İçki alemlerine asla katılmam! Hele ki Netzach'la olacaksa!</Content>
+        </Dialog>
+        <Dialog ID="11" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Kütüphaneci - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Chessed_3-01</VoiceFile>
+          <Content>Tiphereth soracak bir şeyi olduğunu söylediği için buradayım~</Content>
+        </Dialog>
+        <Dialog ID="12" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Kütüphaneci - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Netzach_2-04</VoiceFile>
+          <Content>O zaman soracağını sor da git…</Content>
+        </Dialog>
+        <Dialog ID="13" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Kütüphaneci - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_5</VoiceFile>
+          <Content>Bu halinle düzgün bir cevap verebileceksin sanki! Boş ver. Başka zaman sorarım.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Kütüphaneci - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_6_b</VoiceFile>
+          <Content>Of, her yer ağır içki kokuyor… Şu kadar çok içmeyi kes artık, bu gidişle kitaplar bile leş gibi kokacak!</Content>
+        </Dialog>
+        <Dialog ID="15" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Netzach_3-01</VoiceFile>
+          <Content>…Acıyor. Vurmayı kes.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Gebura_2-03</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="17" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Chessed_4-02</VoiceFile>
+          <Content>Olmaz ama Gebura~ Böyle bir yerde sigara içmemelisin~ Diğer Librarian'lar buradan geçiyor~</Content>
+        </Dialog>
+        <Dialog ID="18" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile />
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="19" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_7-03</VoiceFile>
+          <Content>Chesed haklı! Kitapların üzerinde sigara içmek kötü bir fikir. Burası tamamen ahşap!</Content>
+        </Dialog>
+        <Dialog ID="20" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_8-01</VoiceFile>
+          <Content>Buradaki kitaplar alev alır mı bilmem ama hiç hoş durmuyor.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Gebura_4</VoiceFile>
+          <Content>…Tamam.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Roland_4</VoiceFile>
+          <Content>Görünüşe göre Tiph'in sözlerine senin sözlerinden daha açık.</Content>
+        </Dialog>
+        <Dialog ID="23" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Chessed_5-02</VoiceFile>
+          <Content>Alıştım artık~</Content>
+        </Dialog>
+        <Dialog ID="24" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Netzach_4-01</VoiceFile>
+          <Content>Hey, böyle sık sık bir araya geldiğimiz yok… Gitmeden önce bir şeyler içsenize?</Content>
+        </Dialog>
+        <Dialog ID="25" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_9-03</VoiceFile>
+          <Content>Öf, ne kadar da yorucusun! Benim seninle içtiğimi asla ama asla göremeyeceksin!!</Content>
+        </Dialog>
+        <Dialog ID="26" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_10-03</VoiceFile>
+          <Content>Sana tam ısınmaya başlamıştım ki yine soğumaya başladım. Belki de seni değiştirmek gerçekten en iyi seçenekti!</Content>
+        </Dialog>
+        <Dialog ID="27" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Netzach_5</VoiceFile>
+          <Content>Ağır konuştun dostum…</Content>
+        </Dialog>
+        <Dialog ID="28" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Chessed_6</VoiceFile>
+          <Content>Çok takma, Netzie~ Bunu içtenlikle söylemiyor~</Content>
+        </Dialog>
+        <Dialog ID="29" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Chessed_7-01</VoiceFile>
+          <Content>Yukarıda halletmemiz gereken işler var. Teklifin için sağ ol ama kalsın~</Content>
+        </Dialog>
+        <Dialog ID="30" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Angela_1</VoiceFile>
+          <Content>Bağırışlarınızı ta aşağıdan duyabiliyorum.</Content>
+        </Dialog>
+        <Dialog ID="31" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Tek. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Yesod_1-01</VoiceFile>
+          <Content>Bu gürültü patırtı da neyin nesi?</Content>
+        </Dialog>
+        <Dialog ID="32" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Roland_5</VoiceFile>
+          <Content>…Şey, önemli bir şey değil, sadece bağlarımızı güçlendiriyorduk.</Content>
+        </Dialog>
+        <Dialog ID="33" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Tek. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Yesod_2-01</VoiceFile>
+          <Content>…Yerde her tarafta bira kutuları olmasının sebebi bu yani.</Content>
+        </Dialog>
+        <Dialog ID="34" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Roland_6</VoiceFile>
+          <Content>Hahaa…</Content>
+        </Dialog>
+        <Dialog ID="35" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_11-01</VoiceFile>
+          <Content>İkiniz birlikte ne yapıyorsunuz?</Content>
+        </Dialog>
+        <Dialog ID="36" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Angela_2</VoiceFile>
+          <Content>İhtiyacı olan bir kitabı bulmam istendi.</Content>
+        </Dialog>
+        <Dialog ID="37" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Tek. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Yesod_3-01</VoiceFile>
+          <Content>Dil Floor'undaki bir kitabın iyi bir ek kaynak olacağını düşündüm, o yüzden yukarı çıkıyorduk.</Content>
+        </Dialog>
+        <Dialog ID="38" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Gebura_5</VoiceFile>
+          <Content>Öyle mi? Sanırım ben artık sıvışayım. İçkiler için sağ ol, Netzach. Anlattığın hikâye de ilginçti.</Content>
+        </Dialog>
+        <Dialog ID="39" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Gebura_7</VoiceFile>
+          <Content>Ee, Yesod. İstediğin kitap ne?</Content>
+        </Dialog>
+        <Dialog ID="40" Model="네짜흐">
+          <Teller>Netzach</Teller>
+          <Title>Baş Librarian - Sanat</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Netzach_6</VoiceFile>
+          <Content>Bu sefer bizi azarlamadı.</Content>
+        </Dialog>
+        <Dialog ID="41" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_12</VoiceFile>
+          <Content>Ah, bunu görmeyi çok isterdim…</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Sohbet 8</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Kütüphane – Din Floor'u</PlaceName>
+        <Dialog ID="0" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Tiphereth_1</VoiceFile>
+          <Content>İstediğin kitaplar burada.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Baş Librarian - Tarih</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Malkuth_1</VoiceFile>
+          <Content>Selam Tiphy! Selam Roland! İkinizi buraya hangi rüzgâr attı?</Content>
+        </Dialog>
+        <Dialog ID="2" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_1</VoiceFile>
+          <Content>Önemli bir şey değil. Bu kitaplar tek başına taşıması için biraz fazla ağır görünüyordu. Gerçi… buraya zaten bir sürü kitabı kendim getiriyorum. Bu ihtiyar daha ne istiyor ki…?</Content>
+        </Dialog>
+        <Dialog ID="3" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Hokma_1</VoiceFile>
+          <Content>Bahsettiğiniz kişinin önünde söylenecek pek de uygun bir söz değil bu, öyle değil mi efendim?</Content>
+        </Dialog>
+        <Dialog ID="4" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_2</VoiceFile>
+          <Content>…Hem bana ne zamandan beri bu kadar kibar hitap etmeye başladın?</Content>
+        </Dialog>
+        <Dialog ID="5" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Hokma_2</VoiceFile>
+          <Content>Yalnızca çokça kitap okumayı arzuluyorum. Vaktimi tamamen boş oturarak geçirmeyi yeğlemem.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_3</VoiceFile>
+          <Content>Bakalım… Bizim kadrolu moruk, Tiphereth'ten seçmesini isteyecek kadar hangi kitapları okumak istemiş?</Content>
+        </Dialog>
+        <Dialog ID="7" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_4</VoiceFile>
+          <Content>“Yaşamın Sürekliliği”… “Biyomühendislik Teknolojileri”… Vay canına, bunlar resmen biyoloji rafından fırlamış.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Tiphereth_2</VoiceFile>
+          <Content>Geçen gün de kimyayı bitirmişti.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Hokma_3</VoiceFile>
+          <Content>Bu kadar çok kitap getireceğinizi bilseydim sizi hiç zahmete sokmazdım… Süregelen yardımlarınız için size minnettarım, küçük hanım.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Tiphereth_3</VoiceFile>
+          <Content>Yardım istemeyi düşünmüştüm aslında… Ama Roland gelip el attı, o yüzden istememeye karar verdim.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Tiphereth_4</VoiceFile>
+          <Content>Böyle şeyler isteyeceğinizi pek beklemiyordum, Bay Hokma. Bunların hepsini zaten biliyorsunuzdur sanıyordum.</Content>
+        </Dialog>
+        <Dialog ID="12" Model="호크마">
+          <Teller>Hokma</Teller>
+          <Title>Baş Librarian - Din</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Hokma_4</VoiceFile>
+          <Content>Bilgiler hafızamdan silinmesin diye onları defalarca okuyorum.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Tek. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Yesod_1</VoiceFile>
+          <Content>Tek bir okuma asla yeterli değildir. Özellikle de öğrenen biriyseniz.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Tiphereth_5</VoiceFile>
+          <Content>Ne demek istediğini anlıyorum. Aynı cümle her okuduğunda farklı izlenimler bırakabiliyor.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_5</VoiceFile>
+          <Content>Hım… Kültürlü insanlar, benim anlamadığım kültürlü şeyler konuşuyor.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_6</VoiceFile>
+          <Content>Neyse, siz burada ne yapıyordunuz?</Content>
+        </Dialog>
+        <Dialog ID="17" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Librarian - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Binah_1</VoiceFile>
+          <Content>Burada yaptığımız işle ilgili önemsiz bir sohbetten ibaret.</Content>
+        </Dialog>
+        <Dialog ID="18" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Baş Librarian - Tarih</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Malkuth_2</VoiceFile>
+          <Content>Yaptığımız şey buydu işte. İşe kendini kaptırdıkça içinde türlü türlü duygular birikiyor!</Content>
+        </Dialog>
+        <Dialog ID="19" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_7</VoiceFile>
+          <Content>…Yani patronunuzun arkasından mı atıp tutuyordunuz?!</Content>
+        </Dialog>
+        <Dialog ID="20" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_8</VoiceFile>
+          <Content>Bakın, Angela görmezden geliyormuş gibi davranabilir ama Library'de olup biten her şeyi görür… Şu anda bile bu konuşmamıza kulak misafiri oluyor olabilir.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_9</VoiceFile>
+          <Content>Sonra da hiçbir şey görmemiş gibi çıkagelip…</Content>
+        </Dialog>
+        <Dialog ID="22" Model="티페리트">
+          <Teller>Tiphereth</Teller>
+          <Title>Baş Librarian - Doğa Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Tiphereth_6</VoiceFile>
+          <Content>Asıl patronunun arkasından konuşan sen değil misin?</Content>
+        </Dialog>
+        <Dialog ID="23" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Baş Librarian - Tarih</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Malkuth_3</VoiceFile>
+          <Content>Çoğunlukla Guest'leri ağırlamak hakkında sohbet ediyorduk. Hım… Ha, doğru ya, Yesod da Angela'dan şikâyet etti!</Content>
+        </Dialog>
+        <Dialog ID="24" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Teknoloji Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Yesod_2</VoiceFile>
+          <Content>Malkuth, yanlış anlaşılmaya yol açacak şeyler söyleme.</Content>
+        </Dialog>
+        <Dialog ID="25" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Teknoloji Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Yesod_3</VoiceFile>
+          <Content>Benim şikâyetim sadece koridorlarda bırakılan ve düzensiz bir görüntü oluşturan Book yığınlarıyla ilgiliydi.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="말쿠트">
+          <Teller>Malkuth</Teller>
+          <Title>Baş Librarian - Tarih</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Malkuth_4</VoiceFile>
+          <Content>Yani temelde Library'nin bu kadar dağınık olmasından hoşlanmadığını söylüyorsun, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="27" Model="예소드">
+          <Teller>Yesod</Teller>
+          <Title>Baş Librarian - Teknoloji Bilimleri</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Yesod_4</VoiceFile>
+          <Content>Bunun sorumluluğu hepimize ait. Özellikle Angela'yı hedef almıyordum.</Content>
+        </Dialog>
+        <Dialog ID="28" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Librarian - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Binah_2</VoiceFile>
+          <Content>Yine de sürekli olarak çeşitli Guest'leri ağırlamak için büyük çaba sarf ediliyor ve bu başlı başına övgüye değer.</Content>
+        </Dialog>
+        <Dialog ID="29" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Librarian - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Binah_3</VoiceFile>
+          <Content>Bu sizin için de geçerli.</Content>
+        </Dialog>
+        <Dialog ID="30" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_11</VoiceFile>
+          <Content>Eh, artık buna bayağı alıştım sayılır, o yüzden pek de dert değil.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Sohbet 9</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library – Felsefe Floor'u</PlaceName>
+        <Dialog ID="0" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sosyal Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_1</VoiceFile>
+          <Content>Kusura bakma ama kahve hâlâ tüm içeceklerin kralıdır~</Content>
+        </Dialog>
+        <Dialog ID="1" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Librarian - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Binah_1</VoiceFile>
+          <Content>Böylesine acınası bir konuda bu kadar diretmen ne yazık. Belki de o aşırı yoğun, keskin tat ve koku dilini uyuşturmuştur.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_1</VoiceFile>
+          <Content>Bir kütüphanede miyim yoksa bir kafede mi, emin değilim.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Librarian - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Hod_1</VoiceFile>
+          <Content>Aa, Angela gelmiş. Burada ne yapıyorsun?</Content>
+        </Dialog>
+        <Dialog ID="4" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_2</VoiceFile>
+          <Content>…Elimdeki azıcık boş zamanı değerlendirip etrafta dolanıyordum sadece.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_3</VoiceFile>
+          <Content>Peki ya sizler? Kitap tartışması falan mı yapıyorsunuz?</Content>
+        </Dialog>
+        <Dialog ID="6" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Librarian - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Binah_2</VoiceFile>
+          <Content>O etkinlik de ilgimi çekmiyor değil… Ancak şu anda Baş Librarian'lar arasında dostane bir sohbet ediyoruz.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_2</VoiceFile>
+          <Content>Gerçi buraya onun yardımcıları tarafından biraz sürüklenerek getirildik ama~</Content>
+        </Dialog>
+        <Dialog ID="8" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Librarian - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Binah_3</VoiceFile>
+          <Content>Bunu bu şekilde ifade etmen ne yazık.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_4</VoiceFile>
+          <Content>Yardımcı librarian'lar mı?</Content>
+        </Dialog>
+        <Dialog ID="10" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_3</VoiceFile>
+          <Content>Hıhım~ Bazen bir fincan kahve içmek için benim Floor'uma uğrarlar. Güzel içeceklerin tadını çıkarmayı alışkanlık haline getiren pek fazla Floor yok.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_4</VoiceFile>
+          <Content>Hod ve Gebura ile kahve içiyordum~ Sonra bir anda iyiliğe karşılık vermek istediklerini söyleyip bizi buraya getirdiler. Ne sürpriz ama, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="12" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Gebura_1</VoiceFile>
+          <Content>Kıyafetlerinin renginden onun yardımcıları olduklarını anlamalıydım…</Content>
+        </Dialog>
+        <Dialog ID="13" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_5</VoiceFile>
+          <Content>Görünüşe göre yardımcı librarian'larla aran iyi.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title>Baş Librarian - Dil</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Gebura_2</VoiceFile>
+          <Content>İş arkadaşlarımız sonuçta, onlara soğuk davranmaya gerek yok.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_5</VoiceFile>
+          <Content>Öyle~ Bu arada, Angela, bir dakikan var mı?</Content>
+        </Dialog>
+        <Dialog ID="16" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_6</VoiceFile>
+          <Content>Belki. Neden sordun?</Content>
+        </Dialog>
+        <Dialog ID="17" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_6</VoiceFile>
+          <Content>Bir fincan çay için biraz daha kalabilir misin diye merak etmiştim.</Content>
+        </Dialog>
+        <Dialog ID="18" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_7</VoiceFile>
+          <Content>Hazır buradayken keyfine baksana~? Gerçi kahve yok; sadece kendiminkini getirdim.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Librarian - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Hod_2</VoiceFile>
+          <Content>Seninle böyle konuşma fırsatını pek sık bulamıyoruz.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_7</VoiceFile>
+          <Content>…Peki, teklifini kabul ediyorum.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_8</VoiceFile>
+          <Content>Diğer yardımcı librarian'lar da çay içiyor.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Librarian - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Binah_4</VoiceFile>
+          <Content>Onlara karşı fazla sert olma. Ara sıra bu tür ikramlar elzemdir.</Content>
+        </Dialog>
+        <Dialog ID="23" Model="비나">
+          <Teller>Binah</Teller>
+          <Title>Baş Librarian - Felsefe</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Binah_5</VoiceFile>
+          <Content>Hepsi de işlerini yetiştirmek için koşturan yoğun çalışanlar.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_8</VoiceFile>
+          <Content>Eh, burada bir arada olsak da birbirimize karşı o kadar rahat olduğumuz söylenemez~</Content>
+        </Dialog>
+        <Dialog ID="25" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Librarian - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Hod_3</VoiceFile>
+          <Content>Yine de en başta böyle bir araya gelip yüz yüze oturabilmemiz bile harika bence.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_10</VoiceFile>
+          <Content>…Benim için zahmet edip hazırladığınız çayın tadını alamamam ve kokusunu duyamamam talihsiz bir durum.</Content>
+        </Dialog>
+        <Dialog ID="27" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Librarian - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Hod_4</VoiceFile>
+          <Content>Bence bu atmosferin tadını çıkarmak bile yeterince güzel?</Content>
+        </Dialog>
+        <Dialog ID="28" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_9</VoiceFile>
+          <Content>Yine de, bir dahaki sefere bunun tadını birlikte çıkarabilsek ne güzel olurdu~</Content>
+        </Dialog>
+        <Dialog ID="29" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_11</VoiceFile>
+          <Content>…Her neyse, sohbet için teşekkür ederim. Artık gidiyorum.</Content>
+        </Dialog>
+        <Dialog ID="30" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_10</VoiceFile>
+          <Content>Bir ara benim Floor'uma da uğra~ Roland arada bir ziyarete geliyor, tek başına gelmek istemezsen onu da yanında getirmekten çekinme~</Content>
+        </Dialog>
+        <Dialog ID="31" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_12</VoiceFile>
+          <Content>İleride boş vaktim olursa bunu düşüneceğim.</Content>
+        </Dialog>
+        <Dialog ID="32" Model="호드">
+          <Teller>Hod</Teller>
+          <Title>Baş Librarian - Edebiyat</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Hod_5</VoiceFile>
+          <Content>Angela bir daha ziyarete gelir mi?</Content>
+        </Dialog>
+        <Dialog ID="33" Model="헤세드">
+          <Teller>Chesed</Teller>
+          <Title>Baş Librarian - Sos. Bilimler</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_11</VoiceFile>
+          <Content>İçimden bir ses geleceğini söylüyor~</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+</ScenarioRoot>

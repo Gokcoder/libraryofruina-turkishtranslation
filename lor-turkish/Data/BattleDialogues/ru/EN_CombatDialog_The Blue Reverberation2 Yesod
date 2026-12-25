@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>The Blue Reverberation2 Yesod</GroupName>
+  <Character ID="Y_E_Eileen">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Kurtarıcımızın bageti altında hareket edeceğiz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Dişliler onun için dönmeye hazır.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Onu takip etmek doğru seçimdi.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Birbirine geçen dişlilerin sesi tüm Floor boyunca harika yankılanıyor.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">İstediğimiz zaman yeniden döngüye girebiliriz.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Güzel bir dişli kendini feda ediyor.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bir çark yerinden çıktı.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Görünüşe göre o talihsiz dişlinin son durağı burasıymış.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Yardımınız için minnettarım.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Tasalanma. Acı yalnızca geçicidir.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Dişliler haklıydı…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bir dişli olarak yerini bulmak için henüz çok geç değil.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Dişlilere… övgüler olsun…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Önceden belirlenmiş yola göre yön değiştirmeliydin…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Nasıl bir dişli olduğunu bilmeden ölmek… Ne kadar da beyhude bir son…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Y_E_Church of Gears">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bundan sonra nasıl döneceğimizi söyle bize…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Dönmeye başlamamız gereken an… bu mu?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Lütfen, bize yolu göster…!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Dişliler döndükçe… yaşam da döngüsünü tamamlar!!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Dişlilerin bana yol gösterdiği gibi…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Artık endişeye yer yok… Dişliler haklıydı…!</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Dişliler mutluluğun peşinde yavaşça dönüyor…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Biz kayıp kuzuları buraya getirdiğin için teşekkürler…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Bunun doğru… yol olduğunu biliyordum… Dişliler haklıydı…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Teşekkür ederim… Tekrar teşekkür ederim…!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Neden… beni… buraya getirdin…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Rehberliğini takip ettim… Öyleyse neden…?</BattleDialog>
+      <BattleDialog ID="DEATH_2">Ben artık… işe yaramaz bir çark mıyım?</BattleDialog>
+      <BattleDialog ID="DEATH_3">Hâlâ hareket edebiliyorum…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bir dişli… dönmeyi bıraktı…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">O, işe yaramaz bir parça mıydı…?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bu da… dişlilerin itici gücü olmalı…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Kararlaştırılan yol bu olmasına rağmen…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bana doğru yolu gösterdiğin için teşekkür ederim…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bilgece bir karar…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Keşke dişlileri takip etseydin…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Dişlilerin koruması altında buraya kadar geldik…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Hâlâ kendi dişlinle tanışmamış olman ne yazık…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Y_E_Yesod">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Pekâlâ. Sorumluluklarımı yerine getirmek için elimden geleni yapacağım.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…Güzel iş çıkardınız, hepiniz.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Yeterince dikkat edemedim…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Hizmetiniz için teşekkür ederim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…Durum bizim için pek iç açıcı görünmüyor.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Henüz durma lüksümüz yok…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Bu ölüm boşa gitmemeli.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Sanırım bunu metanetle kabul etmeliyim.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Savaş henüz bitmedi.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Geriye sadece birkaç kişi kaldı…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Ölüme tanık olmaya çoktan alıştım.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Gardımızı düşürme lüksümüz yok.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Ben yalnızca yapılması gerekeni yaptım.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Y_E_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Yesod, efendim, hazırlıklarınızı tamamladınız mı?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Kazanmak pek de iyi hissettirmiyor.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">En azından dayanmak için elimden geleni yaptım.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Burada duramayız.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Daha ne kadar savaşabilirim…?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Şimdilik sadece savaşa odaklanmaya çalışacağım.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">…İşte böyle gidiyorlar.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">…İyi savaştın.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Huzur içinde uyu…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Elimizden geleni yaptık.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Üzgünüm. Kendimi üzgün hissetmekten alıkoyamıyorum.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Y_E_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Ne olurlarsa olsunlar, bunu yapmak zorundayız…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Hey, bana bakın! Başardım!!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bu sefer iyi iş çıkarabileceğimi sanmıştım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Dayanmalıyım. Bunu başarabilirim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bunu affetmeyeceğim. Kendimi tutmayacağım.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Tch, o kadar da basit değil!</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">O yüksek gürültü nihayet kesildi…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Beni suçlama dostum.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Dişliler tarafından yönetiliyorlar, ha…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Sadece elimden gelenin en iyisini yapıyorum.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Y_E_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Kafalarının arkasındaki o dönen nesneler de ne?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bir şekilde bitti.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Elimden geldiğince uzun süre savaştım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Gözyaşı dökmeye vakit yok.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Savaşmaya devam etmeliyiz! Savaş henüz kaybedilmedi…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Güçlü kalmalıyız.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Beni fena küçümsedin.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Artık korkmuyorum.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Sana karşı bir kin beslemiyorum…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Huzur içinde yat…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Y_E_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">O da ne… İnsanların Distortion dediği şey bu mu?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Gerçekten zorlu bir savaştı…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bu yenilgiyi kabullenemem…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Sarsılmayın ve gözlerinizi önünüzden ayırmayın!</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Hiç korkmadığımı söylesem yalan olur.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Kaybını telafi edeceğim…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Kendini şanssız say.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Hepimiz bunun olacağını bekliyorduk…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Halloldu.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Biraz daha odaklanmaya devam edelim.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

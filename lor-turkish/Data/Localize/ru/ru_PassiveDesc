@@ -1,0 +1,1601 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PassiveDescRoot>
+	<PassiveDesc ID="1">
+		<Name>Slash Takviyesi Ⅰ</Name>
+		<Desc>%25 şansla Slash hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="2">
+		<Name>Pierce Takviyesi Ⅰ</Name>
+		<Desc>%25 şansla Pierce hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="3">
+		<Name>Blunt Takviyesi Ⅰ</Name>
+		<Desc>%25 şansla Blunt hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="4">
+		<Name>Slash Sersemletici Ⅰ</Name>
+		<Desc>%25 şansla Slash Stagger hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="5">
+		<Name>Pierce Sersemletici Ⅰ</Name>
+		<Desc>%25 şansla Pierce Stagger hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="6">
+		<Name>Blunt Sersemletici Ⅰ</Name>
+		<Desc>%25 şansla Blunt Stagger hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="7">
+		<Name>Slash Ustalığı Ⅰ</Name>
+		<Desc>%10 şansla Slash zarlarının Gücünü +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="8">
+		<Name>Pierce Ustalığı Ⅰ</Name>
+		<Desc>%10 şansla Pierce zarlarının Gücünü +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="9">
+		<Name>Blunt Ustalığı Ⅰ</Name>
+		<Desc>%10 şansla Blunt zarlarının Gücünü +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="10">
+		<Name>Blok Ustalığı Ⅰ</Name>
+		<Desc>%20 şansla Blok zarlarının Gücünü +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="11">
+		<Name>Kaçınma Ustalığı Ⅰ</Name>
+		<Desc>%20 şansla Kaçınma zarlarının Gücünü +1 artırır</Desc>
+	</PassiveDesc>
+  <PassiveDesc ID="12">
+    <Name>Blunt Üstünlüğü Ⅰ</Name>
+    <Desc>Blunt zarıyla bir Clash kazandıktan sonra, %35 şansla 1 ek hasar verir</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="13">
+    <Name>Pierce Üstünlüğü Ⅰ</Name>
+    <Desc>Pierce zarıyla bir Clash kazandıktan sonra, %35 şansla 1 ek hasar verir</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="14">
+    <Name>Slash Üstünlüğü Ⅰ</Name>
+    <Desc>Slash zarıyla bir Clash kazandıktan sonra, %35 şansla 1 ek hasar verir</Desc>
+  </PassiveDesc>
+
+
+
+  <PassiveDesc ID="1001">
+		<Name>Slash Takviyesi Ⅱ</Name>
+		<Desc>%30 şansla Slash hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1002">
+		<Name>Pierce Takviyesi Ⅱ</Name>
+		<Desc>%30 şansla Pierce hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1003">
+		<Name>Blunt Takviyesi Ⅱ</Name>
+		<Desc>%30 şansla Blunt hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1004">
+		<Name>Slash Sersemletici Ⅱ</Name>
+		<Desc>%30 şansla Slash Stagger hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1005">
+		<Name>Pierce Sersemletici Ⅱ</Name>
+		<Desc>%30 şansla Pierce Stagger hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1006">
+		<Name>Blunt Sersemletici Ⅱ</Name>
+		<Desc>%30 şansla Blunt Stagger hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1007">
+		<Name>Slash Ustalığı Ⅱ</Name>
+		<Desc>%12 şansla Slash zarlarının Gücünü +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1008">
+		<Name>Pierce Ustalığı Ⅱ</Name>
+		<Desc>%12 şansla Pierce zarlarının Gücünü +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1009">
+		<Name>Blunt Ustalığı Ⅱ</Name>
+		<Desc>%12 şansla Blunt zarlarının Gücünü +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1010">
+		<Name>Blok Ustalığı Ⅱ</Name>
+		<Desc>%24 şansla Blok zarlarının Gücünü +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1011">
+		<Name>Kaçınma Ustalığı Ⅱ</Name>
+		<Desc>%24 şansla Kaçınma zarlarının Gücünü +1 artırır</Desc>
+	</PassiveDesc>
+   <PassiveDesc ID="1012">
+    <Name>Blunt Üstünlüğü Ⅱ</Name>
+    <Desc>Blunt zarıyla bir Clash kazandıktan sonra, %45 şansla 1 ek hasar verir</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1013">
+    <Name>Slash Üstünlüğü Ⅱ</Name>
+    <Desc>Slash zarıyla bir Clash kazandıktan sonra, %45 şansla 1 ek hasar verir</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1014">
+    <Name>Pierce Üstünlüğü Ⅱ</Name>
+    <Desc>Pierce zarıyla bir Clash kazandıktan sonra, %45 şansla 1 ek hasar verir</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="2001">
+    <Name>Slash Takviyesi Ⅲ</Name>
+    <Desc>%35 şansla Slash hasarını +1 artırır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2002">
+    <Name>Pierce Takviyesi Ⅲ</Name>
+    <Desc>%35 şansla Pierce hasarını +1 artırır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2003">
+    <Name>Blunt Takviyesi Ⅲ</Name>
+    <Desc>%35 şansla Blunt hasarını +1 artırır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2004">
+    <Name>Slash Sersemletici Ⅲ</Name>
+    <Desc>%35 şansla Slash Stagger hasarını +1 artırır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2005">
+    <Name>Pierce Sersemletici Ⅲ</Name>
+    <Desc>%35 ihtimalle Pierce Stagger hasarını +1 artırır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2006">
+    <Name>Blunt Sersemletici Ⅲ</Name>
+    <Desc>%35 ihtimalle Blunt Stagger hasarını +1 artırır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2007">
+    <Name>Slash Ustalığı Ⅲ</Name>
+    <Desc>%14 ihtimalle Slash zarı Gücünü +1 artırır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2008">
+    <Name>Pierce Ustalığı Ⅲ</Name>
+    <Desc>%14 ihtimalle Pierce zarı Gücünü +1 artırır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2009">
+    <Name>Blunt Ustalığı Ⅲ</Name>
+    <Desc>%14 ihtimalle Blunt zarı Gücünü +1 artırır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2010">
+    <Name>Blok Ustalığı Ⅲ</Name>
+    <Desc>%28 ihtimalle Blok zarı Gücünü +1 artırır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2011">
+    <Name>Kaçınma Ustalığı Ⅲ</Name>
+    <Desc>%28 ihtimalle Kaçınma zarı Gücünü +1 artırır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2012">
+    <Name>Blunt Üstünlüğü Ⅲ</Name>
+    <Desc>Blunt zarıyla bir Clash kazandıktan sonra, %60 ihtimalle 1 ek hasar verir</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2013">
+    <Name>Slash Üstünlüğü Ⅲ</Name>
+    <Desc>Slash zarıyla bir Clash kazandıktan sonra, %60 ihtimalle 1 ek hasar verir</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2014">
+    <Name>Pierce Üstünlüğü Ⅲ</Name>
+    <Desc>Pierce zarıyla bir Clash kazandıktan sonra, %60 ihtimalle 1 ek hasar verir</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="3007">
+    <Name>Slash Ustalığı</Name>
+    <Desc>Slash Zarı Gücü +1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="3008">
+    <Name>Pierce Ustalığı</Name>
+    <Desc>Pierce Zarı Gücü +1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="3009">
+    <Name>Blunt Ustalığı</Name>
+    <Desc>Blunt Zarı Gücü +1</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="10001">
+    <Name>Hız</Name>
+    <Desc>Hız Zarı Yuvası +1 (Üst Üste Binemez)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10002">
+    <Name>Yalnızca Menzilli</Name>
+    <Desc>Yalnızca Menzilli Combat Page'ler kullanabilir</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10003">
+    <Name>Menzilli</Name>
+    <Desc>Menzilli Combat Page'ler kullanabilir</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10004">
+    <Name>Hız Ⅱ</Name>
+    <Desc>Hız Zarı Yuvası +2 (Üst Üste Binemez)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10005">
+    <Name>The Red Mist</Name>
+    <Desc>???</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10006">
+    <Name>???</Name>
+    <Desc>???</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10007">
+    <Name>???</Name>
+    <Desc>???</Desc>
+  </PassiveDesc>
+	<PassiveDesc ID="10008">
+		<Name>Hız Ⅲ</Name>
+		<Desc>Hız Zarı Yuvası +1. Emotion Level 3'te ek bir Hız zarı kazanır. (Üst Üste Binemez)</Desc>
+	</PassiveDesc>
+  
+	<PassiveDesc ID="200004">
+		<Name>Yarım Yamalak Cesaret</Name>
+		<Desc>Bir müttefik öldüğünde, sonraki Sahne 1 Strength kazanır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="200006">
+		<Name>Yun’un Sezgisi</Name>
+    <Desc>%50 ihtimalle Kaçınma zarlarının maksimum değerini +3 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="200005">
+		<Name>Savunma Sanatı</Name>
+    <Desc>%25 ihtimalle Savunma zarlarının maksimum değerini +3 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="201001">
+		<Name>9. Derece Bir Fixer'ın Slash'i</Name>
+		<Desc>%50 ihtimalle Slash hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="201002">
+		<Name>9. Derece Bir Fixer'ın Darbesi</Name>
+		<Desc>%50 ihtimalle Blunt hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="201003">
+		<Name>9. Derece Bir Fixer'ın Saplayışı</Name>
+		<Desc>%50 ihtimalle Pierce hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="200007">
+		<Name>Elektrik Şoku</Name>
+		<Desc>Başarılı bir saldırıda, sonraki Sahne %25 ihtimalle 1 Paralysis uygular (Sahne başına hedef başına bir kez)</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="200010">
+		<Name>Kanca</Name>
+		<Desc>Bir düşmanı yendiğinde, sonraki Sahne 1 Strength kazanır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="210002">
+		<Name>Anında Pişirme</Name>
+		<Desc>Bir düşmanı yendiğinde %10 HP iyileştirir (Maks. 12)</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="210001">
+		<Name>Acil Durum Erzağı</Name>
+		<Desc>Her Sahnenin başında 2 HP iyileştirir</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="210003">
+		<Name>Yetenek</Name>
+		<Desc>Daha düşük Hıza sahip düşmanlara +1 Stagger hasarı verir</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="210006">
+		<Name>Alevli Sopa</Name>
+		<Desc>Başarılı bir saldırıda %50 ihtimalle 1 Burn uygular</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="211005">
+		<Name>Delip Geçme</Name>
+		<Desc>%50 olasılıkla Pierce hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="211007">
+		<Name>Aşağı Kesik</Name>
+		<Desc>%50 olasılıkla Slash hasarını +1 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="211003">
+		<Name>Açık Yara</Name>
+		<Desc>Bleed etkisindeki düşmanlara +1 hasar verir</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221001">
+		<Name>Adım Uydurma</Name>
+		<Desc>Bir Clash kazanıldığında 1 HP yeniler</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221002">
+		<Name>Adım Uydurma</Name>
+		<Desc>Bir Clash kazanıldığında 1 HP yeniler</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220001">
+		<Name>Sükunet</Name>
+    <Desc>Clash kazanıldığında %25 olasılıkla bir sonraki zarın maksimum değerini +3 artırır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220002">
+		<Name>Zwei Kılıç Ustalığı Ⅰ</Name>
+		<Desc>Slash Hasarı +1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221003">
+		<Name>Zwei Kılıç Ustalığı Ⅱ</Name>
+		<Desc>Slash Stagger Hasarı +1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220004">
+		<Name>Kalkanın</Name>
+		<Desc>Savunma Zarları Gücü +1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220003">
+		<Name>Asgari Saldırı</Name>
+		<Desc>Slash Stagger Hasarı +1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221004">
+		<Name>Zwei Kılıç Ustalığı Ⅲ</Name>
+		<Desc>Pierce Hasarı +2</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220006">
+		<Name>Pay</Name>
+		<Desc>Her Sahne sonunda el boşsa 1 Light yeniler ve 1 Page çeker</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220005">
+		<Name>En İyi Seçim</Name>
+		<Desc>Karakter her Page attığında 3 HP yeniler</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220007">
+		<Name>Tam da Böyle Zamanlarda!</Name>
+		<Desc>Sahne sonunda elde 3 veya daha az Page varsa, sonraki Sahne 1 Strength kazanır</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220008">
+		<Name>Dinlenme</Name>
+		<Desc>Karakter o Sahne hiç Page kullanmadıysa Sahne sonunda 1 Light yeniler</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220010">
+		<Name>Derin Nefesler</Name>
+		<Desc>Her Sahne başında %25 olasılıkla 1 Light yeniler</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220009">
+		<Name>Çift Tekme</Name>
+		<Desc>Bir Clash kazanıldığında rakibe 1 hasar verir</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221005">
+		<Name>Karın Boşluğuna Yumruk</Name>
+		<Desc>Blunt Hasarı +2</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221007">
+		<Name>8. Derece Fixer'ın Slash Hüneri</Name>
+		<Desc>Slash Stagger Hasarı +1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221009">
+		<Name>8. Derece Fixer'ın Pierce Hüneri</Name>
+		<Desc>Pierce Stagger Hasarı +1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221010">
+		<Name>7. Derece Fixer'ın Slash Hüneri</Name>
+		<Desc>Slash Stagger Hasarı +2</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221012">
+		<Name>7. Derece Fixer'ın Pierce Hüneri</Name>
+		<Desc>Pierce Stagger Hasarı +2</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221013">
+		<Name>Balta Çetesi Ruhu</Name>
+		<Desc>Blunt Stagger Hasarı +1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221014">
+		<Name>Çift Balta</Name>
+		<Desc>Slash Hasarı +2, Pierce Hasarı -1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221006">
+		<Name>Zayıf Noktaya Darbe</Name>
+		<Desc>Blunt Hasarı +3</Desc>
+	</PassiveDesc>
+  <PassiveDesc ID="230001">
+    <Name>Anma</Name>
+    <Desc>Bir müttefik öldüyse, her Sahne sonunda 2 Strength kazanır.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="230004">
+    <Name>Odaklanma</Name>
+    <Desc>İlk Sahne için +1 Güç kazanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230005">
+    <Name>Kör Atış</Name>
+    <Desc>İlk Sahne için +2 Güç kazanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230006">
+    <Name>Keskin Nişan</Name>
+    <Desc>İlk Sahne için saldırı zarları +3 Güç kazanır</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="230007">
+    <Name>Muhafız</Name>
+    <Desc>Perde başında rastgele üç müttefik 2 Protection kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230107">
+    <Name>Şafağın Işığı</Name>
+    <Desc>Başarılı bir vuruşta, hedefte Burn varsa +1-2 Stagger hasarı verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230207">
+    <Name>Stigma Atölyesi Silahları</Name>
+    <Desc>Combat Page'ler ile Burn uygularken +1 ek yük uygular.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230008">
+    <Name>Yalnız Fixer</Name>
+    <Desc>Her Sahnenin sonunda, başka müttefik yoksa 3 Strength kazan.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230009">
+    <Name>Tutku</Name>
+    <Desc>Mevcut Emotion Level değerinin iki katı kadar Güç kazan (En fazla 1. Seviye).</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="230010">
+    <Name>Vızzz Vızzz</Name>
+    <Desc>Perdenin başında, rastgele üç düşmana 1 Paralysis uygula.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230011">
+    <Name>Cızzt Cızzt</Name>
+    <Desc>Başarılı bir vuruşta, hedefte Paralysis varsa 1-2 ek hasar ver.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230012">
+    <Name>Kararsız Şarj</Name>
+    <Desc>Her Sahnenin sonunda, %50 şansla sonraki Sahne 1 Strength kazan</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="230016">
+    <Name>Işıltı</Name>
+    <Desc>Her Sahnenin başında, eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="231016">
+    <Name>Aşkın Gücü</Name>
+    <Desc>Bir Perdeyi kazanınca, ölen kasaba halkını %50 HP ile dirilt.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="232016">
+    <Name>Dernier Amour</Name>
+    <Desc>HP %50 veya altına düşerse…</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="230018">
+    <Name>Savaşa Hazır</Name> 
+    <Desc>Perdenin başında 2 Page daha çek</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230118">
+    <Name>Kara Bulut Kılıcı</Name> 
+    <Desc>Slash Zar Gücü +1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230019">
+    <Name>Derin Saplama</Name> 
+    <Desc>Combat Page'ler kullanarak Bleed uygularken, +1 ek yığın uygula.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230020">
+    <Name>Derin Yara</Name>
+    <Desc>Saldırı zarlarıyla bir Clash kazanıldığında, sonraki Sahne 1 Bleed uygula</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="231001">
+    <Name>Jilet Darbesi</Name>
+    <Desc>Başarılı bir Slash saldırısında, sonraki Sahne 1 Bleed uygula</Desc>
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="230021">
+    <Name>Miyav Miyav~</Name> 
+    <Desc>Perdenin başında, rastgele iki müttefike 1 Strength ver</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230121">
+    <Name>Doğaçlama Davul</Name>  
+    <Desc>Başarılı bir Blunt saldırısından sonra, sonraki Sahne rastgele bir düşmana 1 Fragile uygula (Sahne başına bir kez)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230022">
+    <Name>Ciyak… Ciyak…?</Name> 
+    <Desc>Başarılı bir Blunt saldırısında, hedefe 1-2 ek hasar ver</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230023">
+    <Name>Oink!! Oink!!!</Name> 
+    <Desc>Perdenin başında, rastgele iki düşmana 1 Zayıflık ver</Desc>
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="230024">
+    <Name>Yılmaz</Name> 
+    <Desc>Ölümcül bir darbe alındığında, bu pasifi tetikleyen darbe de dahil olmak üzere o Sahne boyunca gelen tüm hasarı 25 azalt (Perde başına bir kez etkinleşir)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230124">
+    <Name>Kama</Name> 
+    <Desc>Pierce Zar Gücü +1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230025">
+    <Name>Delici</Name> 
+    <Desc>Pierce Hasarı +1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230026">
+    <Name>Sarsıcı Deliş</Name> 
+    <Desc>Pierce Stagger Hasarı +1</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="230028">
+    <Name>Işıltı</Name>
+    <Desc>Her Sahnenin başında, eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230128">
+    <Name>Yanan Tutku</Name>
+    <Desc>Sahnenin başında, karakter Stagger durumunda değilse tüm düşmanlara 3 Burn uygula.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230228">
+    <Name>Kararsız Ego Kabuğu</Name>
+    <Desc>'Tüy Kalkan' ve 'Yakıcı Kılıç' modları arasında düzenli olarak geçiş yapar; sırasıyla darbe aldıktan sonra ve saldırırken Burn uygular. Belirli aralıklarla 'Alevli Darbe' kullanır.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="232001">
+    <Name>Yüceltme</Name>
+    <Desc>Kendi üzerindeki her 5 Bleed yığını için zarlar +1 Güç kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="232002">
+    <Name>Yarayı Deş</Name>
+    <Desc>Bleed'e sahip düşmanlara karşı +1 Stagger hasarı ver.</Desc>
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="233001">
+    <Name>Dayanışma</Name>
+    <Desc>Sahnenin sonunda, tüm müttefikler hayattaysa sonraki Sahne 1 Strength kazan; diğer tüm müttefikler ölmüşse bunun yerine kendine 2 Zayıflık uygula.\nBu pasif yetenek yalnızca Perde bir veya daha fazla başka müttefikle başladıysa etkindir.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="240001">
+    <Name>Aşırı Soluma/Bitkinlik</Name>
+    <Desc>Orijinal Maliyeti 4 veya daha yüksek bir Page kullanıldığında 2 Light yenile.\nBir Hız zarı kullanılamaz hale gelir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240101">
+    <Name>Saldırıyı Savuştur</Name>
+    <Desc>Sahne başına bir kez, tek taraflı bir saldırıya bir Blok zarı [Zar: 2-6] ile karşılık ver. (Her iki karakterin de Combat Page kullandığı Clash'lerde oynanmaz)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240201">
+    <Name>Bitkinlik</Name> 
+      <Desc>Bir Hız zarı kullanılamaz hale gelir</Desc>
+    </PassiveDesc>
+  <PassiveDesc ID="240301">
+    <Name>Ölümün Gözü/Güçsüzlük</Name> 
+    <Desc>Tüm zarlar +4 Güç kazanır\nTüm zarlar 3 Güç kaybeder</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240401">
+    <Name>Güçsüzlük</Name> 
+    <Desc>Zar Gücü -3</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="240002">
+    <Name>Tekil Vuruş</Name> 
+    <Desc>Karşı Zar olmayan tek bir zara sahip bir Combat Page kullanıldığında, zar +2 Güç kazanır ve bir Clash'te iki kat daha fazla Emotion Puanı kazandırır.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="240003">
+    <Name>Solunum</Name>  
+    <Desc>Sahne başında mevcut Light 0 ise 1 Light yeniler</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="241001">
+    <Name>Kizuna/Aşırı Yorgunluk</Name>  
+    <Desc>Bir müttefik öldükten sonra Perde'nin geri kalanında her Sahne 1 Strength ve 1 Endurance kazanır. (En fazla iki kez birikir)\nSavaşa %75 daha az HP ile başlar</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="241101">
+    <Name>Aşırı Yorgunluk</Name>
+    <Desc>Savaşa %75 daha az HP ile başlar</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="241201">
+    <Name>Aşırı Yorgunluk</Name>
+    <Desc>Savaşa %50 daha az HP ile başlar</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="241301">
+    <Name>Kizuna/Aşırı Yorgunluk</Name>  
+    <Desc>Bir müttefik öldükten sonra Perde'nin geri kalanında her Sahne 1 Strength ve 1 Endurance kazanır. (En fazla iki kez birikir)\nSavaşa %25 daha az HP ile başlar</Desc>
+  </PassiveDesc>
+
+
+  
+  <PassiveDesc ID="240004">
+    <Name>İvmelenme</Name> 
+    <Desc>Hız 5 veya daha yüksek olduğunda saldırılarla +1 Stagger hasarı verir</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240005">
+    <Name>Sarsıntı</Name> 
+    <Desc>Başarılı bir Blunt saldırısında 2 ek Stagger hasarı verir</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240006">
+    <Name>Kukla İskeleti</Name> 
+    <Desc>Blunt Zarı Gücü +1</Desc>
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="240008">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahne başında eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Bedelleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240108">
+    <Name>İp Cambazlığı</Name>
+    <Desc>Emma ve Noah birlikteyken Stagger olmazlar ve fazladan bir Hız zarı kazanırlar. Stagger Resist'leri 0'a düşerse Emma ve Noah Sahne sonunda ayrılırlar.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240208">
+    <Name>Yalnız Gösteri</Name>
+    <Desc>Noah öldüğünde tüm dirençler "Fatal" olarak değişir.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="240308">
+    <Name>Üst Düzey Akrobasi</Name>
+    <Desc>Orijinal Bedeli 3 veya daha yüksek olan bir Page kullanıldığında o Page'deki tüm zarlar +1 Güç kazanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240408">
+    <Name>Aslan Yumruğu</Name>
+    <Desc>Blunt Zarı Gücü +1</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="240508">
+    <Name>Sırtlanma</Name>
+    <Desc>Sahne sonunda Emma ile yeniden birleşir</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="240015">
+    <Name>Zihin Toplayıcı</Name> 
+    <Desc>Başarılı bir saldırıda 2 Stagger Resist yeniler</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240016">
+    <Name>Can Toplayıcı</Name> 
+    <Desc>Başarılı bir saldırıda 2 HP yeniler</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="241002">
+    <Name>Sıvılaşmış Et</Name> 
+    <Desc>Savunma Zarı Gücü +1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="241102">
+    <Name>Ceset Temizliği</Name> 
+    <Desc>Başka bir karakter öldüğünde o Sahne'nin sonunda Maks. HP'nin %5'ini yeniler (Maks. 12)</Desc>
+  </PassiveDesc>
+	<PassiveDesc ID="241202">
+    <Name>Ceset Temizliği</Name> 
+    <Desc>Başka bir karakter öldüğünde o Sahne'nin sonunda Maks. HP'nin %20'sini yeniler</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="240018">
+    <Name>Prescript'in Lütfu</Name> 
+    <Desc>Her Sahne, rastgele bir Saldırı zarı türünün Gücünü +2 artırır</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="240118">
+    <Name>Prescript'e Göz At</Name> 
+    <Desc>Perde başında bir Page daha çeker</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="240019"> 
+    <Name>Kuantum Sıçraması</Name>  
+    <Desc>Hız 4 veya daha yüksekse başarılı vuruşlarda %10 şansla 13 ek hasar verir</Desc> 
+  </PassiveDesc>
+  <PassiveDesc ID="240020"> 
+    <Name>Kırılma</Name>  
+    <Desc>Başarılı bir vuruşta %5 şansla 13 ek Stagger hasarı verir</Desc> 
+  </PassiveDesc>
+  <PassiveDesc ID="240021"> 
+    <Name>Tepki Kuvveti</Name>  
+    <Desc>Karakter bir Sahne boyunca hiç Page kullanmadıysa sonraki Sahne 1 Strength ve Endurance kazanır</Desc> 
+  </PassiveDesc>
+  <PassiveDesc ID="240022"> 
+    <Name>Boyutsal Kesitler</Name>  
+    <Desc>Başarılı bir vuruşta %10 şansla 10 ek hasar verir</Desc> 
+  </PassiveDesc>
+  
+  <PassiveDesc ID="240023">
+    <Name>İsli Darbe</Name> 
+    <Desc>Karakterde 'Smoke' varsa saldırılarla verilen Stagger hasarını %(Smoke x 10) artırır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240024">
+    <Name>Smoke Bağımlılığı</Name> 
+    <Desc>Başarılı bir vuruşta hedefte 8 veya daha fazla 'Smoke' yükü varsa sonraki Sahne 2 Paralysis uygular (Her hedef için Sahne başına bir kez)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240025">
+    <Name>Uyarıcı Dumanlar</Name> 
+    <Desc>Sahne başına bir kez, karakterde 'Smoke' varsa tek taraflı bir saldırıya Blok zarı [Atış: 1~(Smoke)] ile karşılık verir. (Her iki karakterin de Combat Page kullandığı Clash'lerde oynanmaz)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240026">
+    <Name>Kabarık Pus</Name> 
+    <Desc>'Smoke', bu karakterde alınan hasar yerine verilen hasarı artırır</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="240027">
+    <Name>Alevli Damga</Name>
+    <Desc>Vuruşta 1-2 Burn uygular</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240127">
+    <Name>Tüylü Kalkan</Name>
+    <Desc>Vurulduğunda saldırgana 1-2 Burn uygular</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240227">
+    <Name>Değişken Tutku</Name>
+    <Desc>Hedefte Burn varsa Saldırı zarlarının Gücünü +1 artırır</Desc>
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="240028">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240128">
+    <Name>Ayrılan Zihinler</Name> 
+    <Desc>0 HP'ye ulaştığında ayrılır. Ardından tüm Librarian'lar 1 Light ve 10 Stagger Resist yeniler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240228">
+    <Name>Ayrılmış Zihinler</Name> 
+    <Desc>Tüm Çocuklar 0 HP'ye ulaştığında birleşir. Ardından tüm Librarian'lar 1 Light ve 10 Stagger Resist yeniler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240328">
+    <Name>Görmeyen Çocuk</Name>
+    <Desc>Crying Children tarafından kullanılan Combat Page'lerin bilgilerinin bir kısmı görülemez. Bu karakter Stagger olduğunda bu yetenek geçersiz kalır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240428">
+    <Name>Duymayan Çocuk</Name>
+    <Desc>Crying Children'ın hedefi kontrol edilemez veya yönlendirilemez. Bu karakter Stagger olduğunda bu yetenek geçersiz kalır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240528">
+    <Name>Konuşmayan Çocuk</Name>
+    <Desc>Sahnenin başında rastgele bir Librarian Hareketsiz kalır. Bu karakter Stagger olduğunda bu yetenek geçersiz kalır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240628">
+    <Name>İstikrarsız Bir Zihin</Name>
+    <Desc>Stagger olmak karakterin dirençlerini geçici olarak değiştirmez.\nBunun yerine Çocuklardan biri, şu etkiye sahip bir zar içeren bir Page oynar: ‘[Clash Kaybında] Tüm müttefiklerin bütün dirençleri "Fatal" olur.’</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="243001">
+    <Name>Zayıflıkları Kavrama</Name>
+    <Desc>Bir hedefe "Weak" veya "Fatal" olduğu bir hasar türüyle saldırırken +1 hasar ver.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="243101">
+    <Name>Bilgi Değerlendirmesi</Name>
+    <Desc>Sahnenin sonunda, rastgele bir düşmanın rastgele bir hasar türüne karşı direnci o Sahne boyunca "Normal" olur. ("Endured" veya "Normal" olan dirençler arasından seçilir)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="243201">
+    <Name>Zayıf Noktaları Görme</Name>
+    <Desc>Karakter geçen Sahne bir düşmana "Weak" olduğu bir hasar türüyle saldırdıysa ve Sahnenin sonunda düşmanın üzerinde 5 veya daha fazla Fragile birikimi varsa, düşmanın o türe karşı direnci Perdenin geri kalanı boyunca "Fatal" olur.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="243003">
+    <Name>Anavatanın Kılıç Sanatı</Name>
+    <Desc>Slash Zar Gücü +2</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="243005">
+    <Name>Yara İzi Oyan</Name>
+    <Desc>Karakterin her Sahne kullandığı ilk Combat Page'deki saldırı zarları ek bir etki kazanır: ‘[İsabet Halinde] 2 Bleed uygula’</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="243105">
+    <Name>Dayanıklılık</Name>
+    <Desc>Emotion Level 1 ve üzerinde, Sahnenin başında 1 Protection ve Stagger Protection kazan. Bu miktar Emotion Level 3'te 2'ye, Emotion Level 5'te 3'e çıkar.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="243205">
+    <Name>Yarayı Deşme</Name>
+    <Desc>Üzerinde Bleed bulunan düşmanlara +3 hasar ver.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250001">
+    <Name>Hararet</Name>
+    <Desc>Emotion Level 3 ve üzerinde saldırı zarları +1 Güç kazanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250002">
+    <Name>Asla Geri Çekilmeyen Savaşçı</Name> 
+    <Desc>Emotion Level her yükseldiğinde 1 Strength ve Endurance kazan</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250003">
+    <Name>Ulu Bir Dağ Gibi Sarsılmaz</Name> 
+    <Desc>Emotion Level her yükseldiğinde Maks. HP'nin %15'ini yenile (Maks. 20)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250004">
+    <Name>Barışta Dahi Tetikte Kal</Name> 
+    <Desc>Karakter Stagger durumda değilse Emotion Level her yükseldiğinde Maks. Stagger Resist'in %25'ini yenile</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250005">
+    <Name>Mühimmat İkmali</Name> 
+    <Desc>Yakın Dövüş Combat Page'leriyle yapılan her üç başarılı saldırıdan sonra ele rastgele bir Mühimmat ekle.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250006">
+    <Name>Patronun Emirleri</Name> 
+    <Desc>Sahnenin başında rastgele 2 müttefike 1 Protection ver.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250106">
+    <Name>Üç Kat Azim</Name> 
+    <Desc>Her üçüncü Saldırı zarı +1 Güç kazanır. Dördüncü Sahneden itibaren bunun yerine tüm Saldırı zarları +1 Güç kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250007">
+    <Name>Metanet</Name> 
+    <Desc>Gelen hasarı ve Stagger hasarını 1 azalt (Saldırı dışı hasarlar dahil)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250008">
+    <Name>Güçlendirilmiş İlk Atış</Name> 
+    <Desc>Menzilli bir Combat Page oynandığında, ilk Saldırı zarı +1 Güç kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250009">
+    <Name>Ek İkmal</Name> 
+    <Desc>Karakter her 3 Mühimmat tükettiğinde, Sahnenin sonunda ele rastgele bir Mühimmat ekle.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250010">
+    <Name>Acil Canlandırma Protokolü</Name>
+    <Desc>Ölümcül olabilecek bir darbe alındığında hasarı geçersiz kıl ve tüm Charge'ı harcayarak birikim başına 5 HP yenile (Perde başına bir kez etkinleşir)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250011">
+    <Name>Güç Alanı</Name>
+    <Desc>Bir Combat Page kullanarak Charge harcadıktan sonra sonraki Sahne 1 Protection kazan.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250012">
+    <Name>Kederli Forte</Name>
+    <Desc>Bir Clash kazanıldığında rakibe 1-2 Stagger hasarı ver.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250110">
+    <Name>Charge Kalkanı</Name> 
+    <Desc>Emotion Level 2 ve üzerinde, karakter bir önceki Sahnede Combat Page'ler kullanarak Charge kazandıysa, Sahnenin başında 1 Endurance kazan.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250210">
+    <Name>Enerji Boşaltımı</Name> 
+    <Desc>Emotion Level 2 ve üzerinde, karakter bir önceki Sahnede Combat Page'ler kullanarak Charge harcadıysa, Sahnenin başında 1 Strength kazan.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="250013">
+    <Name>Parıldama</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250113">
+    <Name>Blue Reverberation</Name>
+    <Desc>Menzilli Combat Page'lerden hasar almaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250014">
+    <Name>İçten Yanmalı Motor</Name>
+    <Desc>Combat Page'ler kullanarak Smoke kazanıldığında +1 ek birikim kazan.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250114">
+    <Name>Et Dişli</Name>
+    <Desc>Her Combat Page'in ilk Saldırı zarı +2-3 hasar verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250214">
+    <Name>Düşünce Çarkı</Name>
+    <Desc>Kaçınma Zarı Gücü +1</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="150015">
+    <Name>Işıltı</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Bunların Bedeli 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150115">
+    <Name>Index Proxy'si</Name>
+    <Desc>İkinci Sahnede, koşula bakılmaksızın 'Kılıç Açıldı' durumuna geç.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150016">
+    <Name>Işıltı</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Bunların Bedeli 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150116">
+    <Name>Index Proxy'si</Name>
+    <Desc>İkinci Sahnede, koşula bakılmaksızın 'Kılıç Açıldı' durumuna geç.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150017">
+    <Name>Işıltı</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Bunların Bedeli 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150117">
+    <Name>Index Proxy'si</Name>
+    <Desc>İkinci Sahnede, koşula bakılmaksızın 'Kılıç Açıldı' durumuna geç.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250115">
+    <Name>Kilitli Potansiyel</Name> 
+    <Desc>Tek bir Perdede altı farklı Combat Page kullandıktan sonra, tüm zarların Gücünü 1 artıran 'Kılıç Açıldı' durumuna geç.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250015"> 
+    <Name>Azgın Akıntı</Name> 
+    <Desc>Karakter her 4 farklı Combat Page kullandığında 1 Page çek.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250016"> 
+    <Name>Kırıcı Baskı</Name> 
+    <Desc>Bir Clash'te rakibin Savunma zarları 1 Güç kaybeder.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250017"> 
+    <Name>Rahat Nefes</Name> 
+    <Desc>Emotion Level 2 veya üzerinde, her Sahne eldeki Bedeli 1 veya daha yüksek rastgele bir Combat Page'in Bedeli o Sahne için 1 azalır.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="250018"> 
+    <Name>Gökleri Yırtan Öfkeli Ateş</Name> 
+    <Desc>Sahne başında eldeki rastgele iki Combat Page şu etkiyi kazanır: 'Bu Page kullanılırken Combat Page yetenekleriyle iki kat Burn uygula'.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250020"> 
+    <Name>Orman Yangını Gücü</Name> 
+    <Desc>Yakın dövüş vuruşunda 1 Burn ve 2 Sahne süren 'Orman Yangını Gücü' durumunu uygula.
+'Orman Yangını Gücü' etkisindeki bir düşman Stagger olursa, diğer tüm düşmanlara o düşmanın sahip olduğu Burn miktarının yarısı kadar Burn uygula. (Aşağı yuvarlanır)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250021"> 
+    <Name>Ateşi Kucaklayıp Çalı Çırpıda Oturmak</Name> 
+    <Desc>Bu karakterin yakın dövüş saldırılarıyla vurduğu hedefler, saldırıya uğradıkları Sahnenin sonunda Burn hasarı aldıklarında, Burn hasarının yarısı kadar Stagger hasarı da alırlar.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="250022">
+    <Name>Kali</Name>
+    <Desc>Her Sahne fazladan 1 Light yenile ve 1 Page daha çek.
+HP 350'ye düştüğünde Stagger Resist'i tamamen yenile ve E.G.O tezahür ettir; bu gerçekleşmeden önce HP 350'nin altına düşemez. (Reception başına bir kez)
+'E.G.O Tezahür Etti' durumunu kaybettikten sonra 3 Sahne içinde geri kazan.
+Karakter bu Reception'da E.G.O tezahür ettirdikten sonra yeni bir Perdeye girerse, ikinci Sahnede tekrar tezahür ettir.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250122">
+    <Name>Efsanevi</Name>
+    <Desc>Bunu yalnızca Gebura kuşanabilir. Özel E.G.O erişilebilir hale gelir.
+Emotion Level 4 veya üzerinde, ele 'E.G.O Tezahür Ettir' Combat Page'i eklenir. (Perde başına bir kez)</Desc>
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="250222">
+    <Name>Misilleme</Name>
+    <Desc>Çatışma başında bir Karşı zarı (Slash, 4-8) kazan.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250322">
+    <Name>En Güçlü</Name>
+    <Desc>En düşük değere sahip Hız zarını seç; zarın Hız değeri mümkün olan en yüksek değere dönüşür.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250422">
+    <Name>The Red Mist</Name>
+    <Desc>Tüm zarlar +2 Güç kazanır.
+'Büyük Yarık: Yatay' kullanabilir.
+Her Sahne rastgele bir türe karşı direnç "Normal" olurken diğerleri "Dayanıklı" olarak ayarlanır.
+Yenilen her düşman için tüm zarların Gücünü artıran bir 'Red Mist' yükü kazan.
+Karakter bir Sahne içinde saldırılarla 40+ hasar veremezse, Maks. Stagger Resist'in %40'ı kadar Stagger hasarı alır.
+Stagger olduğunda 'E.G.O Tezahür Etti' durumunu kaybeder.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="10010">
+    <Name>Binah</Name>
+    <Desc>Değiştirilemeyen veya takas edilemeyen benzersiz bir Key Page'e ve Combat Page'lere sahiptir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10011">
+    <Name>Tamamlanmamış Arbiter</Name>
+    <Desc>Sahne başında elde 4 Page olana kadar çek.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250522">
+    <Name>The Red Mist</Name>
+    <Desc>The Red Mist'in Key Page'ini kuşanabilir</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="250123">
+    <Name>Triple-R Zırhı</Name>
+    <Desc>Aynı anda en fazla 20 Charge depolayabilir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="251001">
+    <Name>Tavşan Güçlendirmesi</Name> 
+    <Desc>Bu Perdede kaybedilen her %30 Maks. HP için her Sahnenin başında 1 Haste kazan. (En fazla 3)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="251002">
+    <Name>Gergedan Prosedürü</Name> 
+    <Desc>Bu Perdede kaybedilen her %30 Maks. HP için her Sahnenin başında 1 Endurance kazan. (En fazla 2)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="251003">
+    <Name>Ren Geyiği Tedavisi</Name> 
+    <Desc>Bu Perdede kaybedilen her %30 Maks. HP için her Sahnenin başında 1 Strength kazan. (En fazla 2)</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250023">
+    <Name>Komutan</Name> 
+    <Desc>Sahne başında karakterin 11 veya daha fazla Charge'ı varsa, tüm müttefiklere 1 Strength ve Endurance ver.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250223">
+    <Name>Son Dokunuş</Name> 
+    <Desc>Bir hedefe Combat Page kullandıktan sonra, Sahnenin sonunda üzerinde bir 'işaret' bırak. İşaretlenen düşman saldırılardan %50 ek hasar ve Stagger hasarı alır. Aynı anda yalnızca bir düşman işaretlenebilir.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="251101">
+    <Name>Sıkıştırılmış Charge Uyarımlı Kas Gücü</Name> 
+    <Desc>Sahne başında karakterin 11 veya daha fazla Charge'ı varsa, 1 Haste kazan.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="251102">
+    <Name>Biyonik Charge Senkronizasyonlu Gövde</Name> 
+    <Desc>Sahne başında karakterin 11 veya daha fazla Charge'ı varsa, 2 Protection kazan.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="251103">
+    <Name>Beyin Dalgası Charge Odaklayıcı Boynuzlar</Name> 
+    <Desc>Sahne başında karakterin 11 veya daha fazla Charge'ı varsa, o Sahne boyunca saldırılarla +2 Stagger hasarı ver.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="250024">
+    <Name>Myo’nun Hüneri</Name> 
+    <Desc>Bir Combat Page kullanırken, Page'deki tüm zarlar daha düşük Hıza sahip hedeflere karşı Güç kazanır. (Her 2 puanlık fark için +1 Güç, en fazla 5)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250025">
+    <Name>Maksimum Çarpışma</Name> 
+    <Desc>Karakter Sahne başında 20 veya daha fazla Charge'a sahipse saldırılarla %50 daha fazla hasar ve Stagger hasarı verir; ayrıca saldırılardan %30 daha az hasar ve Stagger hasarı alır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250026">
+    <Name>Hayatta Kalan</Name> 
+    <Desc>Karakter Stagger'dan her kurtulduğunda, Perdenin geri kalanı boyunca Sahne başında 1 Strength ve 1 Endurance kazanır. (En fazla 5)</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="251201">
+    <Name>Yeterli Cephane</Name>
+    <Desc>Varsayılan türü 'Ranged' olan Combat Page'ler kullanıldığında tükenmez.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="250027">
+    <Name>Olasılık Manipülatörü</Name>
+    <Desc>Bu karakterin oynadığı bir zar en düşük değeri attığında zarı yeniden atar. Zar başına bir kez etkinleşir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250127">
+    <Name>Duruş Değiştirme</Name>
+    <Desc>Dört duruştan birine geçebilir: Slash, Pierce, Blunt ve Guard. Her duruş için farklı bir deste ayarlanabilir. Perde başında rastgele bir duruş seçilir; duruş Light harcanarak değiştirilebilir.</Desc>
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="250227">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahne başında eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Her Sahne Light'ı tamamen yeniler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250327">
+    <Name>Boyut Gezgini</Name>
+    <Desc>HP 350'ye düştüğünde Perdeyi zorla sonlandırır ve başka bir Floor'a geçer. Bu gerçekleşmeden önce HP 350'nin altına düşemez. (Reception başına bir kez)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250427">
+    <Name>Duruş Değiştirme</Name>
+    <Desc>Düzenli aralıklarla duruşu şunlardan birine değiştirir: Slash, Pierce, Blunt ve Guard. Duruş değiştirdikten sonra mevcut duruşu temsil eden türdeki zarlar o Sahne boyunca +1 Güç kazanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="150036">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahne başında eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Bunların Bedeli 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150136">
+    <Name>Xiao</Name>
+    <Desc>HP 100'e düştüğünde etkisiz hale gelir.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="150037">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahne başında eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Bunların Bedeli 0 olur.</Desc>
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="150038">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahne başında eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Bunların Bedeli 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150138">
+    <Name>Ejderhanın Dokuz Çocuğu</Name>
+    <Desc>Zar Gücü +1.
+Sahne başında tüm düşmanlara 2 Burn uygular.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150238">
+    <Name>Pú Láo</Name>
+    <Desc>'Pú Láo' etkinken tüm karakterler o Sahne boyunca Güç üzerindeki hiçbir etkiden etkilenmez.
+'Pú Láo' ilk Sahnede etkinleşir, ardından her 2 Sahnede bir etkinleşir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150338">
+    <Name>Ters Pul</Name>
+    <Desc>Her Sahne, kendine Stagger hasarı veren ancak bir Clash'i kaybederse Strength kazandıran bir Combat Page kullanır.
+Karakter Stagger'dan kurtulsa veya bir Perde sona erse bile Stagger Resist tamamen yenilenmez.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250036">
+    <Name>Ejderhanın Dokuz Çocuğu</Name>
+    <Desc>Sahne sonunda Emotion Level 2 veya üzerindeyse E.G.O tezahür ettirir.
+Sahne sonunda karakterin Emotion Level'ı 4 veya üzerindeyse tezahür ettirilen E.G.O güçlenir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250136">
+    <Name>Ejderhanın Dokuz Çocuğu</Name>
+    <Desc>Saldırı Zarı Gücü +1. 'Bā Xià' pasif yeteneğini kazanır.
+Sahne sonunda karakterin Emotion Level'ı 4 veya üzerindeyse E.G.O güçlenir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250236">
+    <Name>Ejderhanın Dokuz Çocuğu</Name>
+    <Desc>Zar Gücü +1. 'Bā Xià' pasif yeteneğini kazanır.
+Sahne başında tüm düşmanlara 2 Burn uygular.
+Eşsiz E.G.O'ya erişimi vardır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250336">
+    <Name>Bā Xià</Name>
+    <Desc>Burn'den hasar almaz. Burn dışındaki bir durum etkisi uygulandığında miktarı yarıya düşürür. (Aşağı yuvarlanır, 1'in altına inmez)</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="150039">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahne başında eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Bunların Bedeli 0 olur.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="150139">
+    <Name>Manus</Name>
+    <Desc>Stagger'a uğratılamaz; HP'si sıfırlanarak alt edilemez. Sahne başında HP 30 veya altındaysa hareket edemez. 얀샋ㄷ요무 artık mevcut olmadığında yok olur.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="150051">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahne başında eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Bunların Bedeli 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150151">
+    <Name>얀샋ㄷ요무</Name>
+    <Desc>Bu karakterin HP'si 301 veya üzerindeyse ve tüm Ellerin HP'si 30 veya altındaysa Ellerle birleşir.
+Ellerle birleşmiş haldeyken bu karakterin HP'si 300 veya altına düşerse Sahne sonunda Ellerden ayrılır; ayrılırken tüm durum etkilerini temizler ve Stagger Resist'i tamamen yeniler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150251">
+    <Name>Çarpık Kılıç</Name>
+    <Desc>Karakter Ellerle birleşmişse veya HP'si 300 ya da altındaysa düzenli aralıklarla Toplu Saldırı kullanır.
+Perde çok fazla Sahne boyunca devam ederse de Toplu Saldırı kullanılır.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250051">
+    <Name>얀샋ㄷ요무</Name>
+    <Desc>Karakterde (Mavi) Uyanış Page'lerinden daha fazla (Kırmızı) Çöküş Abnormality Page'i varsa tüm zarlar +1 Güç kazanır. Çöküş Page'leri Uyanış Page'lerinden 2 veya daha fazla sayıdaysa buna ek olarak Saldırı zarlarının hasarı ve Stagger hasarı +1 artar.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250151">
+    <Name>Elçi</Name> 
+    <Desc>Her Sahne, müttefikler üzerinde kullanılabilen özel bir Combat Page kazanır.
+Combat Page'in türü her Sahne rastgele belirlenir. Emotion Level 3 veya üzerindeyken sahibi bunun yerine rastgele iki seçenekten birini seçebilir.
+(Farklı işlevlere sahip dört tür özel Combat Page vardır: 'Strength Ver', 'Protection ve Stagger Koruması Ver', 'Page Çek' ve 'Light Yenile'.)</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="300001">
+    <Name>Havari</Name>
+    <Desc>Kontrol edilemez. Bu karakter ölemez, ancak HP'si 1'e düştüğünde WhiteNight ile olan Senkronizasyon sona erene kadar hareket edemez.
+Hiçbir müttefik WhiteNight ile senkronize değilse karakter tekrar bir Librarian'a dönüşür.</Desc>
+  </PassiveDesc>
+
+
+  
+  <PassiveDesc ID="260001">
+    <Name>Dört Trigram</Name>
+    <Desc>Kullanıldıkları Sahne boyunca kullanıcıya fayda sağlayan dört özel Combat Page kazanır. Sahne başına yalnızca bir Dört Trigram Page'i oynanabilir ve bir Dört Trigram Page'i kullanıldıktan sonra dördü de kullanılana kadar tekrar kullanılamaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="260002">
+    <Name>Hana Herkes İçin</Name>
+    
+    
+    <Desc>Combat Page'ler aracılığıyla Strength, Endurance, Protection veya Stagger Koruması kazanıldığında: aynı durum etkisini rastgele başka bir müttefike de verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="260003">
+    <Name>Herkes Hana İçin</Name>
+    
+    
+    <Desc>Karakter önceki Sahnede saldırılardan hasar aldıysa, bu karakterin en çok hasarı veren türe karşı dirençlerini o Sahne boyunca "Dayanıklı" olarak değiştirir. (Fiziksel ve Stagger hasarı için ayrı ayrı uygulanır)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="260004">
+    <Name>On İki Fixer</Name>
+    
+    
+    <Desc>Tüm zarların *en düşük* atış değerini +2 artırır. Emotion Level 3 veya üzerindeyken tüm zarların *en yüksek* atış değerini de +1 artırır.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="160004">
+    <Name>Düello</Name>
+    <Desc>Hareketsiz Bırakılmaya karşı bağışıktır. Rakip bonus Maks. HP ve Maks. Stagger Resist kazanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="10012">
+    <Name>Orlando</Name>
+    <Desc>Değiştirilemeyen veya takas edilemeyen eşsiz bir Key Page'e ve Combat Page'lere sahiptir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10013">
+    <Name>The Black Silence</Name>
+    <Desc>Perde başında fazladan 2 Page çek. Kullanılan her üçüncü Combat Page'deki tüm zarlar +2 Güç kazanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="260005">
+    <Name>Rezonans</Name>
+    <Desc>Yakın Dövüş Combat Page'i kullanırken, bu karakterin Hızı ile hedefin Titreşimi arasındaki fark 1 veya daha azsa, Page'deki tüm zarlar +2 Güç kazanır.
+Perde başında 2 Page çek.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="260006">
+    <Name>Aşırı Isınma</Name>
+    <Desc>Karakterde Burn varken Saldırı zarları +1 Güç kazanır.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="260007">
+    <Name>Usta İçici</Name>
+    <Desc>'Smoke' içeren bir etkiye sahip Combat Page kullanırken, Page'deki tüm zarlar +1 Güç kazanır.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="260008">
+    <Name>Ana Yemeği Hazırla</Name>
+    <Desc>Yakın Dövüş Combat Page'i kullanırken, hedefte Bleed varsa Page'deki Saldırı zarları +1~2 Güç kazanır.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="260009">
+    <Name>İhaha~! Hav-hav! Gıt-gıt-gıdak!</Name> 
+    <Desc>Yakın Dövüş Combat Page'i ile isabet ettiğinde aşağıdaki etkilerden birini etkinleştir (her etki Sahne başına bir kez etkinleşir):
+- Sonraki Sahne 1 Güçsüzlük uygula
+- Sonraki Sahne 1 Paralysis uygula
+- Hedefe 2 Stagger hasarı ver
+- 2 Stagger Resist yenile</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="260010">
+    <Name>Muhteşem Performans</Name>
+    <Desc>Karşı olmayan 3 veya daha fazla farklı zar türüne sahip bir Combat Page kullanırken, Page'deki tüm zarlar +1 Güç kazanır ve +1 fazla hasar verir.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="260011">
+    <Name>Metanet</Name>
+    <Desc>Ölümcül olacak bir darbe aldığında hasarı geçersiz kıl ve 100 HP yenile; bunun gerçekleştiği Sahne sonunda Stagger Resist'i tamamen yenile. (Reception başına bir kez)</Desc>
+  </PassiveDesc>
+
+
+  <PassiveDesc ID="260012">
+    <Name>Kukla İpleri</Name>
+    <Desc>Perde başında, başka bir müttefike 'Kuklacının İpleri' verebilen özel bir Combat Page'i ele ekle.
+'Kuklacının İpleri'ne sahip karakter her Sahne başında 1 Strength veya Endurance kazanır ve HP'si 1'in altına düşmez.
+'Kuklacının İpleri'ne sahip karakterin HP'si 1'e ulaşırsa veya bu pasif yeteneğe sahip karakter artık sahada değilse, Sahne sonunda 'Kuklacının İpleri' kaybolur.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="260013">
+    <Name>Kan İblisi Doğası</Name>
+    <Desc>İsabet ettiğinde 2 HP yenile.
+Karakter tek bir Sahnede 3 veya daha fazla HP yenilediyse, sonraki Sahne 1 Strength kazan.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="260014">
+    <Name>Sözleşmeler</Name>
+    <Desc>Perde başında tüm müttefiklerin eline İmzasız Sözleşmeler ekle.
+Bir karakter elindeki İmzasız Sözleşme'de belirtilen koşulu yerine getirirse etkisi kazanılır ve Sözleşme tüketilir. İmzasız Sözleşmeler başka bir müttefikle takas edilebilir.</Desc>
+  </PassiveDesc>
+
+
+  
+  <PassiveDesc ID="1400001">
+    <Name>Işıldama</Name>
+    <Desc>Her Sahne başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+
+   
+  <PassiveDesc ID="170001">
+    <Name>Işıldama</Name>
+    <Desc>Her Sahne başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170002">
+    <Name>Misilleme</Name>
+    <Desc>Çatışma başında 2 zar (Slash, 4-8) kazan.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170003">
+    <Name>Bastırılmış Kin</Name>
+    <Desc>İsabet ettiğinde 5 Stagger Resist yenile; Clash kaybedildiğinde 8 Stagger Resist kaybet.</Desc> 
+  </PassiveDesc>
+  <PassiveDesc ID="170004">
+    <Name>The Black Silence</Name>
+    <Desc>Üçüncü Hız Zarı yuvasında seçilen Page'deki tüm zarlar +2 Güç kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170005">
+    <Name>Hız Ⅲ</Name>
+    <Desc>Hız Zarı Yuvası +1. Emotion Level 3'te fazladan bir Hız Zarı kazan.</Desc>
+  </PassiveDesc>
+
+
+  <PassiveDesc ID="170101">
+    <Name>Kuluçkadan Çıkan Ölüler</Name>
+    <Desc>Bir Korlaşan Yan Ürün yenildiğinde, sonraki Sahne yerine bir tane oluştur ve 50 HP kaybet. (Birim başına bir kez) Karakterin HP'si 300 veya daha azsa Korlaşan Yan Ürün oluşturulmaz.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="170102">
+    <Name>Boğucu Pusun Sahibi</Name>
+    <Desc>Saldırırken hedefte Boğucu Pus varsa +2 fazla hasar ver.
+Hasar alırken saldırganda Boğucu Pus varsa 2 daha az hasar al.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="170103">
+    <Name>Işıldama</Name>
+    <Desc>Her Sahne başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+
+
+  <PassiveDesc ID="170201">
+    <Name>Işıldama</Name>
+    <Desc>Her Sahne başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170202">
+    <Name>Ruh Eşleri</Name>
+    <Desc>Hız Zarı Yuvası +2. 2 Sahnelik aralıklarla 3 Sahne boyunca Ruh Bağı kazan. Ruh Bağı aktifken fazladan 3 Hız Zarı kazan.
+Hem Roland hem de Angelica Stagger durumundaysa, Ruh Bağı 1 Sahne gecikir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170200">
+    <Name>Bağlı Ruhlar</Name>
+    <Desc>Ruh Bağı süresi dolmadan 0'a düşerse, karakterin hasar dirençleri sonraki 2 Sahne boyunca "Normal", Stagger hasar dirençleri ise "Ölümcül" olarak değişir ve 3 Paralysis alır.
+Aksi takdirde, Ruh Bağı sona erdiğinde HP ve Stagger Resist yenilenir ve miktar daha yüksek HP'ye sahip karakterinkine eşitlenir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170203">
+    <Name>Hedef İste</Name>
+    <Desc>Ruh Bağı aktifken, ilk üç Hız Zarı mevcut HP'si en düşük olan Librarian'ı hedef alır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170204">
+    <Name>Karanlık Damga</Name>
+    <Desc>Ruh Bağı yokken, 'Karanlık Damga'ya sahip Librarian'ı hedef almaya öncelik ver. Saldırı zarları işaretli hedefe karşı +3 Güç kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170205">
+    <Name>Acı Veda</Name>
+    <Desc>Angelica öldüğünde Cinnet durumuna geç ve farklı bir Combat Page seti kullan.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170211">
+    <Name>Işıldama</Name>
+    <Desc>Her Sahne başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170212">
+    <Name>Hedef İste</Name>
+    <Desc>Ruh Bağı aktifken, ilk üç Hız Zarı mevcut HP'si en düşük olan Librarian'ı hedef alır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170213">
+    <Name>Karanlık Damga</Name>
+    <Desc>Ruh Bağı'nın korunduğu üçüncü Sahnede, bu karakterle en son çatışmaya giren karaktere bir 'Karanlık Damga' bırak.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170214">
+    <Name>Hüzünlü Ayrılık</Name>
+    <Desc>Roland öldüğünde Yaslı durumuna geç ve farklı bir Combat Page seti kullan.</Desc>
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="170301">
+    <Name>Işıldama</Name>
+    <Desc>Her Sahne başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur. Durum etkilerinden yarı yarıya hasar al.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170302">
+    <Name>Library'nin Anıları</Name>
+    <Desc>Faz boyunca her Sahne benzersiz pasif yetenekler kazan. HP %40'ın altına düşmez. Sahne sonunda Roland'ın HP'si %40 ise sonraki faza geç. Sonraki faza geçerken Stagger Resist'i tamamen yenile.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170303">
+    <Name>Yara İzleri</Name>
+    <Desc>Her Sahne değişen belirli bir türden gelen hasarı azaltır. Bu türdeki bir saldırıdan isabet alındığında, %20 olasılıkla hasarını 0'a düşürür. Roland tarafından çağrılan silahlar yok edilerek bu etki geçersiz kılınabilir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170304">
+    <Name>Kan</Name>
+    <Desc>Bu Sahne Savunma zarları 1-2 Güç kazanır. Bir Savunma zarı Clash'te kaybederse 3-6 Stagger hasarı alır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170305">
+    <Name>Yan Bakış</Name>
+    <Desc>Bu Sahne 1 Strength kazanır. Bu etki her tetiklendiğinde kazanılan Strength 1 artar. Bir Saldırı zarı hasar veremezse 3-6 Stagger hasarı alır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170306">
+    <Name>Merak</Name>
+    <Desc>Bu Sahne boyunca, vuruşta hedefin elindeki rastgele iki Page'i destesine geri karıştırır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170307">
+    <Name>Öpücük</Name>
+    <Desc>Öncelikli olarak Bind'ı olan Librarian'ları hedef alır. Bu Sahne boyunca, Clash kazanıldığında rakibe Buz Kıymığı uygular. Sahne sonunda, 3 veya daha fazla Buz Kıymığına sahip karakterler sonraki Sahne Hareketsiz kalır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170311">
+    <Name>Parıldama</Name>
+    <Desc>Her Sahnenin başında, eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170312">
+    <Name>Dağılan Anı Parçaları</Name>
+    <Desc>Aşamanın başında, her biri farklı yeteneklere sahip dört Geçmişin Sureti çağrılır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170320">
+    <Name>Kazınmış Kin</Name>
+    <Desc>Sahne sonuna kadar kalırsa yere çivilenir. Beşinci Sahnede kullanılan Combat Page'in son zarı, yerdeki her silah için bir kez yeniden kullanılır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170330">
+    <Name>Geçmişin Sureti</Name>
+    <Desc>Hız Zarı Yuvası +1. Emotion Level bonuslarından Hız zarı kazanmaz. Her Sahnenin başında, eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170331">
+    <Name>Nabız</Name>
+    <Desc>Hız Zarı Yuvası -1. Vuruşta, sonraki Sahne tüm müttefiklere 1 Strength verir. Karakter Sahne sonuna kadar Saldırı zarlarıyla hiç hasar veremediyse Stagger hasarı alır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170332">
+    <Name>Arzu</Name>
+    <Desc>Maks. Can %15 artar. 1-2 Hız kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170333">
+    <Name>Coşkulu Atışlar</Name>
+    <Desc>Bu karakter, çağrıldığı Sahnenin ardından gelen üçüncü Sahnenin sonunda ölür. Ölene kadar her Sahne 2 Strength ve Endurance, 3 Haste ve 4 Protection kazanır. Tüm Stagger hasarı dirençleri "Etkisiz" olarak değişir. Maks. Can %50 azalır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170334">
+    <Name>Öğren</Name>
+    <Desc>Tüm Hız zarları için 'Öğren' Combat Page'ini kullanır. Bu karakterin saldırısı isabet ederse, sonraki Sahne Page'lerin Maliyetlerini rastgele değiştiren bir 'Yalanlar' durumu uygular.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170335">
+    <Name>Parıldama</Name>
+    <Desc>Her Sahnenin başında, eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+
+
+  
+  <PassiveDesc ID="1405000">
+    <Name>Parıldama</Name>
+    <Desc>Her Sahnenin başında, eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Maliyetleri 0 olur. Emotion Level bonuslarından Hız zarı kazanmaz.</Desc>
+  </PassiveDesc>
+ 
+  
+  <PassiveDesc ID="1405011">
+    <Name>Gösteri Zamanı~</Name>
+    <Desc>Sahne sonunda, tüm Librarian'lar 2-4 Stagger hasarı alır. Öncelikli olarak mevcut Stagger Resist'i en düşük olan Librarian'ı hedef alır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1405012">
+    <Name>Bunu Umursamam Bile!</Name>
+    <Desc>Tek bir Sahnede Maks. Canının %50'sinden fazlasını kaybedemez.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1405013">
+    <Name>Elveda…!</Name>
+    <Desc>Bir müttefik her öldüğünde 50 Stagger hasarı alır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1405014">
+    <Name>Gösterinin Sonu</Name>
+    <Desc>Öldüğünde, tüm Librarian'ların Stagger Resist'i tamamen yenilenir ve üzerlerindeki tüm durum etkileri yarıya iner.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="1405021">
+    <Name>Yanında Sahne Almak Bir Zevkti…!</Name>
+    <Desc>Öldüğünde Oswald 70 Stagger hasarı alır. (Oswald savaş dışı olsa bile hasar almaya devam eder)</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="1405031">
+    <Name>Yanında Sahne Almak Bir Zevkti…!</Name>
+    <Desc>Öldüğünde Oswald 70 Stagger hasarı alır. (Oswald savaş dışı olsa bile hasar almaya devam eder)</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="1405041">
+    <Name>Yanında Sahne Almak Bir Zevkti…!</Name>
+    <Desc>Öldüğünde Oswald 70 Stagger hasarı alır. (Oswald savaş dışı olsa bile hasar almaya devam eder)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1405042">
+    <Name>Birleşim</Name>
+    <Desc>'Kırmızı İpler' etkisiyle ortaya çıkarsa, birleştirilen her karakter başına Maks. Can 20 artar ve birleştirilen Librarian'ların pasif yeteneklerini kazanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="1407011">
+    <Name>Dolaşmış İpler</Name>
+    <Desc>Bir müttefikin oynadığı bir zar en düşük değeri getirdiğinde zarı yeniden atar. Her zar için bir kez tetiklenir. Sahnenin başında rastgele bir Librarian'a 2 Bind uygulanır. 'Gerilen İpler' kullanıldığı Sahnenin başında tüm 'Kukla İpleri' kaldırılır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1407012">
+    <Name>Özgürleşmiş Et</Name>
+    <Desc>Ölümünden sonra, tüm Librarian'lar her Sahnenin başında 1-3 Haste kazanır ve Perdenin geri kalanında tüm zarları +1 Güç kazanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="1406011">
+    <Name>Şiddetli Kum Fırtınası</Name>
+    <Desc>Sahne sonunda tüm Librarian'lar 3-5 hasar alır. Jae-heon'un Saldırı zarları '[Vuruşta] 1 Bleed uygula' kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1406012">
+    <Name>Azgın Kum Fırtınası</Name>
+    <Desc>Ölümünden sonra, tüm Librarian'lar Perdenin geri kalanında saldırılarla +3 hasar verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1406013">
+    <Name>Savaşmaya Devam Etme Azmi</Name>
+    <Desc>Sahne sonunda başka müttefik kalmadıysa, 1 Strength ve Endurance kazanır ve Perdenin geri kalanında 2 Hız zarı kazanır.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="170006">
+    <Name>Algı Engelleyici Maske</Name>
+    <Desc>En düşük Hıza sahip bir Hız zarı hedef alınamaz hale gelir.</Desc>
+  </PassiveDesc>
+  
+  
+  
+  <PassiveDesc ID="180001">
+    <Name>Bir Arbiter</Name>
+    <Desc />
+  </PassiveDesc>
+  <PassiveDesc ID="180002">
+    <Name>Bir Claw</Name>
+    <Desc />
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="180104">
+    <Name>Gebura’nın Hüneri</Name> 
+    <Desc>Bir Combat Page kullanıldığında, Page'deki tüm zarlar daha düşük Hıza sahip hedeflere karşı Güç kazanır. (Her 2 puanlık fark için +1 Güç, en fazla 5)</Desc>
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="180005">
+    <Name>Bir Arbiter</Name>
+    <Desc>Sahnenin başında, elde 5 Page olana kadar çeker.</Desc>
+  </PassiveDesc>
+  
+
+  
+  <PassiveDesc ID="10112">
+    <Name>Bitkinlik</Name>
+    <Desc>Savaşa %25 daha az Can ile başlar</Desc>
+  </PassiveDesc>
+
+  
+
+  <PassiveDesc ID="252001">
+    <Name>Merhamet</Name>
+    <Desc>Saldırı zarları, HP'si %10'un altındaki hedeflere karşı +1 Güç kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="252002">
+    <Name>Stiletto</Name>
+    <Desc>Pierce Zar Gücü +2, Blunt ve Slash Zar Gücü -2.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="252003">
+    <Name>Zırhtaki Gedik</Name>
+    <Desc>Bir Yakın Dövüş Combat Page'i kullanırken bu karakterin Hızı hedefin Hızından 3 veya daha fazlaysa, hedefin sahip olduğu bir Blok zarını yok et.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="234001">
+    <Name>Alttan Dağıtma</Name>
+    <Desc>Karakter bir Page atarsa, sonraki Sahnenin başında 1 Page çek.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="234002">
+    <Name>Desteyi Dizme</Name>
+    <Desc>Karakter bir Page atarsa, Sahne sonunda 1 Light yenile.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="253001">
+    <Name>Serap</Name>
+    <Desc>Sahne sonunda, o Sahne boyunca alınan Stagger hasarının yarısını iyileştir. (En az 1; Stagger durumundayken etkinleşmez)</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="253002">
+    <Name>Şahin Gözü</Name>
+    <Desc>Sahne sonunda, en çok hasar alan müttefike 2 Protection ver.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="253003">
+    <Name>Haboob</Name>
+    <Desc>Her Sahne bir kez, tek taraflı bir saldırıya maruz kaldıktan sonra sonraki Sahne 1 Protection ve Stagger Protection kazan.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="254001">
+    <Name>Sigorta Avantajları</Name>
+    <Desc>Karakter bir Sahnede 1 veya daha fazla tek taraflı saldırıya maruz kaldıysa 1 Light yenile.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="254002">
+    <Name>Poliçe Formu</Name>
+    <Desc>Sahne sonunda, sonraki Sahne karaktere uygulanacak rastgele bir durum etkisinin (Feeble, Disarm veya Bind) tüm yığınlarını kaldır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="254003">
+    <Name>Hayat Sigortası</Name>
+    <Desc>Aktarılamaz. Sahne sonunda karakterin HP'si %30 veya daha azsa ele bir 'Hayat Sigortası' kopyası ekle.</Desc>
+  </PassiveDesc>
+  
+
+  
+  <PassiveDesc ID="255001">
+    <Name>Smoke Taşması</Name>
+    <Desc>Sahne sonunda karakterin 8 veya daha fazla Smoke'u varsa sonraki Sahne 1 Strength kazan.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="255002">
+    <Name>Aşırı Tedarik</Name>
+    <Desc>Karakterin 10 veya daha fazla Smoke'u varsa saldırılarla +3 hasar ver.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="255003">
+    <Name>Acil Onarım</Name>
+    <Desc>Stagger olduğunda Stagger'dan çık ve Stagger Resist'i tamamen yenile (Perde başına bir kez).</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="255004">
+    <Name>Delilik</Name>
+    <Desc>Sahne başında aşağıdaki etkilerden birini kazan:
+- 2 Strength
+- 2 Haste
+- 2 Endurance
+- 5 Fragile</Desc>
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="256001">
+    <Name>Saldırı Pozisyonu</Name>
+    <Desc>Sahne başında kendine 3 Fragile uygula ve 1 Strength kazan.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="256002">
+    <Name>Motive Olma</Name>
+    <Desc>Karakter hiç Page kullanmadıysa Sahne sonunda 1 Light yenile ve 1 Page çek.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="256003">
+    <Name>Hazır Pozisyon</Name>
+    <Desc>Karakter önceki Sahnede 'Immobilization' etkisine maruz kaldıysa 1 Strength, 2 Protection ve 2 Stagger Protection kazan.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="256004">
+    <Name>Atılıma Hazır</Name>
+    <Desc>Her 3 Sahnede bir, 'Pinpoint Breakthrough' Combat Page'ini kullanır.</Desc>
+  </PassiveDesc>
+
+
+  <PassiveDesc ID="240010">
+    <Name>Akrobatik</Name>
+    <Desc>Menzilli Saldırı Hasarı +1</Desc>
+  </PassiveDesc>
+  
+</PassiveDescRoot>

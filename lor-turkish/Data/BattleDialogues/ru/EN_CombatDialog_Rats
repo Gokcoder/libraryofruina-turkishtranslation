@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Rats</GroupName>
+  <Character ID="Pete">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bir avuç eziği alt edemeyeceğimi mi sanıyorsun?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bize acıma, çünkü biz acımayacağız.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Sizin gibi ödleklerden korkacak değiliz.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Böyle devam edersek Stray Dogs'dan bile daha büyük Syndicate'leri hedefleyebilirim!</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bu bizim için neredeyse bedava bir galibiyet oldu!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Lanet olsun. Hayalim… hâlâ o kadar uzakta ki…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Sanırım sadece fazla büyük hayaller kuran bir aptaldım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Sonuna kadar benimle savaşman gerekiyordu!</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Neden bu kadar zayıf olmak zorundaydın ki? …Lanet olsun sana.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Kahretsin… Bu bize karşı çok adaletsiz!</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Tam da tahmin ettiğim gibi zayıfmış.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Sizin gibi enayileri yenmek, benim gibi yükselen bir Finger için çocuk oyuncağı olmalı.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Ben sadece gözü kara bir serseri değilim. Kafam da çalışıyor, anladın mı?</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT" />
+  </Character>
+  <Character ID="Lenny">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Of… Sadece birkaç saatimiz var. Şu işi bir an önce bitirelim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Hey, hadi gel de göster kendini!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Sırf Rat'iz diye bizi küçümseme.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Küçümsediğin Rat'ler tarafından mahvedilmek nasıl bir duygu?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Şey… Yalan söylemeyeceğim, başta biraz korkmuştum ama sandığımdan bile zayıf çıktılar.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Kahretsin… Buraya gelmemem gerektiğini biliyordum…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Bütün hayatımı diplerde sürünerek sırf böyle ölmek için geçirmedim…!</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Pöh. Zaten senden pek bir beklentim yoktu.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Sadece ayak bağı olma yeter.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Ölmen pek de umurumda değil.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Sözde önemli şeylerin koruyucularına göre fazlasıyla zayıfsın.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Kıl payıydı… Ama ben kazandım.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Hıh, ne kadar çok açığınız var. Tam bir fiyaskosunuz.</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT" />
+  </Character>
+  <Character ID="MangChi">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Onun hayalini gerçekleştirmek için gerçekten tüm bunları yapmak zorunda mıyım..</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Of… Biraz daha organ toplasak daha iyiydi…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Artık adamakıllı bir Syndicate'e girip bir kez olsun rahat etmek istiyorum.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Çabalarsak başarabiliyormuşuz. Artık hayatımız biraz düzene girer.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Organ toplamaya kıyasla bu aslında daha kolaymış…? Hiç de fena değilmiş.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Sanırım benim için buraya kadarmış. Hiçbir şeyin tadını çıkaramadım…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Gerçekten de böyle tuhaf bir sonla karşılaşmak istemezdim…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Hey… Neyin var…? Gerçekten ölmedin, değil mi?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Buraya girmenin kötü bir fikir olduğunu söylemiştim sana…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bence yeni bir ceset bulmak çok daha hızlı ve güvenli olurdu…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Temiz bir darbeydi!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Hayatımda bir Rat'ten daha zayıf birini hiç görmemiştim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Ayy… Ş-şunu az önce ben öldürdüm… Değil mi…?</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT" />
+  </Character>
+</BattleDialogRoot>

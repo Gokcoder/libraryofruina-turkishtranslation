@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Sweeper'lar</GroupName>
+  <Character ID="Anton">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Süpürmeye… başlayacağız…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Durmaksızın… ileri… yürüyoruz…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Bu… gösterişli yerin… bir başka tarafı… daha var gibi görünüyor…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Artık… tüm aileler… endişe… duymadan… yemek yiyebilecek…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Umarım… diğer komşular… güçlü… kalır…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Zorunlu işimizi… derhal yapmalıyız… Hâlâ… çok fazla var…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Yolun kenarında… kim düşerse düşsün… İlerlemeye devam ediyoruz…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Ben… hâlâ iyiyim…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Onları… yiyemiyoruz… Bir kitaba dönüştüler…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Her zamanki vaktin… dışında süpürme yapmayalı… uzun zaman oldu…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Sadece… önümüzde… ne varsa onu süpürmemiz gerek…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Valerie">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Sevgili komşular, yakıt tanklarınızı doldurdunuz mu?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Ailemizle birlikte zorlu sıkıntıların üstesinden gelebiliriz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Çocuklarımızın hatırına, bu yerden kitap denen o nesneleri almalıyız.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Şuraya düşen kitapları alalım. Anne çok sevinecek.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Sevgili komşular… Lütfen… dikkatli olun…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Köyümüzdeki ailelerimizin hatırına duramayız.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Önce önümüzdeki her şeyi temizlemeliyiz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">…Bir komşumuz öldü.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Her zamanki gibi yemeğimizi yiyeceğiz.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Erimiyorlar. İnsan gibi görünmüyorlar.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Herkes. Yapacak çok az işimiz kaldı.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Lyla">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Ailelerimiz ve komşularımızla birlikte olmak güven verici.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Anne çok üzülmesin diye bu meseleyi kendi başımıza çözeceğiz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Çabucak süpürüp gidelim. Bu gecenin süpürmesi için hazırlanmalıyız.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bu kitap, Nest L'de süpürme yapan komşularımıza çok yardımcı olacak.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Umarım geriye kalan herkes işi… sağ salim bitirebilir…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Süpürürken etrafınıza hiç dikkat etmeyin.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Geride kalan komşuların ve ailelerin endişelenmesine gerek yok.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Durumu değerlendirme vakti değil. Süpürme devam etmeli.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Biz onları eritemeden kitaba dönüşüyorlar.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">İyiyim. Şimdiye kadar pek zarar görmedim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Temizlenecek daha çok şey var.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="sweepers">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Her şey Anne ve ailemiz için…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Sokaklardakine kıyasla süpürecek daha az şey görüyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Bizim işimiz süpürmek.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Ailenin gücü kötü bir şey değil… İyi bir şey…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">O kitabı alacak mıyız?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Geri dönelim. Gece vaktine hazırlanmamız gerek.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Üzgünüm… Sevgili komşular…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Süpürmeyi bitiremedim…</BattleDialog>
+      <BattleDialog ID="DEATH_2">Bizi bekleyen bir ailem var…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Onları hâlâ süpürebiliriz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Sorun yok. Hâlâ biraz daha yakıtımız var.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Her şeye rağmen ilerlemeye devam etmeliyiz.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Biz onları eritemeden kitaba dönüştüler.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">İyiyim. Şimdiye kadar çok fazla zarar görmedim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Süpürülecek daha çok şey var.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

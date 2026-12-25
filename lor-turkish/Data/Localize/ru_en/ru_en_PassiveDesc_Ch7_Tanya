@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PassiveDescRoot>
+  
+  <PassiveDesc ID="1306011">
+    <Name>Parıldama</Name>
+    <Desc>Her Sahne başında elindeki ve destendeki tüm Page'leri tüket; eline yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1306012">
+    <Name>Kurt Saati</Name>
+    <Desc>Sahne başında, hedeflenebilir düşman yoksa, tüm düşmanlardaki 'Hedeflenemez' etkilerini kaldır ve bunun yerine bu etkilere sahip olanlara 2 Protection ve Stagger Protection ver.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1306013">
+    <Name>İkinci Raunt Zamanı</Name>
+    <Desc>HP 1'e düştüğünde HP'yi ve Stagger Resist'i tamamen yenile ve tüm durum etkilerini temizle. Bu gerçekleşmeden önce HP 0'a düşemez. (Perde başına bir kez)
+Ardından, Perdenin geri kalanı boyunca 2 Strength ve Endurance kazan.</Desc>
+  </PassiveDesc>
+ 
+</PassiveDescRoot>

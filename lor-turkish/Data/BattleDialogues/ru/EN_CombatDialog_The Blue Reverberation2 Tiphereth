@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>The Blue Reverberation2 Tiphereth</GroupName>
+  <Character ID="T_O_Oswald">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Ohohoho! Gösteri başlamak üzere~</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Hadi, hadi! Bitmek bilmeyen kahkahalar ve alkışlar duyulsun istiyorum, cıvıl cıvıl!</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bu akşamki gösterimize katılan palyaçolar için… kocaman bir alkış!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Sahne ışıkları benimdi…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">A-aman tanrım… Mürettebat üyemiz…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">NEDEN SADECE KAHKAHA GETİRMEK İSTEYEN BİZ MASUM VARLIKLARA İŞKENCE EDİYORSUNUZ!!!</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">İii! Görünüşe göre palyaçolarınızdan biri orada faaazlasıyla eğleniyormuş!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Yerlerde yuvarlanmak isteyeceğin kadar eğlenceli, öyle değil mi?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Biliyordum! Gösterim herkesi ama herkesi güldürebilir.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Onlar için daha yüksek sesle şarkı söyleyelim! Ve bir, ve iki…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="T_O_Tiphereth">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Sorun değil. Şimdiye kadar yaptığımız gibi devam edin. Ne yapacağınızı biliyorsunuz, değil mi?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…İyi iş çıkardınız, millet. Ortalığı toplayıp diğerlerini bekleyelim.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Hayır. Eminim bunun üstesinden geleceğiz.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Pes etmek için henüz çok erken!</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Birbirimize güvenip devam edersek, mutlaka bir çıkış yolu bulacağız…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Artık işlerin senin istediğin gibi gitmesine izin vermeyeceğim…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Kendimizi toplamalıyız. Hâlâ umut var!</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bunun zorlu bir rakip olduğunu biliyorum ama biraz daha dişinizi sıkıp zorlamayı deneyelim!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Benim tarafımda her şey yolunda… Endişelerinizi kendinize saklayın!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Fena değil. Şimdiden yoruldunuz mu?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="T_O_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Şimdiden ödünüz kopmadı, değil mi?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Hmm… Sanırım diğerleri de üzerlerine düşeni yapıyordur, ha?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Üzgünüm… Sınırıma ulaştım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Gerisini bana bırakabilirsiniz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bu beni yıkamaz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">…Sanırım işe koyulsam iyi olacak!</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bu taraftaki iş bitti~</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Zorlu rakipler… ama ilginçler.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Herkes iyi mi?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="T_O_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bunu yapmak zorundayız… sanırım.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Şükürler olsun ki bunu hallettik. Değil mi?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Daha fazlasını yapabileceğimi sanmıştım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Böyle zamanlarda… soğukkanlı kalmalıyım.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Davranışları da en az görünüşleri kadar iğrenç…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Diğerleri ne durumda? Hepiniz daha uzun süre dayanabilir misiniz?</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Ben de kendimi bir palyaço gibi hissediyorum. Hatta belki tüm sirk gibi.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Üzerime düşeni yapıyorum.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">O şarkı söyleyen ses hâlâ kafamın içinde çınlıyor…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="T_O_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Sanki bir sirkin içindeymişiz gibi hissettiriyor…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Kahkaha dağıtan bir gösteri, ha…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Sanki… o palyaçoların oyununa geldim…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Daha iyi bir yolu olmalı…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Biraz gerginim… ama senin yerine savaşacağım.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Sanırım onları kolay lokma sanmamalıyız.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Biri indi. Devam edelim!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Sanki… bir tür gösteri sergiliyorlar gibi.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Biraz… ürkütücü görünüyorlar…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="T_O_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bir süre önce ağırladığımız o ikiliye ve o hayvanlara benziyorlar.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Tiphereth Hanım. Geri dönelim mi?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Tedbirsiz davranıp işleri daha da kötüleştirmeyelim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…Hâlâ başarabiliriz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Yakında bitecek… Dayan.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Aşırı gürültülü gösterilerden pek hoşlanmam.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">O palyaço da çenesini yormayı pek seviyor…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bu saçma oyununa ayak uyduracak değilim.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

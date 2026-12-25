@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardDescRoot>
+  <cardDescList>
+    <BattleCardDesc ID="703311">
+      <LocalizedName>Tokatla ve Katla</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kazanıldığında] Sonraki Sahne 1 Bleed uygula</Behaviour>
+      <Behaviour ID="1">[Clash Kazanıldığında] Sonraki Sahne 1 Bleed uygula</Behaviour>
+      <Behaviour ID="2">[Clash Kazanıldığında] Sonraki Sahne 1 Strength kazan</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703312">
+      <LocalizedName>Buharda Dinlendir</LocalizedName>
+      <Ability>Greta, bu Page'i kullanarak bir Clash kaybettiğinde 1 Resilience kaybeder</Ability>
+      <Behaviour ID="0">[Clash Kazanıldığında] Sonraki Sahne 2 Bleed uygula</Behaviour>
+      <Behaviour ID="1">[Clash Kazanıldığında] Sonraki Sahne 2 Bleed uygula</Behaviour>
+      <Behaviour ID="2">[Clash Kazanıldığında] Sonraki Sahne 2 Bleed uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703313">
+      <LocalizedName>Yumurta Kır</LocalizedName>
+      <Ability>Hedefte Bleed varsa, bu Page'teki zarlar +2 Güç kazanır</Ability>
+      <Behaviour ID="1">[İsabette] Sonraki Sahne 3 Bind ve Paralysis uygula</Behaviour>
+      <Behaviour ID="2">[Clash Kazanıldığında] Sonraki Sahne 1 Bleed uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703314">
+      <LocalizedName>Eti Baharatla</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabette] Sonraki Sahne 1 Bleed ve Fragile uygula</Behaviour>
+      <Behaviour ID="1">[İsabette] Sonraki Sahne 1 Bleed ve Fragile uygula</Behaviour>
+      <Behaviour ID="2">[İsabette] Sonraki Sahne 1 Bleed ve Fragile uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703315">
+      <LocalizedName>İnce Doğra</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703316">
+      <LocalizedName>Ez</LocalizedName>
+      <Ability>Yönü değiştirilemez</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703317">
+      <LocalizedName>Deneme Tokadı</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[İsabette] 8 HP iyileştir; hedefte Bleed varsa hasarı +10 artır</Behaviour>
+      <Behaviour ID="3">[Clash Kazanıldığında] Sonraki Sahne 2 Bleed uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703318">
+      <LocalizedName>Tadım Testi</LocalizedName>
+      <Ability>Diğer tüm karakterleri hedefler. Hedefte Bleed varsa, ilk zar +2 Güç kazanır</Ability>
+      <Behaviour ID="0">[İsabette] 10 HP iyileştir; bu Page'i hedeflememiş rastgele bir düşmana karşı yeniden kullanılır</Behaviour>
+      <Behaviour ID="1">[Clash Kazanıldığında] Sonraki Sahne 2 Bleed uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703319">
+      <LocalizedName>Doğru Çuvala!</LocalizedName>
+      <Ability>[Kullanıldığında] Hedefin eylemini iptal et ve onu Taze Et'e dönüştür</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703310">
+      <LocalizedName>Yemek Vakti</LocalizedName>
+      <Ability>Yönü değiştirilemez</Ability>
+      <Behaviour ID="0">[İsabette] 20 HP iyileştir</Behaviour>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="707301">
+      <LocalizedName>Powsowdie Darbesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707302">
+      <LocalizedName>Kuyruk Çırpışı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707303">
+      <LocalizedName>Av Saati</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707304">
+      <LocalizedName>Döner Kuyruk</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707305">
+      <LocalizedName>Devirip Çullanma</LocalizedName>
+    </BattleCardDesc>
+  </cardDescList>
+</BattleCardDescRoot>

@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Wedge</GroupName>
+  <Character ID="Philip">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Yapabilirim. Ustam ve seonbae'm için…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Geçen seferki gibi olmayacak… Kaçmak istemiyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Bu Office'in Fixer'larına yanıldıklarını kanıtlamalıyım…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bunu sağ salim bitirebildiğimize sevindim.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Hareket edemiyorum sanki… İleriye bir adım bile atamıyorum…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Yine tek başıma kaldım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Yardım edemedim… Ben… yine korktum…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Yine… oturup meslektaşlarımın ölmesini mi izlemek zorundayım…?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bunu… kendi gücümle durduramaz mıyım…?</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Gördüğünüz gibi dikkatli adımlar atarsam yapabiliyorum…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Evet… Sadece biraz daha cesur olmam gerekiyormuş.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bunun beni şımartmasına izin vermemeliyim…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Philip2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bu sefer bu dövüşü kesinlikle bitireceğim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Şimdi elimden geleni yapacağım… Yapmam gerekeni.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Kaçmayacağım… Artık sadece bekleyip göremem.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Neden bu cesareti ancak herkesi kaybettikten sonra toplayabildim…</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Bekle… Neden… Hâlâ bunu bitirmem gerek!!!</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Gerçekten… doğru yolda mı ilerliyorum?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bu sefer pes etmeyeceğim…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Tereddüt etmek ilerlememe yardımcı olmayacak.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Oscar">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Yeter, ikiniz de. Dikkatsizliğin sonuçlarını hâlâ anlamadınız mı?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Görünüşe göre geçen seferki olaydan hiçbir şey öğrenmemişsiniz. Dikkatinizi düşmanlara verin.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bu çarpışmada ateş gücü yetersizdi. Toparlanıp döneceğiz.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Sanırım eski dostum kadar güçsüzleşmemişim.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Belki de fazla yavaşlamışımdır…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Sizi defalarca önünüze bakmanız konusunda uyardım…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bunun tamamı kişinin kendi dikkatsizliğine bağlanabilir.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Kararsız eylemler ölümle sonuçlanır. Kendi ettiğinizi buldunuz.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bizi bu çarpışmaya böylesine zayıf bir iradeyle davet ettiniz. Ne düşüncesizlik.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Sonuçta bize denk değillermiş.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Pameli">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Sürekli kavga çıkarmak istiyorsun, ha? Kendi bedenini dert etsen daha iyi olmaz mı.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Vay seni serseri… Kapışmak mı istiyorsun, ha?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Cidden, o Office'i yok etmek için gereken tek şey bu muydu? Çok ezikçe.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Buranın nasıl işlediğini hâlâ anlamış değilim.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Ne aptalca bir hamleydi…</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">…Durum bayağı zor ama bunun üstesinden gelmem lazım.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Hıh, küstahlık ederse olacağı bu. …Umurumda olmayacak, gerçekten olmayacak.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Sizin gibilere yenileceğimi mi sandınız? Hepinizi şişe geçireceğim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bunu çözmek pek de çaba gerektirmedi.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Of… Umarım o aptal Philip gerçekten işimize yarıyordur.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Pamela">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Lütfen geçen seferki gibi aynı belaya bulaşma. Ne kadar baş ağrısı olduğunu biliyor olmalısın.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Yoluma çıkıyorsun, o yüzden pozisyonunda kal. Bedenine ikinci kez veda etmek mi istiyorsun?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Görünüşe göre ihtiyar gerçekten de bitmiş, böyle bir yerde öldüğüne göre.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Buna aldığımız işi halletmek denir. Ödünü patlatmanın bir anlamı yok, anlıyor musun?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Böyle bir hata… yapmak istememiştim.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Böyle bir iş yaparken her zaman beklememiz gereken şey bu.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bu hiç iyi hissettirmiyor… Tetikte olmalıyız.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Zor değildi, hareketleri tahmin edilebilirdi.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Pekâlâ, daha kaç tane kaldı?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Birini indirdim ama oldukça dişli rakipler olduklarını söylemeliyim.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

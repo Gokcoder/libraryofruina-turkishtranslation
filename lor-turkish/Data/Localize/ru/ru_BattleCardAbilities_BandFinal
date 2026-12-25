@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardAbilityDescRoot>
+  
+  <BattleCardAbility ID="forbidrecovery2atk">
+    <Desc>[İsabet Halinde] Sonraki Sahne 2 Antirecovery uygula</Desc>
+  </BattleCardAbility>  
+  
+  
+  <BattleCardAbility ID="resonanceControl"> 
+    <Desc>[Savaş Başlangıcı] Bu Sahne için, hedefte 4+ Vibration varsa 'Resonance' pasif yeteneği etkinleşir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nullifyPowerAtk">
+    <Desc>[İsabet Halinde] Sonraki Sahne hedefin zar Gücü hiçbir etkiden etkilenemez</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vibrateDmg">
+    <Desc>[İsabet Halinde] Hedefin Vibration değeri kadar bonus hasar ver</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1thisRound">
+    <Desc>[Savaş Başlangıcı] Bu Sahne için Saldırı zarlarının Gücünü +1 artır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="debufHalfOnUse">
+    <Desc>[Kullanımda] Üzerindeki durum etkilerinin miktarını yarıya indir (Yukarı yuvarlanır)</Desc>
+  </BattleCardAbility>
+  
+  
+  <BattleCardAbility ID="Pluto_UC_Protect">
+    <Desc>[İsabet Halinde] Sonraki Sahne hedefin eline 'Unjust Counterpart: Defense' ekle.</Desc>
+    <Desc>Aynı anda yalnızca bir adet 'Unjust Counterpart: Defense' kopyasına sahip olunabilir.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Pluto_UC_Atk">
+    <Desc>[İsabet Halinde] Sonraki Sahne hedefin eline 'Unjust Counterpart: Offense' ekle.</Desc>
+    <Desc>Aynı anda yalnızca bir adet 'Unjust Counterpart: Offense' kopyasına sahip olunabilir.</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Pluto_UC_Light">
+    <Desc>[İsabet Halinde] Sonraki Sahne hedefin eline 'Unjust Counterpart: Light' ekle.</Desc>
+    <Desc>Aynı anda yalnızca bir adet 'Unjust Counterpart: Light' kopyasına sahip olunabilir.</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="UC_Protect">
+    <Desc>Bu Page Sahne sonunda eldeyse, rastgele başka bir Page at ve sonraki Sahne onun Maliyeti kadar Protection kazan</Desc>
+    <Desc>[Oynandığında] Bu Page'i tüket</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="UC_Atk">
+    <Desc>Bu Page Sahne sonunda eldeyse, destenin en üstüne karıştır ve sonraki Sahne için verilen hasarı 1 artır</Desc>
+    <Desc>[Oynandığında] Bu Page'i tüket</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="UC_Light">
+    <Desc>Bu Page Sahne sonunda eldeyse, 1 Light yenile, ardından bir 'Fetters' kopyası ekle ve onu at</Desc>
+    <Desc>[Oynandığında] Bu Page'i tüket</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="shackles">
+    <Desc>[Oynandığında] Bu Page'i tüket</Desc>
+  </BattleCardAbility>
+  
+  
+  
+  
+  <BattleCardAbility ID="unitePower">
+    <Desc>[Unity]</Desc>
+    <Desc>[Savaş Başlangıcı] Bu Sahne için, Unity Page kullanan diğer tüm müttefikler tüm zarlarda +1 Güç kazanır (Üst üste birikmez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="uniteAttack">
+    <Desc>[Unity]</Desc>
+    <Desc>[Savaş Başlangıcı] Bu Sahne için, Unity Page kullanan diğer tüm müttefikler o Page'de bir Slash zarı (4-8) kazanır (Üst üste birikmez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="uniteDefense">
+    <Desc>[Unity]</Desc>
+    <Desc>[Savaş Başlangıcı] Bu Sahne için, Unity Page kullanan diğer tüm müttefikler en önde gelen bir Blok zarı (6-9) kazanır (Üst üste birikmez)</Desc>
+  </BattleCardAbility>
+
+  
+  <BattleCardAbility ID="argaliaDistortedArea">
+    <Desc>Üçüncü Sahne ve sonrasında kullanılabilir</Desc>
+    <Desc>[Kullanımda] Ele bir 'Grand Finale' kopyası ekle</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaDistortedDice1">
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaDistortedDice2">
+    <Desc>Son zar isabet ederse, %50 daha fazla hasar verir</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="plutoArea">
+    <Desc>Üçüncü Sahne ve sonrasında kullanılabilir</Desc>
+    <Desc>Bu Page kullanıldığında tükenir ve 4 Sahne sonra ele döner</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="elenaNewArea">
+    <Desc>Üçüncü Sahne ve sonrasında kullanılabilir</Desc>
+    <Desc>Bu Page kullanıldığında tükenir ve 4 Sahne sonra ele döner</Desc>
+    <Desc>Kullanıcı bu Perde'de 20+ HP iyileştirdiyse, bu Page'in Maliyeti 2 azalır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaNewAreaDice">
+    <Desc>[İsabet Halinde] 3 HP iyileştir</Desc>
+  </BattleCardAbility>
+  
+
+  <BattleCardAbility ID="jaeheonArea">
+    <Desc>Üçüncü Sahne ve sonrasında kullanılabilir</Desc>
+    <Desc>Bu Page kullanıldığında tükenir ve 4 Sahne sonra ele döner</Desc>
+    <Desc>[Kullanımda] 'Puppeteer’s Strings' etkisine sahip tüm müttefikler 20 HP ve Stagger Resist iyileştirir</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheonAreaDice">
+    <Desc>[İsabet Halinde] Sonraki Sahne 1 Bind uygula</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="oswaldArea">
+    <Desc>Üçüncü Sahne ve sonrasında kullanılabilir</Desc>
+    <Desc>Bu Page kullanıldığında tükenir ve 4 Sahne sonra ele döner</Desc>
+    <Desc>[Kullanımda] Sonraki Sahne hedeflere rastgele şu durumlardan birini uygula: 2 Fragile, 2 Disarm, 2 Feeble, 2 Protection, 2 Stagger Protection</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_break8areaatk">
+    <Desc>[İsabet Halinde] 8 Stagger hasarı ver</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="bremenArea">
+    <Desc>Üçüncü Sahne ve sonrasında kullanılabilir</Desc>
+    <Desc>Bu Page kullanıldığında tükenir ve 4 Sahne sonra ele döner</Desc>
+    <Desc>[Kullanımda] Bu Sahne tüm düşmanlara 2 Fragile uygula</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremen_chorus_atk">
+    <Desc>[İsabet Halinde] Sonraki Sahne 1 Paralysis uygula</Desc>
+  </BattleCardAbility>
+  
+  
+  <BattleCardAbility ID="eileenArea">
+    <Desc>Üçüncü Sahne ve sonrasında kullanılabilir</Desc>
+    <Desc>Bu Page kullanıldığında tükenir ve 4 Sahne sonra ele döner</Desc>
+    <Desc>Saldırı en az bir kez isabet ettiyse, Sahne sonunda diğer tüm müttefikler 1 Light yeniler</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="philipSpecial">
+    <Desc>[Kullanımda] Emotion Level 3+ iken, sonraki Sahne başında ele bir 'Scorching Desperation' kopyası ekle ve tüm düşmanlara 1 Burn uygula</Desc>
+    <Desc>'Scorching Desperation' Sahne sonunda tükenir</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="philipArea">
+    <Desc>Sahne sonunda tükenir</Desc>
+  </BattleCardAbility>
+  
+  
+  <BattleCardAbility ID="resistance1atk">
+    <Desc>[İsabet Halinde] Kullanıcının 2 veya daha az Resilience'ı varsa 1 Resilience kazan</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costDownAndPowerUp">
+    <Desc>Bu Page eldeyken, bir Saldırı zarına karşı kaybedilen her Clash için Maliyeti azalır</Desc>
+    <Desc>[Savaş Başlangıcı] Bu Sahne için Saldırı zarlarının Gücünü +1 artır</Desc>
+    <Desc>[Kullanımda] 1 Page çek</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nextCostDown">
+    <Desc>[Kullanımda] 1 Page çek; 1 Light yenile; sonraki Sahne için tüm Page'lerin Maliyetini 1 azalt</Desc>
+  </BattleCardAbility>
+  
+</BattleCardAbilityDescRoot>

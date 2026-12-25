@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PassiveDescRoot>
+  
+  <PassiveDesc ID="1308011">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="1308021">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+
+</PassiveDescRoot>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardDescRoot>
+  <cardDescList>
+    
+    <BattleCardDesc ID="703801">
+      <LocalizedName>Kanlı Tırnaklar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703802">
+      <LocalizedName>Emilim</LocalizedName> 
+    </BattleCardDesc>
+    <BattleCardDesc ID="703803">
+      <LocalizedName>Dolaşım</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703804">
+      <LocalizedName>Enjeksiyon</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703805">
+      <LocalizedName>Kan Yayılımı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703806">
+      <LocalizedName>Deşme</LocalizedName>
+    </BattleCardDesc>
+
+    
+    
+    <BattleCardDesc ID="703811">
+      <LocalizedName>Çapraz Kılıç</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703812">
+      <LocalizedName>Şok Dalgası</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703813">
+      <LocalizedName>Kızdırılmış Silah</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703814">
+      <LocalizedName>Azgın Darbe</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703815">
+      <LocalizedName>Engelleme</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703816">
+      <LocalizedName>Takipçi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703817">
+      <LocalizedName>Yok Edici</LocalizedName>
+    </BattleCardDesc>
+    
+  </cardDescList>
+</BattleCardDescRoot>

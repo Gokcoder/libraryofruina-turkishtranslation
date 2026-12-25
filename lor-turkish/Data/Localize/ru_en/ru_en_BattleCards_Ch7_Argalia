@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardDescRoot>
+  <cardDescList>
+    <BattleCardDesc ID="703001">
+      <LocalizedName>Preludio</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703002">
+      <LocalizedName>Assolo</LocalizedName> 
+    </BattleCardDesc>
+    <BattleCardDesc ID="703003">
+      <LocalizedName>Disonans</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703004">
+      <LocalizedName>Tırpan Kesişi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703005">
+      <LocalizedName>Çılgın Melodia</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="703011">
+      <LocalizedName>Ardışık Akın</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703012">
+      <LocalizedName>Mavinin İzleri</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="703021">
+      <LocalizedName>Son Doğaçlama</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="703031">
+      <LocalizedName>Yankılan</LocalizedName>
+    </BattleCardDesc>
+  </cardDescList>
+</BattleCardDescRoot>

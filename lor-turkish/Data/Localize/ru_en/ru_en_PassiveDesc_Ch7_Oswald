@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PassiveDescRoot>
+  <PassiveDesc ID="1305011">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305012">
+    <Name>Sendeleyerek Yürümeye Vakit Yok!</Name>
+    <Desc>Saldırılardan ve savuşturmalardan yarı yarıya Stagger hasarı alır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305013">
+    <Name>Aslında Bir Yardım Eli Fena Olmazdı~?</Name>
+    <Desc>İkinci Sahnede, en yüksek HP'ye sahip Librarian'ı afallatan bir Combat Page kullanır.
+Bir Librarian afallamadan kurtulduğunda, bu Page 2 Sahne sonra kullanılır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305014">
+    <Name>Ortak Gösteri</Name>
+    <Desc>Sahnenin başında: Afallamış Librarian'a 1 Strength, 1 Endurance ve 3 Protection verir. Librarian Stagger olduğunda: Sahne sonunda 60 Stagger hasarı alır.
+Librarian'lar 2 kez afallamadan kurtulduktan sonra, bir sonraki Sahnede bir Mass Attack Page'i kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305021">
+    <Name>Yanında Sahne Almak Bir Zevkti…!</Name>
+    <Desc>Bu karakter yenildiğinde, Oswald Sahne sonunda 40 Stagger hasarı alır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305022">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305031">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+</PassiveDescRoot>

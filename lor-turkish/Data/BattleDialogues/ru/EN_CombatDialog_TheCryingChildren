@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<localize>
+	<text id="ChildCovering_nomal_1">Kulaklarımı kapattığımda yalnızca kendi sesimi duyabiliyorum. Çıkardığım seslere tüm dikkatimi verebiliyorum.</text>
+	<text id="ChildCovering_nomal_2">Nazik bir sesi saldırgan bir şeyle karıştırırsam, öyle konuştukları için bu onların suçudur. Haklı değil miyim?</text>
+	<text id="ChildCovering_nomal_3">… …</text>
+	<text id="ChildCovering_nomal_4">Çok basit. Sadece bakmamam gerekiyor, öyle değil mi? O karanlıkla yüzleşmek zorunda değilim.</text>
+	<text id="ChildCovering_nomal_5">Duymak istemediğim hiçbir şeyi duymuyorum!</text>
+	<text id="ChildCovering_nomal_6">…</text>
+	<text id="ChildCovering_nomal_7">Ne dediklerini tahmin etmek için duymama gerek yok. Eminim bana iftira atıyorlardır.</text>
+	<text id="ChildCovering_nomal_8">… … …</text>
+	<text id="TheCryingChildren_nomal_1">Kötülüğü görmek, duymak ve konuşmak; kendimi bilinçli olarak alıkoyabileceğim eylemlerdir.</text>
+	<text id="TheCryingChildren_nomal_2">Ancak bu tek başına dünyadaki tüm kötülüğü arındırmayacaktır.</text>
+	<text id="TheCryingChildren_nomal_3">İyiyi kötüden ayırt edebilen basiretli bir bakışa ihtiyaç var.</text>
+	<text id="TheCryingChildren_nomal_4">Başkalarıyla sevinci paylaşmanın aksine, başkalarının kederine ortak olmak şüphesiz gereksiz yere yüzeysel bir çabadır.</text>
+	<text id="TheCryingChildren_nomal_5">İçinde debelendiğim kederin acısını hakkıyla yalnızca ben hissedebilirim.</text>
+	<text id="TheCryingChildren_nomal_6">Beni incitmeye çalışan her şeye gözlerini yum.</text>
+	<text id="TheCryingChildren_nomal_7">Beni yanlış yola sürükleyecek sözlere kulaklarını tıka.</text>
+	<text id="TheCryingChildren_nomal_8">Gereksiz kötülüklere karşı dilsiz kal.</text>
+	<text id="TheCryingChildren_nomal_9">Ve son olarak, eyleme geçme. Kendimi bu şekilde mutlu et.</text>
+	<text id="TheCryingChildren_nomal_10">İyi niyet benim için ne ifade eder ki.</text>
+	<text id="TheCryingChildren_nomal_11">Üzgün olsam bile benim yerime kimse ağlamayacak.</text>
+	<text id="TheCryingChildren_nomal_12">Hiçbir şey duymak istemiyorum. Hiçbir şey görmek ya da konuşmak istemiyorum…</text>
+</localize>

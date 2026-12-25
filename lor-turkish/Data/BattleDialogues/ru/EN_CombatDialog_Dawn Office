@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Dawn Office</GroupName>
+  <Character ID="Salvador">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Paçayı kolayca kurtarmayı beklemeyin.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Şu arkadaşların bedenleri epey narin görünüyor.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Yaşlı bir adamın bedeni, yaşlandığı kadar tecrübe de barındırır.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Cesaretinize büyük saygı duyuyorum.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bu arkadaşlar için kötü bir gün olmuş olmalı.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Hizmetlerin için teşekkürler, Yuna. Gönlün rahat olsun—Office'imiz iyi olacak.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Hayata pek bir bağlılığım yok, ancak… Sadece şu genç arkadaş için endişeleniyorum.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">Eyvah… Philip, bence gücünü saklayıp geri çekilmelisin.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_3">…Bu kadar ilerlemiş bir yaşta daha fazla hüzün hissetmek.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_4">Sanırım yine de fazla geldi…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Hepimizin aynı kaderi paylaşmasına gerek yok.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Zaman geçtikçe saldırılarının daha öngörülebilir hale gelmesine bakılırsa yorulmuş olmalısın.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Zafer yakın.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">İnsan, rakibinin hareketlerini gözlemleyerek bir sonraki hamlesini tahmin edebilir.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Yuna">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Kolay hedefler gibi görünebilirler ama hâlâ bir Urban Plague… Dikkatli olalım.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Kendini fazla zorlamana gerek yok, Philip. Geride kalıp bize destek olabilirsin.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Rakipler saldırmaya başlamadan önce ilk biz vuralım.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Sorunsuz bitti. Philip korkmuş olsa da oldukça iyi iş çıkardı.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Senin yerine Philip'le ve Office'le ben ilgilenirim… Huzur içinde yat, ihtiyar.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Umarım tek başına idare edebilir…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">…Doğru zamanı kolla ve kaç. Durum pek iyi görünmüyor.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_3">Durum aleyhimize olsa bile sonuna kadar savaşacağım…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_4">Ben iyi olurum, bizi dert etme ve sadece kaç.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bu benim beceriksizliğimin suçu.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Fena değildin ama yeteneklerinden yararlanamadın.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Sonrasında ne olacağını öngörmek savaşın kaderini belirleyebilir.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bunun bana karşı hiç şansı yok.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Philip">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Çabalamazsam sonunda başkalarına yük olurum…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Her zaman kıdemlilerimin arkasına saklanamam.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Yeteneklerimle… En azından onları yavaşlatabilirim sanırım.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Biz de biraz hasar aldık… Ama sanırım en önemli şey sonuçlar.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……Artık kazanmanın ne anlamı kalacak ki.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Üzgünüm… Yeterince güçlü değilim. Buna daha fazla dayanamıyorum…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">Herhangi bir işi beceremeyecek kadar korkağım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Hayır… Olamaz… Bu hiç beklenmedikti.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Böyle bir durumda dayanabilmemin imkânı yok…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bu kadar tehlikeli olacağını bilseydim buraya gelmezdim…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bir şekilde yardımcı olabildiğime sevindim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Böyle durumlarda tereddüt etmeden saldırmak en doğrusu, değil mi…?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Ben bir hamle yapmazsam hiçbir şey değişmeyecek.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

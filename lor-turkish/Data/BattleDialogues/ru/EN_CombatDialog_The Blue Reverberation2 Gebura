@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>The Blue Reverberation2 Gebura</GroupName>
+  <Character ID="G_T_Tanya">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Pekâlâ… Bakalım şu efsanevi Red Mist gerçekten ne kadar güçlüymüş.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Eh… Hadi bakalım, dayanabildiğin kadar ayak uydurmaya çalış.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Gücün doğru nasıl kullanıldığını anlamaya başladın mı?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Beni hakkınla yendin. Böylesine sağlam bir güç gösterisine lafım yok.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH" />
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Yerini bil de sesini çıkarma, tamam mı?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Heh… Ne ezik bir sürü ama.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bu cılız güçle mi beni devirmeye çalışıyorsun?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Tam bir ayaktakımı…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Hadi ama, bana şu iri yarıları ezmenin hazzını yaşat.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="G_T_Gebura">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">…Evet. Eskiden yaptığımız gibi halledelim.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY" />
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…İyi iş çıkaracağınıza güveniyorum.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Buraya kadar gelmişken pes edemeyiz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…Sakin kalın ve bir açık kollayın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Fedakârlıklarının boşa gitmesine izin vermemeliyiz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Gereksiz duyguları dizginleyin.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Bunu iyice sindirin ve bu sonucun ne kadar değerli olduğunu düşünün.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="G_T_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Anlaşıldı. Gebura Hanım! Başlayalım mı?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY" />
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Sarsılmayacağım… Henüz bitmiş değil.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Öfkemi dizginlemeli ve devam etmeliyim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Şu an birbirimize inanmak zorundayız!</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">…Başardım! Yapabileceğimi söylemiştim. Değil mi?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="G_T_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">…Evet, sayılır. Açıkçası biraz gerginim.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY" />
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Elimden geleni yaptım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Geçmişteki zorluklar ve disiplin bizi bugünkü hâlimize getirdi…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…Panik yapmayalım.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Biraz daha güçlü kalmalıyız… Az kaldı.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">…Hepimize karşı iyi bir mücadele vermeyi başardı.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="G_T_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Haklısın. …Herkes hazır mı?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY" />
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bir şeyler başarmak istemiştim… Üzgünüm.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Tek kişi ama hiç acıması yok…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">İşimizi bitirmek zorundayız…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bu… henüz kaybedilmiş bir savaş değil. Sorun yok.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Ne ucube ama…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="G_T_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Her şeyi bizim yerimize halletmesi için sadece Gebura Hanım'a bel bağlayamayız.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY" />
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Buna dayanmak zorundayım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Hâlâ ayakta durabiliyorum…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">İyi bir çözüm yolu var mı…? Düşünmem gerek…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">…Gerçekten yapabileceğimiz bir şey var mı?</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Demek bu kadar büyük bir güce sahip…</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>WorkShopFixer</GroupName>
+  <Character ID="WorkShopFixer">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">En yeni tasarımımızı test etmek için iyi bir fırsat!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Isınalım mı?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Onları hafife almamalıyız bence.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Hadi biraz ateş gücü gösterelim~</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Sorun çıkmaz değil mi…? Doğru birleştirdik, değil mi?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Kullanılabilir düzeyde derim!</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Güzel! Sonuçları derleyip ustamıza rapor edelim.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Hmm… Tutuşu birazcık yetersizdi.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Aptallık ettim… Dövüşmek için bu hurdaya güvenmemeliydim…!</BattleDialog>
+      <BattleDialog ID="DEATH_1">Artık… devam edemiyorum.</BattleDialog>
+      <BattleDialog ID="DEATH_2">Bu şey… bozuldu…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Böyle kazaların dikkatimi dağıtmasına izin veremem…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Burada panik yapmanın bir faydası yok.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Şimdiden pes edeceğimi mi sanıyorsun? Göreceksin…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Kontrollere alışkın değilim… Ama sanırım kavramaya başlıyorum, değil mi?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bunun kusursuz bir başyapıt olacağını biliyordum!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bunu atölyenin içinde test etseydim bir şeyleri havaya uçurabilirdim. Haha!</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

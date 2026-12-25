@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PassiveDescRoot>
+  <PassiveDesc ID="1307011">
+    <Name>Işıltı</Name>
+    <Desc>Her Sahnenin başında elindeki ve destendeki tüm Page'leri tüket; eline yeni Page'ler ekle. Maliyetleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307012">
+    <Name>Kuklacı</Name>
+    <Desc>İlk dört Sahne boyunca kuklalarına 'Kukla İpleri' verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307013">
+    <Name>Kopmuş İpler</Name>
+    <Desc>Bir Kuklanın Kukla İpleri yoksa veya ölmüşse, söz konusu Kuklayı kontrol etmek için Page kullanmaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307014">
+    <Name>Koruyucu Kuklacılık</Name>
+    <Desc>Sahnenin başında, hayatta olan Kuklaların sayısı ile 'Kukla İpleri' altındayken ölmüş Kuklaların sayısının toplamı kadar Protection ve Stagger Protection kazan.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307001">
+    <Name>Manipüle Edilmiş Et</Name>
+    <Desc>Emotion Level bonuslarından ek Hız zarı kazanmaz. 'Kukla İpleri'ne sahipken yenilirse, 2 Sahne sonra Maksimum Canının yarısıyla dirilir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307021">
+    <Name>Gıgıgıgıgıg</Name>
+    <Desc>Karakterde 'Kukla İpleri' varsa, saldırılarla +2 ek Stagger hasarı verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307031">
+    <Name>Gıcıııırt…</Name>
+    <Desc>Karakterde 'Kukla İpleri' varsa, Sahnenin başında 1 Haste kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307041">
+    <Name>Gıhgıhgıh. Gıhgıh.</Name>
+    <Desc>Karakterde 'Kukla İpleri' varsa, Sahnenin başında 1 Strength kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307051">
+    <Name>Gıhgıhgıhgıhgıhgıhgıhgıh…</Name>
+    <Desc>Karakterde 'Kukla İpleri' varsa, Sahnenin başında 1 Strength, Endurance ve Haste kazanır.</Desc>
+  </PassiveDesc>
+</PassiveDescRoot>

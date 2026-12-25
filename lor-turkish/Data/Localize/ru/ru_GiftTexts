@@ -1,0 +1,1180 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GiftTextRoot>
+  <GiftText ID="Librarian_Special_0">
+    <Prefix>Angela'nın</Prefix>
+    <Postfix>Hizmetkârı</Postfix>
+  </GiftText>
+  <GiftText ID="Librarian_Special_1">
+    <Prefix>Tarih Katı'nın</Prefix>
+    <Postfix>Patron Librarian'ı</Postfix>
+  </GiftText>
+  <GiftText ID="Librarian_Special_2">
+    <Prefix>Tek. Bilimler Katı'nın</Prefix>
+    <Postfix>Patron Librarian'ı</Postfix>
+  </GiftText>
+  <GiftText ID="Librarian_Special_3">
+    <Prefix>Edebiyat Katı'nın</Prefix>
+    <Postfix>Patron Librarian'ı</Postfix>
+  </GiftText>
+  <GiftText ID="Librarian_Special_4">
+    <Prefix>Sanat Katı'nın</Prefix>
+    <Postfix>Patron Librarian'ı</Postfix>
+  </GiftText>
+  <GiftText ID="Librarian_New">
+    <Prefix>Kütüphane</Prefix>
+    <Postfix>Çaylağı</Postfix>
+  </GiftText>
+  <GiftText ID="Librarian_0">
+    <Prefix>Genel İşler</Prefix>
+    <Postfix>Librarian'ı</Postfix>
+    <AcquireCondition>Genel İşler Katı'nda {0} savaş kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Librarian_1">
+    <Prefix>Tarih</Prefix>
+    <Postfix>Librarian'ı</Postfix>
+    <AcquireCondition>Tarih Katı'nda {0} savaş kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Librarian_2">
+    <Prefix>Tek. Bilimler</Prefix>
+    <Postfix>Librarian'ı</Postfix>
+    <AcquireCondition>Teknolojik Bilimler Katı'nda {0} savaş kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Librarian_3">
+    <Prefix>Edebiyat</Prefix>
+    <Postfix>Librarian'ı</Postfix>
+    <AcquireCondition>Edebiyat Katı'nda {0} savaş kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Librarian_4">
+    <Prefix>Sanat</Prefix>
+    <Postfix>Librarian'ı</Postfix>
+    <AcquireCondition>Sanat Katı'nda {0} savaş kazan.</AcquireCondition>
+  </GiftText>
+ <GiftText ID="Librarian_Special_5">
+    <Desc />
+    <Prefix>Doğa Bilimleri Katı'nın</Prefix>
+    <Postfix>Patron Librarian'ı</Postfix>
+    <AcquireCondition />
+  </GiftText>
+  <GiftText ID="Librarian_Special_6">
+    <Desc />
+    <Prefix>Dil Katı'nın</Prefix>
+    <Postfix>Patron Librarian'ı</Postfix>
+    <AcquireCondition />
+  </GiftText>
+  <GiftText ID="Librarian_Special_7">
+    <Desc />
+    <Prefix>Sosyal Bilimler Katı'nın</Prefix>
+    <Postfix>Patron Librarian'ı</Postfix>
+    <AcquireCondition />
+  </GiftText>
+  <GiftText ID="Librarian_Special_8">
+    <Desc />
+    <Prefix>Felsefe Katı'nın</Prefix>
+    <Postfix>Patron Librarian'ı</Postfix>
+    <AcquireCondition />
+  </GiftText>
+  <GiftText ID="Librarian_Special_9">
+    <Desc />
+    <Prefix>Din Katı'nın</Prefix>
+    <Postfix>Patron Librarian'ı</Postfix>
+    <AcquireCondition />
+  </GiftText>
+  <GiftText ID="Librarian_5">
+    <Desc />
+    <Prefix>Doğa Bilimleri</Prefix>
+    <Postfix>Librarian'ı</Postfix>
+    <AcquireCondition>Doğa Bilimleri Katı'nda {0} savaş kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Librarian_6">
+    <Desc />
+    <Prefix>Dil</Prefix>
+    <Postfix>Librarian'ı</Postfix>
+    <AcquireCondition>Dil Katı'nda {0} savaş kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Librarian_7">
+    <Desc />
+    <Prefix>Sosyal Bilimler</Prefix>
+    <Postfix>Librarian'ı</Postfix>
+    <AcquireCondition>Sosyal Bilimler Katı'nda {0} savaş kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Librarian_8">
+    <Desc />
+    <Prefix>Felsefe</Prefix>
+    <Postfix>Librarian'ı</Postfix>
+    <AcquireCondition>Felsefe Katı'nda {0} savaş kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Librarian_9">
+    <Desc />
+    <Prefix>Din</Prefix>
+    <Postfix>Librarian'ı</Postfix>
+    <AcquireCondition>Din Katı'nda {0} savaş kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Rat">
+    <Desc>HP +1</Desc>
+    <Prefix>Fareli Köyün</Prefix>
+    <Postfix>Kavalcısı</Postfix>
+    <AcquireCondition>Rats karşılaşmasında Pete, Lenny ve Mang-chi'yi tek bir karakterle alt et.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Pin">
+    <Desc>HP + 1, Stagger Resist -1</Desc>
+    <Prefix>Acemi</Prefix>
+    <Postfix>Amatör</Postfix>
+    <AcquireCondition>Finn'in Key Page'i kuşanılmışken {0} darbe al.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Yun">
+    <Desc>Evade zarı Gücünü %1 ihtimalle +1 artırır</Desc>
+    <Prefix>Yun's Office</Prefix>
+    <Postfix>Temsilcisi</Postfix>
+    <AcquireCondition>Yun'un Key Page'i kuşanılmışken {0} savaş kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Iron">
+    <Desc>HP -1, Stagger Resist +1</Desc>
+    <Prefix>Demir Zırhlı</Prefix>
+    <Postfix>Kardeş</Postfix>
+    <AcquireCondition>Brotherhood of Iron karşılaşmasında {0} kez Paralysis kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Hook">
+    <Desc>%5 ihtimalle Pierce saldırı hasarını +1 artırır</Desc>
+    <Prefix>Paslı</Prefix>
+    <Postfix>Kanca</Postfix>
+    <AcquireCondition>Hook Office karşılaşmasında {0} kez Bleed uygula.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Cooker">
+    <Desc>%5 ihtimalle Slash saldırı hasarını +1 artırır</Desc>
+    <Prefix>Lezzet Sokakları</Prefix>
+    <Postfix>Aşçısı</Postfix>
+    <AcquireCondition>Pierre’s Bistro Combat Page'lerini kullanarak {0} kez Bleed uygula.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="StreetLamp">
+    <Desc>Stagger Resist +1</Desc>
+    <Prefix>Gece Yarısı</Prefix>
+    <Postfix>Sokak Lambası</Postfix>
+    <AcquireCondition>Streetlight Office karşılaşmasının ilk bölümünde San, Lulu ve Mars'ı tek bir karakterle yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="RuruFriend">
+    <Desc>%5 ihtimalle Blunt Stagger hasarını +1 artırır</Desc>
+    <Prefix>Lulu'nun</Prefix>
+    <Postfix>Arkadaşı</Postfix>
+    <AcquireCondition>Streetlight Office karşılaşmasının ikinci bölümünde Lulu tarafından {0} kez öldürül.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="LonelyBoy">
+    <Desc>%2 ihtimalle Slash zarı Gücünü +1 artırır</Desc>
+    <Prefix>Yalnız</Prefix>
+    <Postfix>Dışlanmış</Postfix>
+    <AcquireCondition>Mars'ın Key Page'i kuşanılmış haldeyken Streetlight Office karşılaşmasının ikinci bölümünde Lulu'yu {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="ZweiCrew">
+    <Desc>%2 ihtimalle Blok zarı Gücünü +1 artırır</Desc>
+    <Prefix>Zwei</Prefix>
+    <Postfix>Onursal Ekip Üyesi</Postfix>
+    <AcquireCondition>Şehir Efsanesi seviyesindeki bir savaşta aynı anda {0} veya daha fazla Endurance'a sahip ol.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="YourShield">
+    <Desc>HP +1</Desc>
+    <Prefix>Senin</Prefix>
+    <Postfix>Kalkanın</Postfix>
+    <AcquireCondition>Tek bir savaşta Julia veya Isadora'dan {0} veya daha fazla darbe al.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Isadora">
+    <Desc>%5 ihtimalle Slash Stagger hasarını +1 artırır</Desc>
+    <Prefix>Yüksüz</Prefix>
+    <Postfix>Ast</Postfix>
+    <AcquireCondition>Isadora'nın Key Page'i kuşanılmış haldeyken Walter'ı {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="AbandonedDog">
+    <Desc>%2 ihtimalle Blunt zarı Gücünü +1 artırır</Desc>
+    <Prefix>Başıboş</Prefix>
+    <Postfix>Köpek</Postfix>
+    <AcquireCondition>Stray Dogs Combat Page'lerini kullanarak toplam {0} zar kaldır.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="DogTrainer">
+    <Desc>%5 ihtimalle Blunt saldırı hasarını +1 artırır</Desc>
+    <Prefix>Cesur</Prefix>
+    <Postfix>Terbiyeci</Postfix>
+    <AcquireCondition>Stray Dogs karşılaşmasında tek bir Perde'de {0} veya daha fazla hasar ver.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Drunk">
+    <Desc>%2 ihtimalle Pierce zarı Gücünü +1 artırır</Desc>
+    <Prefix>Sarhoş</Prefix>
+    <Postfix>Fixer</Postfix>
+    <AcquireCondition>Molar Office Page'lerini kullanarak {0} Page at.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Hangover">
+    <Desc>%5 ihtimalle Pierce Stagger hasarını +1 artırır</Desc>
+    <Prefix>Profesyonel</Prefix>
+    <Postfix>Ayıltıcı</Postfix>
+    <AcquireCondition>Mika veya Rain'in Key Page'leri kuşanılmış haldeyken Olga'yı {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="BackStreet">
+    <Desc>HP +1, Stagger Resist +1</Desc>
+    <Prefix>Backstreets</Prefix>
+    <Postfix>Araştırmacısı</Postfix>
+    <AcquireCondition>Şehir Miti seviyesindeki genel Reception'ları {0} kez tamamla.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Challenger">
+    <Desc>%2 ihtimalle her türdeki Stagger hasarını +1 artırır</Desc>
+    <Prefix>Kararlı</Prefix>
+    <Postfix>Meydan Okuyan</Postfix>
+    <AcquireCondition>Tek bir savaşta düşmanları {0} kez Stagger durumuna sok.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="BloodyFighter">
+    <Desc>HP +3</Desc>
+    <Prefix>Kanı Kaynayan</Prefix>
+    <Postfix>Kavgacı</Postfix>
+    <AcquireCondition>Kalan HP %{0} veya daha azken bir savaşı kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Twinkle">
+    <Desc>Stagger Resist +2</Desc>
+    <Prefix>Parıldayan</Prefix>
+    <Postfix>Analist</Postfix>
+    <AcquireCondition>Karaktere aynı anda {0} veya daha fazla durum etkisi uygulanmış olsun (hem güçlendirmeler hem de zayıflatmalar sayılır).</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Carnival">
+    <Desc>%2 ihtimalle Blok zarı Gücünü +1 artırır</Desc>
+    <Prefix>Acaba</Prefix>
+    <Postfix>Büyüleyici mi?</Postfix>
+    <AcquireCondition>Savaş sırasında {0} adet Büyüleyici Kumaş kopyası oluştur.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Fullstop">
+    <Desc>%5 ihtimalle Pierce Stagger hasarını +1 artırır</Desc>
+    <Prefix>Hayata</Prefix>
+    <Postfix>Son Nokta</Postfix>
+    <AcquireCondition>Menzilli Combat Page'ler kullanarak {0} düşman yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Dawn">
+    <Desc>%2 ihtimalle Slash zarı Gücünü +1 artırır</Desc>
+    <Prefix>Alevli</Prefix>
+    <Postfix>Şafak</Postfix>
+    <AcquireCondition>Kentsel Veba seviyesindeki bir Reception'ın tek bir Perdesinde Dawn Office Combat Page'lerini kullanarak {0} kez Burn uygula.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Philip">
+    <Desc>HP +1</Desc>
+    <Prefix>Kusurlu</Prefix>
+    <Postfix>Ego</Postfix>
+    <AcquireCondition>Bir Wedge Office Reception'ını başından sonuna kadar hayatta kalarak tamamla.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="OnePunch">
+    <Desc>%5 ihtimalle Blunt saldırı hasarını +1 artırır</Desc>
+    <Prefix>Heyecan Verici</Prefix>
+    <Postfix>Tek Atış</Postfix>
+    <AcquireCondition>Kentsel Veba seviyesindeki bir Reception'ın tek bir Perdesinde başka etkilerin yardımı olmadan 'Bağlayıcı Kollar' sayfasının Bedelini {0} kez 1'e düşür.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Gaze">
+    <Desc>%5 ihtimalle Slash saldırı hasarını +1 artırır</Desc>
+    <Prefix>Vahşi</Prefix>
+    <Postfix>Bakış</Postfix>
+    <AcquireCondition>Kentsel Veba seviyesindeki bir Reception'ın tek bir Perdesinde Paralysis etkisindeki bir hedefe karşı {0} kez 'Fırsat Yakalandı' kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Chaser">
+    <Desc>Stagger Resist +1</Desc>
+    <Prefix>Heterokromatik</Prefix>
+    <Postfix>Takipçi</Postfix>
+    <AcquireCondition>Dalloc'un Key Page'i kuşanılmışken Kentsel Veba derecesindeki {0} düşmanı yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Spark">
+    <Desc>%5 ihtimalle Blunt saldırı hasarını +1 artırır</Desc>
+    <Prefix>Cız Cız</Prefix>
+    <Postfix>Vız Vız</Postfix>
+    <AcquireCondition>Kentsel Veba seviyesindeki bir Reception'ın tek bir Perdesinde Gaze Office sayfalarını kullanarak {0} kez Paralysis uygula.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Spear">
+    <Desc>%5 ihtimalle Pierce saldırı hasarını +1 artırır</Desc>
+    <Prefix>Sivri</Prefix>
+    <Postfix>Mızrak</Postfix>
+    <AcquireCondition>Kentsel Veba seviyesindeki bir Reception'ı yalnızca Pierce ve Savunma zarlarına sahip Combat Page'ler kullanarak tamamla.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="NewBody">
+    <Desc>HP +1</Desc>
+    <Prefix>Yeni Bir</Prefix>
+    <Postfix>Beden</Postfix>
+    <AcquireCondition>Pamela'nın Key Page'i kuşanılmışken Pameli'yi {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Veteran">
+    <Desc>HP +2</Desc>
+    <Prefix>Amansız</Prefix>
+    <Postfix>Kıdemli</Postfix>
+    <AcquireCondition>Başka hiçbir müttefik yokken Oscar'ın Key Page'indeki 'Amansız' pasifini etkinleştirdikten sonra Kentsel Veba seviyesindeki bir Reception'ı tamamla.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Pierce">
+    <Desc>%4 ihtimalle Pierce zarı Gücünü +1 artırır</Desc>
+    <Prefix>Delip</Prefix>
+    <Postfix>Geçen</Postfix>
+    <AcquireCondition>'Amansız' pasifi etkinken Oscar'a hasar ver.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Wedge">
+    <Desc>Stagger Resist +2</Desc>
+    <Prefix>Sivri Uçlu</Prefix>
+    <Postfix>Kama</Postfix>
+    <AcquireCondition>Oscar'ın Key Page'i kuşanılmışken hem Dawn Office hem de Wedge Office Reception'larında Philip'i yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Cat">
+    <Desc>%2 ihtimalle Blunt zarı Gücünü +1 artırır</Desc>
+    <Prefix>Miyav Miyav</Prefix>
+    <Postfix>Kedicik</Postfix>
+    <AcquireCondition>Kentsel Veba seviyesindeki bir Reception'da Meow'un Key Page'i kuşanılmışken aynı anda {0} Strength'e sahip ol.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Rabbit">
+    <Desc>%2 ihtimalle Kaçınma zarı Gücünü +1 artırır</Desc>
+    <Prefix>……?</Prefix>
+    <Postfix>Tavşancık</Postfix>
+    <AcquireCondition>Kentsel Veba seviyesindeki bir Reception'ın tek bir Perdesinde MuMu'nun Key Page'i kuşanılmışken {0} kez Güçsüzlük uygula.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Pig">
+    <Desc>Stagger Resist +1</Desc>
+    <Prefix>Oink Oink</Prefix>
+    <Postfix>Domuzcuk</Postfix>
+    <AcquireCondition>Şehir Vebası seviyesindeki bir Reception'ın tek bir Perdesinde, Combat Page etkileriyle {0} Light yenile.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Stepan">
+    <Desc>%5 şansla Menzilli Stagger hasarını +1 artırır</Desc>
+    <Prefix>Ödlek</Prefix>
+    <Postfix>Civciv</Postfix>
+    <AcquireCondition>Full-Stop Office'in Menzilli sayfalarını kullanarak Yakın Dövüş Combat Page'lerine karşı {0} kez Clash kaybet. (Sayfa başına bir kez sayılır)</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Cloud">
+    <Desc>10+ Bleed'e sahip bir hedefe saldırırken %5 şansla Slash saldırı hasarını +1 artırır</Desc>
+    <Prefix>Kara</Prefix>
+    <Postfix>Bulut</Postfix>
+    <AcquireCondition>Şehir Vebası seviyesindeki bir Reception'da, elinde {0} sayfa varken 'Ink Over' Combat Page'ini kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Blade">
+    <Desc>%5 şansla Slash saldırı hasarını +1 artırır</Desc>
+    <Prefix>Bilenmiş</Prefix>
+    <Postfix>Kılıç</Postfix>
+    <AcquireCondition>Şehir Vebası seviyesindeki Reception'larda, {0} düşmanı Bleed ile alt et.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Kurokumo">
+    <Desc>10+ Bleed'e sahip bir hedefe saldırırken %5 şansla Slash Stagger hasarını +1 artırır</Desc>
+    <Prefix>Kurokumo</Prefix>
+    <Postfix>Fedaisi</Postfix>
+    <AcquireCondition>Şehir Vebası seviyesindeki bir Reception'ın tek bir Perdesinde, tek bir hedefe {0} veya daha fazla Bleed uygula.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Chain">
+    <Desc>Karakterde 5+ Bleed varken %5 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>Paslı</Prefix>
+    <Postfix>Zincir</Postfix>
+    <AcquireCondition>Jikan'ın Key Page'i kuşanılmışken kendine {0} veya daha fazla Bleed uygula.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Gambler">
+    <Desc>Karakter bir önceki Turda bir sayfa attıysa %4 şansla Stagger hasarını +1 artırır</Desc>
+    <Prefix>Hakiki</Prefix>
+    <Postfix>Kumarbaz</Postfix>
+    <AcquireCondition>Şehir Vebası seviyesindeki bir Reception'ın tek bir Perdesinde, 'Sakura' Combat Page'inin efektini {0} kez etkinleştir.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Solidary">
+    <Desc>%5 şansla Pierce saldırı hasarını +1 artırır</Desc>
+    <Prefix>Atölye</Prefix>
+    <Postfix>Dayanışması</Postfix>
+    <AcquireCondition>Şehir Vebası seviyesindeki bir Reception'ın tek bir Perdesinde, Atölye bağlantılı bir Fixer'ın Key Page'i kuşanılmışken {0} Clash kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Family">
+    <Desc>HP +3</Desc>
+    <Prefix>Değerli</Prefix>
+    <Postfix>Aile</Postfix>
+    <AcquireCondition>Tek bir Reception'da 'Corpse Cleanup' pasif yeteneğini {0} kez etkinleştir.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Cleaner">
+    <Desc>%5 şansla Pierce saldırı hasarını +2 artırır</Desc>
+    <Prefix>Gece Yarısı</Prefix>
+    <Postfix>Süpürücü</Postfix>
+    <AcquireCondition>'Trash Disposal' Combat Page'inin son zarını {0} kez yeniden kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Vitality">
+    <Desc>Stagger Resist +3</Desc>
+    <Prefix>Dirençli</Prefix>
+    <Postfix>Yaşam Gücü</Postfix>
+    <AcquireCondition>Tek bir Reception'da 'Persistent'i {0} kez etkinleştir.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Assassin">
+    <Desc>HP %25 veya altındayken %4 şansla Pierce zarlarının Gücünü +2 artırır</Desc>
+    <Prefix>Ölümcül</Prefix>
+    <Postfix>Suikastçı</Postfix>
+    <AcquireCondition>Şehir Kabusu seviyesindeki bir Reception'ın tek bir Perdesinde, karakterin HP'si %25 veya altındayken {0} düşman alt et.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Shi">
+    <Desc>HP %25 veya altındayken %4 şansla Blunt zarlarının Gücünü +2 artırır</Desc>
+    <Prefix>Shi Association</Prefix>
+    <Postfix>Üyesi</Postfix>
+    <AcquireCondition>Şehir Kabusu seviyesindeki bir Reception'ın tek bir Perdesinde, Combat Page etkileriyle kendine {0} kez hasar ver.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Tired">
+    <Desc>HP %25 veya altındayken %4 şansla Savunma zarlarının Gücünü +2 artırır</Desc>
+    <Prefix>Bitkin</Prefix>
+    <Postfix>Yoldaş</Postfix>
+    <AcquireCondition>Karakterin HP'si %25 veya altındayken Kaçınma zarları kullanarak {0} Clash kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Blow">
+    <Desc>HP %25 veya altındayken %4 şansla Slash zarlarının Gücünü +2 artırır</Desc>
+    <Prefix>Öfkeli</Prefix>
+    <Postfix>Saldırgan</Postfix>
+    <AcquireCondition>Menzilli Combat Page'lere karşı {0} Clash kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Death">
+    <Desc>HP %25 veya altındayken %4 şansla hasarı ve Stagger hasarını +4 artırır</Desc>
+    <Prefix>Ölüm</Prefix>
+    <Postfix>Sınırı</Postfix>
+    <AcquireCondition>'Boundary of Death' Combat Page'ini kullanarak aynı sayfaya karşı {0} Clash kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Circus">
+    <Desc>%5 şansla Blunt saldırı hasarını +1 artırır</Desc>
+    <Prefix>Sirk</Prefix>
+    <Postfix>Sanatçısı</Postfix>
+    <AcquireCondition>Emma'nın Key Page'i kuşanılmışken Noah'yı {0} kez alt et.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Friend">
+    <Desc>Noah'ın Page'inden bir pasif yetenek bu karakterin Key Page'ine atanmışken %10 şansla hasarı +1 artırır</Desc>
+    <Prefix>Ömür Boyu</Prefix>
+    <Postfix>Yoldaş</Postfix>
+    <AcquireCondition>Emma ve Noah'ı birlikteyken {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="NoahEye">
+    <Desc>%5 şansla Menzilli saldırı hasarını +1 artırır</Desc>
+    <Prefix>Keskin</Prefix>
+    <Postfix>Gözler</Postfix>
+    <AcquireCondition>Emma yenildikten sonra Noah'ı {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Puppet">
+    <Desc>%5 şansla Blunt saldırı hasarını +2 artırır</Desc>
+    <Prefix>Gigigig</Prefix>
+    <Postfix>Gıcırtı</Postfix>
+    <AcquireCondition>'Creak' Combat Page'ine karşı {0} kez Clash kaybet.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Order">
+    <Desc>Singleton iken %5 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>Prescript'in</Prefix>
+    <Postfix>İradesi</Postfix>
+    <AcquireCondition>Urban Nightmare seviyesindeki bir Reception'ın tek bir Act'inde, 'Grace of the Prescript' pasif yeteneğiyle güçlendirilmiş zar içeren Combat Page'leri {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="SmileFace">
+    <Desc>Bu karakterde 10+ Smoke varken %5 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>Gülümseyen</Prefix>
+    <Postfix>Yüz</Postfix>
+    <AcquireCondition>Urban Nightmare seviyesindeki bir Reception'ın tek bir Act'inde, hem karakterin hem de rakibin {0} veya daha fazla Smoke'a sahip olduğu bir Clash'e gir.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Sadness">
+    <Desc>%2 şansla Menzilli zarların Gücünü +1 artırır</Desc>
+    <Prefix>Tesellisiz</Prefix>
+    <Postfix>Keder</Postfix>
+    <AcquireCondition>Crying Children Reception'ının tamamında hayatta kal.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="OverCharge">
+    <Desc>Stagger Resist +2</Desc>
+    <Prefix>Aşırı Yüklü</Prefix>
+    <Postfix>Charge</Postfix>
+    <AcquireCondition>Urban Nightmare seviyesindeki bir Reception'ın tek bir Act'inde, 'Overcharge' Combat Page'inin etkisiyle {0} kez Hareketsiz kal.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="SpaceCut">
+    <Desc>Charge harcanan Scene'lerde %5 şansla Saldırı zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Uzay</Prefix>
+    <Postfix>Yırtıcısı</Postfix>
+    <AcquireCondition>'Rip Space' Combat Page'inin yeteneğinde 10+ Charge ile {0} kez başarısız ol.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Warp">
+    <Desc>Charge harcanan Scene'lerde %5 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>W Corp.</Prefix>
+    <Postfix>Temizlik Ajanı</Postfix>
+    <AcquireCondition>Urban Nightmare seviyesindeki bir Reception'ın tek bir Act'inde, 'Leap' Combat Page'i ile {0} Page çek.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Wanderer">
+    <Desc>%5 şansla Slash saldırı hasarını +2 artırır</Desc>
+    <Prefix>Gezgin</Prefix>
+    <Postfix>Kılıç Ustası</Postfix>
+    <AcquireCondition>Tek bir Reception'da 'To Claim Their Bones' Combat Page'ini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="InfoCollector">
+    <Desc>Hedefin "Zayıf" veya "Ölümcül" olduğu bir türle saldırırken %5 şansla Stagger hasarını +1 artırır</Desc>
+    <Prefix>İstihbarat</Prefix>
+    <Postfix>Toplayıcısı</Postfix>
+    <AcquireCondition>Dante'nin Key Page'indeki 'Information Assessment' pasif yeteneğiyle hasar dirençlerini {0} kez değiştir.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="MeatGear">
+    <Desc>10+ Smoke'a sahip bir hedefe saldırırken %5 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>Et</Prefix>
+    <Postfix>Dişlisi</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki bir Reception'ın tek bir Act'inde, 10+ Smoke'a sahip bir hedefe tek bir saldırıda {0} veya daha fazla hasar ver.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="ThumbBoss">
+    <Desc>Karakter geçen Scene'de bir Page attıysa %5 şansla saldırı hasarını +4 artırır</Desc>
+    <Prefix>Thumb'ın</Prefix>
+    <Postfix>Alt Patronu</Postfix>
+    <AcquireCondition>Kalo'nun Key Page'i kuşanılmışken Boris, Denis, Katriel ve Thumb Soldato'larını ayrı ayrı {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="RuleBreaker">
+    <Desc>Daha fazla HP'ye sahip bir rakibe karşı yapılan Clash'te %5 şansla Stagger hasarını +2 artırır</Desc>
+    <Prefix>Kural</Prefix>
+    <Postfix>Bozan</Postfix>
+    <AcquireCondition>Boris'in Key Page'i kuşanılmışken Kalo'yu {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Punisher">
+    <Desc>Güç artışı veya azalışından etkilenmiyorken %5 şansla saldırı hasarını +2 artırır</Desc>
+    <Prefix>Disiplincinin</Prefix>
+    <Postfix>Çelik Yumruğu</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki Reception'larda 'Discipline' Combat Page'ini kullanarak {0} düşman yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Obey">
+    <Desc>Karakter geçen Scene'de bir Page attıysa %4 şansla Savunma zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Mutlak</Prefix>
+    <Postfix>İtaat</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki Reception'larda, Thumb Page'lerinin etkileriyle {0} kez Combat Page at.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Dokidoki">
+    <Desc>Xiao veya Lowell'ın Key Page'i kuşanılmışken ve aynı Floor'daki başka bir Librarian diğerinin Key Page'ini kuşanmışken %6 şansla Stagger hasarını +3 artırır</Desc>
+    <Prefix>Çırpınan</Prefix>
+    <Postfix>Kalp</Postfix>
+    <AcquireCondition>Xiao veya Lowell'ın Key Page'i kuşanılmışken, diğer eşin Key Page'ini kuşanan bir Librarian ile birlikte Star of the City seviyesindeki {0} Reception'ı tamamla. (İki karakter de hayatta kalmalı)</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Emotion">
+    <Desc>15+ Burn'e sahip bir karakterle çatışırken %4 şansla Stagger hasarını +1 artırır</Desc>
+    <Prefix>Duygusal</Prefix>
+    <Postfix>Çalkantı</Postfix>
+    <AcquireCondition>Tüm müttefikler Emotion Level {0} seviyesine ulaşmışken Star of the City seviyesinde bir Reception'ı tamamla.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Talent">
+    <Desc>15+ Burn'e sahip bir karaktere saldırırken %4 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>Potansiyel Bir</Prefix>
+    <Postfix>Color</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki bir Reception'ın tek bir Perdesinde {0} veya daha fazla Burn uygula.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Nemo">
+    <Desc>Bu karakter 10+ Charge'a sahipken %4 şansla Savunma zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Korkudan</Prefix>
+    <Postfix>Altına Etmiş!</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki Reception'larda 'Energy Beam' Combat Page'ini kullanarak {0} zar yok et.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Brother">
+    <Desc>HP +2</Desc>
+    <Prefix>Uyumlu</Prefix>
+    <Postfix>Abi</Postfix>
+    <AcquireCondition>San'ın Key Page'i kuşanılmışken Bada'yı {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Creepy">
+    <Desc>Charge harcanan Sahnelerde %5 şansla Stagger hasarını +1 artırır</Desc>
+    <Prefix>Tekinsiz</Prefix>
+    <Postfix>Sırıtış</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki bir Reception'ın tek bir Perdesinde, 'Uncanny Strike' Combat Page'inin yeteneğiyle {0} Stagger hasarı ver.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Gloria">
+    <Desc>'Blade Unlocked' durumundayken %4 şansla Slash zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Görev Mümkün</Prefix>
+    <Postfix>~★</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki bir Reception'da 'Eradication' Combat Page'ini kullanarak tek seferde {0} hedefi yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Liberation">
+    <Desc>'Blade Unlocked' durumundayken %4 şansla Blunt zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Kilidi Açılmış</Prefix>
+    <Postfix>Kılıç</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki Reception'larda 'Unlock-Ⅲ' Combat Page'ini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Pressure">
+    <Desc>'Blade Unlocked' durumundayken %4 şansla Savunma zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Baskıcı</Prefix>
+    <Postfix>Prescript'ler</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki Reception'larda 'Decapitation' Combat Page'ini kullanarak {0} düşman yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Index">
+    <Desc>'Blade Unlocked' durumundayken %4 şansla Pierce zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Index</Prefix>
+    <Postfix>Vekili</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki Reception'larda 'Castigation' Combat Page'ini kullanarak {0} düşman yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="RedMist">
+    <Desc>Red Mist'in Key Page'inin E.G.O tezahür durumundayken %6 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>The Red</Prefix>
+    <Postfix>Mist</Postfix>
+    <AcquireCondition>Gebura olarak Red Mist'i yen. (Gebura'ya özeldir)</AcquireCondition>
+  </GiftText>
+  <GiftText ID="HugryRabbit">
+    <Desc>Karakter 20+ Charge'a sahipken %4 şansla Slash zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Acıkmış</Prefix>
+    <Postfix>Tavşan</Postfix>
+    <AcquireCondition>R Corp'un her iki Reception'ından birinde tip-1 kask takan {0} Rabbit Team Askeri yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="FullRabbit">
+    <Desc>Karakter 20+ Charge'a sahipken %4 şansla Slash zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Tok</Prefix>
+    <Postfix>Tavşancık</Postfix>
+    <AcquireCondition>R Corp'un her iki Reception'ından birinde tip-2 kask takan {0} Rabbit Team Askeri yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="RapidRabbit">
+    <Desc>Karakter 20+ Charge'a sahipken %4 şansla Slash zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Çevik</Prefix>
+    <Postfix>Yabani Tavşan</Postfix>
+    <AcquireCondition>R Corp'un her iki Reception'ından birinde tip-3 kask takan {0} Rabbit Team Askeri yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="HeavyRhino">
+    <Desc>Karakter 20+ Charge'a sahipken %4 şansla Blunt zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Cüsseli</Prefix>
+    <Postfix>Toynaklı</Postfix>
+    <AcquireCondition>R Corp'un her iki Reception'ından birinde tip-1 kask takan {0} Rhino Team Askeri yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="FuriousRhino">
+    <Desc>Karakter 20+ Charge'a sahipken %4 şansla Blunt zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Pervasız</Prefix>
+    <Postfix>Gergedan</Postfix>
+    <AcquireCondition>R Corp'un her iki Reception'ından birinde tip-2 kask takan {0} Rhino Team Askeri yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="BraveRhino">
+    <Desc>Karakter 20+ Charge'a sahipken %4 şansla Blunt zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Cesur</Prefix>
+    <Postfix>Gergedan</Postfix>
+    <AcquireCondition>Herhangi bir R Corp Reception'ında tip-3 miğfer takan {0} Rhino Takımı Askerini yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="NervousReindeer">
+    <Desc>Karakterde 20+ Charge varken %4 şansla Pierce zar Gücünü +1 artırır</Desc>
+    <Prefix>Gergin</Prefix>
+    <Postfix>Karibu</Postfix>
+    <AcquireCondition>Herhangi bir R Corp Reception'ında tip-1 miğfer takan {0} Reindeer Takımı Askerini yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="TiredReindeer">
+    <Desc>Karakterde 20+ Charge varken %4 şansla Pierce zar Gücünü +1 artırır</Desc>
+    <Prefix>Yorgun</Prefix>
+    <Postfix>Ren Geyiği</Postfix>
+    <AcquireCondition>Herhangi bir R Corp Reception'ında tip-2 miğfer takan {0} Reindeer Takımı Askerini yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="DangerousReindeer">
+    <Desc>Karakterde 20+ Charge varken %4 şansla Pierce zar Gücünü +1 artırır</Desc>
+    <Prefix>Nesli Tükenen</Prefix>
+    <Postfix>Rangifer</Postfix>
+    <AcquireCondition>Herhangi bir R Corp Reception'ında tip-3 miğfer takan {0} Reindeer Takımı Askerini yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Commander">
+    <Desc>Karakterde 20+ Charge varken %5 şansla alınan hasarı 1 azaltır</Desc>
+    <Prefix>Kıdemli</Prefix>
+    <Postfix>Komutan</Postfix>
+    <AcquireCondition>'Finishing Touch' pasif yeteneğiyle işaretlenmiş {0} hedefi yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Disposition">
+    <Desc>Karakterde 20+ Charge varken %5 şansla zar Gücünü +1 artırır</Desc>
+    <Prefix>Soğukkanlı</Prefix>
+    <Postfix>Mizaç</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki Reception'larda 'Disposal' Combat Page'ini kullanarak {0} düşman yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="MentalCrash">
+    <Desc>Karakterde 20+ Charge varken %6 şansla Stagger hasarını +2 artırır</Desc>
+    <Prefix>Kırbaçlanmış</Prefix>
+    <Postfix>Zihin</Postfix>
+    <AcquireCondition>'Mind Whip' Combat Page'inin maksimum zar atan bir saldırısından {0} kez darbe al.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Crasher">
+    <Desc>HP +3</Desc>
+    <Prefix>Zaferin</Prefix>
+    <Postfix>Anahtarı</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki bir Reception'da 'Ground Crash' Combat Page'ini kullanarak tek seferde {0} hedefi yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Meet">
+    <Desc>Hız 5 veya üzerindeyken %6 şansla hasarı ve Stagger hasarını +1 artırır</Desc>
+    <Prefix>Acı</Prefix>
+    <Postfix>Kavuşma</Postfix>
+    <AcquireCondition>Red Mist'in Key Page'i kuşanılmış veya ondan bir pasif yetenek atanmış haldeyken ikinci R Corp. Reception'ında Myo'yu {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Berserk">
+    <Desc>Karakterde 5 veya daha yüksek Hızlı bir Hız zarı varken %4 şansla Saldırı zar Gücünü +1 artırır</Desc>
+    <Prefix>Vahşi</Prefix>
+    <Postfix>Kaptan</Postfix>
+    <AcquireCondition>'Feral Knives' Combat Page'inin son zarıyla {0} kez düşman yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="BurnEmotion">
+    <Desc>20+ Burn'e sahip bir hedefe saldırırken %4 şansla Slash zar Gücünü +1 artırır</Desc>
+    <Prefix>Anılarla Beslenen</Prefix>
+    <Postfix>Duygular</Postfix>
+    <AcquireCondition>Xiao Reception'ı sırasında {0} yük Burn'e sahip ol.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="IronRotus">
+    <Desc>20+ Burn'e sahip bir hedefe saldırırken %4 şansla Pierce zar Gücünü +1 artırır</Desc>
+    <Prefix>Demir</Prefix>
+    <Postfix>Lotus</Postfix>
+    <AcquireCondition>'Reversed Scale' Combat Page'ini {0} kez tetikledikten sonra Xiao Reception'ını tamamla.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Advice">
+    <Desc>20+ Burn'e sahip bir hedefe saldırırken %4 şansla Blunt zar Gücünü +1 artırır</Desc>
+    <Prefix>İçten</Prefix>
+    <Postfix>Öğüt</Postfix>
+    <AcquireCondition>Miris'in Key Page'i kuşanılmış haldeyken E.G.O açığa çıkarmış Xiao'yu {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Chance">
+    <Desc>Manipulator of Odds etkinleştiğinde %5 şansla saldırı hasarını +4 artırır</Desc>
+    <Prefix>Olasılık</Prefix>
+    <Postfix>Manipülatörü</Postfix>
+    <AcquireCondition>Purple Tear'ın Key Page'indeki 'Manipulator of Odds' pasif yeteneğini {0} kez etkinleştir.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="PuppleTear">
+    <Desc>Purple Tear'ın Key Page'i kuşanılmışken %5 şansla saldırı hasarını ve Stagger hasarını +2 artırır</Desc>
+    <Prefix>Purple</Prefix>
+    <Postfix>Tear</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki bir Reception'ın tek bir Perdesinde Purple Tear'ın Key Page'inin tüm duruşlarını kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Experience">
+    <Desc>Bir Perdenin 11. Sahnesinden itibaren %7 şansla zar Gücünü +1 artırır</Desc>
+    <Prefix>Yıllanmış</Prefix>
+    <Postfix>Deneyim</Postfix>
+    <AcquireCondition>Kalo, Nikolai ve Purple Tear'ı her birini {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="CityChild">
+    <Desc>Bir Breakdown Abnormality Page'i seçtikten sonra %5 şansla saldırı hasarını +1 ve Stagger hasarını +2 artırır</Desc>
+    <Prefix>City'nin</Prefix>
+    <Postfix>Habercisi</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki bir Reception'ın tek bir Perdesi sırasında, 'The Messenger' pasif yeteneğiyle üretilen Prescript Page'leri {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="VeryStrong">
+    <Desc>20+ Bleed'e sahip bir karaktere saldırırken %4 ihtimalle Slash zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Çok Güçlü</Prefix>
+    <Postfix>Üst Sınıf</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki bir Reception'ın tek bir Perdesi sırasında, tek bir hedefe {0}+ Bleed uygula.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Night">
+    <Desc>%5 ihtimalle Pierce saldırı hasarını +2, Pierce Stagger hasarını +1 artırır</Desc>
+    <Prefix>Gece</Prefix>
+    <Postfix>Bızı</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki bir Reception'ın tek bir Perdesi sırasında, 'Chink in One’s Armor' pasif yeteneğiyle {0} Block zarı yok et.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Future">
+    <Desc>Karakter önceki Sahne bir Page attıysa %5 ihtimalle Stagger hasarını +2 artırır</Desc>
+    <Prefix>Mirae</Prefix>
+    <Postfix>Hayat Sigortası</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki bir Reception'ın tek bir Perdesi sırasında, Irina'nın Key Page'indeki 'Policy Form' pasif yeteneğini {0} kez etkinleştir.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Horus">
+    <Desc>Protection'a sahipken %4 ihtimalle Savunma zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Horus'un</Prefix>
+    <Postfix>Gözü</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki bir Reception'ın tek bir Perdesi sırasında, bir Udjat Key Page'i kuşanılmışken tek bir Sahne içinde {0} veya daha fazla Protection kazan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="OnePoint">
+    <Desc>Karakter önceki Sahne Hareketsiz kaldıysa %6 ihtimalle saldırı hasarını +2 artırır</Desc>
+    <Prefix>Nokta Atışı</Prefix>
+    <Postfix>Atılım</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki bir Reception'ın tek bir Perdesi sırasında, 'Pinpoint Breakthrough' Combat Page'i ile karakterin Maks. Stagger Resist'ine eşit miktarda Stagger Resist harca.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Steampunk">
+    <Desc>Hedefte 10+ Smoke varsa %5 ihtimalle saldırı hasarını ve Stagger hasarını +1 artırır</Desc>
+    <Prefix>Buhar</Prefix>
+    <Postfix>Punk</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki bir Reception'ın tek bir Perdesi sırasında, 10+ Smoke'a sahip bir hedefe tek bir saldırıda {0} veya daha fazla hasar ver.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Hana">
+    <Desc>Karakter Combat Page'lerden kazanılan Strength, Endurance, Protection veya Stagger Protection'a sahipse %5 ihtimalle saldırı hasarını ve Stagger hasarını +1 artırır</Desc>
+    <Prefix>Hana Association</Prefix>
+    <Postfix>Yöneticisi</Postfix>
+    <AcquireCondition>Star of the City seviyesindeki bir Reception'ın tek bir Perdesi sırasında, Mirinae'nin Key Page'indeki 'Hana for All' pasif yeteneğini {0} kez etkinleştir.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="CryBaby">
+    <Desc>Burn etkisindeyken %4 ihtimalle Saldırı zarlarının Gücünü +1 artırır</Desc>
+    <Prefix>Ağlayan</Prefix>
+    <Postfix>Çocuklar</Postfix>
+    <AcquireCondition>Hem Salvador'un hem de Yuna'nın Key Page'lerinden pasif yetenekler atanmışken Philip'i {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="GearGod">
+    <Desc>Hedefte 10+ Smoke varsa %5 ihtimalle saldırı hasarını ve Stagger hasarını +2 artırır</Desc>
+    <Prefix>Dişliler Kilisesi</Prefix>
+    <Postfix>Lideri</Postfix>
+    <AcquireCondition>Liwei, Tamaki veya Stephan'ın Key Page'lerinden biri kuşanılmışken ya da bunlardan birinin pasif yeteneği atanmışken Eileen'i {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Chef">
+    <Desc>20+ Bleed'e sahip bir hedefe saldırırken %5 ihtimalle saldırı hasarını +3 artırır</Desc>
+    <Prefix>Sekizinci</Prefix>
+    <Postfix>Şef</Postfix>
+    <AcquireCondition>Pierre'in Key Page'i kuşanılmışken veya ondan bir pasif yetenek atanmışken Greta'yı {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Bremen">
+    <Desc>2+ durum etkisine sahip bir hedefle çatışırken %6 ihtimalle Stagger hasarını +4 artırır</Desc>
+    <Prefix>Müzisyeni</Prefix>
+    <Postfix>Bremen</Postfix>
+    <AcquireCondition>Meow, MuMu veya Oink'in Key Page'lerinden biri kuşanılmışken ya da bunlardan birinin pasif yeteneği atanmışken Bremen'i {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="EightCircus">
+    <Desc>%1 ihtimalle Stagger hasarını +20 artırır</Desc>
+    <Prefix>Saat 8</Prefix>
+    <Postfix>Sirk Müdürü</Postfix>
+    <AcquireCondition>Emma'nın Key Page'i kuşanılmışken veya ondan bir pasif yetenek atanmışken Oswald'ı {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="WolfTime">
+    <Desc>'Guts' pasif yeteneği etkinleştikten sonra, Reception'ın geri kalanı boyunca %8 ihtimalle saldırı hasarını +4 artırır</Desc>
+    <Prefix>Saati</Prefix>
+    <Postfix>Kurdun</Postfix>
+    <AcquireCondition>Sayo, Yang veya Gin'in Key Page'lerinden biri kuşanılmışken ya da bunlardan birinin pasif yeteneği atanmışken Tanya'yı {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Puppeteer">
+    <Desc>'Puppeteer’s Strings' durumuna sahip bir müttefik varken %5 ihtimalle alınan hasarı 1 azaltır</Desc>
+    <Prefix>Reverb Topluluğu'nun</Prefix>
+    <Postfix>Kuklacısı</Postfix>
+    <AcquireCondition>Bir Puppet Key Page'i kuşanılmışken veya ondan bir pasif yetenek atanmışken Jae-heon'u {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="BloodNight">
+    <Desc>Karakter önceki Sahne HP yenilediyse %5 ihtimalle saldırı hasarını +2 artırır</Desc>
+    <Prefix>Kan Kırmızısı</Prefix>
+    <Postfix>Gece</Postfix>
+    <AcquireCondition>Tomerry'nin Combat Page'lerini kullanarak Elena'yı {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Promise">
+    <Desc>'Contractual Obligation' durumuna sahip bir müttefik varken %5 ihtimalle saldırı hasarını +4 artırır</Desc>
+    <Prefix>Dünün</Prefix>
+    <Postfix>Sözü</Postfix>
+    <AcquireCondition>Nemo, Bada veya Martina'nın Key Page'lerinden biri kuşanılmışken ya da bunlardan birinin pasif yeteneği atanmışken Pluto'yu {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="BlueReverberation">
+    <Desc>'Resonance' pasif yeteneği etkinleştiğinde %10 ihtimalle saldırı hasarını ve Stagger hasarını +2 artırır</Desc>
+    <Prefix>The Blue</Prefix>
+    <Postfix>Reverberation</Postfix>
+    <AcquireCondition>Argalia'yı {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="CryBaby2">
+    <Desc>Üzerinde 20+ Burn bulunan bir hedefe saldırırken %4 ihtimalle Saldırı Zarı Gücünü +1 artırır</Desc>
+    <Prefix>Yakıcı</Prefix>
+    <Postfix>Umutsuzluk</Postfix>
+    <AcquireCondition>Distorted Philip'i {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="GearGod2">
+    <Desc>Bu karakter 10+ Smoke'a sahipken %4 ihtimalle Saldırı Zarı Gücünü +1 artırır</Desc>
+    <Prefix>Dişli Kuşanmış</Prefix>
+    <Postfix>Telkinci</Postfix>
+    <AcquireCondition>Distorted Eileen'i {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Chef2">
+    <Desc>Üzerinde 20+ Bleed bulunan bir hedefe saldırırken %4 ihtimalle Saldırı Zarı Gücünü +1 artırır</Desc>
+    <Prefix>Dünyanın En İyi</Prefix>
+    <Postfix>Mutfağı</Postfix>
+    <AcquireCondition>Distorted Greta'yı {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Bremen2">
+    <Desc>Üzerinde 2+ durum etkisi bulunan bir hedefe saldırırken %5 ihtimalle Saldırı Zarı Gücünü +1 artırır</Desc>
+    <Prefix>Koro</Prefix>
+    <Postfix>Doruk Noktasında</Postfix>
+    <AcquireCondition>Distorted Bremen'i {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="EightCircus2">
+    <Desc>Bir Saldırı Zarı maksimum değeri atarsa %7 ihtimalle Stagger hasarını +7 artırır</Desc>
+    <Prefix>DORUK NOKTASI</Prefix>
+    <Postfix>~!!!</Postfix>
+    <AcquireCondition>Distorted Oswald'ı {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="WolfTime2">
+    <Desc>'Guts' pasif yeteneği etkinleştikten sonra, Reception'ın geri kalanı boyunca %6 ihtimalle Saldırı Zarı Gücünü +1 artırır</Desc>
+    <Prefix>Zifiri Karanlık</Prefix>
+    <Postfix>Parçalayıcı</Postfix>
+    <AcquireCondition>Distorted Tanya'yı {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Puppeteer2">
+    <Desc>'Kuklacının İpleri' durumuna sahip bir müttefik varken %5 ihtimalle Savunma Zarı Gücünü +1 artırır</Desc>
+    <Prefix>Gerilen</Prefix>
+    <Postfix>İpler</Postfix>
+    <AcquireCondition>Distorted Jae-heon'u {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="BloodNight2">
+    <Desc>Karakter bir önceki Sahne'de Can yenilediyse %4 ihtimalle Saldırı Zarı Gücünü +1 artırır</Desc>
+    <Prefix>Zarif</Prefix>
+    <Postfix>Kan İblisi</Postfix>
+    <AcquireCondition>Distorted Elena'yı {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Promise2">
+    <Desc>'Sözleşme Yükümlülüğü' durumuna sahip bir müttefik varken %5 ihtimalle Saldırı Zarı Gücünü +1 artırır</Desc>
+    <Prefix>Brakiyal</Prefix>
+    <Postfix>Suskunluk</Postfix>
+    <AcquireCondition>Distorted Pluto'yu {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="BlueReverberation2">
+    <Desc>'Resonance' yeteneği etkinleştiğinde %10 ihtimalle zar Gücünü +1 artırır</Desc>
+    <Prefix>Son</Prefix>
+    <Postfix>Melodi</Postfix>
+    <AcquireCondition>Distorted Argalia'yı {0} kez yen.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality1">
+    <Desc>Yanmış Kız'ın Abnormality Page'ine sahipken %5 ihtimalle saldırı hasarını +1 artırır</Desc>
+    <Prefix>Kül Rengi</Prefix>
+    <Postfix>Kişi</Postfix>
+    <AcquireCondition>Yanmış Kız'ın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality2">
+    <Desc>Mutlu Oyuncak Ayı'nın Abnormality Page'ine sahipken %5 ihtimalle saldırı hasarını +1 artırır</Desc>
+    <Prefix>Oyuncak Ayının</Prefix>
+    <Postfix>Sahibi</Postfix>
+    <AcquireCondition>Mutlu Oyuncak Ayı'nın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality3">
+    <Desc>Peri Şenliği'nin Abnormality Page'ine sahipken %5 ihtimalle saldırı hasarını +1 artırır</Desc>
+    <Prefix>Perilerin</Prefix>
+    <Postfix>Acil Durum Erzağı</Postfix>
+    <AcquireCondition>Peri Şenliği'nin Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality4">
+    <Desc>Kraliçe Arı'nın Abnormality Page'ine sahipken %5 ihtimalle saldırı hasarını +1 artırır</Desc>
+    <Prefix>Kraliçenin</Prefix>
+    <Postfix>Sadık Hizmetkarı</Postfix>
+    <AcquireCondition>Kraliçe Arı'nın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality5">
+    <Desc>Pamuk Prenses'in Elması'nın Abnormality Page'ine sahipken %4 ihtimalle Saldırı Zarı Gücünü +1 artırır</Desc>
+    <Prefix>Pamuk Prenses'in</Prefix>
+    <Postfix>Elması</Postfix>
+    <AcquireCondition>Pamuk Prenses'in Elması'nın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality6">
+    <Desc>Terk Edilmiş Katil'in Abnormality Page'ine sahipken %5 ihtimalle saldırı hasarını +1 artırır</Desc>
+    <Prefix>Katilin</Prefix>
+    <Postfix>Deneycisi</Postfix>
+    <AcquireCondition>Forsaken Murderer'ın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality7">
+    <Desc>All-Around Helper'ın Abnormality Page'ine sahipken %5 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>Size Her Konuda</Prefix>
+    <Postfix>Yardımcı Olabiliriz!</Postfix>
+    <AcquireCondition>All-Around Helper'ın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality8">
+    <Desc>Singing Machine'in Abnormality Page'ine sahipken %5 şansla Stagger hasarını +1 artırır</Desc>
+    <Prefix>Müzik</Prefix>
+    <Postfix>Bağımlısı</Postfix>
+    <AcquireCondition>Singing Machine'in Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality9">
+    <Desc>Funeral of the Dead Butterflies'ın Abnormality Page'ine sahipken %5 şansla Stagger hasarını +1 artırır</Desc>
+    <Prefix>Taziye ve</Prefix>
+    <Postfix>Ebedi Huzur</Postfix>
+    <AcquireCondition>Funeral of the Dead Butterflies'ın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality10">
+    <Desc>Der Freischütz'ün Abnormality Page'ine sahipken %4 şansla Saldırı zarı Gücünü +1 artırır</Desc>
+    <Prefix>Büyülü Mermilerin</Prefix>
+    <Postfix>Nişancısı</Postfix>
+    <AcquireCondition>Der Freischütz'ün Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality11">
+    <Desc>Today’s Shy Look'un Abnormality Page'ine sahipken %4 şansla Savunma zarı Gücünü +1 artırır</Desc>
+    <Prefix>Utangaç</Prefix>
+    <Postfix>Yüz İfadesi</Postfix>
+    <AcquireCondition>Today’s Shy Look'un Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality12">
+    <Desc>Red Shoes'un Abnormality Page'ine sahipken %5 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>Kızıl</Prefix>
+    <Postfix>Pabuçlar</Postfix>
+    <AcquireCondition>Red Shoes'un Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality13">
+    <Desc>Spider Bud'ın Abnormality Page'ine sahipken %5 şansla Stagger hasarını +1 artırır</Desc>
+    <Prefix>Spider Bud’ın</Prefix>
+    <Postfix>Yavrusu</Postfix>
+    <AcquireCondition>Spider Bud'ın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality14">
+    <Desc>Laetitia'nın Abnormality Page'ine sahipken %5 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>Laetitia’nın</Prefix>
+    <Postfix>Hediyesi!</Postfix>
+    <AcquireCondition>Laetitia'nın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality15">
+    <Desc>Dream of a Black Swan'ın Abnormality Page'ine sahipken %5 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>Siyah Kuğunun</Prefix>
+    <Postfix>Kardeşi</Postfix>
+    <AcquireCondition>Dream of a Black Swan'ın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality16">
+    <Desc>Fragment of the Universe'ün Abnormality Page'ine sahipken %5 şansla Stagger hasarını +1 artırır</Desc>
+    <Prefix>Evrenin</Prefix>
+    <Postfix>Yankısı</Postfix>
+    <AcquireCondition>Fragment of the Universe'ün Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality17">
+    <Desc>Child of the Galaxy'nin Abnormality Page'ine sahipken %5 şansla Stagger hasarını +1 artırır</Desc>
+    <Prefix>Galaksinin</Prefix>
+    <Postfix>En İyi Arkadaşı</Postfix>
+    <AcquireCondition>Child of the Galaxy'nin Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality18">
+    <Desc>Porccubus'un Abnormality Page'ine sahipken %5 şansla Stagger hasarını +1 artırır</Desc>
+    <Prefix>Dayanılmaz</Prefix>
+    <Postfix>Haz</Postfix>
+    <AcquireCondition>Porccubus'un Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality19">
+    <Desc>Alriune'nin Abnormality Page'ine sahipken %5 şansla Stagger hasarını +1 artırır</Desc>
+    <Prefix>Çiçek Açan</Prefix>
+    <Postfix>Koku</Postfix>
+    <AcquireCondition>Alriune'nin Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality20">
+    <Desc>Silent Orchestra'nın Abnormality Page'ine sahipken %4 şansla Saldırı zarı Gücünü +1 artırır</Desc>
+    <Prefix>Sessiz</Prefix>
+    <Postfix>Orkestra</Postfix>
+    <AcquireCondition>Silent Orchestra'nın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality21">
+    <Desc>Queen of Hatred'ın Abnormality Page'ine sahipken %5 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>Nefret Dolu</Prefix>
+    <Postfix>Kraliçe</Postfix>
+    <AcquireCondition>Queen of Hatred'ın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality22">
+    <Desc>Knight of Despair'in Abnormality Page'ine sahipken %5 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>Umutsuzluk Dolu</Prefix>
+    <Postfix>Şövalye</Postfix>
+    <AcquireCondition>Knight of Despair'in Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality23">
+    <Desc>King of Greed'in Abnormality Page'ine sahipken saldırı hasarını %5 olasılıkla +1 artırır</Desc>
+    <Prefix>Açgözlülüğe Bağlı</Prefix>
+    <Postfix>Kral</Postfix>
+    <AcquireCondition>King of Greed'in Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality24">
+    <Desc>Servant of Wrath'ın Abnormality Page'ine sahipken saldırı hasarını %5 olasılıkla +1 artırır</Desc>
+    <Prefix>Öfke Dolu</Prefix>
+    <Postfix>Hizmetkâr</Postfix>
+    <AcquireCondition>Servant of Wrath'ın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality25">
+    <Desc>Jester of Nihil'in Abnormality Page'ine sahipken Saldırı zarı Gücünü %4 olasılıkla +1 artırır</Desc>
+    <Prefix>Nihilist</Prefix>
+    <Postfix>Soytarı</Postfix>
+    <AcquireCondition>Jester of Nihil'in Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality26">
+    <Desc>Little Red Riding Hooded Mercenary'nin Abnormality Page'ine sahipken saldırı hasarını %5 olasılıkla +1 artırır</Desc>
+    <Prefix>Kırmızı Başlıklı</Prefix>
+    <Postfix>Paralı Asker</Postfix>
+    <AcquireCondition>Little Red'in Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality27">
+    <Desc>Big and Will be Bad Wolf'un Abnormality Page'ine sahipken saldırı hasarını %5 olasılıkla +1 artırır</Desc>
+    <Prefix>Kötü Olacak</Prefix>
+    <Postfix>Kurt</Postfix>
+    <AcquireCondition>Big Bad Wolf'un Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality28">
+    <Desc>Mountain of Smiling Bodies'in Abnormality Page'ine sahipken saldırı hasarını %5 olasılıkla +1 artırır</Desc>
+    <Prefix>Ceset</Prefix>
+    <Postfix>Dağı</Postfix>
+    <AcquireCondition>Mountain of Smiling Bodies'in Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality29">
+    <Desc>Nosferatu'nun Abnormality Page'ine sahipken saldırı hasarını %5 olasılıkla +1 artırır</Desc>
+    <Prefix>Bloodfiend'in</Prefix>
+    <Postfix>Anıları</Postfix>
+    <AcquireCondition>Nosferatu'nun Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality30">
+    <Desc>Nothing There'in Abnormality Page'ine sahipken Saldırı zarı Gücünü %4 olasılıkla +1 artırır</Desc>
+    <Prefix>Merhaba?</Prefix>
+    <Postfix>Hoşça kal!</Postfix>
+    <AcquireCondition>Nothing There'in Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality31">
+    <Desc>Scarecrow Searching for Wisdom'ın Abnormality Page'ine sahipken Stagger hasarını %5 olasılıkla +1 artırır</Desc>
+    <Prefix>Zeki</Prefix>
+    <Postfix>Korkuluk</Postfix>
+    <AcquireCondition>Scarecrow'un Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality32">
+    <Desc>Warm-hearted Woodsman'in Abnormality Page'ine sahipken saldırı hasarını %5 olasılıkla +1 artırır</Desc>
+    <Prefix>Sıcak Kalpli</Prefix>
+    <Postfix>Oduncu</Postfix>
+    <AcquireCondition>Woodsman'in Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality33">
+    <Desc>Road Home/Scaredy Cat'in Abnormality Page'ine sahipken saldırı hasarını %5 olasılıkla +1 artırır</Desc>
+    <Prefix>Eve Giden</Prefix>
+    <Postfix>Yol</Postfix>
+    <AcquireCondition>Road'un (ve Cat'in) Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality34">
+    <Desc>Ozma'nın Abnormality Page'ine sahipken Stagger hasarını %5 olasılıkla +1 artırır</Desc>
+    <Prefix>Unutkan</Prefix>
+    <Postfix>Ozma</Postfix>
+    <AcquireCondition>Ozma'nın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality35">
+    <Desc>Adult who Tells Lies'ın Abnormality Page'ine sahipken Savunma zarı Gücünü %4 olasılıkla +1 artırır</Desc>
+    <Prefix>Sahte</Prefix>
+    <Postfix>Taht</Postfix>
+    <AcquireCondition>Adult'ın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality36">
+    <Desc>Big Bird'ün Abnormality Page'ine sahipken Stagger hasarını %5 olasılıkla +1 artırır</Desc>
+    <Prefix>Gözcü</Prefix>
+    <Postfix>Fener</Postfix>
+    <AcquireCondition>Big Bird'ün Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality37">
+    <Desc>Punishing Bird'ün Abnormality Page'ine sahipken saldırı hasarını %5 olasılıkla +1 artırır</Desc>
+    <Prefix>Cezalandırıcı</Prefix>
+    <Postfix>Kanatlar</Postfix>
+    <AcquireCondition>Punishing Bird'ün Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality38">
+    <Desc>Judgement Bird'ün Abnormality Page'ine sahipken saldırı hasarını %5 olasılıkla +1 artırır</Desc>
+    <Prefix>Yargılayan</Prefix>
+    <Postfix>Terazi</Postfix>
+    <AcquireCondition>Judgement Bird'ün Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality39">
+    <Desc>Apocalypse Bird'ün Abnormality Page'ine sahipken %4 şansla Saldırı zarı Gücünü +1 artırır</Desc>
+    <Prefix>Kıyamet</Prefix>
+    <Postfix>Kuşu</Postfix>
+    <AcquireCondition>Apocalypse Bird'ün Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality40">
+    <Desc>Apocalypse Bird'ün Abnormality Page'ine sahipken %4 şansla Savunma zarı Gücünü +1 artırır</Desc>
+    <Prefix>Kara Orman'ın</Prefix>
+    <Postfix>Bekçisi</Postfix>
+    <AcquireCondition>Apocalypse Bird'ün Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality41">
+    <Desc>Burrowing Heaven'ın Abnormality Page'ine sahipken %5 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>Kazan</Prefix>
+    <Postfix>Cennet</Postfix>
+    <AcquireCondition>Burrowing Heaven'ın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality42">
+    <Desc>Price of Silence'ın Abnormality Page'ine sahipken %5 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>Sessizliğin</Prefix>
+    <Postfix>Bedeli</Postfix>
+    <AcquireCondition>Price of Silence'ın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality43">
+    <Desc>Blue Star'ın Abnormality Page'ine sahipken %5 şansla Stagger hasarını +1 artırır</Desc>
+    <Prefix>Mavi Yıldız'ın</Prefix>
+    <Postfix>Müridi</Postfix>
+    <AcquireCondition>Blue Star'ın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality44">
+    <Desc>WhiteNight'ın Abnormality Page'ine sahipken %4 şansla Saldırı zarı Gücünü +1 artırır</Desc>
+    <Prefix>Coşkulu</Prefix>
+    <Postfix>İnançlı</Postfix>
+    <AcquireCondition>WhiteNight'ın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality45">
+    <Desc>WhiteNight'ın Abnormality Page'ine sahipken %4 şansla Savunma zarı Gücünü +1 artırır</Desc>
+    <Prefix>WhiteNight'ın</Prefix>
+    <Postfix>Havarisi</Postfix>
+    <AcquireCondition>WhiteNight'ın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality46">
+    <Desc>Bloodbath'in Abnormality Page'ine sahipken %5 şansla Stagger hasarını +1 artırır</Desc>
+    <Prefix>Kana Bulanmış</Prefix>
+    <Postfix>Banyo</Postfix>
+    <AcquireCondition>Bloodbath'in Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality47">
+    <Desc>Heart of Aspiration'ın Abnormality Page'ine sahipken %5 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>Arzulayan</Prefix>
+    <Postfix>Çekirdek</Postfix>
+    <AcquireCondition>Heart of Aspiration'ın Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality48">
+    <Desc>Pinocchio'nun Abnormality Page'ine sahipken %5 şansla saldırı hasarını +1 artırır</Desc>
+    <Prefix>Uzun Burunlu</Prefix>
+    <Postfix>Pinocchio</Postfix>
+    <AcquireCondition>Pinocchio'nun Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality49">
+    <Desc>Snow Queen'in Abnormality Page'ine sahipken %4 şansla Savunma zarı Gücünü +1 artırır</Desc>
+    <Prefix>Kışın</Prefix>
+    <Postfix>Öpücüğü</Postfix>
+    <AcquireCondition>Snow Queen'in Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Abnormality50">
+    <Desc>Silent Girl'ün Abnormality Page'ine sahipken %4 şansla Saldırı zarı Gücünü +1 artırır</Desc>
+    <Prefix>Suskun</Prefix>
+    <Postfix>Kız</Postfix>
+    <AcquireCondition>Silent Girl'ün Abnormality veya E.G.O Page'lerini {0} kez kullan.</AcquireCondition>
+  </GiftText>
+</GiftTextRoot>

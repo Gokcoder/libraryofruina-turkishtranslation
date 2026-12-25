@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>HanaAssociation</GroupName>
+  <Character ID="Hana_Fixer_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Ne garip bir yerle karşılaştım böyle.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Tam da raporlarda anlatıldığı gibi. Yine de pek… bir kütüphane gibi hissettirmiyor.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Tanıdık üniformalar görüyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Buraya gelen Guest'lerin gücünü böyle mi çalıyorlar…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Neyse… Bundan sonra sık sık görüşeceğimizi tahmin ediyorum, o yüzden tanıştığımıza memnun oldum.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Kesinlikle kolay lokma değillerdi…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Umarım bu Book'lar Library hakkında bilgi edinmemize yardımcı olur.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Geri döndüğümüzde rapor edecek çok şeyimiz var.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Müdürümüz iyi mi…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Görünüşe göre durum kontrol altına alındı… Geri dönelim.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Çok dikkatsizdim…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Elimizden pek bir şey gelmeyen bir sonuç bu…</BattleDialog>
+      <BattleDialog ID="DEATH_2">Biliyordum… kendi başımıza yeterince güçlü değildik…</BattleDialog>
+      <BattleDialog ID="DEATH_3">En azından onları biraz oyalarım…</BattleDialog>
+      <BattleDialog ID="DEATH_4">Talihsiz bir durum… Ama sanırım artık bırakma vakti.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Elimden geleni yapmalıyım.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Şimdilik sorun olmamalı… Eminim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">…Diğerleri iyi mi?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Yakında bitecek… Dayanın, herkes.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Hasar ölümcül değil. En azından şimdilik…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Savunmanda bir açık görüyorum. Telaşlı görünüyorsun.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Sadece birkaç tane kaldı.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bizim taraf üstünlüğü ele geçirmekte pek rahat görünmüyor.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Onları gözden kaybetmeyeceğim!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Gözünüzü çevreden ayırmayın.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Hana_Fixer_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Müdür Mirinae, başlayalım mı?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Endişelenmeyin efendim. Bu işi bitirip sağ çıkacağız.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Emredersiniz efendim, size yandan destek olacağız.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Neyse… Bundan sonra sık sık görüşeceğimizi tahmin ediyorum, o yüzden tanıştığımıza memnun oldum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Her zamanki gibi yapacağız.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Kesinlikle zorlu rakiplerdi…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Yine de fazla sorun yaşamadan halletmeyi başardık.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Herkes iyi mi?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Böyle talepler beni her seferinde tedirgin ediyor…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Sanırım iyiyim… Kendinize dikkat edin.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Üzgün… değilim.</BattleDialog>
+      <BattleDialog ID="DEATH_1">Üzgünüm, artık… dayanamıyorum…</BattleDialog>
+      <BattleDialog ID="DEATH_2">Beklendiği gibi… Yeterli olamadık…</BattleDialog>
+      <BattleDialog ID="DEATH_3">Dikkatsizdim… Daha fazla özen göstermeliydim…</BattleDialog>
+      <BattleDialog ID="DEATH_4">Gardımı düşürdüm…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Hasar ölümcül değil. En azından şimdilik…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…Elimden geleni yapmalıyım.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Şimdilik sorun olmamalı. Bundan eminim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">…Diğerleri iyi mi?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Geri çekilemiyorsak, sonuna kadar dimdik durmaya çalışacağım.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Savunmanda bir açık görüyorum. Telaşlı görünüyorsun.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Sadece birkaç tane kaldı.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bizim taraf üstünlüğü ele geçirmekte pek rahat görünmüyor.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Onları gözden kaybetmeyeceğim!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Gözünüzü çevreden ayırmayın.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Hana_Mirinae">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Odaklanın. Henüz neler yapabileceklerini bilmiyoruz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Biraz sonuç almaya çalışalım.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Umarım yeteneklerinizi sonuna kadar sergileyebilirsiniz.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bu kadar kolay yenik düşmeyeceğinizi ummuştum.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bir arzu, kendimden bir şeyler kaybetme riskini göze almadan gelmez…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Sakin kalmaya çalışın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">İşler yolunda gitmezse, demek ki buraya kadarmış.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Buraya plansız gelmedik.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Tahmin yürütmeye bile gerek kalmadı.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bitene kadar odağınızı kaybetmeyin.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Görünüşe göre bizi hafife aldınız.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Hana_Harold">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Mesafe yakın… Önce rakibin davranışlarını gözlemleyelim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bu, diğer Star'lardan pek farklı olmamalı…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Müdür Mirinae. Hazır mısınız?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">O kadar da zor değildi…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Yıldız gökyüzünde çoktan fazla yükselmiş…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Karşısına çıkan her şeyi yutuyor… düşündüğümden daha güçlü…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Öylece geri çekilemeyiz…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Geri kalanımız daha dikkatli olmalı.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">…Evet. Bu gidişle yenileceğiz.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Umarım işler yolunda gider…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">…Bitiş çizgisini görmeye başlıyorum.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Her biri güçlü, onları hafife alamam…</BattleDialog>
+    </Type>
+    <Type ID="ERROR" />
+  </Character>
+</BattleDialogRoot>

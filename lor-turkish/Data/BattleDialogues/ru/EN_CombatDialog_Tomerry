@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Tomerry</GroupName>
+  <Character ID="Tomerry">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Ona Book'lar getirirsem bana ödül vereceğini söyledi. Sabırsızlanıyorum!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Burası bizim kasabamızdan daha büyük görünüyor… Hem annem gibi bir sürü minik insan görüyorum…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Uslu bir çocuk hiç şikâyet etmeden ne denirse yapar!</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Yanımda bir sürü Book götürürsem annem mutlu olur, değil mi?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Sanırım bu sefer babam da beni övecek!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Kendimi bomboş hissediyorum. Sanki bir parçam yok olmuş gibi. Üzgünüm… Ağlayacak gibi hissediyorum……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Kasabamıza zorbalık yapan kötü adamlardan bile daha güçlü görünüyorlar…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Arkadaşlarım… Çok acı çekiyorlar… Ne yapacağım…?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Ah… A—Annem beni cezalandırabilir…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Kasabalılarımızla birlikte barış getirmeye geldik!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Annem çok çalıştığımı görürse… Beni över, değil mi? Yaşasın…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Birlikte oynamayı seviyor musun? Ben de çok seviyorum, çok eğlenceli ve neşeli!</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Tomerry_Phase2">
+    <Type ID="START_BATTLE" />
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Çok yalnızım, tek başına kalmak dayanılmaz… Ben nereye gittim?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Neredesin. Çok korkuyorum… Yanıma geri gel. Tommy… Tommy…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">………</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Sevginin gücünü anlamıyorsanız… Bu, anlamanıza yardımcı olacak.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bu, beni rahatsız etmenizin cezası.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">…Canım annem için.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="LoveTownPeople">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Sana vuurup… seni… bi dhaa vuruucaz…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Hadii… onları… bi yıldıza… katlayaalım…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Kötü… adamlara… ağğır ceza laazım…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Heerkes… içiin… neşeleniceem…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Canımın acımasıını… sevmiyoorum…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">Heerkese… büyük yardımmım… dokunucak…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_6">Annem bize… kendimizi fazla yormamamıızı… sööyledi…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_7">Sevgi… iyii bi şeey…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_8">Sorun yoook… Sevgimiiz… heer şeyi yeneebilir…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Ödüller alıcaaz…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bu sefeer bize… ne tür ödüller vericeek… Ben de Tomerry gibii büüüyük olmak istiyooorum…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Biiz kimseye… yenilmeyiiz…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Buu sevginin… güücü…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Güçlü sevginin güücünü… küçümsemeeyin…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Ölmek… istemiyoorum…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Sevdiğim kasabalılaarla… birliktee olmak istiyoruum…</BattleDialog>
+      <BattleDialog ID="DEATH_2">Be…ni… yakalaadılar…</BattleDialog>
+      <BattleDialog ID="DEATH_3">Korkuyoorum… K…urtarın beni…</BattleDialog>
+      <BattleDialog ID="DEATH_4">Ü…zgü…nüm… Bi daa… yapmıycaam…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Tek başıma kalabiilirim…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Zorbalığaa uğramak istemiyoorum…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Sevgiyi bizimlee birlikte anlayabilseydiniiz… harika olurduu…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Lütfen kasabalılarımıza… zorbalık yapmaayın… Lütfeeen…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">B… Belki de kaçmalıyıız…?</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">O…nları geri püskürtüceez…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Sorun yoook… Çok fa…zla değilleer…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">O kötüüyü… hakladıım…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Bunu… başarabiiliriz…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Ha…la daha fazla savaşabiilirim…</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

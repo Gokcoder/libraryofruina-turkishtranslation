@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>1. Sınıf Fixer</GroupName>
+  <Character ID="donghwan">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Burası Library mi? Diğerlerinin dediği kadar tuhafmış.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bakalım… Rakibim sen mi olacaksın?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Acele etmeye gerek yok. Ağırdan alıp başlayalım.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Hm, bu faydalı bir istihbarat olabilir.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Hah, demek City'nin Yıldızı buymuş, ha… Hiç de kolay lokma değilmiş…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bazen zahmetli olabiliyor ama yine de işleri kendi başıma halletmeyi tercih ederim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">İşler sarpa sarabilir… Biraz daha ciddileşme vakti.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bu iş yakında bitecek. Şimdi geri kalanını doğrayalım.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">…Sanırım bu hamleyi daha önce bir yerde görmüştüm.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bunlar sandığımdan daha ilginçmiş…</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

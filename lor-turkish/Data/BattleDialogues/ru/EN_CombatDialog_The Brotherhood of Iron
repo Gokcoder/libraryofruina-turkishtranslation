@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Demir Kardeşliği</GroupName>
+  <Character ID="Mo">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">E-eğer bu iş iyi giderse, belki daha iyi bir bedene geçebiliriz, değil mi?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">P-para, para, para! B-bolca servete sahip olmak güzel olsa gerek.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">C-canavarlar, h-hepinizi parçalara ayıracağım!</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">S-sonunda daha havalı ve daha sağlam yeni bedenlere kavuşuyoruz.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">U-uzun süren zorluklar meyvesini verdi, d-dostlarım. Ş-şimdi geri dönüp güzelce dinlenelim.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">B-bu kadar çok çalışmanın, b-bedenlerimizi makinelerle değiştirmenin ne anlamı vardı ki…</BattleDialog>
+      <BattleDialog ID="DEATH_1">B-belki de hayatımın tadını çıkarmaya daha çok vakit ayırmalıydım…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">T-tahmin ettiğim gibi, zayıflar.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">S-sizi buradan tekmeleyip atamamam ne yazık.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">K-kendim bozulmak istememiştim</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">A-aptal mekanik bedenler… B-bundan daha güçlü olmalıydı.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">S-sonuna kadar yanımda kaldığın için teşekkürler…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Arnold">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">B-burası tuhaf bir yer, üstelik oldukça da büyük…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">S-sizce de metal bedenlerimiz sizin yumuşak etinizden daha güçlü değil mi?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">B-bedenim çok gıcırdıyor ama hâlâ dayanıklı.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">N-nihayet bu gıcırtı seslerine veda etme zamanı geldi.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">E-eğer kenara ayıracak kadar paramız kalırsa… K-kısa bir tatile çıkmaya ne dersiniz?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">İ-insan bedenimde değil de hurda metalin içinde ölmek oldukça üzücü…</BattleDialog>
+      <BattleDialog ID="DEATH_1">S-soğuk, b-bu çok yalnız hissettiriyor.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">H-hedefimi ıskalamam.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">S-sanırım her şeyin bir bedeli var.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">B-bedenim dandik bir hurda metal olabilir ama senin o yumuşak bedeninden daha kullanışlı.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…S-seninle çalışmak bir onurdu. Umarım artık dinlenebilirsin.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">O-onlar uzun zamandır dostlarımdı a-ama şimdi kayıplarına üzülmenin sırası değil.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Consta">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Y-yakıtım dolu, harekete hazırım!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">B-belki de kitaplar yerine restoran kuponlarını tercih ederdim…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">B-bedenim seninkinden daha sert, görmüyor musun?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">G-gerçekten kazandık mı?! D-dostum, cidden mi…!</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Z-zaferimizi kutlamak için bir restorana gidelim!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">B-bir sürü lezzetli şey yemeliydim… B-burada öleceğimi bilseydim…</BattleDialog>
+      <BattleDialog ID="DEATH_1">İ-it gibi çalışıp böyle ölmek ha. B-bu çok haksızlık.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">H-haha! T-tam da düşündüğüm kadar zayıfsın.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">G-görünüşe göre ucuz duran atölye ekipmanları yeterince güçlüymüş, h-ha?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">B-bu iş bizde~</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">…İ-inanamıyorum. B-bir anda “bum” diye patladı ve……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">…B-bu kadar kalpsiz olma, b-bana biraz zaman ver.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

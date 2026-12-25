@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>RedMist</GroupName>
+  <Character ID="RedMist_MeetBinah">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">…Ortamda bir tuhaflık var. Bu kadının derdi ne?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Neden beni tanıyormuş gibi konuşuyorsun?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…Bu, kesinlikle kolay lokma değildi.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">…Sana güveniyorum. Düşmanlarımı paramparça edecek gücü ver bana.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Hadi şimdi ciddi başlayalım. Hepinizi ezeceğim…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">O şey… bir Singularity miydi…? Gardımı düşürdüm…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Böyle bir yerde o güçleri kullanabilen birinin ne işi var?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="RedMist_MeetGebura">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">…Burada ne saçmalık çevirmeye çalışıyorsun?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bu gerçekten sapkınca. Bana benzemek için bilerek mi şekil değiştirdin?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Bakalım bana ayak uyduracak yeteneğin var mı…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…Bir an için bana benzediğini sanmıştım. Ucuz bir taklitten ibaretmiş.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Gerçek dövüş şimdi başlıyor…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Burada duramam…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">Lanet olsun… Hepinizi parçalayacağım…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Tıpkı benim gibi hareket ediyordu… Nasıl…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="RedMist_MeetRoland">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Demek buranın bana sunacağı “sınavlar” sizsiniz?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Önce düşmanın ne kadar güçlü olduğunu anlamam gerek…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Bir Fixer Office’in parçası mısınız? Yoksa bir tür Syndicate mi?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Sonuçta içi boş, gösterişli bir güruhtan başka bir şey değilmişsiniz.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Pekâlâ… Ne kadar dişli olduğunuzu gördüm.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">…Burada değer verdiğimiz şeyleri korumaya çalışalım.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">…! Kahretsin, gardımı düşürdüm…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bu yabancılara yenilemem…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Binah_MeetRedMist">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Kendi esenliğinize dikkat edin.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Ey çocuk… Seninle bu şekilde karşılaşmak hakikaten ferahlatıcı.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Yanımda durma isteğiniz takdire şayan, lakin lütfen dikkatli olun.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…Yıkılıp gideceksiniz.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Geri durun. Buranın sizin müdahale edeceğiniz bir yer olduğunu sanmıyorum.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Görünen o ki sizin için hâlâ fazlaca tehlikeliymiş.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Doğrusu, onun gücüne dayanmak sizin için fazlasıyla çetin bir görevdi.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Henüz tamamen sonlanmış değil, öyle değil mi?</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Ne kadar da ilgi çekici. O gücü ta o zamanlarda bile kullanabiliyormuşsun…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Gebura_MeetRedMist">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Geçmişteki… kendim, ha.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Herkesten iyi tanıdığım, ama aynı zamanda hakkında en az şey bildiğim kişi.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Aradan çok zaman geçse de bazı şeyler değişmez. Nasıl dövüştüğümü hatırlıyorsunuz, değil mi millet?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bu pek hoş hissettirmedi.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Evet. Hafife alınacak gibi değildi.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Gözünüz korkmasın. Kendimize inanmak zorundayız.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Ruhumuz kırıldığı an kaybederiz. Pes etmeyin.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bunu kendi başımıza başarabiliriz.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">O zırhtı işte. Herkesi korumak için…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Onu yenmenin yine de bir yolu olmalı. Yılmayın.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Roland_MeetRedMist">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Eski ihtişamıyla Red Mist… Hâlâ gerçek değilmiş gibi geliyor.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…Gerçekten de muazzam bir gücü varmış.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Sanırım onu yenemedim, ha…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Henüz büyük bir sorun değil.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Geri kalanımız icabına bakabilir.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">…Sakin kalalım.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Görünüşe göre ısınması bitmiş…</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

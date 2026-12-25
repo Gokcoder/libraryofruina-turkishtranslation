@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BossBirdTextRoot>
+  <param key="Escape" index="0">
+    Bir varmış bir yokmuş, sıcak ve yemyeşil bir ormanda üç mutlu kuş yaşarmış.
+  </param>
+
+  <param key="BigBirdArrive" index="1">
+    Çok gözlü Büyük Kuş, davetsiz misafirlere karşı ormanı gözetlemeye karar vermiş.
+Çünkü Büyük Kuş’un gözleri çok uzağı görebilir, bizim göremediklerimizi de seçebilirmiş.
+  </param>
+
+  <param key="LongBirdArrive" index="3">
+    Ormanın huzurunu korumak için Uzun Kuş, ormana girenlerin günahlarını tartmış.
+Çünkü Uzun Kuş’un terazisi adil ve tarafsızmış; her türlü günahı tartabilirmiş.
+  </param>
+
+  <param key="SmallBirdArrive" index="2">
+    Küçük Kuş ise yaratıkların yanlışlarını gagasıyla cezalandırmaya karar vermiş.
+  </param>
+
+  <param key="BossBirdAppear" index="4">
+    Derken, o kargaşa ve çığlıkların ortasında biri haykırmış:
+“Bu o canavar! Karanlık, kasvetli ormanda kocaman, korkunç bir canavar yaşıyor!”
+  </param>
+
+  <param key="BigBirdBreak" index="5">
+    Büyük Kuş’un uzağı gören gözleri kör olmuş,
+  </param>
+
+  <param key="LongBirdBreak" index="7">
+    Daima evrene bakan başı öne eğilmiş,
+  </param>
+
+  <param key="SmallBirdBreak" index="6">
+    Küçük Kuş’un her şeyi yutabilen ağzı kapanmış,
+  </param>
+
+  <param key="Suppressed" index="8">
+    Kuş ormanda sinsice dolaşmaya başlamış ama hiçbir şey yokmuş.
+Ne yaratıklar, ne güneş ve ay, ne de canavar varmış. Geriye sadece bir kuş ve Kara Orman kalmış.
+  </param>
+</BossBirdTextRoot>

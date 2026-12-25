@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardDescRoot>
+  <cardDescList>
+    <BattleCardDesc ID="703501">
+      <LocalizedName>Hadi Biraz Eğlenelim~</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703502">
+      <LocalizedName>Sürprize Hazır mısın?!&lt;color="red"&gt;♥&lt;/color&gt;</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kazanıldığında] 5 HP iyileş</Behaviour>
+      <Behaviour ID="1">[Clash Kazanıldığında] 5 HP iyileş</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703503">
+      <LocalizedName>Bam~! Güm!!♣</LocalizedName>
+      <Ability>[İyi İş~] Bu Page'deki son zar bir Clash kaybederse, rakip bir sonraki Sahne 1 Haste ve Endurance kazanır</Ability>
+      <Behaviour ID="0">[Clash Kazanıldığında] Son zar +1 Güç kazanır</Behaviour>
+      <Behaviour ID="1">[Clash Kazanıldığında] Son zar +1 Güç kazanır</Behaviour>
+      <Behaviour ID="2">[İsabet Halinde] Bir sonraki Sahne hedefin bir Hız zarını mühürle</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703504">
+      <LocalizedName>Tut Bakalım~!♣</LocalizedName>
+      <Ability>[Aferin~] Bu Page'deki ilk zar bir Clash kaybederse, rakip bir sonraki Sahne 1 Strength kazanır</Ability>
+      <Behaviour ID="0">[Clash Kazanıldığında] Hedefin Page'indeki tüm zarları yok et</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703505">
+      <LocalizedName>Bunlarla Takla Atalım mı?◆</LocalizedName>
+      <Ability>[Güzel İş~] Bu Page'deki tüm zarlar bir Clash kaybederse, rakip 2 Light yeniler</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703506">
+      <LocalizedName>Sana İhtiyacımız Var, Biliyorsun Değil mi~?</LocalizedName>
+      <Ability>[Karşılaştığımızda~] Hedefi Stagger et; Hedef bir sonraki Sahne Afallamış olur</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703507">
+      <LocalizedName>ZİRVE!!!</LocalizedName>
+      <Ability>[HEPİNİZ;][BAŞLADIĞIMDA] Hedeflere rastgele şu durumlardan birini uygula: 2 Fragile, 2 Silahsızlanma, 2 Güçsüzlük, 2 Protection, 2 Strength, 2 Endurance</Ability>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="703511">
+      <LocalizedName>Gelişigüzel Atış</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703512">
+      <LocalizedName>Çapraz Kesik</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703513">
+      <LocalizedName>Giyotin</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] Hedefin bir sonraki zarını yok et</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703514">
+      <LocalizedName>Bıçak Yağmuru</LocalizedName>
+      <Ability>Son zar hasar veremezse, bir sonraki Sahne kendine 2 Güçsüzlük uygula</Ability>
+      <Behaviour ID="0">[Clash Kazanıldığında] Bir sonraki zar +1 Güç kazanır; bir sonraki Sahne 1 Bleed uygula</Behaviour>
+      <Behaviour ID="1">[Clash Kazanıldığında] Bir sonraki zar +1 Güç kazanır; bir sonraki Sahne 1 Bleed uygula</Behaviour>
+      <Behaviour ID="2">[Clash Kazanıldığında] Bir sonraki zar +1 Güç kazanır; bir sonraki Sahne 1 Bleed uygula</Behaviour>
+      <Behaviour ID="3">[İsabet Halinde] Bir sonraki Sahne 1 Haste ve Strength kazan</Behaviour>
+    </BattleCardDesc>
+    
+    <BattleCardDesc ID="703521">
+      <LocalizedName>Teşvik Aryası</LocalizedName>
+      <Ability>[Kullanıldığında] Mevcut HP'si en düşük olan müttefikin 8 HP'sini iyileştir</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703522">
+      <LocalizedName>Uğur Aryası</LocalizedName>
+      <Ability>[Kullanıldığında] Mevcut HP'si en düşük olan müttefike 2 Protection ver</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703523">
+      <LocalizedName>Cesaret Aryası</LocalizedName>
+      <Ability>[Kullanıldığında] Mevcut HP'si en düşük olan müttefike 1 Strength ver</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703524">
+      <LocalizedName>Korkunç Perde</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] 8 Stagger hasarı ver</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703525">
+      <LocalizedName>Yankılanan Dehşet</LocalizedName>
+      <Behaviour ID="0">[İsabet Halinde] 4 Stagger hasarı ver</Behaviour>
+      <Behaviour ID="1">[İsabet Halinde] 4 Stagger hasarı ver</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703526">
+      <LocalizedName>Korkunç Perde</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Halinde] 8 Stagger hasarı ver</Behaviour>
+    </BattleCardDesc>
+  </cardDescList>
+</BattleCardDescRoot>

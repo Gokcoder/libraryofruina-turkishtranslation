@@ -1,0 +1,196 @@
+<?xml version='1.0' encoding='utf-8'?>
+<localize>
+  <text id="dropbook_something">Bir Şeyin Kitabı</text>
+  <text id="dropbook_rat">Rats'in Kitabı</text>
+  <text id="dropbook_9fixer">9. Seviye Bir Fixer'ın Kitabı</text>
+  <text id="dropbook_novicefixer">Acemi Bir Fixer'ın Kitabı</text>
+  <text id="dropbook_finn">Finn'in Kitabı</text>
+  <text id="dropbook_yunoffice">Yun’s Office'in Kitabı</text>
+  <text id="dropbook_eri">Eri'nin Kitabı</text>
+  <text id="dropbook_yun">Yun'un Kitabı</text>
+  <text id="dropbook_iron">Demir Kardeşliği'nin Kitabı</text>
+  <text id="dropbook_mo">Mo'nun Kitabı</text>
+  <text id="dropbook_consta">Consta'nın Kitabı</text>
+  <text id="dropbook_arnold">Arnold'ın Kitabı</text>
+  <text id="dropbook_hook1">Hook Office, Cilt Ⅰ</text>
+  <text id="dropbook_hook2">Hook Office, Cilt Ⅱ</text>
+  <text id="dropbook_taein">Taein'in Kitabı</text>
+  <text id="dropbook_naoki">Naoki'nin Kitabı</text>
+  <text id="dropbook_mccullin">McCullin'in Kitabı</text>
+  <text id="dropbook_district23">23. Bölge Rehberi</text>
+  <text id="dropbook_pierre">Pierre'in Kitabı</text>
+  <text id="dropbook_jack">Jack'in Kitabı</text>
+  <text id="dropbook_darkbackstreet1">Backstreets'in Karanlık Sokakları, Cilt Ⅰ</text>
+  <text id="dropbook_backstreet1">Bir Backstreets Fixer'ı, Cilt Ⅰ</text>
+  <text id="dropbook_mars">Mars'ın Kitabı</text>
+  <text id="dropbook_lulu">Lulu'nun Kitabı</text>
+  <text id="dropbook_backstreet2">Bir Backstreets Fixer'ı, Cilt Ⅱ</text>
+  <text id="dropbook_zwei1">Zwei Güney 6. Şube</text>
+  <text id="dropbook_streetlight1">Streetlight Office</text>
+  <text id="dropbook_streetlight2">Streetlight Office, Cilt Ⅱ</text>
+  <text id="dropbook_san">San'ın Kitabı</text>
+  <text id="dropbook_julia">Julia'nın Kitabı</text>
+  <text id="dropbook_zwei2">Zwei Güney 6. Şube, Cilt Ⅱ</text>
+  <text id="dropbook_isadora">Isadora'nın Kitabı</text>
+  <text id="dropbook_walter">Walter'ın Kitabı</text>
+  <text id="dropbook_molar">Molar Office'in Kitabı</text>
+  <text id="dropbook_olga">Olga'nın Kitabı</text>
+  <text id="dropbook_rain">Rain'in Kitabı</text>
+  <text id="dropbook_mika">Mika'nın Kitabı</text>
+  <text id="dropbook_straydogs">Sokak Köpekleri'nin Kitabı</text>
+  <text id="dropbook_gyeongmi">Gyeong-mi'nin Kitabı</text>
+  <text id="dropbook_dino">Dino'nun Kitabı</text>
+  <text id="dropbook_zulu">Zulu'nun Kitabı</text>
+  <text id="dropbook_darkbackstreet2">Backstreets'in Karanlık Sokakları, Cilt Ⅱ</text>
+  <text id="dropbook_backstreet3">Bir Backstreets Fixer'ı, Cilt Ⅲ</text>
+  <text id="dropbook_backstreet4">Bir Backstreets Fixer'ı, Cilt Ⅳ</text>
+  <text id="dropbook_8fixer">8. Seviye Bir Fixer'ın Kitabı</text>
+  <text id="dropbook_7fixer">7. Seviye Bir Fixer'ın Kitabı</text>
+  <text id="dropbook_axegang">Balta Çetesi'nin Kitabı</text>
+  <text id="dropbook_distortion">Distortion'ın Kitabı</text>
+  <text id="dropbook_lobotomycorp">Lobotomy Corporation'ın Kitabı</text>
+  <text id="dropbook_carnival">Karnaval'ın Kitabı</text>
+
+  <text id="dropbook_fullstop">Full-Stop Office'in Kitabı</text>
+  <text id="dropbook_liwei">Liwei'nin Kitabı</text>
+  <text id="dropbook_stephan">Stephan'ın Kitabı</text>
+  <text id="dropbook_tamaki">Tamaki'nin Kitabı</text>
+  
+  <text id="dropbook_dawn">Dawn Office'in Kitabı</text>
+  <text id="dropbook_salvador">Salvador'un Kitabı</text>
+  <text id="dropbook_yuna">Yuna'nın Kitabı</text>
+
+  <text id="dropbook_gaze">Gaze Office'in Kitabı</text>
+  <text id="dropbook_alloc">Alloc'un Kitabı</text>
+  <text id="dropbook_dalloc">Dalloc'un Kitabı</text>
+  <text id="dropbook_bono">Bono'nun Kitabı</text>
+
+  <text id="dropbook_tomerry">Tomerry'nin Kitabı</text>
+
+  <text id="dropbook_sayo">Sayo'nun Kitabı</text>
+  <text id="dropbook_yang">Yang'ın Kitabı</text>
+  <text id="dropbook_gin">Gin'in Kitabı</text>
+  <text id="dropbook_kurokumo">Kurokumo Klanı Book'u</text>
+
+  <text id="dropbook_bremen">Bremen Müzisyenleri Book'u</text>
+  <text id="dropbook_meow">Meow'un Book'u</text>
+  <text id="dropbook_mumu">MuMu'nun Book'u</text>
+  <text id="dropbook_oink">Oink'in Book'u</text>
+
+  <text id="dropbook_wedge">Wedge Office Book'u</text>
+  <text id="dropbook_oscar">Oscar'ın Book'u</text>
+  <text id="dropbook_pameli">Pameli'nin Book'u</text>
+  <text id="dropbook_pamela">Pamela'nın Book'u</text>
+
+  <text id="dropbook_shi">Shi Association Book'u</text>
+  <text id="dropbook_yujin">Yujin'in Book'u</text>
+  <text id="dropbook_valentin">Valentin'in Book'u</text>
+  <text id="dropbook_tenma">Tenma'nın Book'u</text>
+
+  <text id="dropbook_puppeteer">Bir Kuklanın Book'u</text>
+  <text id="dropbook_puppet1">Ağır Bir Kuklanın Book'u</text>
+
+  <text id="dropbook_emma">Emma'nın Book'u</text>
+  <text id="dropbook_noah">Noah'ın Book'u</text>
+
+  <text id="dropbook_sweeper">Bir Sweeper'ın Book'u</text>
+  <text id="dropbook_anton">Anton'un Book'u</text>
+  <text id="dropbook_lyla">Lyla'nın Book'u</text>
+  <text id="dropbook_valerie">Valerie'nin Book'u</text>
+
+  <text id="dropbook_index">Bir Index Müritinin Book'u</text>
+
+  <text id="dropbook_warpcrew">WARP Temizlik Ekibi Book'u</text>
+  <text id="dropbook_rose">Rose'un Book'u</text>
+  <text id="dropbook_sen">Sen'in Book'u</text>
+  <text id="dropbook_lesti">Lesti'nin Book'u</text>
+
+  <text id="dropbook_wang">Wang'ın Book'u</text>
+  <text id="dropbook_jin">Jin'in Book'u</text>
+  <text id="dropbook_mi">Mi'nin Book'u</text>
+  <text id="dropbook_smilingfaces">Smiling Faces Book'u</text>
+
+  <text id="dropbook_philip">Crying Children'ın Dengesiz Book'u</text>
+
+  <text id="dropbook_liu1">Liu Association, Cilt Ⅰ</text>
+  <text id="dropbook_liu2">Liu Association, Cilt Ⅱ</text>
+  <text id="dropbook_lowel">Lowell'in Book'u</text>
+  <text id="dropbook_cecil">Cecil'in Book'u</text>
+  <text id="dropbook_mei">Mei'nin Book'u</text>
+
+  <text id="dropbook_thumb">Thumb Book'u</text>
+  <text id="dropbook_kalo">Kalo'nun Book'u</text>
+  <text id="dropbook_katriel">Katriel'in Book'u</text>
+  <text id="dropbook_boris">Boris'in Book'u</text>
+  <text id="dropbook_dennis">Denis'in Book'u</text>
+
+  <text id="dropbook_cane">Cane Office Book'u</text>
+  <text id="dropbook_nemo">Nemo'nun Book'u</text>
+  <text id="dropbook_martina">Martina'nın Book'u</text>
+  <text id="dropbook_bada">Bada'nın Book'u</text>
+
+  <text id="dropbook_gears">Bir Church of Gears Müritinin Book'u</text>
+
+  <text id="dropbook_index2">Index Book'u</text>
+  <text id="dropbook_esther">Esther'in Book'u</text>
+  <text id="dropbook_hubert">Hubert'in Book'u</text>
+  <text id="dropbook_gloria">Gloria'nın Book'u</text>
+
+  <text id="dropbook_liuAssociation2_1">Liu Association 2. Bölüm, Cilt Ⅰ</text>
+  <text id="dropbook_liuAssociation2_2">Liu Association 2. Bölüm, Cilt Ⅱ</text>
+  
+  <text id="dropbook_liuAssociation1">Liu Association 1. Bölüm Book'u</text>
+  <text id="dropbook_chun">Chun'un Book'u</text>
+
+  <text id="dropbook_redMist">Red Mist'in Book'u</text>
+
+  <text id="dropbook_rabbit">Rabbit Takımı Book'u</text>
+  <text id="dropbook_rhino">Rhino Takımı Book'u</text>
+  <text id="dropbook_reindeer">Reindeer Takımı Book'u</text>
+
+  <text id="dropbook_nikolai">Nikolai'nin Book'u</text>
+  <text id="dropbook_myo">Myo'nun Book'u</text>
+  <text id="dropbook_maxim">Maxim'in Book'u</text>
+  <text id="dropbook_rudolph">Rudolph'un Book'u</text>
+
+  <text id="dropbook_nikolai2">Nikolai'nin Tam Book'u</text>
+  <text id="dropbook_myo2">Myo'nun Tam Book'u</text>
+  <text id="dropbook_maxim2">Maxim'in Tam Book'u</text>
+  <text id="dropbook_rudolph2">Rudolph'un Tam Book'u</text>
+
+  <text id="dropbook_purpletear">Purple Tear'in Book'u</text>
+
+  <text id="dropbook_xiao">Xiao'nun Book'u</text>
+  <text id="dropbook_miris">Miris'in Book'u</text>
+
+  <text id="dropbook_yan">얀샋ㄷ요무'nun Book'u</text>
+
+  <text id="dropbook_jikan">Jikan'ın Book'u</text>
+  <text id="dropbook_rustychain">Bir Rusted Chainlink'in Book'u</text>
+  <text id="dropbook_workshopsolver">Workshop Bağlantılı Bir Fixer'ın Book'u</text>
+  <text id="dropbook_dante">Dante'nin Book'u</text>
+  <text id="dropbook_sevenfixers">Bir Seven Association Fixer'ının Book'u</text>
+  <text id="dropbook_kimsatgat">Bambu Şapkalı Kim'in Book'u</text>
+  <text id="dropbook_sword">Bir Blade Lineage Haydutunun Book'u</text>
+  <text id="dropbook_classonefixer">1. Seviye Fixer Dong-hwan'ın Book'u</text>
+
+
+  <text id="dropbook_hanaAssociation">Hana Association'ın Book'u</text>
+  <text id="dropbook_mirinae">Mirinae'nin Book'u</text>
+  <text id="dropbook_harold">Harold'ın Book'u</text>
+  <text id="dropbook_olivier">Olivier'in Book'u</text>
+
+  <text id="dropbook_hanahuda">Hanafuda'nın Book'u</text>
+  <text id="dropbook_J_Cop">Bir Jeong’s Office Fixer'ının Book'u</text>
+  <text id="dropbook_awlofnight">Bir Night Awl'ın Book'u</text>
+  <text id="dropbook_awlofnightnamed">Allen'ın Book'u</text>
+  <text id="dropbook_usett">Bir Udjat'ın Book'u</text>
+  <text id="dropbook_miraenamed">Irina'nın Book'u</text>
+  <text id="dropbook_mirae">Bir Mirae Life Sigortacısının Book'u</text>
+  <text id="dropbook_cornamed">Yae'nin Book'u</text>
+  <text id="dropbook_cor">Bir Leaflet Workshop Fixer'ının Book'u</text>
+  <text id="dropbook_bayyardnamed">Bayard'ın Book'u</text>
+  <text id="dropbook_bayyard">Bir Bayard’s Office Fixer'ının Book'u</text>
+
+
+</localize>

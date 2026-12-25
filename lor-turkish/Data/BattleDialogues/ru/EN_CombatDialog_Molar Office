@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Molar Office</GroupName>
+  <Character ID="Olga">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Öğh… Hâlâ midem bulanıyor.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Arkadaşımın ricası, o yüzden başımı dik tutup bu işi halledeceğim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Benim araya girmemi gerektirecek kadar güçlü görünmüyorlar, ha?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Hı? Bu kadar mıydı yani? Bu kadar basit mi? Biraz sönük kaldı sanki…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bir de Myo'ya buradaki harika maceramı anlatmak için heyecanlanmıştım, böyle olmaz ki…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Sanırım sağlam bir yedek plan olmadan fazla derine daldım. Tam bir aptallık ettim.</BattleDialog>
+      <BattleDialog ID="DEATH_1">Burada ölürsem Rain ve Mika'nın hâli ne olur…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH" />
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Hey, şunu ne havalı biçtiğimi gördünüz, değil mi?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Pardon, pardon~ Biraz fazla sert vurdum galiba~ Sen de kaçmayı deneyebilirdin ama, ha?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bayağı öne geçtik gibi, ne dersiniz?</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">O asık suratlı kızı yalnız bırakmaya içim elvermiyor…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Onu yalnız bırakmak içime sinmiyor… Neyse, boş ver.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">Eh… İki ortağım da öldüğüne göre tek başıma zaten pek uzağa gidemezdim.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_3">Artık kendimi daha fazla zorlamayacağım. Mika, Rain, emeğiniz için teşekkürler.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_4">…Hep burnu havada davranıp durmadan başımın etini yemeyi severdin, şimdi de beni böyle ansızın geride mi bırakıyorsun?</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_5">Sensiz Office'im ne yapacak, ben sensiz ne yapacağım!</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Mika">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bilmediğim yerlerde bulunmak oldukça ürkütücü…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Açıkçası endişeliyim… Ama her şeyin yoluna gireceğine inanıyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Nasıl bir belanın içine düştük böyle…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Görünüşe göre hedefimize ulaştık. Herkesin eline sağlık.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">İşimize yarayacak bilgileri alıp buradan derhâl çıkalım.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Nerede… hata yaptım…? Her şeyin şimdiden bitmesini istemiyorum…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Şimdiden ölemem… Onlara henüz doğru düzgün yardım bile edemedim.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH" />
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">…Halletmemiz gereken acil meseleler var.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">…Huzur içinde uyu.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Operasyon tıkırında gidiyor gibi. Böyle devam edelim!</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Buradan bir şekilde tek parça hâlinde çıkabilsem bile… Kimse beni o ikisi gibi karşılamazdı.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Bizi hep bu kadar düşünürdün, neden kendi canına da iyi bakamadın!</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">…Patron? Burada uyumanız doğru değil. …Lütfen kalkın.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Rain">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Of… Mika epey güvenilir ama sana bir türlü güvenemiyorum, Abla.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Şu dağınık hâline bakılırsa bütün bunlarla ilgilenmek yine bana ve Mika'ya düşecek, Abla…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Bir kütüphane için epey büyük burası. Etrafta bir sürü kitap görüyorum…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Oldukça zorluydu ama iyi bir deneyim oldu.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">…Burada fazlasıyla korkunç şey var. Çabuk buradan gidelim.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Hayır… Olamaz!! Burada hiç umut yok…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Herkes ölecek… Görünüşe göre benim de işim bitti…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH" />
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bu çocuk oyuncağından başka bir şey değil.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Biri daha indi. Hadi skoruma yetişmeye çalış bakalım, Abla~</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Azıcık dikkatsiz davransaydım, yerde soğuk cesedi yatan ben olurdum…</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">…Suçlayabileceğim tek şey kendi beceriksizliğim. Yakında ikinize yetişeceğim…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Sana kaç kere söylemiştim Abla, çok savruksun diye…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">O kadar soğukkanlı ve aklı başında davranıyordun… Bizi bırakıp böyle ölmek hiç havalı değil.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

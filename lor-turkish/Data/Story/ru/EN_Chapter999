@@ -1,0 +1,231 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScenarioRoot>
+  <Chapter ID="999">
+    <Title>Abnormality Savaşı</Title>
+  </Chapter>
+  <Group>
+    <GroupName>Kütüphane</GroupName>
+    <Episode>
+      <EpisodeName>1. Bölüm</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Kütüphane İçi</PlaceName>
+        <Dialog ID="0" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch0_prol_ep0_Angela1</VoiceFile>
+          <Content>O kadar söylenmene rağmen işini uysalca ve iyi yapıyor gibisin.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland1</VoiceFile>
+          <Content>…Beni bu kadar şiddetli bir şekilde karşıladıktan sonra başka ne bekliyordun ki?</Content>
+        </Dialog>
+        <Dialog ID="2" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland2</VoiceFile>
+          <Content>Yahu fena şoke olmuştum. Kendimi hiçliğin ortasında buluyorum ve karşılaştığım ilk kişi uzuvlarımı koparıyor…</Content>
+        </Dialog>
+        <Dialog ID="3" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland3</VoiceFile>
+          <Content>Başta ne yapacağımı şaşırmıştım ama birkaç kez denedikten sonra Guest'leri karşılamanın mantığını kaptım.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland4</VoiceFile>
+          <Content>Gerçi hâlâ bir şikâyetim var…</Content>
+        </Dialog>
+        <Dialog ID="5" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch0_prol_ep0_Angela2</VoiceFile>
+          <Content>Şikâyet mi?</Content>
+        </Dialog>
+        <Dialog ID="6" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland5</VoiceFile>
+          <Content>Of be, yine o bakış. İnsan iki kelime edemiyor…</Content>
+        </Dialog>
+        <Dialog ID="7" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch0_prol_ep0_Angela3</VoiceFile>
+          <Content>…Ne demek istediğini söyle işte.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland6</VoiceFile>
+          <Content>Yani, şey… Bütün Guest'leri tek başıma karşılamak biraz zor oluyor.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland7</VoiceFile>
+          <Content>Teker teker gelen Guest'lerle başa çıkabiliyorum ama koca bir grup birden içeri girince aklıma ilk gelen şey şu oluyor: “Bunların hepsiyle nasıl dövüşeceğim ben…”</Content>
+        </Dialog>
+        <Dialog ID="10" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland8</VoiceFile>
+          <Content>Bir noktadan sonra tek kişinin yetmeyeceği aşikâr, değil mi? Şu an idare etmesinin tek sebebi karşımıza çıkanların ufak tefek Syndicate'ler falan olması.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland9</VoiceFile>
+          <Content>Üstelik şu duyguları yükseltme meselesi de var… O yüzden Guest'leri hemen öldüremeyeceğimi söylemiştin.</Content>
+        </Dialog>
+        <Dialog ID="12" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch0_prol_ep0_Angela4</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="13" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland10</VoiceFile>
+          <Content>…Bu tuhaf yüz ifaden neyi ima ediyor.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch0_prol_ep0_Angela5</VoiceFile>
+          <Content>Teknik olarak bir yolu var. Gerçi en iyisi bu mu olur emin değilim…</Content>
+        </Dialog>
+        <Dialog ID="15" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland11</VoiceFile>
+          <Content>Dövüşlere bizzat kendin mi katılacaksın?</Content>
+        </Dialog>
+        <Dialog ID="16" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch0_prol_ep0_Angela6</VoiceFile>
+          <Content>Hayır. Ancak yardımcı olabilecek bazı varlıklar var.</Content>
+        </Dialog>
+        <Dialog ID="17" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland12</VoiceFile>
+          <Content>Ve o “varlıklar” neymiş?</Content>
+        </Dialog>
+        <Dialog ID="18" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdiresi</Title>
+          <VoiceFile>ch0_prol_ep0_Angela7</VoiceFile>
+          <Content>Eskiden muazzam bir güç ve kudrete sahip olan, ancak şimdilerde fiziksel bir biçimi koruyamayacak kadar geçici, varoluşlarına zar zor tutunan varlıklar…</Content>
+        </Dialog>
+        <Dialog ID="19" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland13</VoiceFile>
+          <Content>Bu Library'de senden ve benden başka yaşayan bir varlık gördüğümü hatırlamıyorum.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch0_prol_ep0_Angela8</VoiceFile>
+          <Content>Kendileri için mükemmel ortamın simüle edildiği Book'ların içinde, sana yardımcı olacak Librarian'larla birlikte uyuyorlar.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland14</VoiceFile>
+          <Content>Librarian'lar mı? Book'ların içindeki varlıklar mı?</Content>
+        </Dialog>
+        <Dialog ID="22" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch0_prol_ep0_Angela9</VoiceFile>
+          <Content>Şimdilik onlar hakkında bilmen gereken tek şey bu. Daha önemli olan, Library'nin gelişimi için faydalı olabilecekleri.</Content>
+        </Dialog>
+        <Dialog ID="23" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland15</VoiceFile>
+          <Content>Pekâlâ, diyelim ki durum böyle… O uyuyan varlıklar bize tam olarak nasıl yardım edecekmiş?</Content>
+        </Dialog>
+        <Dialog ID="24" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch0_prol_ep0_Angela10</VoiceFile>
+          <Content>Onların Book'larına girip içeride hapsolmuş Librarian'ları kurtarman gerekiyor. Çeşitli sebeplerden dolayı Abnormality'lerin güçlerinin etkisi altında olduklarına inanıyorum.</Content>
+        </Dialog>
+        <Dialog ID="25" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch0_prol_ep0_Angela11</VoiceFile>
+          <Content>Son derece dengesiz oldukları için bize kolayca güvenmeyeceklerdir.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland16</VoiceFile>
+          <Content>Yani kısacası bizi istilacı sanacaklar diyorsun…</Content>
+        </Dialog>
+        <Dialog ID="27" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch0_prol_ep0_Angela12</VoiceFile>
+          <Content>Doğru. Onların karşınıza çıkaracağı tüm sınavların üstesinden gelebilirseniz, sizi kabulleneceklerdir.</Content>
+        </Dialog>
+        <Dialog ID="28" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland17</VoiceFile>
+          <Content>Hâlâ pek anlaşılır değil, hanımefendi… Şu an ıslak kâğıt kadar güçsüz olduklarını söylemiştin. Bir faydaları dokunacağına emin misin?</Content>
+        </Dialog>
+        <Dialog ID="29" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch0_prol_ep0_Angela13</VoiceFile>
+          <Content>Abnormality'lere bizim yerimize Guest'leri karşılatmayacağız.</Content>
+        </Dialog>
+        <Dialog ID="30" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch0_prol_ep0_Angela14</VoiceFile>
+          <Content>Anlaşılıp kabullenilirlerse, Librarian'lara doğrudan veya dolaylı olarak güç vereceklerdir.</Content>
+        </Dialog>
+        <Dialog ID="31" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland18</VoiceFile>
+          <Content>Hâlâ fazla muğlak, söylemeden edemeyeceğim…</Content>
+        </Dialog>
+        <Dialog ID="32" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland19</VoiceFile>
+          <Content>Her neyse, dediğin o ki karşımıza sınavlar çıkaracaklar. Bizim de onların takdirini kazanıp güçlerini ödünç almak için bunları aşmamız gerekiyor.</Content>
+        </Dialog>
+        <Dialog ID="33" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland20</VoiceFile>
+          <Content>Book'ların içine girmek… Kulağa peri masalından çıkmış gibi geliyor…</Content>
+        </Dialog>
+        <Dialog ID="34" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch0_prol_ep0_Angela15-01</VoiceFile>
+          <Content>Sonuçta Guest'lerimizin duygularını zirveye çıkarmak için onların gücüne ihtiyacımız olacak… Orada sana başarılar dilerim.</Content>
+        </Dialog>
+        <Dialog ID="35" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch0_prol_ep0_Roland21</VoiceFile>
+          <Content>Tabii tabii, sen nasıl dersen, hanımefendi…</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+</ScenarioRoot>

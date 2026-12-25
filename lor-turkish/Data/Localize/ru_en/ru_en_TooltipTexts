@@ -1,0 +1,209 @@
+<?xml version='1.0' encoding='utf-8'?>
+<localize>
+
+   
+  <text id="ui_tooltip_content_ability_hp">HP</text>
+  <text id="ui_tooltip_content_ability_break">Stagger Resist</text>
+  <text id="ui_tooltip_content_ability_speeddice">Speed Dice</text>
+  <text id="ui_tooltip_content_resistance_slash">&lt;color=#ff0000ff&gt;Slash&lt;/color&gt; Hasar Direnci</text>
+  <text id="ui_tooltip_content_resistance_penetrate">&lt;color=#ff0000ff&gt;Pierce&lt;/color&gt; Hasar Direnci</text>
+  <text id="ui_tooltip_content_resistance_hit">&lt;color=#ff0000ff&gt;Blunt&lt;/color&gt; Hasar Direnci</text>
+  <text id="ui_tooltip_content_resistancebreak_slash">&lt;color=#ffff00ff&gt;Slash&lt;/color&gt; Stagger Hasar Direnci</text>
+  <text id="ui_tooltip_content_resistancebreak_penetrate">&lt;color=#ffff00ff&gt;Pierce&lt;/color&gt; Stagger Hasar Direnci</text>
+  <text id="ui_tooltip_content_resistancebreak_hit">&lt;color=#ffff00ff&gt;Blunt&lt;/color&gt; Stagger Hasar Direnci</text>
+
+
+  
+  
+  <text id="ui_autotooltip_invitation_storyslot_title">Guest Seçimi</text>
+  <text id="ui_autotooltip_invitation_storyslot_content">Bir &lt;color=#ff5622ff&gt;‘Reception’&lt;/color&gt;, davet etmek istediğiniz Guest'lere bir &lt;color=#ff5622ff&gt;‘Invitation’&lt;/color&gt; göndererek başlar. Bu süreci başlatmak için ‘?’ simgesine gitmeniz gerekir.</text>
+
+  <text id="ui_autotooltip_invitation_storyslotlevelicon_title">Bir Zamanlar</text>
+  <text id="ui_autotooltip_invitation_storyslotlevelicon_content">Oynamak istediğiniz bölümü seçin.</text>
+
+  <text id="ui_autotooltip_invitation_invrightdropbookslot_title">Günün Book'ları</text>
+  <text id="ui_autotooltip_invitation_invrightdropbookslot_content">Bu panelden bölümü başlatmak için gereken Book setini sağlayacaksınız.</text>
+
+  <text id="ui_autotooltip_invitation_invcenterdropbookslot_title">Neler Alınabilir?</text>
+  <text id="ui_autotooltip_invitation_invcenterdropbookslot_content">Bu ekran, şu anda Library'nin elinde bulunan Book'ların listesini gösterir. Şimdi gereken Book'u seçin.</text>
+
+  <text id="ui_autotooltip_invitation_sendbutton_title">Invitation Gönderme</text>
+  <text id="ui_autotooltip_invitation_sendbutton_title_pad">Invitation Gönderme &lt;sprite index=4&gt;</text>
+  <text id="ui_autotooltip_invitation_sendbutton_content">Invitation için son hazırlıklara devam edin.</text>
+
+  <text id="ui_autotooltip_invitation_confirmbutton_title">Mühürle ve Gönder</text>
+  <text id="ui_autotooltip_invitation_confirmbutton_content">Invitation'ı göndermeye hazır olduğunuzda seçiminizi ‘Gönder’ mührüyle onaylayın.</text>
+
+  
+  <text id="ui_autotooltip_before_battle_character_title">Librarian Bilgisi</text>
+  <text id="ui_autotooltip_before_battle_character_content">Burada, &lt;color=#ff5622ff&gt;‘Reception’&lt;/color&gt;a katılacak Librarian'lar hakkında temel bilgileri görebilirsiniz.</text>
+
+  <text id="ui_autotooltip_before_battle_detail_title">Ayrıntılı Bilgi</text>
+  <text id="ui_autotooltip_before_battle_detail_content">Bu bölümde seçili karakter hakkında ayrıntılı bilgileri görüntüleyebilirsiniz.</text>
+
+  <text id="ui_autotooltip_before_battle_card_title">Combat Page'ler</text>
+  <text id="ui_autotooltip_before_battle_card_content">Aşağıda, seçili karakterin &lt;color=#ff5622ff&gt;‘Reception’&lt;/color&gt;da kullanacağı Combat Page (kart) listesini kontrol edebilirsiniz.</text>
+
+  <text id="ui_autotooltip_before_battle_enemy_title">Tüm Ayrıntılar</text>
+  <text id="ui_autotooltip_before_battle_enemy_content">Library'ye gelen Invitation'ı kabul eden Guest'ler hakkındaki bilgiler burada gösterilir.</text>
+
+  <text id="ui_autotooltip_before_battle_start_title">Işıklar, Kamera, Motor!</text>
+  <text id="ui_autotooltip_before_battle_start_content">Mevcut tüm bilgileri incelemeyi bitirdiğinizde savaşı başlatmak için bu çubuğu seçin (veya ilgili tuşa basın).</text>
+
+
+  
+  <text id="ui_autotooltip_after_battle_book_title">Savaş Ganimetleri</text>
+  <text id="ui_autotooltip_after_battle_book_content">&lt;color=#ff5622ff&gt;‘Reception’&lt;/color&gt;dan elde ettiğiniz Book'ları buradan kontrol edebilirsiniz.\nReception'da başarısız olduysanız, bu kısımda bunun yerine kaybettiğiniz Book'lar gösterilir.</text>
+
+  <text id="ui_autotooltip_after_battle_gift_title">Başarının Süsü</text>
+  <text id="ui_autotooltip_after_battle_gift_content">Librarian'larınızın &lt;color=#ff5622ff&gt;‘Reception’&lt;/color&gt;dan elde ettiği Savaş Sembollerini buradan kontrol edebilirsiniz.</text>
+
+  <text id="ui_autotooltip_after_battle_end_title">Perde Kapanıyor</text>
+  <text id="ui_autotooltip_after_battle_end_content">Artık &lt;color=#ff5622ff&gt;‘Reception’&lt;/color&gt;ı sonlandırıp sahneden ayrılma zamanı.</text>
+
+  
+  
+  <text id="ui_autotooltip_feedingbook_controlbutton_title">Yakmanın Keyfi</text>
+  <text id="ui_autotooltip_feedingbook_controlbutton_content">Bu bölümde elde ettiğiniz Book'ları yakabilirsiniz.</text>
+
+  <text id="ui_autotooltip_feedingbook_centerbook_title">Sayfalarda Neler Gizli</text>
+  <text id="ui_autotooltip_feedingbook_centerbook_content">Sahip olduğunuz Book'ları yakmadan önce neleri sunduklarını görebilirsiniz.\nBu Book'lar sonraki bölümlerin Guest'lerini davet etmek için de kullanılır, bu nedenle elinizde &lt;color=#ff5622ff&gt;en az bir kopya tutmanız&lt;/color&gt; önerilir.</text>
+
+  <text id="ui_autotooltip_feedingbook_rewarditems_title">Küllerinden Doğanlar</text>
+  <text id="ui_autotooltip_feedingbook_rewarditems_content">Burada Book'u yakarak elde edilebilecek öğelerin listesini kontrol edebilirsiniz.</text>
+
+  <text id="ui_autotooltip_feedingbook_feedbookbutton_title">Ateşleniyor</text>
+  <text id="ui_autotooltip_feedingbook_feedbookbutton_content">Book'larınızı yakmaya başlamak için ilgili düğmeye basın.\nTek seferde &lt;color=#ff5622ff&gt;en fazla 20 Book&lt;/color&gt; yakabilirsiniz.</text>
+
+  
+
+  <text id="ui_autotooltip_battle_speeddicestop_title">Hızı Belirleme</text>
+  <text id="ui_autotooltip_battle_speeddicestop_content">Sahne başladığında ‘Speed Dice’ı atmak için Boşluk tuşuna basın.</text>
+  <text id="ui_autotooltip_battle_speeddicestop_content_pad">Sahne başladığında ‘Speed Dice’ı atmak için &lt;sprite index=0&gt; tuşuna basın.</text> 
+
+  <text id="ui_autotooltip_battle_speeddiceinfo_title">Speed Dice</text>
+  <text id="ui_autotooltip_battle_speeddiceinfo_content">Daha yüksek bir Hız değeri şu avantajları sağlar:\n- Düşmanın Hızı sizinkinden düşükse saldırısını kendi üzerinize yönlendirebilirsiniz.\n- Daha yüksek Hız değerine sahip karakterler önce hareket eder.</text>
+
+  <text id="ui_autotooltip_battle_selectspeeddice_title">Bir Librarian'ın Speed Dice'ı</text>
+  <text id="ui_autotooltip_battle_selectspeeddice_content">Lütfen bir Librarian üzerindeki Speed Dice'ı seçin.</text>
+
+  <text id="ui_autotooltip_battle_selectcard_title">Bir Librarian'ın Combat Page'leri</text>
+  <text id="ui_autotooltip_battle_selectcard_content">Bu, Librarian'ın elindeki Combat Page'lerdir (yani kartlar).\nLütfen bunlardan birini seçin.</text>
+
+  <text id="ui_autotooltip_battle_selectenemydice_title">Düşmanın Speed Dice'ı</text>
+  <text id="ui_autotooltip_battle_selectenemydice_content">Şimdi saldırıyı hedeflemek için rakip karakterin Speed Dice'ını seçin.</text>
+
+  <text id="ui_autotooltip_battle_autubattlealarm_title">Hızlı Mod</text>
+  <text id="ui_autotooltip_battle_autubattlealarm_content">Q tuşuna basarak veya simgeye tıklayarak Hızlı Modu açıp kapatabilirsiniz.\nHızlı Modda savaş sırasında eylem zarları otomatik olarak atılır ve çatışmanın akıcı bir şekilde ilerlemesini sağlar.\nHızlı Mod kapalıyken oyuncu her çarpışmada tıklayarak veya Boşluk tuşuna basarak eylem zarlarını manuel olarak atmalıdır.</text>
+
+  <text id="ui_autotooltip_battle_autubattlealarm_content_pad">Hızlı Mod açılıp kapatılabilen bir seçenektir.\nHızlı Modda savaş sırasında eylem zarları otomatik olarak atılır ve çatışmanın akıcı bir şekilde ilerlemesini sağlar.\nHızlı Mod kapalıyken oyuncu her çarpışmada bir tuşa basarak eylem zarlarını manuel olarak atmalıdır.</text> 
+
+  <text id="ui_autotooltip_battle_autoequipcard_title">Otomatik Combat Page Seçimi</text>
+  <text id="ui_autotooltip_battle_autoequipcard_content">Bu araçla Librarian'ların Speed Dice'larını ellerindeki Combat Page'lerle otomatik olarak doldurabilirsiniz.\nHedefler rastgele belirlenir.\nBu, hassasiyet ve strateji pahasına savaşın daha hızlı ilerlemesini sağlar.</text>
+
+
+  <text id="ui_autotooltip_battle_battlearrowview_title">Hedef Gösterimi</text>
+  <text id="ui_autotooltip_battle_battlearrowview_content">Bunlar, Librarian'ların ve Guest'lerin şu anda kime saldırmayı hedeflediğini gösteren görsel işaretçilerdir.\nKlavyeden 1/2/3 (Düşmanlar/Clash'lar/Librarian'lar) tuşlarına basarak veya simgelere tıklayarak bunları açıp kapatabilirsiniz.</text>
+  
+  <text id="ui_autotooltip_battle_battlearrowview_content_pad">Bunlar, Librarian'ların ve Guest'lerin şu anda kime saldırmayı hedeflediğini gösteren görsel işaretçilerdir.\nBunları simgelerle açıp kapatabilirsiniz.(Düşmanlar/Clash'lar/Librarian'lar)</text> 
+  
+  
+  <text id="ui_autotooltip_battle_startbattle_title">Artık Hazırım!</text>
+  <text id="ui_autotooltip_battle_startbattle_content">Hız zarları atıldıktan sonra Boşluk tuşuna basarak veya simgeye tıklayarak savaş aşamasını başlatabilirsiniz.</text>
+
+  <text id="ui_autotooltip_battle_startbattle_content_pad">Hız zarları atıldıktan sonra &lt;sprite index=4&gt; tuşuna basarak savaş aşamasını başlatabilirsiniz.</text>
+
+
+
+  
+  <text id="ui_autotooltip_creaturebattle_selectenemy_title">Rakibi İnceleme</text>
+  <text id="ui_autotooltip_creaturebattle_selectenemy_content">Lütfen karşı taraftaki bir karaktere tıklayın.</text>
+  <text id="ui_autotooltip_creaturebattle_selectenemy_content_pad">Lütfen karşı taraftaki bir karakteri seçin.</text> 
+
+  <text id="ui_autotooltip_creaturebattle_passivealarm_title">Pasif Yetenekler Listesi</text>
+  <text id="ui_autotooltip_creaturebattle_passivealarm_content">Karakteri seçerek sahip olduğu pasif yeteneklerin listesini görebilirsiniz.</text>
+
+  <text id="ui_autotooltip_creaturebattle_tolerancealarm_title">Dirençler</text>
+  <text id="ui_autotooltip_creaturebattle_tolerancealarm_content">Bir karakteri incelediğinizde, çeşitli hasar türlerine karşı olan dirençlerini de kontrol edebilirsiniz.</text>
+
+
+  
+  <text id="ui_autotooltip_sephirah_librarianslot_title">Librarian Yuvaları</text>
+  <text id="ui_autotooltip_sephirah_librarianslot_content">Combat Page listesine geçmek için lütfen bu panele gelin ve bu Floor'daki bir Librarian'ı seçin.</text>
+
+
+  
+  
+
+  <text id="ui_autotooltip_battlepage_currentequiped_title">Mevcut Deste Düzeni</text>
+  <text id="ui_autotooltip_battlepage_currentequiped_content">Şu anda kuşanılmış Combat Page'leri burada görebilirsiniz.</text>
+
+  <text id="ui_autotooltip_battlepage_inventory_title">Combat Page Listesi</text>
+  <text id="ui_autotooltip_battlepage_inventory_content">Bu, oyuncunun sahip olduğu Combat Page'lerin listesidir.</text>
+
+  <text id="ui_autotooltip_librarianinfo_customizebutton_title">Librarian Özelleştirme</text>
+  <text id="ui_autotooltip_librarianinfo_customizebutton_content">Burada Librarian'larınızın görünümünü ve diyaloglarını özelleştirebilirsiniz.</text>
+
+  <text id="ui_autotooltip_librarianinfo_gift_title">Savaş Sembolleri</text>
+  <text id="ui_autotooltip_librarianinfo_gift_content">Librarian'ın sahip olduğu Savaş Sembollerini buradan kontrol edebilirsiniz.</text>
+
+  <text id="ui_autotooltip_librarianinfo_battlepage_title">Combat Page'ler</text>
+  <text id="ui_autotooltip_librarianinfo_battlepage_content">Librarian bilgi sekmesinden Combat Page'ler sekmesine buradan geçebilirsiniz.</text>
+
+  <text id="ui_autotooltip_librarianinfo_equippage_title">Key Page</text>
+  <text id="ui_autotooltip_librarianinfo_equippage_content">Librarian bilgi sekmesinden Key Page sekmesine buradan geçebilirsiniz.</text>
+  
+  
+  <text id="ui_autotooltip_equippage_clickinvenbook_title">Ne Harika Bir Koleksiyon!</text>
+  <text id="ui_autotooltip_equippage_clickinvenbook_content">Bu, oyuncunun &lt;color=#ff5622ff&gt;şu anda sahip olduğu&lt;/color&gt; Key Page'lerin listesidir.</text>
+
+  <text id="ui_autotooltip_equippage_invenbookinfo_title">Key Page Bilgisi</text>
+  <text id="ui_autotooltip_equippage_invenbookinfo_content">Bu panel seçili Key Page'in bilgilerini gösterir.\n&lt;color=#ff5622ff&gt;Desteyi (diğer adıyla Savaş Kitaplığı), pasif yetenekleri ve dirençleri&lt;/color&gt; kontrol edebilirsiniz.</text>
+  
+  <text id="ui_autotooltip_equippage_selfequipedbookinfo_title">Mevcut Key Page</text>
+  <text id="ui_autotooltip_equippage_selfequipedbookinfo_content">Bu panel, Librarian'ın şu anda kuşandığı Key Page'in bilgilerini gösterir.</text>
+
+  <text id="ui_autotooltip_equippage_equipbuttonalarm_title">Kuşan Butonu</text>
+  <text id="ui_autotooltip_equippage_equipbuttonalarm_content">Key Page'i Librarian'a kuşandırmak için butona basın.</text>
+
+  <text id="ui_autotooltip_equippage_changecurrentequipalarm_title">Librarian'ın Yeni Giysileri</text>
+  <text id="ui_autotooltip_equippage_changecurrentequipalarm_content">Yeni kuşanılan Key Page'in bilgilerini burada görebilirsiniz.</text>
+
+  <text id="ui_autotooltip_equippage_selfequipedbookinfo_emptybattlepagealarm_title">Boş Kitaplık</text>
+  <text id="ui_autotooltip_equippage_selfequipedbookinfo_emptybattlepagealarm_content">Combat Page destesi Key Page'e bağlıdır.\nKey Page'leri değiştirdikten sonra desteyi düzenlemeyi unutmayın.</text>
+
+  
+  <text id="ui_autotooltip_keter_questalarm_title">Floor Görevleri</text>
+  <text id="ui_autotooltip_keter_questalarm_content">Her Floor size bir dizi &lt;color=#ff5622ff&gt;Görev&lt;/color&gt; sunar.\nGörevleri tamamlamak bir ‘Abnormality Savaşı’nın kilidini açar.</text>
+
+  <text id="ui_autotooltip_keter_possiblecreaturebattle_title">Abnormality Savaşları</text>
+  <text id="ui_autotooltip_keter_possiblecreaturebattle_content">Bir Floor için Görevler tamamlandığında, &lt;color=#ff5622ff&gt;bir Abnormality'ye karşı savaş&lt;/color&gt; erişilebilir hale gelir.\nAbnormality savaşlarını tamamlamak Floor'un Realization Seviyesini yükseltir.</text>
+
+  <text id="ui_autotooltip_keter_librarylevelalarm_title">Tehlike Seviyesi</text>
+  <text id="ui_autotooltip_keter_librarylevelalarm_content">Bu, City tarafından algılanan Library'nin güncel tehlike seviyesidir.\nHer Floor'un Realization Seviyesini yükseltmek, Library'nin bir tehdit olarak varlığını artırır.\nGösterge dolduğunda &lt;color=#ff5622ff&gt;Library'nin tehlike seviyesi&lt;/color&gt; yükselir.</text>
+
+
+
+  
+  <text id="ui_autotooltip_battlesetting_remainstagebuttonalarm_title">Kalan Perdeler</text>
+  <text id="ui_autotooltip_battlesetting_remainstagebuttonalarm_content">Bazı Reception'lar birden fazla Perdeden oluşur.\nReception'daki Perde sayısını buradan kontrol edebilirsiniz.</text>
+
+
+  <text id="ui_autotooltip_battlesetting_remainstageinfoalarm_title">Savaş Sırası</text>
+  <text id="ui_autotooltip_battlesetting_remainstageinfoalarm_content">Perde sayısını ve sırasını gösteren görsel göstergeleri burada bulabilirsiniz.</text>
+
+  
+  <text id="ui_autotooltip_battlesetting_possiblefloorinfo_title">Bir, İki, Üç, Floor…</text>
+  <text id="ui_autotooltip_battlesetting_possiblefloorinfo_content">Reception'a katılabilecek Floor'lar burada gösterilir.</text>
+  
+  
+  <text id="ui_autotooltip_malkuth_firstopen_allsephirahhighlight_title">Kapıları Açık Floor'lar</text>
+  <text id="ui_autotooltip_malkuth_firstopen_allsephirahhighlight_content">Bu orta kısım, şu anda erişilebilir olan Floor'ların bilgileri arasında gezinmenizi sağlar.</text>
+  
+  <text id="ui_autotooltip_malkuth_firstopen_floorhighlight_title">Yeni Bir Floor</text>
+  <text id="ui_autotooltip_malkuth_firstopen_floorhighlight_content">Belirli koşullar karşılandığında daha fazla Floor'un kilidi açılır.\nYeni Floor'larda yeni Librarian'lar gösterilir.</text>
+  
+  <text id="ui_autotooltip_malkuth_firstopen_floorinfohighlight_title">Bu Floor'da Neler Var?</text>
+  <text id="ui_autotooltip_malkuth_firstopen_floorinfohighlight_content">Yeni açılan Floor'un bilgilerini buradan görebilirsiniz.\nLibrarian'ları, Floor Görevlerini ve Abnormality Page'leri kontrol edebilirsiniz.</text>
+
+</localize>

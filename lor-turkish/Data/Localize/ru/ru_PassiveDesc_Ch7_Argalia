@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PassiveDescRoot>
+
+  
+  <PassiveDesc ID="1300001">
+    <Name>Nuovo Kumaş</Name>
+    <Desc>Saldırılardan 1-2 daha az hasar ve Stagger hasarı alır.</Desc>
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="1310011">
+    <Name>Parıltı</Name>
+    <Desc>Her Sahne başında eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Bunların Bedeli 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1310012">
+    <Name>Rezonans</Name>
+    <Desc>Argalia'nın Hızı hedefinin Titreşim değerine eşitse güçlenen 'Resonate' adlı Combat Page'i kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1310013">
+    <Name>Son Doğaçlama</Name>
+    <Desc>HP 25'e düştüğünde tüm durum etkilerini temizler ve Stagger Resist'i tamamen yeniler. Ardından 'Son Doğaçlama' adlı Combat Page'i kullanır.\nBu gerçekleşene kadar HP 25'in altına düşmez.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1310014">
+    <Name>Tam Adanmışlık</Name>
+    <Desc>Hareketsizliğe karşı bağışıklıdır. Rakibin Maks. HP ve Stagger Resist değeri artar. \nRakibin zar sayısı, Sahne başına çektiği Page sayısı ve Light yenilenmesi 2 artar.\n\nSahne sonunda başka müttefik kalmamışsa sonraki Sahne 3 Strength kazanır.</Desc>
+  </PassiveDesc>
+ 
+</PassiveDescRoot>

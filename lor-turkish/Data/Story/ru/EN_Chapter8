@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScenarioRoot>
+  <Chapter ID="8">
+    <Title>Sonsöz–‘Library varlığını sürdürecek.’</Title>
+  </Chapter>
+  <Group>
+    <GroupName>Sonsöz</GroupName>
+    <Episode>
+      <EpisodeName>Bölüm 1</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Hana Association Genel Merkezi</PlaceName>
+        <Dialog ID="0" Model="하나 협회 본부장">
+          <Teller>Hana Association Genel Müdürü</Teller>
+          <Title />
+          <VoiceFile />
+          <Content>Library adını verdiğimiz Star düşmüş olsa da, Distortion fenomeni hâlâ devam ediyor.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="하나 서부 지부장">
+          <Teller>Hana Batı Şubesi Müdürü</Teller>
+          <Title />
+          <VoiceFile />
+          <Content>Birinin de işaret ettiği gibi, yeni bir Association kurmamızın vakti geldi.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="하나 동부 지부장">
+          <Teller>Hana Doğu Şubesi Müdürü</Teller>
+          <Title />
+          <VoiceFile />
+          <Content>Sayısız öneride talep edildiği gibi, yalnızca Distortion'lardan sorumlu olacak bir Association'ı mı kastediyorsunuz?</Content>
+        </Dialog>
+        <Dialog ID="3" Model="하나 서부 지부장">
+          <Teller>Hana Batı Şubesi Müdürü</Teller>
+          <Title />
+          <VoiceFile />
+          <Content>Purple Tear, sanki bu anı bekliyormuş gibi yığınla belge sunup duruyor.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="하나 북부 지부장">
+          <Teller>Hana Kuzey Şubesi Müdürü</Teller>
+          <Title />
+          <VoiceFile />
+          <Content>Bir Singularity'nin etkisiyle birden fazla boyut arasında yürüyebildiği söylenen kişiydi.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="하나 동부 지부장">
+          <Teller>Hana Doğu Şubesi Müdürü</Teller>
+          <Title />
+          <VoiceFile />
+          <Content>Belki de ötesinin sınırlarına adım atmıştır. Görünüşe göre hâlâ herkesten daha ilerisini görüyor, yine de dönüp kendine bakmıyor.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="하나 협회장">
+          <Teller>Hana Association Başkanı</Teller>
+          <Title />
+          <VoiceFile />
+          <Content>Özellikle Distortion'larla ilgilenen bir Fixer Association'ı, öyle mi…</Content>
+        </Dialog>
+        <Dialog ID="7" Model="이오리">
+          <Teller>Iori</Teller>
+          <Title>Purple Tear</Title>
+          <VoiceFile />
+          <Content>Tık tık~ Talep oldukça fazla, biliyorsunuz değil mi?</Content>
+        </Dialog>
+        <Dialog ID="8" Model="이오리">
+          <Teller>Iori</Teller>
+          <Title>Purple Tear</Title>
+          <VoiceFile />
+          <Content>Kârı tartıp durarak kafanızı yormanıza gerek yok. Bazı Wing'ler şimdiden harekete geçmeye başladı bile.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="이오리">
+          <Teller>Iori</Teller>
+          <Title>Purple Tear</Title>
+          <VoiceFile />
+          <Content>Distortion'lara odaklanan Office'ler yükselişte olan birer kazanç kapısı. Piyasayı ilk ele geçiren olmakta fayda var.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="이오리">
+          <Teller>Iori</Teller>
+          <Title>Purple Tear</Title>
+          <VoiceFile />
+          <Content>Üstelik Library vakasından bu yana Distortion fenomeni yeni bir yöne evrilmeye başladı.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="이오리">
+          <Teller>Iori</Teller>
+          <Title>Purple Tear</Title>
+          <VoiceFile />
+          <Content>Outskirts'te mucizevi bir şekilde ortaya çıkan o kuleden haberiniz var, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="12" Model="하나 남부 지부장">
+          <Teller>Hana Güney Şubesi Müdürü</Teller>
+          <Title />
+          <VoiceFile />
+          <Content>Hâlâ her zamanki gibi kabasın! Düzgünce kapı çalmayı bilmiyor musun?</Content>
+        </Dialog>
+        <Dialog ID="13" Model="이오리">
+          <Teller>Iori</Teller>
+          <Title>Purple Tear</Title>
+          <VoiceFile />
+          <Content>Aman be, çalmadım değil ki~</Content>
+        </Dialog>
+        <Dialog ID="14" Model="하나 북부 지부장">
+          <Teller>Hana Kuzey Şubesi Müdürü</Teller>
+          <Title />
+          <VoiceFile />
+          <Content>Haklısınız. Outskirts'te ortaya çıkan kule benzeri yapı hakkında raporlar aldık.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="하나 북부 지부장">
+          <Teller>Hana Kuzey Şubesi Müdürü</Teller>
+          <Title />
+          <VoiceFile />
+          <Content>Ancak yanına yaklaşmaya çalıştıklarında bir serap gibi kayboluyormuş.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="이오리">
+          <Teller>Iori</Teller>
+          <Title>Purple Tear</Title>
+          <VoiceFile />
+          <Content>Evet, o işte. Büyük ihtimalle yeni Library o.</Content>
+        </Dialog>
+        <Dialog ID="17" Model="이오리">
+          <Teller>Iori</Teller>
+          <Title>Purple Tear</Title>
+          <VoiceFile />
+          <Content>Gerçi artık farklı bir şekilde işliyor gibi görünüyor.</Content>
+        </Dialog>
+        <Dialog ID="18" Model="하나 협회장">
+          <Teller>Hana Association Başkanı</Teller>
+          <Title />
+          <VoiceFile />
+          <Content>Bize baskı kurman standart prosedürleri atlamanı sağlamayacak, Purple Tear. Hatta Association'ı tek başına düzenlemekten sorumlu olmayı önerecek kadar da cüretkârsın.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="이오리">
+          <Teller>Iori</Teller>
+          <Title>Purple Tear</Title>
+          <VoiceFile />
+          <Content>İnsanların çarpılmasından ve bozulmasından doğan Abnormality'lerle başa çıkmak için özel teçhizata ihtiyacınız olacak; L Corp.'un ‘E.G.O’ adını verdiği o özgün ekipman bu iş için en uygunu.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="이오리">
+          <Teller>Iori</Teller>
+          <Title>Purple Tear</Title>
+          <VoiceFile />
+          <Content>Ancak E.G.O meselesi şu ki, onu herkes kullanamaz. Gerekli nitelikleri karşılayan kişilere ihtiyacımız var.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="하나 협회장">
+          <Teller>Hana Association Başkanı</Teller>
+          <Title />
+          <VoiceFile />
+          <Content>Belgelerine göre şu sözde… ‘E.G.O.I.S.T’lerden bahsediyorsun.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="이오리">
+          <Teller>Iori</Teller>
+          <Title>Purple Tear</Title>
+          <VoiceFile />
+          <Content>Aynen öyle. İnsan sarrafı olduğumu bilirsiniz… Sorumluluğu bana vermekten zarar gelmez.</Content>
+        </Dialog>
+        <Dialog ID="23" Model="이오리">
+          <Teller>Iori</Teller>
+          <Title>Purple Tear</Title>
+          <VoiceFile />
+          <Content>Sistemi kendi bildiğimiz şekilde şekillendirmek için inisiyatifi ele almalıyız.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="이오리">
+          <Teller>Iori</Teller>
+          <Title>Purple Tear</Title>
+          <VoiceFile />
+          <Content>Şu anda halkın fikirleri çok dağınık; etrafta “Distortion'lar”, “Abnormality'ler” ve hatta düpedüz “yaratıklar” gibi terimlerin havada uçuşmasından da bu açıkça belli.</Content>
+        </Dialog>
+        <Dialog ID="25" Model="이오리">
+          <Teller>Iori</Teller>
+          <Title>Purple Tear</Title>
+          <VoiceFile />
+          <Content>Kavramları ve terimleri ilk tanımlayan taraf, kontrol oyununda üstünlüğü ele geçirir. Bunu herkesten iyi biliyorsun.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="하나 협회장">
+          <Teller>Hana Association Başkanı</Teller>
+          <Title />
+          <VoiceFile />
+          <Content>…Teklifinizi açık bir zihinle değerlendireceğiz.</Content>
+        </Dialog>
+        <Dialog ID="27" Model="이오리">
+          <Teller>Iori</Teller>
+          <Title>Purple Tear</Title>
+          <VoiceFile />
+          <Content>Pekâlâ o zaman! Sizden iyi haberler bekliyor olacağım, tamam mı?</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+</ScenarioRoot>

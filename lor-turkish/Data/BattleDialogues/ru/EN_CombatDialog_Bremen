@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Bremen</GroupName>
+  <Character ID="Meow">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Pekâlâ~ Bir kedinin pençelerinin ne kadar keskin olduğunu göstereceğim!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Hey, bayağı tutkulu tezahüratlarla karşılanıyoruz, değil mi?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Oink, MuMu! Performansa hazır mısınız?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bayağı tatmin edici bir performanstı~</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bunları çalmayı denesek bile pek hoş sesler çıkaracaklarını sanmıyorum?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Aah… İşte bu. Tam olarak aradığım… o ses…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Grup arkadaşlarımı kaybetmek canımı yakıyor.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">O kadar üzülme. Son anlarında en iyi müziğini yaptın!</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Daha büyüleyici bir ses umuyordum…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Az önce şunu duydun mu? Bana “İşte bu!” dedirten bir ses çıkardı!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Haha! Türlü türlü ezgilerle dolusun!</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Mumu">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Tavşan gibi uç, arı gibi sok~</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Şunlar alışılmadık sesler çıkaracakmış gibi görünüyor, ha?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Siz ne zaman hazırsanız ben de hazırım~ Pekâlâ, biraz yaratıcı egzersiz zamanı.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Kusursuz bir uyum değildi ama~ Kendine has bir karakteri vardı.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Huu-ça. Bugünkü performans başarılıydı~</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">İşte o ses… Siz de duydunuz, değil mi? İçime işleyen o melodi…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Sonuna kadar müzik yapma tutkunu kaybetmediğin için teşekkürler.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Son sesin epey yumuşaktı doğrusu.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bu da değil… O sesi bir türlü yeniden çıkaramıyorum.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Ah, kulağa fena gelmedi sanki~?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Heehaw bu tür seslere bayılırdı.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Oink">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Sonra gerçekten daha fazla çalabilecek miyiz…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">MuMu ve Meow bana moral verdi… Bunu başarabilirim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Hazırım. Hemen başlayabilir miyiz?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Artık en sevdiğim yer olan süpermarkete gidebiliriz.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bu performansta fena iş çıkarmadım, değil mi?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Sonunda başardım… Son nefesimde…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Bir müzisyen arkadaşımın son performansını duymak istemezdim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Artık birlikte çalamayacağız…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Ya o sese biraz daha… kemik öğütme sesleri eklesem nasıl olur?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Hmm… Bu teknik işe yaramayacak.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Güzel sesler çıkarmaya yarayan bir enstrüman olabildiğin için onur duy.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

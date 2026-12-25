@@ -1,0 +1,2415 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardDescRoot>
+  <cardDescList>
+    <BattleCardDesc ID="1100000">
+      <LocalizedName />
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="1110000">
+      <LocalizedName />
+      <Ability />
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="1">
+      <LocalizedName>Kaçınma</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="2">
+      <LocalizedName>Hafif Saldırı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="3">
+      <LocalizedName>Hafif Savunma</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="4">
+      <LocalizedName>Hücum ve Siper</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="5">
+      <LocalizedName>Odaklanmış Darbeler</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="11">
+      <LocalizedName>Bağırsak Sökme</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="12">
+      <LocalizedName>Rats'in Hayatta Kalma Rehberi</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="13">
+      <LocalizedName>Kirli Darbe</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="14">
+      <LocalizedName>Isırıp Kopar</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="15">
+      <LocalizedName>Backstreet Deparı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="16">
+      <LocalizedName>Kaçıp Sıvış</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="100001">
+      <LocalizedName>Sıyrıl ve Vur</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="100002">
+      <LocalizedName>Sapla</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="100003">
+      <LocalizedName>Sert Darbe</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="100004">
+      <LocalizedName>Önleyici Saldırı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="100005">
+      <LocalizedName>Çabukluk</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="101001">
+      <LocalizedName>Bağırsak Sökme</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="101002">
+      <LocalizedName>Rats'in Hayatta Kalma Rehberi</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="101003">
+      <LocalizedName>Kirli Darbe</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="101004">
+      <LocalizedName>Isırıp Kopar</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="101005">
+      <LocalizedName>Backstreet Deparı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="101006">
+      <LocalizedName>Kaçıp Sıvış</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="102001">
+      <LocalizedName>El Koyma</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="102002">
+      <LocalizedName>Çok Yavaşsın</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="102003">
+      <LocalizedName>Çırpınış</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="102004">
+      <LocalizedName>Küçük Bir Test Zamanı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="102005">
+      <LocalizedName>Keyfim Yerinde</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="102006">
+      <LocalizedName>Hazırlık</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="103001">
+      <LocalizedName>P-patlat Şunu!</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="103002">
+      <LocalizedName>H-hayata Bir Kere Gelirsin!</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="103003">
+      <LocalizedName>Ş-şarj Ol!</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="103004">
+      <LocalizedName>D-dayan</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="103005">
+      <LocalizedName>K-kurudum</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="103006">
+      <LocalizedName>K-kes Şunu!</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="104001">
+      <LocalizedName>Alt Et</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="104002">
+      <LocalizedName>İlk Ben</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="104003">
+      <LocalizedName>Savuşturabiliyorsan Savuştur</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="104004">
+      <LocalizedName>Cinnet</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="104005">
+      <LocalizedName>İz Sür</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="104006">
+      <LocalizedName>Parçala</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="200001">
+      <LocalizedName>Ez</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="200002">
+      <LocalizedName>Çoklu Blok</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="200003">
+      <LocalizedName>Çoklu Darbe</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="200004">
+      <LocalizedName>Hızlı Saldırı</LocalizedName>
+      <Ability>[Kullanımda] 2 Haste kazan</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="200005">
+      <LocalizedName>Güçlü Darbe</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="201001">
+      <LocalizedName>Taze Tut</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="201002">
+      <LocalizedName>Malzemeleri Ayıkla</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="201003">
+      <LocalizedName>Her Şeyi Pişirebilirim</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="201004">
+      <LocalizedName>Pişirme Hazırlığı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="201005">
+      <LocalizedName>Malzeme Avı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="201006">
+      <LocalizedName>Acımasızlık</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="201007">
+      <LocalizedName>İştah</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="202001">
+      <LocalizedName>Savuştur</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="202002">
+      <LocalizedName>Hazırlıklı Zihin</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="202003">
+      <LocalizedName>Ateşe Ver</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="202004">
+      <LocalizedName>Alevli Sopamın Tadına Bak!</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="202005">
+      <LocalizedName>Bilgi Topla</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="202006">
+      <LocalizedName>Sessiz Gece</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="202007">
+      <LocalizedName>Kesintisiz Saldırı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="202008">
+      <LocalizedName>Hızlı Adımlar</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="202009">
+      <LocalizedName>Bilgi Topla</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="202010">
+      <LocalizedName>Tutuştur</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="202011">
+      <LocalizedName>Alevli Sopamı Ye!</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="202012">
+      <LocalizedName>Hazırlıklı Zihin</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="300001">
+      <LocalizedName>Şaşırtmaca</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="300002">
+      <LocalizedName>Keskin Savurma</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="300003">
+      <LocalizedName>Arkadan Saldırı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="300004">
+      <LocalizedName>Karşı Karşıya</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="300005">
+      <LocalizedName>Patlama</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="301001">
+      <LocalizedName>İş Takibi</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="301002">
+      <LocalizedName>Sessiz Gece</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="301003">
+      <LocalizedName>Eskrim</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="301004">
+      <LocalizedName>Senin Kalkanın</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="301005">
+      <LocalizedName>Savaş Hazırlığı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="301006">
+      <LocalizedName>Kılıç Girdabı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="301007">
+      <LocalizedName>Muhafız</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="301008">
+      <LocalizedName>Bastır</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="301009">
+      <LocalizedName>Savuştur</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="301010">
+      <LocalizedName>Misilleme</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="301011">
+      <LocalizedName>Kanun ve Düzen</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="302001">
+      <LocalizedName>Şiddetli Hücum</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="302002">
+      <LocalizedName>Bekle!</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="302003">
+      <LocalizedName>Kumar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="302004">
+      <LocalizedName>Cesur Karar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="302005">
+      <LocalizedName>Sakin Kal</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="302006">
+      <LocalizedName>Hızlı Adımlar Sanatı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="302007">
+      <LocalizedName>Dilimle</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="303001">
+      <LocalizedName>Onu Sayma!</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="303002">
+      <LocalizedName>Arbede</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="303003">
+      <LocalizedName>İşini Bitireceğim</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="303004">
+      <LocalizedName>Hafiften Başlayalım</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="303005">
+      <LocalizedName>Sarsıcı Darbe</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="303006">
+      <LocalizedName>Yıkıcı Darbe</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="303007">
+      <LocalizedName>Araya Gir</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="303008">
+      <LocalizedName>Ez</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="303009">
+      <LocalizedName>Rahatla</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100001">
+      <LocalizedName>Öğren</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="401001">
+      <LocalizedName>Terzilik</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="401002">
+      <LocalizedName>Ziyafet</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="401003">
+      <LocalizedName>Güzel İpek Olacak</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="401004">
+      <LocalizedName>Lezzetli Olacak mı?</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="401005">
+      <LocalizedName>Prescript'in Emrettiği Gibi</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="401006">
+      <LocalizedName>Tuhaf Saldırı</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="401007">
+      <LocalizedName>Büyüleyici Kumaş</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="402001">
+      <LocalizedName>Tam On İkiden</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402002">
+      <LocalizedName>Karşılık Ateşi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402003">
+      <LocalizedName>Gelişigüzel Atışlar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402004">
+      <LocalizedName>Yakın Dövüşten Nefret Ederim</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402005">
+      <LocalizedName>Bir Adım Daha Atma</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402006">
+      <LocalizedName>Atışı Yap</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402007">
+      <LocalizedName>Kafadan Vuruş</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402008">
+      <LocalizedName>Hedef Görüldü</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402009">
+      <LocalizedName>Hayata Son Nokta</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402010">
+      <LocalizedName>Gölgenin Ötesinde</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="403001">
+      <LocalizedName>Şafak Sökümü</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="403002">
+      <LocalizedName>Gün Doğumu Parıltısı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="403003">
+      <LocalizedName>Kelebek Kesişi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="403004">
+      <LocalizedName>Fırlat</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="403005">
+      <LocalizedName>Gün Batımı Kılıcı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="403006">
+      <LocalizedName>Talebi Hallet</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="403007">
+      <LocalizedName>Damgala</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="404001">
+      <LocalizedName>Gözlemle</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="404002">
+      <LocalizedName>Fırsat Yakalandı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="404003">
+      <LocalizedName>Bağlayan Kollar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="404004">
+      <LocalizedName>Ayak Bağı Oluyorsun</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="404005">
+      <LocalizedName>Cızzzz</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="404006">
+      <LocalizedName>Elektrik Şoku</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="404007">
+      <LocalizedName>Yapısal Analiz</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="404008">
+      <LocalizedName>Kaçınılmaz Bakış</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="405001">
+      <LocalizedName>Silik Anılar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405002">
+      <LocalizedName>Izdırap Gazabı</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="405003">
+      <LocalizedName>Keskin Hırpalama</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405004">
+      <LocalizedName>Ağır Hırpalama</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405005">
+      <LocalizedName>Sivri Hırpalama</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405006">
+      <LocalizedName>Keskin Toslama</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405007">
+      <LocalizedName>Ağır Toslama</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405008">
+      <LocalizedName>Sivri Toslama</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405009">
+      <LocalizedName>Kare Güzel Durur mu?</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405010">
+      <LocalizedName>Üçgen Kulağa Daha İyi Geliyor!</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405011">
+      <LocalizedName>Hadi Oynayalım!</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405012">
+      <LocalizedName>Love Town Herkesi Hoş Karşılar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405013">
+      <LocalizedName>Curcuna</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405014">
+      <LocalizedName>Sevgi Kırbacı</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="405015">
+      <LocalizedName>Silik Anılar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405016">
+      <LocalizedName>Izdırap Gazabı</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="406001">
+      <LocalizedName>Mürekkep Örtüsü</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406002">
+      <LocalizedName>Bilenmiş Kılıç</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406003">
+      <LocalizedName>Kümülüs Duvarı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406004">
+      <LocalizedName>Gök Yaran Kesik</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406005">
+      <LocalizedName>Savuran Kesik</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406006">
+      <LocalizedName>Sessiz Sis</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406007">
+      <LocalizedName>Backstreet'lerin Kuralları</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406008">
+      <LocalizedName>Temizlik</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406009">
+      <LocalizedName>Kara Bulut</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="407001">
+      <LocalizedName>Ağır Zirveler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="407002">
+      <LocalizedName>Unutulmaz Melodi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="407003">
+      <LocalizedName>Sıkı Prova</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="407004">
+      <LocalizedName>Müzik Tapınağı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="407005">
+      <LocalizedName>Coşkulu Performans</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="407006">
+      <LocalizedName>Tendon Akorları</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="407007">
+      <LocalizedName>Kızıl Notalar</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="408001">
+      <LocalizedName>Delip Geçme</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408002">
+      <LocalizedName>Kıvılcımlı Mızrak</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408003">
+      <LocalizedName>Çarpışma</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408004">
+      <LocalizedName>Mızrak Savuruşu</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408005">
+      <LocalizedName>Yüksek Hızlı Saplama</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="408006">
+      <LocalizedName>Pişmanlık</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="408007">
+      <LocalizedName>Alevli Darbe</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408008">
+      <LocalizedName>Kavurucu Kılıç</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408009">
+      <LocalizedName>Şiddetli Hücum</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408010">
+      <LocalizedName>Tüy Kalkan</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408011">
+      <LocalizedName>Kederli Alacakaranlık</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="408012">
+      <LocalizedName>Kavurucu Kılıç</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408013">
+      <LocalizedName>Tüy Kalkan</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="409001">
+      <LocalizedName>Bu Zincirin Tadına Bakmak İster misin?</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="409002">
+      <LocalizedName>Yumuşaksın</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="409003">
+      <LocalizedName>Önden Kaçınma</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="409004">
+      <LocalizedName>Kanat Saldırısı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="409005">
+      <LocalizedName>İşte Fırsatım</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="409006">
+      <LocalizedName>Kafa Kafaya</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="409007">
+      <LocalizedName>Şimdi Öl</LocalizedName>
+    </BattleCardDesc>
+
+
+    
+    <BattleCardDesc ID="410001">
+      <LocalizedName>Silah Onarımı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="410002">
+      <LocalizedName>Sapla ve Patlat</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="410003">
+      <LocalizedName>Bileme</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="410004">
+      <LocalizedName>Kusursuzlaştırma</LocalizedName>
+    </BattleCardDesc>
+    
+    
+    <BattleCardDesc ID="501001">
+      <LocalizedName>Ölüm Sınırı</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="501002">
+      <LocalizedName>Keskin Uç</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="501003">
+      <LocalizedName>Parıldayan Darbe</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="501004">
+      <LocalizedName>Uçan Kılıç</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="501005">
+      <LocalizedName>Bitmeyen Savaş</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="501006">
+      <LocalizedName>Umutsuz Mücadele</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="501007">
+      <LocalizedName>Krizi Aşmak İçin</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="502001">
+      <LocalizedName>Otomatik Hareket</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="502002">
+      <LocalizedName>Manken</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="502003">
+      <LocalizedName>Bastırılmış Et</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="502004">
+      <LocalizedName>Zorlayıcı Hareket</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="502005">
+      <LocalizedName>Gıcır Gıcır</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="502006">
+      <LocalizedName>Gıcırtı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="502007">
+      <LocalizedName>Kukla Barikatı</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="503001">
+      <LocalizedName>Keskin Tırnaklar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="503002">
+      <LocalizedName>Sirk Bıçakları</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="503003">
+      <LocalizedName>Jonglörlük</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="503004">
+      <LocalizedName>Joker</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="503005">
+      <LocalizedName>Aslan Pençeleri</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="503006">
+      <LocalizedName>Tek Teker Gösterisi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="503007">
+      <LocalizedName>Ağır Hücum</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="503008">
+      <LocalizedName>Gösteri Başlasın</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="503009">
+      <LocalizedName>Jonglörlük</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="503010">
+      <LocalizedName>Joker</LocalizedName>
+    </BattleCardDesc>
+
+    
+
+    <BattleCardDesc ID="1100003">
+      <LocalizedName>Kibrit Işığı</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="504001">
+      <LocalizedName>333… 1973</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="504002">
+      <LocalizedName>Çöp İmhası</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="504003">
+      <LocalizedName>Backstreet'leri Süpür</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="504004">
+      <LocalizedName>Aile İçin</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="504005">
+      <LocalizedName>Yakıt Çıkar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="504006">
+      <LocalizedName>Backstreet'lerde Gece</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="505001">
+      <LocalizedName>Prescript'in Gösterdiği Yere</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="505002">
+      <LocalizedName>Prescript'i Üstlen</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="505003">
+      <LocalizedName>İnfaz Et</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="505004">
+      <LocalizedName>Prescript'in İradesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="505005">
+      <LocalizedName>İnanç</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="505006">
+      <LocalizedName>Avı Sez</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="505007">
+      <LocalizedName>Müridin Kılıcı</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="511001">
+      <LocalizedName>Çatışma</LocalizedName> 
+    </BattleCardDesc>
+    <BattleCardDesc ID="511002">
+      <LocalizedName>Ripost</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="511003">
+      <LocalizedName>Flèche</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="511004">
+      <LocalizedName>Moulinet</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="511005">
+      <LocalizedName>En Garde</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="512001">
+      <LocalizedName>Kılıç Çekişi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="512002">
+      <LocalizedName>Akupunktur</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="512003">
+      <LocalizedName>Etimi Feda Ederim</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="512004">
+      <LocalizedName>Alaşağı Et</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="512005">
+      <LocalizedName>Katlet</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="512006">
+      <LocalizedName>Kemiklerini Almak İçin</LocalizedName> 
+    </BattleCardDesc>
+    
+    <BattleCardDesc ID="513002">
+      <LocalizedName>Parçala</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="513003">
+      <LocalizedName>İterek Saplama</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="513004">
+      <LocalizedName>Kritik Bir An</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="513005">
+      <LocalizedName>İç Organları Dök</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="910001">
+      <LocalizedName>Dördüncü Kibrit Alevi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910002">
+      <LocalizedName>Unutulmuş</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910003">
+      <LocalizedName>Kanat Çırpışı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910004">
+      <LocalizedName>Eşek Arısı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910005">
+      <LocalizedName>Yeşil Sap</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="506001">
+      <LocalizedName>Uzayı Yırt</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="506002">
+      <LocalizedName>Boyutsal Yarık</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="506003">
+      <LocalizedName>Dalgalanma</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="506004">
+      <LocalizedName>Aşırı Charge</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="506005">
+      <LocalizedName>Geri Sar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="506006">
+      <LocalizedName>Sıçrama</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="506007">
+      <LocalizedName>Enerji Döngüsü</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="507001">
+      <LocalizedName>Derin Nefes</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="507002">
+      <LocalizedName>Et Filetosu</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="507003">
+      <LocalizedName>Smoke Solu</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="507004">
+      <LocalizedName>Duman İzi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="507005">
+      <LocalizedName>Gizli Bıçak</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="507006">
+      <LocalizedName>Tüten Pipo</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="507007">
+      <LocalizedName>Duyu Kaybı</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="1100002">
+      <LocalizedName>Öğren</LocalizedName>
+      <Ability>[Clash Başlangıcı] Tüm zarları rakibin Page'indeki zarlarla değiştir</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100004">
+      <LocalizedName>Kibrit Işığı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100005">
+      <LocalizedName>Talep</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="910011">
+      <LocalizedName>Pişmanlık</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910012">
+      <LocalizedName>Öğütücü Mk. 5-2</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910013">
+      <LocalizedName>Armoni</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910014">
+      <LocalizedName>Vakur Ağıt</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910015">
+      <LocalizedName>Sihirli Mermi</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="508010">
+      <LocalizedName>Alevli Darbe</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508011">
+      <LocalizedName>Şiddetli Hücum</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="508001">
+      <LocalizedName>Tesellisiz Keder</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508002">
+      <LocalizedName>Keder Yarası</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508003">
+      <LocalizedName>Çarpık Yanılsama</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508004">
+      <LocalizedName>Mazideki Yanılsama</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508005">
+      <LocalizedName>Dizginle</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508006">
+      <LocalizedName>Mırıltı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508007">
+      <LocalizedName>Kanat Darbesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508008">
+      <LocalizedName>Kurban Et</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="601001">
+      <LocalizedName>Duygusal Çalkantı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601002">
+      <LocalizedName>İçsel Tutku</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601003">
+      <LocalizedName>Kılıcın Akışı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601004">
+      <LocalizedName>Sağlam Savunma</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601005">
+      <LocalizedName>Çevik Kılıç</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="601006">
+      <LocalizedName>Üstüne Çullan</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601007">
+      <LocalizedName>Cepheden Saldırı</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="601008">
+      <LocalizedName>Toplanan Fırtına</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601009">
+      <LocalizedName>Tiěshānkào</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="601010">
+      <LocalizedName>Fırtına Tekmesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601011">
+      <LocalizedName>Yüksek Tekme</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601012">
+      <LocalizedName>Demir Duvar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601013">
+      <LocalizedName>Topyekûn Savaş</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601014">
+      <LocalizedName>Azgın Fırtına: Zarar</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="910016">
+      <LocalizedName>Bugünkü İfade</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910017">
+      <LocalizedName>Kanlı Arzu</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910018">
+      <LocalizedName>Kızıl Gözler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910019">
+      <LocalizedName>Laetitia</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910020">
+      <LocalizedName>Kara Kuğu</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="910117">
+      <LocalizedName>Küçük Hediye</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="602001">
+      <LocalizedName>Yeniden Doldur</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602002">
+      <LocalizedName>Süngü Muharebesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602003">
+      <LocalizedName>Baskı Atışı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602004">
+      <LocalizedName>Şok Mermisi</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="602005">
+      <LocalizedName>Ani Ateş</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602006">
+      <LocalizedName>Odaklanmış Ateş</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602007">
+      <LocalizedName>Demir Siper</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="602008">
+      <LocalizedName>Çelik Muşta</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602009">
+      <LocalizedName>Anında Yargı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602010">
+      <LocalizedName>Disiplin</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="602011">
+      <LocalizedName>Le Regole</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602012">
+      <LocalizedName>Asalet ve Saygı</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="602020">
+      <LocalizedName>Zırh Delici Mühimmat</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="602021">
+      <LocalizedName>Buz Mühimmatı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602022">
+      <LocalizedName>Alev Mühimmatı</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="603001">
+      <LocalizedName>Enerji Işını</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="603002">
+      <LocalizedName>Darbeyi Em</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="603003">
+      <LocalizedName>Altın Fırsat!</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="603004">
+      <LocalizedName>Yıkıcı Darbe</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="603005">
+      <LocalizedName>Hazırlan!</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="603006">
+      <LocalizedName>Enerji Kalkanı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="603007">
+      <LocalizedName>Enerji Dönüşümü</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="603008">
+      <LocalizedName>Tekinsiz Darbe</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="604001">
+      <LocalizedName>Buhar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="604002">
+      <LocalizedName>Savunma Emri</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="604003">
+      <LocalizedName>Otonom Hücum</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="604004">
+      <LocalizedName>Saldırı Emri</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="604005">
+      <LocalizedName>Çarkların Rehberliği</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="604021">
+      <LocalizedName>Mavi İzler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="604022">
+      <LocalizedName>Preludio</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="604023">
+      <LocalizedName>Savuştur</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="604024">
+      <LocalizedName>Keşif</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="604025">
+      <LocalizedName>Fırtınalı Danza</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="910021">
+      <LocalizedName>Bir Yerlerden Parçalar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910022">
+      <LocalizedName>Bizim Galaksimiz</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910023">
+      <LocalizedName>Haz</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910024">
+      <LocalizedName>Soluk Aroma</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910025">
+      <LocalizedName>Da Capo</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="1100006">
+      <LocalizedName>Hiç Bitmeyen Gösteri</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="605001">
+      <LocalizedName>Yok Ediş</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605002">
+      <LocalizedName>Cezalandırma</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605003">
+      <LocalizedName>Baş Kesme</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605004">
+      <LocalizedName>Kasvetli Vekalet</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605005">
+      <LocalizedName>Ortadan Kaldır</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605006">
+      <LocalizedName>Bağlayıcı Zincirler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605007">
+      <LocalizedName>Çoklu Kesik</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605008">
+      <LocalizedName>Kilit Aç-Ⅰ</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605009">
+      <LocalizedName>Kilit Aç-Ⅱ</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605010">
+      <LocalizedName>Kilit Aç-Ⅲ</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="605021">
+      <LocalizedName>Ağır İz</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605022">
+      <LocalizedName>Hızlı İz</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="1100007">
+      <LocalizedName>Beyhude Nefret</LocalizedName>
+      <Ability>[On Use] Bu Page'i tüket ve 1 Light yenile</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100008">
+      <LocalizedName>Umutsuz Keder</LocalizedName>
+      <Ability>[On Use] Bu Page'i tüket ve 1 Light yenile</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100009">
+      <LocalizedName>Sonuçsuz Açgözlülük</LocalizedName>
+      <Ability>[On Use] Bu Page'i tüket ve 1 Light yenile</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100010">
+      <LocalizedName>Anlamsız Öfke</LocalizedName>
+      <Ability>[On Use] Bu Page'i tüket ve 1 Light yenile</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100011">
+      <LocalizedName>Her Şey Hiçliğe Döner</LocalizedName>
+      <Ability>[Combat Start] Eldeki tüm Page'leri tüket. Bundan sonraki her Sahne, bu şekilde tüketilen Page sayısı kadar Strength ve Endurance kazan.</Ability>
+    </BattleCardDesc>
+
+
+    <BattleCardDesc ID="606001">
+      <LocalizedName>Kuduran Fırtına: Sevgi</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="606002">
+      <LocalizedName>Alevli Ejderha Yumruğu</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="606003">
+      <LocalizedName>Hararetli Duygular</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="606004">
+      <LocalizedName>Ateşli Vals</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="606005">
+      <LocalizedName>Şiddetli Alev</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="606006">
+      <LocalizedName>Tek Nokta Saplaması</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="606007">
+      <LocalizedName>Yakıcı Parıltı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="606008">
+      <LocalizedName>İçsel Tutku</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="910026">
+      <LocalizedName>Sevgi ve Nefret Adına</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910027">
+      <LocalizedName>Gözyaşlarıyla Bilenmiş Kılıç</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910028">
+      <LocalizedName>Altına Hücum</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910029">
+      <LocalizedName>Kör Öfke</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910030">
+      <LocalizedName>Nihil</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="1100012 ">
+      <LocalizedName>Sessizlik</LocalizedName>
+      <Ability>[On Play] Maks. Can'ın %15'i kadar hasar al; diğer tüm karakterler 5 Hız kaybeder</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100013">
+      <LocalizedName>Güçlendir</LocalizedName>
+      <Ability>[On Play] Maks. Can'ın %10'u kadar hasar al; 5 Hız kazan</Ability>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="607001">
+      <LocalizedName>Muazzam Yarma: Yatay</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607002">
+      <LocalizedName>Muazzam Yarma: Dikey</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607003">
+      <LocalizedName>Dikine Kesik</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607004">
+      <LocalizedName>Mızrak</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607005">
+      <LocalizedName>Yatay Kesik</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607006">
+      <LocalizedName>Ruhu Odakla</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607007">
+      <LocalizedName>Akın</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607008">
+      <LocalizedName>E.G.O Tezahürü</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607021">
+      <LocalizedName>Büyük Yarma: Yatay</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607022">
+      <LocalizedName>Büyük Yarma: Dikey</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="607201">
+      <LocalizedName>Aşınmış Kilit</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607202">
+      <LocalizedName>Aşınmış Peri</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607203">
+      <LocalizedName>Aşınmış Şok Dalgası</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607204">
+      <LocalizedName>Aşınmış Sütun</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607205">
+      <LocalizedName>Aşınmış Zincir</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="608001">
+      <LocalizedName>Vahşi Bıçaklar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608002">
+      <LocalizedName>Zihin Parçalama</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608003">
+      <LocalizedName>Zemin Çökertme</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608004">
+      <LocalizedName>İmha</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608005">
+      <LocalizedName>Zihin Kırbacı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608006">
+      <LocalizedName>Rhino Toslaması</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608007">
+      <LocalizedName>Yoğun Ateş</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608008">
+      <LocalizedName>Nokta Atışı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608009">
+      <LocalizedName>Savaş Emri</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608010">
+      <LocalizedName>Enerji Darbesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608011">
+      <LocalizedName>Ağır Darbe</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608012">
+      <LocalizedName>Seri Kesikler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608013">
+      <LocalizedName>Hızlı Bastırma</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608014">
+      <LocalizedName>Çimleri Sıyır</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608015">
+      <LocalizedName>Odaklanma</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608016">
+      <LocalizedName>Klon</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608017">
+      <LocalizedName>Vahşi Mod</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="910031">
+      <LocalizedName>Kızıl Yara</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910032">
+      <LocalizedName>Kobalt Yara</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910033">
+      <LocalizedName>Gülümseme</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910034">
+      <LocalizedName>Dipsia</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910035">
+      <LocalizedName>Taklit</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="920001">
+      <LocalizedName>Senkron Bozulması</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920002">
+      <LocalizedName>Mermi Seli</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920003">
+      <LocalizedName>Sihirli Mermi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920004">
+      <LocalizedName>Sessiz Mermi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920005">
+      <LocalizedName>Kaçınılmaz Mermi</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="920101">
+      <LocalizedName>Senkron Bozulması</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920102">
+      <LocalizedName>Tereddütsüz Vur</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920103">
+      <LocalizedName>Mermi Sağanağı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920104">
+      <LocalizedName>Canavar Avı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920105">
+      <LocalizedName>Oyuk Uçlu Mermi</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="609001">
+      <LocalizedName>Yılan Kılıç Tekniği</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="609002">
+      <LocalizedName>Mor Bıçak</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609003">
+      <LocalizedName>Yılan Kesisi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609004">
+      <LocalizedName>Yılanın Avı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609005">
+      <LocalizedName>Yırtılma</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="609006">
+      <LocalizedName>Zehirli Dişler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609007">
+      <LocalizedName>Yere Ser</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609008">
+      <LocalizedName>Büyük Yılanın Darbesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609009">
+      <LocalizedName>Düello</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609010">
+      <LocalizedName>Yılan Bariyeri</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609011">
+      <LocalizedName>Savuşturma</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609012">
+      <LocalizedName>Zayıf Nokta Tespiti</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609013">
+      <LocalizedName>Serap Fırtınası</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="609020">
+      <LocalizedName>Slash Duruşu</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609021">
+      <LocalizedName>Pierce Duruşu</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609022">
+      <LocalizedName>Blunt Duruşu</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609023">
+      <LocalizedName>Savunma Duruşu</LocalizedName>
+    </BattleCardDesc>
+
+
+    
+    <BattleCardDesc ID="910036">
+      <LocalizedName>Hasat</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910037">
+      <LocalizedName>Odunculuk</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910038">
+      <LocalizedName>Eve Dönüş İçgüdüsü</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910039">
+      <LocalizedName>Solmuş Anılar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910040">
+      <LocalizedName>Sahte Taht</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="1100014">
+      <LocalizedName>Unutuluş</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100015">
+      <LocalizedName>Zümrüt</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100016">
+      <LocalizedName>Sihir Numarası</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="610001">
+      <LocalizedName>Pú Láo</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="610002">
+      <LocalizedName>Bì Àn</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="610003">
+      <LocalizedName>Jiāo Tú</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="610004">
+      <LocalizedName>Bì Xì</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="610005">
+      <LocalizedName>Yá Zì</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="610006">
+      <LocalizedName>Jīn Ní</LocalizedName>
+      
+      
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="610008">
+      <LocalizedName>Chī Wěn</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="610009">
+      <LocalizedName>Tāo Tiè</LocalizedName>
+      
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="610010">
+      <LocalizedName>Alevli Ejderha Kesişi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="610011">
+      <LocalizedName>Koordineli Saldırı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="610012">
+      <LocalizedName>Ters Pul</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="610013">
+      <LocalizedName>Ters Pul</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="610021">
+      <LocalizedName>Yá Zì</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="610022">
+      <LocalizedName>Tāo Tiè</LocalizedName>
+      
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="910041">
+      <LocalizedName>Lamba</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="910042">
+      <LocalizedName>Justitia</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="910043">
+      <LocalizedName>Gaga</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="910044">
+      <LocalizedName>Alacakaranlık</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="910045">
+      <LocalizedName>Kıyamet</LocalizedName>
+      
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="1100017">
+      <LocalizedName>Küçük Gaga</LocalizedName>
+    </BattleCardDesc>
+  
+    
+    <BattleCardDesc ID="611001">
+      <LocalizedName>Çarpık Kılıç</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611002">
+      <LocalizedName>Uğursuz Damga</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611003">
+      <LocalizedName>Kilit</LocalizedName>
+    </BattleCardDesc>
+    
+    <BattleCardDesc ID="611004">
+      <LocalizedName>Uğursuz Güç</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611005">
+      <LocalizedName>İrade Kılıcı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611006">
+      <LocalizedName>Kör İnanç</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611007">
+      <LocalizedName>City'nin İradesi</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="611008">
+      <LocalizedName>Çarpık Kılıç</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="611021">
+      <LocalizedName>Dev Yumruk</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611022">
+      <LocalizedName>Sıkıştır</LocalizedName> 
+    </BattleCardDesc>
+    <BattleCardDesc ID="611023">
+      <LocalizedName>Yumruk Yağmuru</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611024">
+      <LocalizedName>Nöbet</LocalizedName> 
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="611031">
+      <LocalizedName>Saldır</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611032">
+      <LocalizedName>Koru</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611033">
+      <LocalizedName>Nöbet</LocalizedName> 
+    </BattleCardDesc>
+    <BattleCardDesc ID="611034">
+      <LocalizedName>Onar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611035">
+      <LocalizedName>Dayan</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611036">
+      <LocalizedName>Tümünü Onar</LocalizedName>
+    </BattleCardDesc>
+  
+    
+    <BattleCardDesc ID="611041">
+      <LocalizedName>Prescript-Ⅰ</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611042">
+      <LocalizedName>Prescript-Ⅱ</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611043">
+      <LocalizedName>Prescript-Ⅲ</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611044">
+      <LocalizedName>Prescript-Ⅳ</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="1100018">
+      <LocalizedName>Şehit</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100019">
+      <LocalizedName>Vaftiz</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100020">
+      <LocalizedName>İçten Vaftiz</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="910046">
+      <LocalizedName>Cennet</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910047">
+      <LocalizedName>Ölü Sessizlik</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910048">
+      <LocalizedName>Bir Yıldızın Sesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910049">
+      <LocalizedName>Tövbe</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910050">
+      <LocalizedName>Kayıp Cennet</LocalizedName>
+    </BattleCardDesc>
+    
+  
+    <BattleCardDesc ID="920201">
+      <LocalizedName>Korkmayasın</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920202">
+      <LocalizedName>Kutsama</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920203">
+      <LocalizedName>Senin Kurtarıcın Benim</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920204">
+      <LocalizedName>Gücüme Tanık Ol</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920205">
+      <LocalizedName>Vaftiz</LocalizedName>
+    </BattleCardDesc>
+    
+  
+    <BattleCardDesc ID="920301">
+      <LocalizedName>Sen O'nun Oğlusun</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920302">
+      <LocalizedName>Sen Kralsın</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920303">
+      <LocalizedName>Ateşe Hükmetmemizi İster misin?</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="920401">
+      <LocalizedName>Seni İzleyeceğim</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920402">
+      <LocalizedName>Senin İraden Yerine Gelsin</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920403">
+      <LocalizedName>Seni Koruyacağım</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="920501">
+      <LocalizedName>Kandilimi Sen Yakacaksın</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920502">
+      <LocalizedName>Sözlerin Bana Ulaşır</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920503">
+      <LocalizedName>Bize Huzur Ver</LocalizedName>
+    </BattleCardDesc>
+    
+    <BattleCardDesc ID="920601">
+      <LocalizedName>Çünkü O Kutsaldır</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920602">
+      <LocalizedName>Rab'bin İradesi Yerine Gelsin</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920603">
+      <LocalizedName>Sana Adanacağım</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920604">
+      <LocalizedName>Işığın Bana Yol Göstersin</LocalizedName>
+    </BattleCardDesc>
+
+
+    <BattleCardDesc ID="701001">
+      <LocalizedName>Gerçek Trigram Dizilimi</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="701002">
+      <LocalizedName>Impugnatio Ultima</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="701003">
+      <LocalizedName>İki Ucu Keskin Karşılaşma</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="701004">
+      <LocalizedName>Kehanet Darbesi</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="701005">
+      <LocalizedName>Öngörü Tekmesi</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="701006">
+      <LocalizedName>Göksel Mızrak</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="701007">
+      <LocalizedName>İlahi Hız</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="701008">
+      <LocalizedName>Sarsılmaz Darbe</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="701009">
+      <LocalizedName>Ardıl Görüntü</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="701010">
+      <LocalizedName>Yüzleşme</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="701011">
+      <LocalizedName>İleri Marş</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="701012">
+      <LocalizedName>Toparlan</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="701021">
+      <LocalizedName>Dört Trigramın Geon'u</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="701022">
+      <LocalizedName>Dört Trigramın Gon'u</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="701023">
+      <LocalizedName>Dört Trigramın Gam'ı</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="701024">
+      <LocalizedName>Dört Trigramın Ri'si</LocalizedName>
+      
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="702001">
+      <LocalizedName>Allas Workshop</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702002">
+      <LocalizedName>Wheels Industry</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702003">
+      <LocalizedName>Zelkova Workshop</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702004">
+      <LocalizedName>Old Boys Workshop</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702005">
+      <LocalizedName>Mook Workshop</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702006">
+      <LocalizedName>Ranga Workshop</LocalizedName>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="702007">
+      <LocalizedName>Crystal Atelier</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702008">
+      <LocalizedName>Atelier Logic</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="702009">
+      <LocalizedName>Durandal</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702010">
+      <LocalizedName>Furioso</LocalizedName>
+    </BattleCardDesc>
+
+
+    <BattleCardDesc ID="704001">
+      <LocalizedName>Mavinin İzleri</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704002">
+      <LocalizedName>Kıyım</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704003">
+      <LocalizedName>Durmaksızın Dönen Dişli</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704004">
+      <LocalizedName>Şüpheli Sözleşme</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704005">
+      <LocalizedName>Biraz Eğlenelim~</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704006">
+      <LocalizedName>Ghghgh</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704007">
+      <LocalizedName>Kan Yayılımı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704008">
+      <LocalizedName>Yeniden Alevlenen Darbe</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704009">
+      <LocalizedName>Ezici Darbe</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704010">
+      <LocalizedName>Koro</LocalizedName>
+    </BattleCardDesc>
+    
+    
+    <BattleCardDesc ID="704011">
+      <LocalizedName>Allegro</LocalizedName> 
+    </BattleCardDesc>
+    <BattleCardDesc ID="704012">
+      <LocalizedName>Largo</LocalizedName> 
+    </BattleCardDesc>
+    <BattleCardDesc ID="704013">
+      <LocalizedName>Yankılanan Tırpan</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704014">
+      <LocalizedName>Fırtınalı Danza</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="704015">
+      <LocalizedName>Kızıl Pençeler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704016">
+      <LocalizedName>Aşırı Hız</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704017">
+      <LocalizedName>Gözdağı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704018">
+      <LocalizedName>Horoz Ötüşü</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="704101">
+      <LocalizedName>Kukla İpleri</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="704102">
+      <LocalizedName>İmzasız Sözleşme: Özgürlük</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704103">
+      <LocalizedName>İmzasız Sözleşme: Güçlendirme</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704104">
+      <LocalizedName>İmzasız Sözleşme: Çeviklik</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704105">
+      <LocalizedName>İmzasız Sözleşme: Kudret</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704106">
+      <LocalizedName>İmzasız Sözleşme: Light</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="702101">
+      <LocalizedName>Savuruş</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702102">
+      <LocalizedName>Et Isırığı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702103">
+      <LocalizedName>Kuyruk Darbesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702104">
+      <LocalizedName>Kaynaşmış Tendonlar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702105">
+      <LocalizedName>Dikenli Uzantılar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702106">
+      <LocalizedName>Smoke Püskürtme</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702107">
+      <LocalizedName>Delice Savurma</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702108">
+      <LocalizedName>Kemirme</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702109">
+      <LocalizedName>Saplanan Dokunaçlar</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="707101">
+      <LocalizedName>Çarpıtılmış Cesaret</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707102">
+      <LocalizedName>Alevli Darbe</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707103">
+      <LocalizedName>Kısıtlama</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707104">
+      <LocalizedName>Keder Yarası</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707105">
+      <LocalizedName>Kavurucu Çaresizlik</LocalizedName>
+    </BattleCardDesc>
+
+          
+    <BattleCardDesc ID="705201">
+      <LocalizedName>Karanlık Bağ</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705202">
+      <LocalizedName>Dengesiz Bağ</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705203">
+      <LocalizedName>Kombo: Zelkova Workshop</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705204">
+      <LocalizedName>Kombo: Allas Workshop</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705205">
+      <LocalizedName>Kombo: Atelier Logic</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705206">
+      <LocalizedName>Teyakkuz Duruşu</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705207">
+      <LocalizedName>Çılgınlık</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705208">
+      <LocalizedName>Hiddet</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705209">
+      <LocalizedName>Siyahlar İçinde Vals</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705211">
+      <LocalizedName>Kül Rengi Bağ</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705212">
+      <LocalizedName>Kararsız Bağ</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705213">
+      <LocalizedName>Zelkova Atölyesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705214">
+      <LocalizedName>Allas Atölyesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705215">
+      <LocalizedName>Atelier Logic</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705216">
+      <LocalizedName>Wheels Industry</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705217">
+      <LocalizedName>Beyazlar İçinde Vals</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705218">
+      <LocalizedName>Tetikte Duruş</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="702301">
+      <LocalizedName>Anı - Yun’s Office</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702302">
+      <LocalizedName>Anı - Dawn Office</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702303">
+      <LocalizedName>Anı - Zwei Association</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702304">
+      <LocalizedName>Anı - Love Town</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702305">
+      <LocalizedName>Anı - Liu Association</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702306">
+      <LocalizedName>Anı - Shi Association</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702307">
+      <LocalizedName>Anı - Hana Association</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702308">
+      <LocalizedName>Anı - The Purple Tear</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702309">
+      <LocalizedName>Anı - The Blue Reverberation</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702310">
+      <LocalizedName>Öfke</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702315">
+      <LocalizedName>Çatışma</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702311">
+      <LocalizedName>Keder</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702313">
+      <LocalizedName>Furioso</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702314">
+      <LocalizedName>Çığlık</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702320">
+      <LocalizedName>İrade</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702321">
+      <LocalizedName>Öğren</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702316">
+      <LocalizedName>Istırap</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702312">
+      <LocalizedName>Hiçlik</LocalizedName>
+    </BattleCardDesc>
+
+
+    <BattleCardDesc ID="707501">
+      <LocalizedName>Gösteriye Başlayalım mı~?</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707502">
+      <LocalizedName>En Yeni Üyemizi Takdim Ediyoruz!</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707503">
+      <LocalizedName>Bam~! Güm!!</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707504">
+      <LocalizedName>Sürprize Hazır mısın!?♥</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707505">
+      <LocalizedName>Al Bakalım, Yakala~!♣</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707506">
+      <LocalizedName>Bunlarla Takla Atalım mı?♦</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707507">
+      <LocalizedName>Sana İhtiyacımız Var, Biliyorsun~?!</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707508">
+      <LocalizedName>Direnme~!</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707509">
+      <LocalizedName>ZİRVE!!!</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707510">
+      <LocalizedName>FANFAR!!!</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="707701">
+      <LocalizedName>Gerilen İpler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707702">
+      <LocalizedName>Kontrol Eden İpler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707703">
+      <LocalizedName>Birleştiren İpler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707704">
+      <LocalizedName>Hiç Şansın Yok</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707705">
+      <LocalizedName>İğne İşi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707706">
+      <LocalizedName>Geri Dikiş</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707707">
+      <LocalizedName>Sakatla</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707708">
+      <LocalizedName>Kuklacılık</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707709">
+      <LocalizedName>Kuklacılık</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707710">
+      <LocalizedName>Yönlendirilen Et</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707711">
+      <LocalizedName>Yönlendirilen Et</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707712">
+      <LocalizedName>Kızıl İpler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707713">
+      <LocalizedName>Kızıl İpler</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="707604">
+      <LocalizedName>Gözdağı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707611">
+      <LocalizedName>Kurdun Hücumu</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707601">
+      <LocalizedName>Yumruk Dövüşü</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707602">
+      <LocalizedName>Tekmeler ve Ezmeler</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707603">
+      <LocalizedName>Aşırı Hız</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707612">
+      <LocalizedName>Ağır Dayak</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707613">
+      <LocalizedName>Zifiri Karanlık Ezici</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="706001">
+      <LocalizedName>İz</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706002">
+      <LocalizedName>Kökünü Kazıma</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706003">
+      <LocalizedName>Serum R</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706004">
+      <LocalizedName>Serum W</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706005">
+      <LocalizedName>Üçlü Serum Kokteyli</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706006">
+      <LocalizedName>Serum K</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="706011">
+      <LocalizedName>İnce Çizgi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706012">
+      <LocalizedName>Çizgi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706013">
+      <LocalizedName>Kalın Çizgi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706014">
+      <LocalizedName>Şok Dalgası</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706015">
+      <LocalizedName>Kuş Kafesi</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="706201">
+      <LocalizedName>Kilit</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706202">
+      <LocalizedName>Peri</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706203">
+      <LocalizedName>Şok Dalgası</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706204">
+      <LocalizedName>Sütun</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706205">
+      <LocalizedName>Zincir</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="910006">
+      <LocalizedName>Bilek Kesici</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910007">
+      <LocalizedName>Tutku</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910008">
+      <LocalizedName>Kukla</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910009">
+      <LocalizedName>Buz Kıymığı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910010">
+      <LocalizedName>Pişmanlık</LocalizedName>
+    </BattleCardDesc>
+
+    
+    
+    <BattleCardDesc ID="612001">
+      <LocalizedName>Boşluk Saldırısı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="612002">
+      <LocalizedName>Hançer Baskısı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="612003">
+      <LocalizedName>Aldatmaca</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="612004">
+      <LocalizedName>Fırsatı Kap</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="612005">
+      <LocalizedName>Zayıflığı Yokla</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="612006">
+      <LocalizedName>Stiletto</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="411101">
+      <LocalizedName>Gece Alçak, Gündüz Yüksek</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="411102">
+      <LocalizedName>Aktarım</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="411103">
+      <LocalizedName>Masayı Devir</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="411104">
+      <LocalizedName>Elleri Karıştır</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="411105">
+      <LocalizedName>Sakura</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="613001">
+      <LocalizedName>Harpe</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="613002">
+      <LocalizedName>Kum Yarma</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="613003">
+      <LocalizedName>Kum Darbesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="613004">
+      <LocalizedName>Furūsiyya</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="613005">
+      <LocalizedName>Jamadhar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="613006">
+      <LocalizedName>The Udjat</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="614001">
+      <LocalizedName>Değiş Tokuş</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="614002">
+      <LocalizedName>Sigorta Kapsamı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="614003">
+      <LocalizedName>Eşdeğer Takas</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="614004">
+      <LocalizedName>Çok Taraflı Tazminat</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="614005">
+      <LocalizedName>Son Darbe</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="614006">
+      <LocalizedName>Hayat Sigortası</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="615001">
+      <LocalizedName>Deneme Sürüşü</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="615002">
+      <LocalizedName>Smoke Darbesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="615003">
+      <LocalizedName>Smoke Ezmesi</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="615004">
+      <LocalizedName>Smoke Dürtüşü</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="615005">
+      <LocalizedName>Saha Modifikasyonları</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="615006">
+      <LocalizedName>Smoke Üfle</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="616001">
+      <LocalizedName>Saplanan Diken</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="616002">
+      <LocalizedName>Enine Yar</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="616003">
+      <LocalizedName>Kusursuz Darbe</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="616004">
+      <LocalizedName>Geri Savur</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="616005">
+      <LocalizedName>Büyük Savuruş</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="616006">
+      <LocalizedName>Hazır Pozisyon</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="616007">
+      <LocalizedName>Nokta Atışı Yarma</LocalizedName>
+    </BattleCardDesc>
+
+
+
+    <BattleCardDesc ID="1100023">
+      <LocalizedName>Sıvı Cesaret</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100024">
+      <LocalizedName>İpek Talaş Çuvalı</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100025">
+      <LocalizedName>Kurşundan Kalp</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100026">
+      <LocalizedName>Ulaşılamayan Yuva</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100027">
+      <LocalizedName>Dönüşüm</LocalizedName>
+    </BattleCardDesc>
+
+
+  </cardDescList>
+</BattleCardDescRoot>

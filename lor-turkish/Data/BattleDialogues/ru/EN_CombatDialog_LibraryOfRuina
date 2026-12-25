@@ -1,0 +1,406 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>LibraryOfRuina</GroupName>
+  <Character ID="Roland">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Ağırdan alalım bakalım~ İşleri fazla karmaşıklaştırmamak en iyisi.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Eh, işler şimdilik tıkırında görünüyor.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Tamam, tamam. Sakin ol ve kafanı seriiiiin tut.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Vay canına, bunun beni bu kadar germeye hiç hakkı yok…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Korkunun ebedi çukurlarında titreyin. …Khh, havalı bir laf edesim geldi.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">Her birimizin kendi konumunda yerine getirmesi gereken görevleri var.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_6">Yavaş yavaş başlayalım, gerilmenin bir anlamı yok.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_7">Kendi sorumluluklarımızı yerine getirmek için ben de elimden geleni yapacağım, sen de.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_8">Pekâlâ, halledelim şu işi!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_9">Saldırılarından kolayca sıyrılabilirim gibi görünüyor, hı?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Aah, bu kadar sert dövüştükten sonra bütün kaslarım kasıldı! Omuzlarım ağrıyor…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Görünüşe göre işimiz bitti, o halde dönüp biraz dinlenelim.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Oh… Çok yakındı… Üstesinden gelemeseydik gerçekten ayıp olurdu.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Keşke bizim Kütüphane Müdiresi Hanım da bunca emeğimi görse~ …Bunu gerçekten duymadı, değil mi?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Eh, bu basitti… Benim için hiç sorun değil!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Köşeye… mi sıkıştım…? …Bu tam anlamıyla utanç verici.</BattleDialog>
+      <BattleDialog ID="DEATH_1">Hop, bu beni hazırlıksız yakaladı… Çok ezikçeydi be, çok ezikçe…</BattleDialog>
+      <BattleDialog ID="DEATH_2">Doğru düzgün bir şey yapamadan ölmek çok berbat olurdu…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Yapacak bir şey yok. O başka, bu başka.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">City hayatı insanı bu tür şeylere karşı hissizleştiriyor.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Panik yapmayın millet. Buna alışmamız gerek.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Eh, kendi canına başkalarının sahip çıkmasını bekleyemezsin.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Zavallı adam. Var gücünle savaştın.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_1">Durum ne kadar gergin olursa olsun galeyana gelmemek gerek.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Sabırsızlanmasam ve işimi sağlama alsam iyi olur.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Oh, şu herif az kalsın gidişatı tersine çevirip beni alt ediyordu. Kalbim hâlâ küt küt atıyor.</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT" />
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Hop, dostum, “kalbin yansın ama kafan serin kalsın” ilkesini hatırlıyor musun? Bak, arkadaşın da ben de sadece işimizi yapıyorduk.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Arkadaşın için üzgünüm dostum. Ama o da sadece işini yapıyordu, bilirsin… Bir Fixer olarak anlayışla karşılayacağına eminim, değil mi?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Malkuth">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Tanıştığıma memnun oldum, adil bir dövüş olmasını umuyorum!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Şans benden yana olacak, bundan eminim. Başaracağıma söz veriyorum!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Fazla gerilmeyin, sadece pratik yaptığımız gibi uygulayın. Eminim bu şekilde kazanabiliriz!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Artık tamamen hazırım! Bu beni artık korkutmuyor.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Bu iş konusunda kendime güveniyorum. Pekâlâ, geliyorum!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">Başarabileceğimize dair içimde iyi bir his var!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_6">Bunun üstesinden kesinlikle gelebileceğimize inanıyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_7">Herkes bana güvensin ve beni takip etsin!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_8">Bunu böyle savursam ve… Hop-hop-hop, vah…! …Oh… Az kalsın takılıp düşüyordum…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_9">Dikkatimizi kaybetmeden girişelim, ne dersiniz?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Kazandık, gerçekten kazandık! Başardım. Bu, herkese faydalı olabildiğim anlamına geliyor, değil mi?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Elimden gelenin en iyisini yapacağım!</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Çok da mutlu olduğumu söyleyemem ama… Önemli olan zafer!</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">İyi iş çıkardınız millet! İşi güzelce tamamladık.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Hadi Book'ları toplayıp geri dönelim!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bu kadarını yapabileceğimi sanmıştım ama görünüşe göre hâlâ katetmem gereken çok yol var.</BattleDialog>
+      <BattleDialog ID="DEATH_1">Belki de fazla heyecana kapıldım…?</BattleDialog>
+      <BattleDialog ID="DEATH_2">Hayır, böyle bitmesini istememiştim…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Kendini suçlama. Eminim elinden geleni yaptın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Panik yapmayın millet! Böyle zamanlarda soğukkanlılığımızı korumalıyız.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Sakin olun millet. Neden derin bir nefes almıyoruz? Bir, nefes aaaaal… Ve iki, ver.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Gerçekten iyi bir iş çıkarıyor muyum…?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Senin için daha sıkı savaşacağım, bu yüzden artık huzurla dinlenebilirsin.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Vay canına, gördünüz mü…? Başardım!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Başardım! Bu kadarını rahatlıkla halledebilirim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bu basitti. Rakip çok fazla açık veriyordu!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Kazanmak sadece an meselesi!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Evet, işler yolunda gidiyor! Yine de sevinmek için henüz erken.</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT" />
+  </Character>
+  <Character ID="Yesod">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Sadece sorumluluklarımızı yerine getirmek için çabalayacağız.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Aceleci hareketler size yarardan çok zarar getirir.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Vakit kaybetmek istemiyorum. Şu işi çabucak bitirelim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Bunun gibi durumlarda bir adım geri çekilmeli ve sağduyulu bir karar vermeliyiz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">İçeri adım atmayı seçtiğinize göre, her türlü sonuca katlanmaya hazır olduğunuzu varsayıyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">Saldırmak için bir fırsat yoksa, kendimiz yaratırız.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_6">Silahınızı fazla pervasızca savurursanız zayıf noktalara nişan almanız doğal olarak zorlaşacaktır.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_7">Savaşta alay etmek gereksizdir.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_8">Her şeyden önemlisi, hızlı düşünüp hızlı hareket etmeliyiz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_9">Tüm gücümüzle savaşmamız gerekse de sınırlarımızı bundan fazla zorlamamız tavsiye edilmez.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Zafer sevinci pek de keyifli hissettirmiyor.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bunun pek keyifli olduğunu söyleyemem… Yine de iyi iş çıkardınız.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Tüm Book'ları aldıktan sonra performansımızı gözden geçirecek ve bir sonraki savaş için neleri geliştirebileceğimize bakacağız.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Elinize sağlık, herkes. Odalarınıza dönmeden önce kıyafetlerinizi düzeltin.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Ortalığı hızlıca toparlayıp geri döneceğiz.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bana acımanıza gerek yok.</BattleDialog>
+      <BattleDialog ID="DEATH_1">Lütfen paniğe kapılmayın; savaşa odaklanmanızı istiyorum.</BattleDialog>
+      <BattleDialog ID="DEATH_2">Böyle bir akıbete uğramam tamamen benim hatam.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bunun yaşanmasını beklememiz gerekirdi.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Muhtemelen bundan daha anlamlı bir ölüm arzuluyordun.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bir kişi daha düştü, ama devam etmeliyiz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Önceliğimiz bu savaşı bir an önce sonuçlandırmak olmalı.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Daha fazla ölüme tanık olmak istemiyordum.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Açıkçası ölüme tanık olmaya karşı hissizleşmeye başlamamdan hoşlanmıyorum.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">…Sanırım bunu kabullenmek zorundayım.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Daha isabetli kararlar vermeliydin.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Galip geldiğim için pek de mutlu değilim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Pervasızca saldırmak verimli bir hücum yöntemi değildir.</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT" />
+  </Character>
+  <Character ID="Netzach">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">En çok neye ihtiyacım var biliyor musun? …Geri çekilmeye ve uykuya.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Ah~ Umarım benim gibi miskin birine karşı fazla yüklenmezler…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Savaş alanının bu boğucu baskısı ve atmosferi… Hiç bana göre değil.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Arka tarafta biraz kestirmek istiyorum sadece. …Yapmamam gerektiğini biliyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">En azından bunu kazanmak için biraz çaba göstermem gerekecek sanırım.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">Birilerinin illa kazanması gereken bu kurala pek bayıldığım söylenemez.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_6">Nasıl oldu da böyle işlerle uğraşır hale geldim…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_7">Of… Bunun için fazla yorgunum. Bunu çabuk bitirirsem daha uzun süre dinlenebilir miyim?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_8">Sonuçta hâlâ benim işim… O yüzden en azından uğraşıyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_9">Fark edemediyseniz söyleyeyim, bu konuda ciddiyim…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bu kadarı yeterli olmalı, değil mi? Ben gidip biraz dinleneyim artık…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Of… Kazanan taraf olmak pek de mutluluk verici değil ama yine de elinize sağlık.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Ha evet, şuradaki Book'lar… Alalım da sonra düzenleriz.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Temizlenecek daha bir sürü şey görüyorum…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Tüm Book'ları bir köşeye itelim de… Ne yapacağımızı sonra düşünürüz.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Ah… Son neden hep bu kadar beyhude ve boş…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Sonuçları bir kenara bırakırsak, artık rahatça uyuyabilirim sanırım…</BattleDialog>
+      <BattleDialog ID="DEATH_2">…Pek yardımcı olamadığım için üzgünüm sanırım.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bu iş tehlikeli bir hal almaya başladı. Of… Geri çekilmek istiyorum.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Belki de kendimizi bu kadar zorlamamalıydık.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Eminim onlar da böyle ölmek istemezdi.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Yaşamak için var güçleriyle savaşmış olmalılar. Muhtemelen benden çok daha çaresizlerdi.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">…Sadece şunu çabucak bitirmek istiyorum.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">…Artık bugünlük paydos edebilirim, değil mi?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Öyle görünmesem de burada elimden geldiğince savaşmaya çalışıyorum…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Belki de gardını düşürmemeyi deneyebilirdin.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Onların da kendi amaçları vardı elbet, şimdi hayallerini yerle bir ettik.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Bunu yapmaya devam etmek zorunda olmamdan hiç hoşlanmıyorum.</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT" />
+  </Character>
+  <Character ID="Hod">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Kendimizi hazırlayıp sakin kalabilirsek bunu kazanabiliriz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Şu an bile geliştirmem gereken çok şey var… Yine de Guest'leri içtenlikle ve ciddiyetle karşılayacağım.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Gerginim ama… Elimden gelenin en iyisini yapacağım…!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Pekâlâ, geliyorum…! Bu savaşı ciddiye almanı istiyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Tedbirli olursan her şey yoluna girer… Belki…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">Diğer Librarian'lar harika iş çıkarıyor! Benim de onların seviyesine yetişmem gerek…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_6">Tamam, sakin kalıp rakibin zayıf noktalarını bulmalıyım, o yüzden düşünelim…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_7">Sorun yok, saldırılarından kaçabilirim… Bunu başarabilirim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_8">Etrafımda bunca insan varken yeniden cesaretimi toplayabiliyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_9">Umarım kötü bir şey olmaz…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Çok şükür işi sorunsuz tamamladık.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bunu herkesle birlikte atlatabildiğim için mutluyum.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Sonuna kadar yanımda kaldığınız için teşekkürler. Elinize sağlık!</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Bir dahaki sefere birlikte savaştığımızda daha da gelişmeye çalışacağım.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Kazandık…! Harika çalışmanız için teşekkürler, herkes.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_5">Bu savaşta az da olsa yardımım dokunduysa ne mutlu bana.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Sonuna kadar başa beladan başka bir şey değildim. Ben—ben sadece…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Vücudum uyuştu, ne yapacağım…</BattleDialog>
+      <BattleDialog ID="DEATH_2">O kadar çabaladım, ama yine de… Neden hep böyle bitmek zorunda…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Artık ne yapacağımdan emin olamıyorum.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Diğerlerine yardımcı olamadım…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Daha iyi iş çıkarmalıydım.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Diğer Librarian'ları da sarsamam…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Ölümünün boşa gitmesine izin vermeyeceğim…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Rolümü yerine getirmek için bunu yapmaktan başka çarem yoktu.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Üzgünüm, muhtemelen böyle ölmek istemezdin…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Eminim rakibim de elinden gelenin en iyisini yapmıştır.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Umarım bunu hiç kayıp vermeden bitirebiliriz…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">…Yeterince iyi iş çıkardın. Şimdi huzur içinde uyu.</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT" />
+  </Character>
+  <Character ID="Tiphereth">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Başlamamız gerekiyor, o yüzden sıkı durun.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Umarım takımımda keklik gibi bekleyen aptallar yoktur.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Bu kadar hantal hareketlerle bize rakip olabileceğini mi sanıyorsun?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Sonsuza dek plan yapamazsın.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Orada oturup korktuğunu söyleyip durursan hiçbir şey başaramazsın!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">Kasılmayı bırak da dik dur! Başarabilirsin.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_6">Durum lehimizeyse ileri atılın!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_7">Burada düşersem bu pisliği kim temizleyecek?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_8">Bize güven! Tek başına savaşmıyorsun.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_9">Buradan öyle kolayca geçmenize izin vermeyeceğiz!</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Kazanacağımız belliydi. Bu kadarının altından kalkamayacağımızı mı sandınız?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Tamam, hepinizin bitkin olduğunu biliyorum ama! Kitapları sıraya dizdikten sonra uzanalım.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Teşekkürler millet. Bu sefer oldukça iyi iş çıkardınız.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Gördün mü, sözden çok icraat konuşur.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">O gülünç becerilerinle gelebileceğin en son nokta buydu.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Hareketlerimi… çoktan okumuşlar…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Bunun bedelini arkamdakiler ödemek zorunda kalacak…</BattleDialog>
+      <BattleDialog ID="DEATH_2">…Üzgünüm. Pek yardımcı olamadım.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Cesaretimizi kaybetmenin sırası değil. Kımıldayın hepiniz!</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bizden birini indirdiler… Artık istediğinizi almanıza izin vermeyeceğim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Sorun yok. …Hâlâ savaşabilirim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Herkesin burada ölmesine izin veremeyiz… Bir çıkış yolu düşünmemiz gerek.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Burada duracağımızı sanmayın… Bunu kesinlikle kazanacağım…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Hah… Zar zor birini indirdim. Sırada kim var?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Tamam, böyle devam edersek bu işi sorunsuz bitirebiliriz.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bu pervasızlıktı. İyi bir dövüşçü değilsen neden savaş alanına geldin ki?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Yük olmak istemiyorum.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Yakaladım seni! Sana fazla kibirlenme demiştim.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Gebura">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Herkes hazır mı? Şunları dize getirelim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Hatırlanması gereken en önemli şey, rakibin ritmini hissetmek ve ona ayak uydurmaktır.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Eskisi kadar gücüm kalmamış… Hâlâ buna alışamadım.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Sadece iradesiz serseriler daha iş başlamadan kaçar.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Gücün başını döndürmemeli. Kendini tamamen açıkta bırakırsın.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">Kendinize gelin. Biz geçmişin zorlukları ve disipliniyle yoğrulduk.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_6">Birlikte çalışalım ve elimizden gelenin en iyisini yapalım.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_7">Bunun sadece aptalca bir oyun olmadığını biliyorsun, değil mi?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_8">Kılıcını nereye doğrulttuğuna dikkat et.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bu işi sorunsuz hallettik. İyi iş çıkardınız, millet.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Performans, deneyim ve sonuçlar… Bizim tarafımız onlarınkini tamamen ezdi geçti.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Bu yeni bedene alışmaya başlıyorum.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Dövüş bittiğine göre… Sanırım biraz kestireceğim.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Kazanmış olsak da birbirimizin fedakarlıklarını hafife almamamız gerektiğini unutmayın.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Aptallık ettim… Eskiden bu kadar aciz değildim.</BattleDialog>
+      <BattleDialog ID="DEATH_1">Üzücü… Ama bunu kabullenmek zorundayım.</BattleDialog>
+      <BattleDialog ID="DEATH_2">Lanet olsun, böyle emekli olmayı ummuyordum…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Diğerleri talihsiz bir kaderle yüzleşse bile burada duramam.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Sakin kalalım. Meslektaşımızın ölümü yüzünden sarsılmamalıyız.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Yasımızı her şey bittikten sonraya saklamalıyız.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Fedakarlıklarının boşa gitmesini istemezsin, değil mi?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">İntikamlarını almalıyız ama öfkemizi dizginlemeden değil. Her zaman soğukkanlı olun.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bu beden öncekilerden çok daha zayıf ama idare etmekte hiç sorun yaşamıyorum.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Becerilerinin yetersiz olduğunu fark ettiğinde akıllıca davranmalıydın.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bununla beni alt edebileceğini mi sandın? Şansın yok.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Dizginsiz öfke yalnızca seni mahveder.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Dikkatsiz ve odaklanmamış hareketler, ölümün başlıca nedenlerindendir.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Chesed">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Keşke hep birlikte asil bir yolun peşinden gidebilseydik~</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Elimizden gelenin en iyisini yapıp herkesin güvende olması için bu işi bitirelim~</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">O kadar karamsar olma~ Eminim bunu güzelce halledebiliriz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Kendinizi fazla yormanız iyi bir fikir değil~</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Tereddüt edersek her şeyimizi kaybedebiliriz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">Nefesini düzenle ve sakin kal, tamam mı?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_6">Burada kimsenin ölmesini istemiyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_7">Bazen bir şeyi korumak için cesur olman gerekir.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_8">Geri adım atmayacaksanız, yerimizi korumaktan başka çaremiz kalmaz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_9">Bu dövüşün bir anlamı varsa…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Gördünüz mü? Çabalarsak üstesinden gelebiliriz. Hepinizin eline sağlık~</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Herkese mis kokulu birer fincan kahve nasıl olur~?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Bunu bitirebildiğimize sevindim~</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Sonuna kadar ayak uydurduğunuz için teşekkürler~</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Artık bu kitapları alabiliriz sanırım? Hadi geri dönelim o zaman~</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Sanırım buraya kadarmış…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Bu… benim için fazla mı geldi?</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Herkes böyle bir dövüşü bir an önce bitirmek ister.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Hasarı en aza indirmek için daha çok çabalamalıyız…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Daha fazla anlamsız kayıp vermeyelim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Telaşa kapılmayalım. Hâlâ başarabileceğimize inanıyorum.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Sorun değil. O Librarian'ın yerine daha sıkı savaşacağız.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Gayet pürüzsüzdü~ Acele etmeden işleri halledelim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Birazcık daha yavaş olsaydım sahneden çekilen ben olabilirdim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Ne büyük yazık; bunca güç ve kudret dövüşe harcanıp gitti.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Üzücü, ama bizim zarar görmemizi daha da istemem.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Sanırım bu işe yavaş yavaş alışıyorum.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Hokma">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">İnancına sadık kal ve onun için harekete geç.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Güçten daha önemli olan şey… zaferimize olan inançtır.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Kendinize güvenin. Eylemlerimizi, bunu mutlaka başaracağımız varsayımı üzerine kurmalıyız.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Savaşta düşmanlarını kandırabilirsin, ancak her zaman kendine karşı dürüst olman gerektiğini unutma.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">O halde başlayalım. Dönüşü olmayan noktaya geldiniz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">Hayatlarımıza zincirli olduğumuz sürece yaşamalıyız.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_6">Tüm eylemler, kişinin kendini zorluklardan çekip çıkarması için aynı kararlılığı gerektirir.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_7">Bitmiş gibi görünüyordu, yine de bir kez daha başlıyor.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_8">Sükûnetini korumanı öğütlerim. Gözlerini açmak bundan sonra gelir.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_9">Sırf huzur bulamadığım için yaptığım bu işe nasıl bir anlam yükleyebilirim ki?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Aşırı özgüven en büyük düşmandır. Görevimizin başında alçakgönüllülükle durmalıyız.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bu savaştan elde edilecek net bir fayda olduğuna gerçekten inandın mı?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Sonunda elinde kasvetli bir kayıptan başka bir şey kalmayacağına inanmıyor musun?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">…Görünüşe göre iş tamamlandı, o halde şimdi kitapları düzenleyelim.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Artık durmak yok. İlk adımı çoktan attık.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Böyle sonuçları kabullenmek için insan bazı arayışlardan vazgeçmeyi öğrenmeli…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Nihayetinde tüm bunlar anlamsız bir uğraş.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bunun neden bu kadar ileri götürülmesi gerektiğine dair sonu gelmez sorular sorulabilir.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Bu yerde ilerlemek imkânsız olsa bile, yine de devam etmeliyiz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">İnsan tüm olasılıkları… kolayca hesaba katamıyor.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">İlerlemek için yalnızca kaba kuvvete bel bağlamak, yapabileceğin en ihtiyatsız şey olsa gerek.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Hepimiz yalnızca görevlerimizi yerine getiriyoruz.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">En azından huzur içinde uyu.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Sınırsız kibir ve hırs, acı bir son getirecektir…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Canını almam için geçerli bir neden olamaz, hayır. Yalnızca bu işi bitirmek için acelem var.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Binah">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Başlayalım.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Sayısız yıldız bugün de gökyüzünü aydınlatıyor.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Yanımda savaşma isteğiniz takdire şayan, ancak kendinizi fazla yormamaya çalışın.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Aceleyle hareket edersen, bazı şeyleri gözden kaçırman kaçınılmazdır.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Sakin ol.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">Aşamayacağın hiçbir engel olmayacaktır.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_6">Pek çok şeyi belirleyen senin bakış açındır.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_7">Ben dinlenirken seni savaşa göndermek içime pek sinmezdi.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_8">Kendi sağlığının her şeyden önce geldiğini unutma.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_9">Hem onlar hem de bizim için aşılması gereken bir çile bu.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Mükemmel.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">İyi iş çıkardın.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Artık dönüp dinlenmek istiyorum.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Bize ne tür anılar bıraktığını merak ediyorum.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Uykuya dalanları ait oldukları yere yatırmalıyız.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Sana fazla ağır gelmiş olmalı. Buraya kadar iyi dayandın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Kaçınılmayacak bir yükle karşılaşsan bile yıkılmamalısın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Kimse seni suçlamayacak.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Görünüşe göre senin için hâlâ fazla tehlikeliydi.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Bir yıldız ancak karanlıkta gerçekten görülebilir…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bundan kaçabileceğini mi sandın?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">İnsan ölüme ne kadar yaklaşırsa o kadar özgürleşir.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Nefesin giderek zayıflıyor.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Şimdi, sonsuz sessizliğe gömül.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Artık sona yaklaşıyor.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

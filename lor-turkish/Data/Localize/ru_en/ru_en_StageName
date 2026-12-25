@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='utf-8'?>
+<CharactersNameRoot>
+	<Name ID="2">Rats</Name>
+	<Name ID="3">Yun’s Office Fixer'ları</Name>
+	<Name ID="4">Yun’s Office Çaylağı</Name>
+	<Name ID="5">Yun’s Office</Name>
+	<Name ID="6">Demir Kardeşliği</Name>
+	<Name ID="7">Hook Office</Name>
+	<Name ID="10001">Pierre’nin Bistrosu</Name>
+	<Name ID="10002">Streetlight Office</Name>
+	<Name ID="10003">Streetlight'tan Lulu</Name>
+	<Name ID="20001">Zwei Mürettebatı</Name>
+	<Name ID="20002">Zwei Association Ⅰ</Name>
+	<Name ID="20003">Zwei Association Ⅱ</Name>
+	<Name ID="20004">Molar Office</Name>
+	<Name ID="20005">Sokak Köpekleri</Name>
+  <Name ID="30001">Karnaval</Name>
+  <Name ID="30002">Full-Stop Office</Name>
+  <Name ID="30003">Dawn Office</Name>
+  <Name ID="30004">Gaze Office</Name>
+  <Name ID="30005">Tomerry</Name>
+  <Name ID="30006">Kurokumo Klanı</Name>
+  <Name ID="30007">Bremen Müzisyenleri</Name>
+  <Name ID="30008">Wedge Office</Name>
+  <Name ID="40001">Shi Association</Name>
+  <Name ID="40002">Kuklalar</Name>
+  <Name ID="40003">Saat 8 Sirki</Name>
+  <Name ID="40004">Süpürücüler</Name>
+  <Name ID="40005">Index Müritleri</Name>
+  <Name ID="40006">WARP Temizlik Ekibi</Name>
+  <Name ID="40007">Gülen Yüzler</Name>
+  <Name ID="40008">Ağlayan Çocuklar</Name>
+  <Name ID="50001">Liu Association 2. Bölüm</Name>
+	<Name ID="50002">Liu Association 2. Bölüm Ⅱ</Name>
+  <Name ID="50003">The Thumb</Name>
+  <Name ID="50004">The Thumb Ⅱ</Name>
+  <Name ID="50005">Cane Office</Name>
+  <Name ID="50006">The Blue Reverberation</Name>
+  <Name ID="50007">Index Vekilleri</Name>
+  <Name ID="50008">Liu Association 1. Bölüm</Name>
+  <Name ID="50010">R Corp.</Name>
+  <Name ID="50011">R Corp. Ⅱ</Name>
+  <Name ID="50012">The Purple Tear</Name>
+  <Name ID="50013">Xiao</Name>
+  <Name ID="50014">얀샋ㄷ요무</Name>
+
+  <Name ID="60001">Hana Association</Name>
+  <Name ID="60002">Olivier</Name>
+  
+  <Name ID="100001">Backstreet Kasapları</Name>
+	<Name ID="100002">Hook Office Kalıntıları</Name>
+	<Name ID="100003">Şehir Miti Sınıfı Syndicate</Name>
+	<Name ID="100004">8. Derece Fixer'lar</Name>
+	<Name ID="100005">7. Derece Fixer'lar</Name>
+	<Name ID="100006">Şehir Efsanesi Sınıfı Office</Name>
+	<Name ID="100007">Şehir Efsanesi Sınıfı Syndicate</Name>
+	<Name ID="100008">Balta Çetesi</Name>
+  <Name ID="100009">Paslı Zincirler</Name>
+  <Name ID="100010">Atölye Bağlantılı Fixer'lar</Name>
+  <Name ID="100011">Seven Association</Name>
+  <Name ID="100012">Kılıç Soyu</Name>
+  <Name ID="100013">1. Derece Fixer Dong-hwan</Name>
+  
+  <Name ID="210001">Kan Banyosu</Name>
+  <Name ID="210002">Arzu Kalbi</Name>
+  <Name ID="201001">Yanık Kız</Name>
+  <Name ID="201002">Mutlu Oyuncak Ayı</Name>
+  <Name ID="202001">Terk Edilmiş Katil</Name>
+  <Name ID="202002">Çok Yönlü Yardımcı</Name>
+  <Name ID="203001">Bugünün Utangaç Bakışı</Name>
+  <Name ID="203002">Kırmızı Ayakkabılar</Name>
+  <Name ID="204001">Evrenin Parçası</Name>
+  <Name ID="204002">Galaksinin Çocuğu</Name>
+
+  <Name ID="201003">Peri Festivali</Name>
+  <Name ID="203003">Örümcek Tomurcuğu</Name>
+  <Name ID="204003">Porccubus</Name>
+
+  <Name ID="202003">Şarkı Söyleyen Makine</Name>
+
+  <Name ID="210003">Pinokyo</Name>
+
+  <Name ID="205001">Nefret Kraliçesi</Name>
+
+  <Name ID="205002">Umutsuzluk Şövalyesi</Name>
+
+  <Name ID="201004">Kraliçe Arı</Name>
+
+  <Name ID="206001">Kırmızı Başlıklı Paralı Asker</Name>
+  <Name ID="207001">Bilgelik Arayan Korkuluk</Name>
+
+  <Name ID="207002">Sıcak Kalpli Oduncu</Name>
+
+  <Name ID="202004">Ölü Kelebeklerin Cenazesi</Name>
+
+  <Name ID="206002">Büyük ve Kötü Olacak Kurt</Name>
+
+  <Name ID="205003">Açgözlülük Kralı</Name>
+
+  <Name ID="203004">Laetitia</Name>
+
+  <Name ID="204004">Alriune</Name>
+
+  <Name ID="208001">Büyük Kuş</Name>
+  <Name ID="209001">Kazıcı Cennet</Name>
+  <Name ID="210004">Kar Kraliçesi</Name>
+
+  <Name ID="206003">Gülümseyen Cesetler Dağı</Name>
+  <Name ID="207003">Eve Giden Yol ve Korkak Kedi</Name>
+
+  <Name ID="205004">Gazap Hizmetkârı</Name>
+
+  <Name ID="209002">Sessizliğin Bedeli</Name>
+  <Name ID="208002">Cezalandırıcı Kuş</Name>
+
+  <Name ID="50009">Red Mist</Name>
+
+  <Name ID="208003">Yargı Kuşu</Name>
+
+  <Name ID="206004">Nosferatu</Name>
+
+  <Name ID="207004">Ozma</Name>
+
+  <Name ID="209003">Mavi Yıldız</Name>
+
+  <Name ID="70001">Ağlayan Çocuklar</Name>
+  <Name ID="70002">Çarklar Kilisesi</Name>
+  <Name ID="70003">Sekizinci Şef</Name>
+  <Name ID="70004">Bremen Mızıkacıları</Name>
+  <Name ID="70005">Saat 8 Sirki</Name>
+  <Name ID="70006">L'heure du Loup</Name>
+  <Name ID="70007">Kuklacı</Name>
+  <Name ID="70008">Kan Kırmızısı Gece</Name>
+  <Name ID="70009">Dünün Sözü</Name>
+  <Name ID="70010">Blue Reverberation</Name>
+
+  <Name ID="610000">Reverberation Topluluğu</Name>
+  <Name ID="60003">Black Silence</Name>
+  <Name ID="60004">Distorted Reverb Topluluğu</Name>
+
+  <Name ID="60007">???</Name>
+
+
+  
+  <Name ID="210005">Kan Banyosu</Name>
+  <Name ID="210006">Arzu Kalbi</Name>
+  <Name ID="210007">Pinokyo</Name>
+  <Name ID="210008">Kar Kraliçesi</Name>
+  <Name ID="210009">Sessiz Kız</Name>
+
+   <Name ID="100014">Jeong's Office</Name>
+  <Name ID="100015">Night Awls</Name>
+  <Name ID="100016">The Udjat</Name>
+  <Name ID="100017">Mirae Hayat Sigortası</Name>
+  <Name ID="100018">Leaflet Atölyesi</Name>
+  <Name ID="100019">Bayard</Name>
+
+</CharactersNameRoot>

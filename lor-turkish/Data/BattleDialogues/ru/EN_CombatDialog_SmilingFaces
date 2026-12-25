@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>SmilingFaces</GroupName>
+  <Character ID="Wang">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Hoh hon. Bizim Mavi elemanın istediği şu zımbırtıyı şipşak halledip gidelim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Derin nefes alın, oradaki ahbaplar~ Bu Smoke hiç de fena değildir, o yüzden tüylerinizi kabartmayın.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Hohon, vay canına, içerisi çok daha ışıl ışılmış, gözlerim bayram etti~</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Ne var ne yok bakalım? Şu Book'lardan bir demet iş görür, ha?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bayağı bir iş çıktı~ Bitirmemiz gereken bir ziyafet var, hadi koyulalım yola, ha?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Oof, bu biraz acıttı… Fena darbe yedim…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Tüh be, zavallı ihtiyar ahbap…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Yazık oldu, çok yazık… Zavallı dostum daha eğlence başlamadan nalları dikti.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bu biraz acıyacak, benden söylemesi~ Bebek gibi mızmızlanmayın~</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Daha dikkatli olmalıydın, ahbap~ Arkadaşların her zaman kıçını kurtaramaz.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Püf… Baharatlı Smoke keyfini yerine getiriyor, ha?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Mi">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Gözünüzü dört açın, delikanlılar.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bayağı eğlenceli görünüyor, değil mi~ Biraz ısınalım, ne dersiniz?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Püüüf… Smoke her zamankinden daha baharatlı geliyor. Hohon…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Ne uyuşuk tiplermiş ama~ Ben de tam eğlenmeye başlıyordum.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Dur bakayım… Bir Book, iki Book… …Evet, tam kararında~</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Beni bırakın, dostlar… Bir hata yaptım da beni haklamalarına izin verdim.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bu hiç iyi değil… Geri dönebilecek miyiz bari, ha?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Ne korkunç tipler ama! Yine de onlardan önce korkunun bizi ele geçirmesine izin veremeyiz.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Vay canına, fena sızlattı… Beni kötü yaralayabilirdi.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Hıh, yeterince iş çıkardım sanıyordum… Hâlâ devamı mı var?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Hah, evet, tam isabet. Şu iyi bir şaplak gibi oturdu~</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Jin">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Emredersin, emredersin. Şunu son sürat halledelim de ziyafetimizin geri kalanının tadını çıkaralım.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Evet, ben de tam hazırlanıyordum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Önce sen gidip şu zımbırtıyı üstlerine salsana.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Hoh hoh hon. Kendilerini kim sanıyorlardı da bize öyle zımbırtılık taslıyorlardı.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Vay vay. Şimdi Book'larınızı verin bakalım. Bunları güzelce toplayıp Mavi elemana teslim etmemiz lazım, anladınız mı?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Pipodan son bir nefes çekeyim bari…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Ah, tüh be… Mavi elemanın isteğini geri çevirmeye cüret edemeyiz…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">İşler biraz tehlikeli bir hal almaya başladı, iyi misin?</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Davetsiz misafirleri böyle savuşturamazsınız, değil mi ama? Bu şekilde gıdıklamaz bile~</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bayağı maharetli tipler sanmıştım ama şöyle bir daha bakınca… Sadece ahmak, sıradan herifler görüyorum.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Şu zavallı herifler neredeyse tamamen devrildi.</BattleDialog>
+    </Type>
+  </Character>
+	<Character ID="SmilingFaces">
+		<Type ID="START_BATTLE">
+			<BattleDialog ID="START_BATTLE_0">Bu da neyin nesi? Bu heriflerle niye dövüşüyoruz ki.</BattleDialog>
+			<BattleDialog ID="START_BATTLE_1">Bunları pataklarsak Book alıyormuşuz diye duydum? Mavi elemana bir şey için lazımmış.</BattleDialog>
+			<BattleDialog ID="START_BATTLE_2">Hoh hon. Okumaya merak salmış demek, ha?</BattleDialog>
+			<BattleDialog ID="START_BATTLE_3">Acayip bir durum, benden söylemesi… Elden bir şey gelmez. Hazırlanmak lazım, ha.</BattleDialog>
+			<BattleDialog ID="START_BATTLE_4">Ağırdan alalım~ Dikkat etmezsek pişman oluruz.</BattleDialog>
+		</Type>
+		<Type ID="BATTLE_VICTORY">
+			<BattleDialog ID="BATTLE_VICTORY_0">Bu zımbırtılar Book verme konusunda bayağı cömert görünüyor!</BattleDialog>
+			<BattleDialog ID="BATTLE_VICTORY_1">Hadi tüymeye bakalım. Mavi eleman bizi bekliyor!</BattleDialog>
+			<BattleDialog ID="BATTLE_VICTORY_2">Ah, tadını kaçırma be ihtiyar dostum! Ben de tam şu Book'lardan birini kapmaya hazırdım.</BattleDialog>
+		</Type>
+		<Type ID="DEATH">
+			<BattleDialog ID="DEATH_0">Hay aksi, bu herifler hiç de hafife alınacak gibi değilmiş…</BattleDialog>
+			<BattleDialog ID="DEATH_1">Bu herifler ne tüttürdü de bu kadar dayanıklı oldu… Bunu hiç beklemiyordum…</BattleDialog>
+			<BattleDialog ID="DEATH_2">Başımız büyük belada… Buradan sonra ne yapacağız…?</BattleDialog>
+		</Type>
+		<Type ID="COLLEAGUE_DEATH">
+			<BattleDialog ID="COLLEAGUE_DEATH_0">Hâlâ turp gibiyiz, o yüzden hemen havaya girmeyin.</BattleDialog>
+			<BattleDialog ID="COLLEAGUE_DEATH_1">Hoh, tüh be… Bu cidden korkutucu. İşler bana hiç iyi görünmüyor…</BattleDialog>
+			<BattleDialog ID="COLLEAGUE_DEATH_2">Zavallı arkadaşımızı nasıl biçtiklerini gördükten sonra gerçekten devam mı edeceğiz?</BattleDialog>
+		</Type>
+		<Type ID="KILLS_OPPONENT">
+			<BattleDialog ID="KILLS_OPPONENT_0">Vay canına, şu herif az önce pof diye havaya mı karıştı? Hoh hoh hon!</BattleDialog>
+			<BattleDialog ID="KILLS_OPPONENT_1">Endişeye gerek yok. Böyle heriflerin hakkından gelemeseydim gülümsüyor olmazdım.</BattleDialog>
+			<BattleDialog ID="KILLS_OPPONENT_2">Endişelenecek hiçbir şeyimiz yok~</BattleDialog>
+		</Type>
+	</Character>
+</BattleDialogRoot>

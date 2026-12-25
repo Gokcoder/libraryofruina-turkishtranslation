@@ -1,0 +1,1092 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScenarioRoot>
+  <Chapter ID="1000">
+    <Title>Özel</Title>
+  </Chapter>
+  <Group>
+    <GroupName>Philip'in E.G.O'su</GroupName>
+    <Episode>
+      <EpisodeName>Hikaye 1</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Kütüphane İçi</PlaceName>
+        <Dialog ID="0" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip1</VoiceFile>
+          <Content>…Hıh… Hah…</Content>
+        </Dialog>
+        <Dialog ID="1" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip2</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="2" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip3</VoiceFile>
+          <Content>Yine… Ben…</Content>
+        </Dialog>
+        <Dialog ID="3" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip4</VoiceFile>
+          <Content>Bu sefer… onlarla sonuna kadar savaşabileceğimi sanmıştım…</Content>
+        </Dialog>
+        <Dialog ID="4" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip5-01</VoiceFile>
+          <Content>Daha ne kadar başkalarının arkasına saklanmaya devam edeceğim…</Content>
+        </Dialog>
+        <Dialog ID="5" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip6</VoiceFile>
+          <Content>…Onların yanında durup birlikte savaşsaydım neyi değiştirebilirdim ki.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip7</VoiceFile>
+          <Content>Keşke… bir şeylere göğüs gerecek cesaretim olsaydı.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip8-03</VoiceFile>
+          <Content>O cesarete sahip olsaydım, ben…</Content>
+        </Dialog>
+        <Dialog ID="8" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip9</VoiceFile>
+          <Content>… …</Content>
+        </Dialog>
+        <Dialog ID="9" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip10-01</VoiceFile>
+          <Content>Bana kaçmam söylendiğinde… tereddüt ettim.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip11-01</VoiceFile>
+          <Content>Ustamı ve seonbae'mi geride bırakıp kaçarsam beni korkak sanabilirlerdi. Belki de aslında onlarla kalmamı istiyorlardı?</Content>
+        </Dialog>
+        <Dialog ID="11" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip12</VoiceFile>
+          <Content>Ama verdiğim karar…</Content>
+        </Dialog>
+        <Dialog ID="12" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip13-01</VoiceFile>
+          <Content>Onların iyiliği için olduğuna inanarak sözlerini dinlemek oldu.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip14-01</VoiceFile>
+          <Content>Kalırsam sadece ayak bağı olacağıma inandırdım kendimi. Burada yapabileceğim bir şey yok, o yüzden dışarı çıkıp başkalarından yardım istemeliyim.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip15-01</VoiceFile>
+          <Content>Bunların hepsi seonbae'm ve ustam için…</Content>
+        </Dialog>
+        <Dialog ID="15" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip16</VoiceFile>
+          <Content>Bunu başkaları için yaptığımı… Ben…… başkaları için kendimi feda etmeye kararlıydım…</Content>
+        </Dialog>
+        <Dialog ID="16" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip17-01</VoiceFile>
+          <Content>Ama doğru zamanın bu olmadığını söyleyerek vazgeçtim… Hâlâ özverili bir adam olduğum için sorun olmadığını söyledim kendime…</Content>
+        </Dialog>
+        <Dialog ID="17" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip18</VoiceFile>
+          <Content>Dedi aşağılık ve bencilin teki…</Content>
+        </Dialog>
+        <Dialog ID="18" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip19</VoiceFile>
+          <Content>Ustam ve seonbae'm için olduğunu söyleyerek Wedge Office'i de bu işe bulaştırdım…</Content>
+        </Dialog>
+        <Dialog ID="19" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip20</VoiceFile>
+          <Content>Ve onların fedakârlığını hiçe sayıp yine kaçtım.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip21</VoiceFile>
+          <Content>“Kendim için değil…”</Content>
+        </Dialog>
+        <Dialog ID="21" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip22</VoiceFile>
+          <Content>Yapmak istediğim şeyi haklı çıkarmaya çalışarak…</Content>
+        </Dialog>
+        <Dialog ID="22" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip23</VoiceFile>
+          <Content>Durmadan “Onlar için…” “Başkaları için…” “Bir başkası için…” diye papağan gibi tekrarlayıp durdum. Kimin için…</Content>
+        </Dialog>
+        <Dialog ID="23" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip24</VoiceFile>
+          <Content>Bencilliğimi daha yüce bir şeymiş gibi göstermek için sarf ettiğim sözler.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip25</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="25" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip26</VoiceFile>
+          <Content>Haklıydı, en bencil ve en tehlikeli kişi bendim.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip27</VoiceFile>
+          <Content>…Niyetimi başkaları içinmiş gibi süslemek istemiyorum.</Content>
+        </Dialog>
+        <Dialog ID="27" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip28</VoiceFile>
+          <Content>Her şeyi kendim için yapıyordum.</Content>
+        </Dialog>
+        <Dialog ID="28" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip29</VoiceFile>
+          <Content>Her şeyden önce kendim için.</Content>
+        </Dialog>
+        <Dialog ID="29" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip30</VoiceFile>
+          <Content>Herkesten daha üzgün hisseden kendim için…</Content>
+        </Dialog>
+        <Dialog ID="30" Model="필립2">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip31</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Hikâye 2</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="0" Model="에고필립">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip32</VoiceFile>
+          <Content>…Üzülsem bile kimse benim yerime ağlamayacak.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="에고필립">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip33</VoiceFile>
+          <Content>Ne de olsa bu üzüntüyü taşıyacak olan benim.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="에고필립">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip34-01</VoiceFile>
+          <Content>Eğer bu duyguyu… taşımak zorundaysam, ondan kurtulamıyorsam…</Content>
+        </Dialog>
+        <Dialog ID="3" Model="에고필립">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip35-01</VoiceFile>
+          <Content>Umutsuzluk bataklığına saplanıp sonra da beni ne rahatlatıyorsa onu düşünme döngüsünü tekrarlamak zorundaysam.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="에고필립">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip36-01</VoiceFile>
+          <Content>O hâlde ben de bu üzüntüyle birlikte yeniden ayağa kalkma yolunu seçeceğim.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="에고필립">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip37-01</VoiceFile>
+          <Content>Çünkü bunu başarabileceğime inanıyorum… Çünkü yapmam gereken şey bu.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="에고필립">
+          <Teller>Philip</Teller>
+          <Title>Eski Dawn Fixer'ı</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip38</VoiceFile>
+          <Content>İlerlemek zorundayım… Bu güç bana verilmiş bir fırsat olmalı.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>Liu 1. Kısım Savaş Sonrası</GroupName>
+    <Episode>
+      <EpisodeName>Hikâye 1</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library Girişi</PlaceName>
+        <Dialog ID="0" Model="샤오">
+          <Teller>Xiao</Teller>
+          <Title>Liu G. 1. Kısım Direktörü</Title>
+          <VoiceFile>ch6_Liu_Sec1_ep1_Xiao_80-01</VoiceFile>
+          <Content>Bırak beni! Henüz bitmedi… Ben hâlâ…!</Content>
+        </Dialog>
+        <Dialog ID="1" Model="미리스">
+          <Teller>Miris</Teller>
+          <Title>Liu G. 1. Kısım Fixer'ı</Title>
+          <VoiceFile>ch6_Liu_Sec1_ep1_Miris_25-01</VoiceFile>
+          <Content>Lütfen sakin olun, direktör!</Content>
+        </Dialog>
+        <Dialog ID="2" Model="샤오">
+          <Teller>Xiao</Teller>
+          <Title>Liu Güney 1. Kısım Direktörü</Title>
+          <VoiceFile>ch6_Liu_Sec1_ep1_Xiao_81-01</VoiceFile>
+          <Content>Madem bu kadar korkuyordun tek başına kaçabilirdin… Beni de neden peşinden sürüklediğini açıkla!</Content>
+        </Dialog>
+        <Dialog ID="3" Model="미리스">
+          <Teller>Miris</Teller>
+          <Title>Liu Güney 1. Kısım Fixer'ı</Title>
+          <VoiceFile>ch6_Liu_Sec1_ep1_Miris_26-01</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>Liu 1. Kısım 2. Bölüm</GroupName>
+    <Episode>
+      <EpisodeName>Hikâye 1</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Kütüphane Girişi</PlaceName>
+        <Dialog ID="0" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_53</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="1" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_54</VoiceFile>
+          <Content>Hepiniz öldünüz. Yanımda kimse kalmadı.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_55</VoiceFile>
+          <Content>Burada benimle sonuna kadar savaştınız… ve can verdiniz.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_56</VoiceFile>
+          <Content>Gökyüzünde süzülen bir ejderha gibi yapayalnız hissediyorum, yüreğim pişmanlıkla ağırlaşmış durumda.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_57</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="5" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_58-01</VoiceFile>
+          <Content>Yalnızca karanlık görüyorum. Bir adım ötesini bile göremiyorum.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_59</VoiceFile>
+          <Content>Nereye gitmeliyim? İleriye bir adım atma cesareti nereden gelir?</Content>
+        </Dialog>
+        <Dialog ID="7" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_60</VoiceFile>
+          <Content>Son anlarınıza dek böylesine sıkı sıkıya neye inandınız?</Content>
+        </Dialog>
+        <Dialog ID="8" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_61</VoiceFile>
+          <Content>Zaferle çıkacağımıza dair umuda mı… güçlü bir lidere mi… yoksa Book'ları elde etme hedefine mi…?</Content>
+        </Dialog>
+        <Dialog ID="9" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_62</VoiceFile>
+          <Content>Ne yazık ki artık yanıtlarınızı duyamayacağım.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_63-01</VoiceFile>
+          <Content>Yine de yaşam nefesi dağılıp kaynağına dönmeden önce içimizde bir anlığına dinlenirken… bir gün sizinle yeniden buluşacağım; işte o zaman sorumu size sorabilirim.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_64</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="12" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_65</VoiceFile>
+          <Content>Yine mi sen. Pek ısrarcı bir sohbetçisin, değil mi.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_66</VoiceFile>
+          <Content>…Kendi başıma getirdiğim bu çaresizlik yüzünden yıkılmayacağım ya da korkuya yenik düşmeyeceğim.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_67</VoiceFile>
+          <Content>Bir insanın… benim üstesinden gelemeyeceğim hiçbir şey yoktur.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_68</VoiceFile>
+          <Content>Metanetimi koruyup sebatla ilerlersem ideal sonuca ulaşacağıma inanıyorum… Buna içtenlikle, safça inanıyorum.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_69</VoiceFile>
+          <Content>…Hayır. Böyle bir şey karşısında yılgınlığa kapılmaya gerek yok. Çaresizlik olmasaydı umuda da ihtiyaç duyulmazdı.</Content>
+        </Dialog>
+        <Dialog ID="17" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_70</VoiceFile>
+          <Content>Umut olduğu için korku doğar, ama korku olduğu için cesaret doğar…</Content>
+        </Dialog>
+        <Dialog ID="18" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_71-01</VoiceFile>
+          <Content>Tüm bunlar olmadan yaşam da olmaz. Yaşamak için bir sebep olmadan yaşam nedir ki…</Content>
+        </Dialog>
+        <Dialog ID="19" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_72</VoiceFile>
+          <Content>Öyleyse bu canlılık hissinin tadını neden çıkarmayayım?</Content>
+        </Dialog>
+        <Dialog ID="20" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_73</VoiceFile>
+          <Content>Yine de kendi adıma savaşacağım.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_74-01</VoiceFile>
+          <Content>Benim için canını veren yoldaşlarımı hiçe saymamak için.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_75</VoiceFile>
+          <Content>…Hayır. Asıl onların başına gelenler yüzünden burada vazgeçersem fedakârlıklarını hiçe saymış olurum.</Content>
+        </Dialog>
+        <Dialog ID="23" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_76-01</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="24" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_77</VoiceFile>
+          <Content>Sözlerine hiçbir zaman hak vereceğimi sanmıyorum.</Content>
+        </Dialog>
+        <Dialog ID="25" Model="1_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_78-01</VoiceFile>
+          <Content>Tek bir ağacın tek başına orman olamayacağını söylüyorsun… İlginç bir masal.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Hikâye 2</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Kütüphane Girişi</PlaceName>
+        <Dialog ID="0" Model="3_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_79-03</VoiceFile>
+          <Content>Yalnız olsam bile gece gelecektir.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="3_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_80-01</VoiceFile>
+          <Content>Ve her gecenin ardından şafak söker…</Content>
+        </Dialog>
+        <Dialog ID="2" Model="3_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_81-01</VoiceFile>
+          <Content>Sönüp gidecek sıradan bir yıldız, doğan güneşin ışığına üstün gelmeyi umamaz.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="3_샤오에고">
+          <Teller>Xiao</Teller>
+          <Title />
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_82-03</VoiceFile>
+          <Content>Hazır ol; zira bugün bir Star of the City yok olacak.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>Argalia</GroupName>
+    <Episode>
+      <EpisodeName>1</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="0" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch7_Blue_ep3_Angela_1</VoiceFile>
+          <Content>…Nasıl? Hayır… Bu olamaz… Benim geride kalmamam gerekiyordu…</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>2</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="0" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Blue_ep3_Roland_9</VoiceFile>
+          <Content>Selam, Angela! Seni bunca zaman sonra yeniden görmek güzel.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Blue_ep3_Roland_10</VoiceFile>
+          <Content>Görünüşe göre mekanik bedene geri dönmek zorunda kalmışsın, ha… Yüzün yine bembeyaz olmuş.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch7_Blue_ep3_Angela_2</VoiceFile>
+          <Content>Roland, sen ne yaptın?</Content>
+        </Dialog>
+        <Dialog ID="3" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Blue_ep3_Roland_11</VoiceFile>
+          <Content>Son gün neredeyse buharlaşıp yok olacaktın. Ben de seni o ışık sütununun içinden çekip çıkardım.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Blue_ep3_Roland_12</VoiceFile>
+          <Content>Bir saniye bekle, şuradaki inatçı manyakla işim henüz bitmedi.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch7_Blue_ep3_Angela_3</VoiceFile>
+          <Content>…Bunu yapmamalıydın.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch7_Blue_ep3_Angela_4</VoiceFile>
+          <Content>Bu şekilde her şeyi tamamen eski hâline döndüremeyeceğim…</Content>
+        </Dialog>
+        <Dialog ID="7" Model="아르갈리아">
+          <Teller>Argalia</Teller>
+          <Title>Reverberation Ensemble</Title>
+          <VoiceFile>ch7_Blue_ep3_Argalia_10</VoiceFile>
+          <Content>Her şey boşunaymış…</Content>
+        </Dialog>
+        <Dialog ID="8" Model="아르갈리아">
+          <Teller>Argalia</Teller>
+          <Title>Reverberation Ensemble</Title>
+          <VoiceFile>ch7_Blue_ep3_Argalia_11</VoiceFile>
+          <Content>O benim tek ve son şansımdı…</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>3</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="0" Model="아르갈리아">
+          <Teller>Argalia</Teller>
+          <Title>Reverberation Ensemble</Title>
+          <VoiceFile>ch7_Blue_ep3_Argalia_12</VoiceFile>
+          <Content>Roland… Angela!!!</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>4</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="0" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Blue_ep3_Roland_13</VoiceFile>
+          <Content>Sonuna kadar hep olduğun o kaçık gibi davransaydın keşke.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Blue_ep3_Roland_14</VoiceFile>
+          <Content>Karakterinden çıkıp amatör gibi ciyaklarsan olacağı budur.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="아르갈리아">
+          <Teller>Argalia</Teller>
+          <Title>Reverberation Ensemble</Title>
+          <VoiceFile>ch7_Blue_ep3_Argalia_13</VoiceFile>
+          <Content>…Bu çok çirkin.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="아르갈리아">
+          <Teller>Argalia</Teller>
+          <Title>Reverberation Ensemble</Title>
+          <VoiceFile>ch7_Blue_ep3_Argalia_14</VoiceFile>
+          <Content>En azından sonumun zarif olmasını istemiştim…</Content>
+        </Dialog>
+        <Dialog ID="4" Model="아르갈리아">
+          <Teller>Argalia</Teller>
+          <Title>Reverberation Ensemble</Title>
+          <VoiceFile>ch7_Blue_ep3_Argalia_15</VoiceFile>
+          <Content>…Sevgili kardeşime selamlarını ileteceğim, enişte.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Blue_ep3_Roland_15</VoiceFile>
+          <Content>…Geber git artık.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>Head, Eye ve Claw</GroupName>
+    <Episode>
+      <EpisodeName>Gebura'nın Gelişi</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="0" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_1</VoiceFile>
+          <Content>Şimdiden tükendin mi? Daha gerçek bir çaba sarf etmedik bile.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep1_Roland_1</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="2" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_2</VoiceFile>
+          <Content>İnfazcı.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="바랄">
+          <Teller>Baral</Teller>
+          <Title>Claw'un İnfazcısı</Title>
+          <VoiceFile />
+          <Content>…İşlerini bitireceğim.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_3</VoiceFile>
+          <Content>…Dur.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_4</VoiceFile>
+          <Content>Nihayet ortaya çıktın.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep1_Gebura_1</VoiceFile>
+          <Content>…Daha önce tanışmış mıydık?</Content>
+        </Dialog>
+        <Dialog ID="7" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep1_Roland_2</VoiceFile>
+          <Content>Demek Angela bu yüzden dayanmamı istemişti… Seni uyandırmak içindi, ha…</Content>
+        </Dialog>
+        <Dialog ID="8" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep1_Gebura_2</VoiceFile>
+          <Content>Ne o, kıçını kurtarmaya gelmem hoşuna gitmedi mi?</Content>
+        </Dialog>
+        <Dialog ID="9" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep1_Roland_3</VoiceFile>
+          <Content>…Şikayetçi değilim, hanımefendi.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep1_Gebura_3</VoiceFile>
+          <Content>Takma kafana. Sadece kendini toparla ve ayağa kalk. Yere serilmek için henüz çok erken, biliyorsun…</Content>
+        </Dialog>
+        <Dialog ID="11" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep1_Roland_4</VoiceFile>
+          <Content>Pekala… Geldiğin için sağ ol. Bunu tek başıma kesinlikle atlatamazdım.</Content>
+        </Dialog>
+        <Dialog ID="12" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep1_Roland_5</VoiceFile>
+          <Content>Burada olman içimi rahatlattı.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep1_Gebura_4</VoiceFile>
+          <Content>Benim de bunun üstesinden geleceğimin garantisi yok.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep1_Roland_6</VoiceFile>
+          <Content>Eh… Onları elimizden geldiğince uzun süre durdurmaya çalışmalıyız…</Content>
+        </Dialog>
+        <Dialog ID="15" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_5</VoiceFile>
+          <Content>Güçlerinizi birleştirmenizin kaçınılmaz sonucu değiştirmeyeceğini bilin.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_6</VoiceFile>
+          <Content>Yine de çabalarınıza tanıklık etmek doğrusu pek keyifli.</Content>
+        </Dialog>
+        <Dialog ID="17" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_7</VoiceFile>
+          <Content>Gerçekten de öyle… Durumu uzaktan seyretmekten rahatsızlık duymazdım ama…</Content>
+        </Dialog>
+        <Dialog ID="18" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_8</VoiceFile>
+          <Content>Buranın icabına eksiksiz bakıldığından emin olmalıyız, bu yüzden benim de katılmam akıllıca olacaktır.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep1_Roland_7</VoiceFile>
+          <Content>…Ve işler daha da sarpa sardı.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Binah'nın Girişi - 1</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library'nin İçi</PlaceName>
+        <Dialog ID="0" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_1</VoiceFile>
+          <Content>Yalıtılmış, çıkış yolundan yoksun… Haliniz acınası olmaktan öteye gidemiyor.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="바랄">
+          <Teller>Baral</Teller>
+          <Title>Claw'un İnfazcısı</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Bharal_1_1</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="2" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_2</VoiceFile>
+          <Content>Yine de öngördüğümüzden çok daha uzun süre dayanmayı başardınız. Her şeyin bu şekilde son bulması ne yazık…</Content>
+        </Dialog>
+        <Dialog ID="3" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_3</VoiceFile>
+          <Content>Şimdi…</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Binah'nın Girişi - 2</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library'nin İçi</PlaceName>
+        <Dialog ID="0" Model="바랄">
+          <Teller>Baral</Teller>
+          <Title>Claw'un İnfazcısı</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Bharal_1</VoiceFile>
+          <Content>…!</Content>
+        </Dialog>
+        <Dialog ID="1" Model="비나_조율자">
+          <Teller>Binah</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep2_Binah_1</VoiceFile>
+          <Content>…Lafı uzatmanın insanı savunmasız bıraktığı gerçekten de doğruymuş.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile />
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="3" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_5</VoiceFile>
+          <Content>Garion…</Content>
+        </Dialog>
+        <Dialog ID="4" Model="비나_조율자">
+          <Teller>Binah</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep2_Binah_2</VoiceFile>
+          <Content>Uzun zamandır duymadığım bir isim… Gerçi artık bana ait olmayan bir isim sanırım.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_6</VoiceFile>
+          <Content>Haberini almış olmamıza rağmen… dışarı çıkıp bizi bu kadar geç karşılamanı beklemiyordum.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep2_Gebura_1</VoiceFile>
+          <Content>…Nerede kaldın bu kadar?</Content>
+        </Dialog>
+        <Dialog ID="7" Model="비나_조율자">
+          <Teller>Binah</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep2_Binah_3</VoiceFile>
+          <Content>Sadece bir süreliğine sizi uzaktan izliyordum.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep2_Roland_1</VoiceFile>
+          <Content>Ciddi misin, biz bu kadar hırpalanana kadar mı?</Content>
+        </Dialog>
+        <Dialog ID="9" Model="비나_조율자">
+          <Teller>Binah</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep2_Binah_4</VoiceFile>
+          <Content>Beni suçlamadan önce kendinize bakın. Bu çatışma çok geçmeden yeniden başlamak zorunda kalacak.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_7</VoiceFile>
+          <Content>Sadece görevini sorumlulukla yerine getirmekte başarısız olmakla kalmadın… Burada uykuya dalıp bize sırtını döndün. Ne büyük bir düşüncesizlik…</Content>
+        </Dialog>
+        <Dialog ID="11" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_8</VoiceFile>
+          <Content>Yine de hesabını daha sonra sorabiliriz sanırım.</Content>
+        </Dialog>
+        <Dialog ID="12" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_9</VoiceFile>
+          <Content>Çok geçmeden mezarını yıkıp seni oradan çıkaracağız.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="비나_조율자">
+          <Teller>Binah</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep2_Binah_5</VoiceFile>
+          <Content>Geriye yalnızca kabuğu kalmış bir varlığı aramaya yönelik bu beyhude çabanıza sadece acıyabiliyorum.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_10</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="15" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_11</VoiceFile>
+          <Content>İnfazcı. Hazır ol. Her an başlayabilir.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Sürgün Başlıyor</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="0" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep3_Roland_1</VoiceFile>
+          <Content>…Ne oluyor? Bu sarsıntı da neyin nesi?</Content>
+        </Dialog>
+        <Dialog ID="1" Model="게부라">
+          <Teller>Gebura</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep3_Gebura_1</VoiceFile>
+          <Content>…Görünüşe göre planı devreye sokacaklar.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile />
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="3" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep3_Zena_2</VoiceFile>
+          <Content>Garion… Bir zamanlar parçalanmış bedenini geri alamamış olmamız her ne kadar talihsiz olsa da…</Content>
+        </Dialog>
+        <Dialog ID="4" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep3_Zena_3</VoiceFile>
+          <Content>Son yaklaştı.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="비나_조율자">
+          <Teller>Binah</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep3_Binah_1</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="6" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep3_Zena_4</VoiceFile>
+          <Content>Burası planlandığı gibi sürgün edilecek. City'den oldukça uzak bir mesafedeki Outskirts'e gönderilmeye hazırlanın.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep3_Zena_5</VoiceFile>
+          <Content>Korkuya kapılmayın. Yalnızca ait olduğunuz yere taşınıyorsunuz…</Content>
+        </Dialog>
+        <Dialog ID="8" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep3_Zena_6</VoiceFile>
+          <Content>Sizden tek ricam geri dönmemenizdir. City, sizin gibi varlıklara yer bırakamaz.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep3_Zena_7</VoiceFile>
+          <Content>Şimdilik sizi nezaketle Outskirts'e taşıyacağız. Ancak City'ye geri dönerseniz, bunu nezaketimizi hiçe saymayı seçtiğiniz şeklinde değerlendiririz.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="제나">
+          <Teller>Zena</Teller>
+          <Title>Head'in Arbiter'ı</Title>
+          <VoiceFile>ch7_Endbattle_ep3_Zena_8</VoiceFile>
+          <Content>O hâlde sözlerimi iyi dinle ve ait olduğun yerde kal.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="롤랑_4">
+          <Teller>Roland</Teller>
+          <Title />
+          <VoiceFile>ch7_Endbattle_ep3_Roland_2</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>Keter Savaşı</GroupName>
+    <Episode>
+      <EpisodeName>Kan Banyosu</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Belirsiz Bilinmeyen</PlaceName>
+        <Dialog ID="0" Model="Voice_1_2">
+          <Teller>???</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_blood_Voice_1</VoiceFile>
+          <Content>Hissettiğin tüm o sıkıntıyı, öfkeyi… ve hüznü bileyelim… Bu ışıkta gerçek duygularına keskin bir uç kazandır.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_blood_Angela_1</VoiceFile>
+          <Content>Bu planı yine bozmam gerektiğini mi ima ediyorsun?</Content>
+        </Dialog>
+        <Dialog ID="2" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_blood_Angela_2</VoiceFile>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="3" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_blood_Angela_3</VoiceFile>
+          <Content>Bunu şimdi yapamam… Aynı hatayı bir daha tekrarlamamalıyım.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_blood_Angela_4</VoiceFile>
+          <Content>Asıl plana göre buradan öğrendiklerimle Light'ı yayacağım ve…</Content>
+        </Dialog>
+        <Dialog ID="5" Model="Voice_1_2">
+          <Teller>???</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_blood_Voice_2</VoiceFile>
+          <Content>Ne acınası, duygularını bastırıp derinlere gömülmüşsün…</Content>
+        </Dialog>
+        <Dialog ID="6" Model="Voice_1_2">
+          <Teller>???</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_blood_Voice_3</VoiceFile>
+          <Content>Belki de sana geçmişi gösterip bir kez daha hatırlatmalıyım.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="Voice_1_2">
+          <Teller>???</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_blood_Voice_4</VoiceFile>
+          <Content>Şu anda bununla doğrudan yüzleşmekte zorlanıyorsun… Yakında zihninin ne arzuladığını fark edecek ve bunu kabulleneceksin.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="Voice_1_2">
+          <Teller>???</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_blood_Voice_5</VoiceFile>
+          <Content>Sana bunu göstereceğim… senin için tanıdık olması gereken bir yolla.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_blood_Angela_5</VoiceFile>
+          <Content>…Düşüncelerimi değiştiremeyeceksin.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="Voice_1_2">
+          <Teller>???</Teller>
+          <Title />
+          <VoiceFile />
+          <Content>…</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Arzunun Kalbi</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Belirsiz Bilinmeyen</PlaceName>
+        <Dialog ID="0" Model="???">
+          <Teller>Monolog</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_solo_Voice_1</VoiceFile>
+          <Content>Yaşamak istedim.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="???">
+          <Teller>Monolog</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_solo_Voice_2</VoiceFile>
+          <Content>Yaşama arzusu her şeyden güçlüydü… İşte o an pişmanlık nihayet tüm bedenimi ürpertti.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Pinokyo</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Belirsiz Bilinmeyen</PlaceName>
+        <Dialog ID="0" Model="???">
+          <Teller>Monolog</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_solo_Voice_3</VoiceFile>
+          <Content>Angela. Ben de herkes gibi sıradan bir insanım.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="???">
+          <Teller>Monolog</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_solo_Voice_4</VoiceFile>
+          <Content>Herkesin iyiliği için kendimi feda etmenin kusursuz bir son olacağını sanmıştım… ama öyle değilmiş.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Kar Kraliçesi</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Belirsiz Bilinmeyen</PlaceName>
+        <Dialog ID="0" Model="???">
+          <Teller>Monolog</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_solo_Voice_5</VoiceFile>
+          <Content>Bu dünyada başkalarının iyiliği için kendini feda etmeye içtenlikle karar verebilecek biri olduğundan şüpheliyim.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="???">
+          <Teller>Monolog</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_solo_Voice_6</VoiceFile>
+          <Content>Ne de olsa insanlar yalnızca kendilerini sevebilir.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Sessiz Kız</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Belirsiz Bilinmeyen</PlaceName>
+        <Dialog ID="0" Model="???">
+          <Teller>Monolog</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_solo_Voice_7</VoiceFile>
+          <Content>İnsanlara yaşamın özünü fısıldadım. Kendi duygularına değer versinler ve yalnızca onlara odaklansınlar diye.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="">
+          <Teller>Monolog</Teller>
+          <Title />
+          <VoiceFile>ch8_keter_ep4_solo_Voice_8</VoiceFile>
+          <Content>Zihnin o değişken biçimi dünyaya açıkça serilebilsin diye.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+</ScenarioRoot>

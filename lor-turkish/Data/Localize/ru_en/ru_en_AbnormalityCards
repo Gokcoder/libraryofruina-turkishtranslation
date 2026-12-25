@@ -1,0 +1,2248 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AbnormalityCardsRoot>
+  <Sephirah SephirahType="Malkuth">
+    <AbnormalityCard ID="ScorchedGirl_Walk">
+      <Abnormality>Yanmış Kız</Abnormality>
+      <CardName>Ayak Sesleri</CardName>
+      <AbilityDesc>[Tüm Müttefikler]
+Bir Librarian'ın HP'si %20 veya daha düşük olduğunda, ona yaklaşarak hedefin Maks. HP'sinin %30'u kadar hasar verir (Maks. 36) ve 1-3 Burn uygular, ardından ölür.</AbilityDesc>      
+      <FlaborText>Sana geliyorum. Benim gibi küle dönecek olan sana.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Eğer yok olacaksam, sen de bana katıl.</Dialogue>
+        <Dialogue ID="2">Tek başına ölmek çok üzücü… Bu hissi iyi biliyorsun, değil mi?</Dialogue>
+        <Dialogue ID="3">Beni bekle. Küle dönecek olan sana geliyorum…</Dialogue>
+        <Dialogue ID="4">Adım adım… Simsiyah bir kömüre dönene kadar yan.</Dialogue>
+        <Dialogue ID="5">Benim, yanmış karanlık bir çocuğun yapabileceği bir şey var mı?</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="ScorchedGirl_Atk">
+      <Abnormality>Yanmış Kız</Abnormality>
+      <CardName>Küller</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Vurulduğunda saldırgana 1-3 Burn uygular ve sonraki Sahne %40 ihtimalle şu güçlendirmeyi kazanır: ‘Saldırı zarları isabette 1 Burn uygular’ (Üst üste birikmez).</AbilityDesc>
+      <FlaborText>“Kömürleşmiş beden çocuğun yıkılan umudunu, hiç sönmeyen alev ise sevgiye olan takıntısını temsil eder.”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Parlak olan her şeyi yakıp küle çevirmek için…</Dialogue>
+        <Dialogue ID="2">Yanmış bedenimin bir daha asla normale dönemeyeceğini çok iyi biliyorum.</Dialogue>
+        <Dialogue ID="3">Küle dönüşmek korkutucu… Ama bu ateşin sönmesini istemiyorum.</Dialogue>
+        <Dialogue ID="4">Mum ışığında mutluluğu hissedebiliyorum. Ve sıcaklığı…</Dialogue>
+        <Dialogue ID="5">Belki bir gün kül olarak gökyüzünde özgürce süzülürüm.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="ScorchedGirl_Ashes">
+      <Abnormality>Yanmış Kız</Abnormality>
+      <CardName>Kibrit Işığı</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Bu Abnormality Page seçildikten sonra Librarian'ın kullandığı ilk iki Combat Page 'Kibrit Işığı' durumunu kazanır ([Oynandığında] Page'leri hariç). Librarian 'Kibrit Işığı'na sahip bir Page kullandığında 1 'Kor' kazanır.
+'Kibrit Işığı'na sahip Page'ler Kor miktarına göre güçlenir; ancak Kor 4 veya daha yüksekse kullanıcısına %25 ihtimalle hasar verir.</AbilityDesc>
+      <FlaborText>“Şey, saatli bir bomba gibi. Keyfinin yerinde olup olmadığını kimse anlayamıyor.”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Adım adım… Simsiyah bir kömüre dönene kadar yan.</Dialogue>
+        <Dialogue ID="2">Bir sonraki kibriti yaktığımda ne belirecek?</Dialogue>
+        <Dialogue ID="3">Son kibritin ışığı söndüğünde beni terk edeceksin, değil mi?</Dialogue>
+        <Dialogue ID="4">Tek umudum bu ışık…</Dialogue>
+        <Dialogue ID="5">Gökyüzünden bir yıldız kaydığında, birisi cennete gitmiş demektir. Acaba o kimin yıldızı…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="HappyTeddyBear_Hug">
+      <Abnormality>Mutlu Oyuncak Ayı</Abnormality>
+      <CardName>Eski Günlerin Nostaljik Kucaklayışı</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Bir Clash kazanıldığında, %20 ihtimalle zarın değerine eşit ekstra Stagger hasarı verir.
+Aynı hedefe karşı birden fazla kez Clash yapmak bu ihtimali artırır.</AbilityDesc>
+      <FlaborText>Ayıcık birine sıkıca sarılıyordu. Ayıcık sarılmayı çok severdi. Ama tuhaf bir şeyler vardı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bana sıkıca sarılır mısın? Zihnini rahatlatacaktır.</Dialogue>
+        <Dialogue ID="2">Herkes sarılmayı sever. Katılmıyor musun?</Dialogue>
+        <Dialogue ID="3">Buraya gel ve bu yumuşacık, sıcacık hissi tat.</Dialogue>
+        <Dialogue ID="4">Sorun yok. Korkma. Tek yaptığım şey seni kollarımla sarmak.</Dialogue>
+        <Dialogue ID="5">Yoruldun, değil mi? Gel, kollarımda biraz dinlen.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="HappyTeddyBear_Memory">
+      <Abnormality>Mutlu Oyuncak Ayı</Abnormality>
+      <CardName>Mutlu Anılar</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Eldeki en yüksek Bedelli Combat Page seçilir ([Oynandığında] Page'leri hariç). Aynı ada sahip Page'leri kullanmak, karakterin şu anda sahip olduğu o Page'in tüm kopyalarının Bedelini 1 azaltır.</AbilityDesc>
+      <FlaborText>Ama görüyorsun ya, Ayıcık bir daha asla sahibinden ayrılmak istemiyordu.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Neden beni bırakmaya çalışıyorsun? Çok iyi arkadaştık…</Dialogue>
+        <Dialogue ID="2">Beni bırakma. Sana bir kez daha sarıldığımda fikrini değiştireceksin.</Dialogue>
+        <Dialogue ID="3">İki kez veda etmek çok üzücü…</Dialogue>
+        <Dialogue ID="4">Neden beni bırakıp tekrar buluşacağımıza söz vermek zorundasın?</Dialogue>
+        <Dialogue ID="5">Çok sıkı sarıldığım için benden nefret mi etmeye başladın?</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="HappyTeddyBear_Lonely">
+      <Abnormality>Mutlu Oyuncak Ayı</Abnormality>
+      <CardName>Sevgi Gösterisi</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Tüm zarlar bir Clash'te 1-2 Güç kazanır.
+Tüm zarlar tek taraflı saldırıda 1-2 Güç kaybeder.</AbilityDesc>
+      <FlaborText>Anıları sıcak bir kucaklamayla başlamıştı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Benimle oynadığın için çok mutluyum.</Dialogue>
+        <Dialogue ID="2">Nazik birisin, değil mi? Hadi tekrar yapalım, olur mu?</Dialogue>
+        <Dialogue ID="3">Benimle oynamaya çok hevesliydin. Çok duygulandım…</Dialogue>
+        <Dialogue ID="4">Buraya gel ve kucaklamamla bu yumuşacık, sıcacık sevgi hissini tat.</Dialogue>
+        <Dialogue ID="5">Endişelenme. Korkulacak bir şey yok. Tek yaptığım seni kollarımla sarmak.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="FairyCarnival_Care">
+      <Abnormality>Peri Festivali</Abnormality>
+      <CardName>Perilerin İlgisi</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Üç Sahne boyunca, Sahne sonunda Maks. HP'nin %15'ini (Maks. 18) iyileştirir.
+Bu etki aktifken Librarian 3 kez vurulursa mevcut HP'sinin %25'ini (Maks. 30) ve bu etkiyi kaybeder.</AbilityDesc>
+      <FlaborText>Periler çalışanlarımızı korur. Perilerin ilgisi altındayken her şey huzurlu olacaktır.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Endişelenme, şimdi! Sana çok iyi bakacağız.</Dialogue>
+        <Dialogue ID="2">Telaşlanma. Seni korumak için buradayız.</Dialogue>
+        <Dialogue ID="3">Periler kutsal varlıklardır, bilirsin. Biraz güven duy.</Dialogue>
+        <Dialogue ID="4">Doğa dostu, iyi kalpli birisin; ilgimizi hak ediyorsun.</Dialogue>
+        <Dialogue ID="5">Özel olan sensin. Diğerleri kendilerine çeki düzen vermeli.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="FairyCarnival_Gluttony">
+      <Abnormality>Peri Festivali</Abnormality>
+      <CardName>Oburluk</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Aynı Sahne içinde zaten hasar almış bir hedefe saldırırken, isabet ettiğinde +1-3 hasar verir ve 2-5 HP iyileşir.</AbilityDesc>
+      <FlaborText>Periler etobur canavarlardan başka bir şey değildi ve “korumaları”, eti taze tutma yöntemleriydi.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Yanında kalmamızın sebebi mi? Elbette seni korumak!</Dialogue>
+        <Dialogue ID="2">Perilerin ilgisinin tadını doyasıya çıkar.</Dialogue>
+        <Dialogue ID="3">Senin gibi iyi biri başka birinin elinden ölmemeli.</Dialogue>
+        <Dialogue ID="4">Kötü bir şey yapmadığın sürece sana zarar vermeyiz.</Dialogue>
+        <Dialogue ID="5">Bizden şüphe mi ediyorsun? Ne kadar da kötü niyetli bir düşünce…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="FairyCarnival_QueenAtk">
+      <Abnormality>Peri Festivali</Abnormality>
+      <CardName>Avlanma</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Seçilen Librarian hariç tüm müttefikler 10 HP kaybeder.
+Librarian, diğerlerinin bu etkiden kaybettiği kadar HP iyileşir ve bu Sahne 3 Strength ile 3 Haste kazanır.</AbilityDesc>
+      <FlaborText>Midesi ve yüzü parçalanmıştı; göz küreleri ve organları bir şey tarafından yenmiş gibi hasar görmüştü. Bu sırada perilerin ağızlarının her yerine birinin kanı ve eti bulaşmıştı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Perilerimin sayısı giderek azalıyor… Ama elden bir şey gelmez.</Dialogue>
+        <Dialogue ID="2">Yaralı ve çürümüş et lezzetli değildir!</Dialogue>
+        <Dialogue ID="3">Taze bir şeye ihtiyacım var. Bozulmuş et besleyici değildir.</Dialogue>
+        <Dialogue ID="4">Bozulmadan önce yemeliyim, hı?</Dialogue>
+        <Dialogue ID="5">Yaralı ve çürümüş et lezzetli değildir.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="QueenBee_Funga">
+      <Abnormality>Kraliçe Arı</Abnormality>
+      <CardName>Sporlar</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Hasar aldığında, sonraki Sahne saldırgana 1-3 Burn ve 1-3 Bleed uygular.</AbilityDesc>
+      <FlaborText>Sporların, canlı bir konağın içinde çatlayan erkek arı yumurtaları taşıdığı doğrulandı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bir erkek arı ölse bile, yerini doldurmak için her zaman daha fazlasını üretebilirim.</Dialogue>
+        <Dialogue ID="2">Krallığımı yüceltmek için… daha fazla arıya ihtiyacım var…</Dialogue>
+        <Dialogue ID="3">Tüm erkek arılarımın nereye gittiğini biliyor musun?</Dialogue>
+        <Dialogue ID="4">Bakabiliyorken şu uçsuz bucaksız mavi gökyüzüne bak.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="QueenBee_Bee">
+      <Abnormality>Kraliçe Arı</Abnormality>
+      <CardName>İşçi Arı</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Seçilen Librarian'a en çok hasar veren düşman işaretlenir. Diğer müttefikler saldırılarıyla işaretli düşmana 2-4 daha fazla hasar verir.</AbilityDesc>
+      <FlaborText>Yalnızca iki tür davranış sergilerler: Kraliçe'ye besin taşımak ve çoğalmak.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Arılarım. Harekete geçme vakti.</Dialogue>
+        <Dialogue ID="2">Kanatlarınız, bacaklarınız, çeneniz… Bedeninizin her parçasını çalıştırın. Yoksa balımızı yağmalarlar.</Dialogue>
+        <Dialogue ID="3">Acele edin, hizmetkarlarım. Bir dakika bile kaybedemeyiz.</Dialogue>
+        <Dialogue ID="4">Krallık uğruna ölen arıları kim hatırlayacak…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="QueenBee_Loyalty">
+      <Abnormality>Kraliçe Arı</Abnormality>
+      <CardName>Sadakat</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Sahne başında tüm müttefikler, seçilen Librarian'ın bir önceki Sahne'de aldığı hasar miktarına göre Strength kazanır.
+(Her 5 hasar başına 1 Strength)</AbilityDesc>
+      <FlaborText>Arıların sadakati doğal olarak gelişmiş bir içgüdüdür. Bu içgüdüyü ortaya çıkarmanın bir yolunu bulursak, pek çok şey değişebilir.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Acele edin ve bana daha fazla bal getirin.</Dialogue>
+        <Dialogue ID="2">Krallık benim ve ben krallığım. Bana olan sadakat, krallığınıza olan sadakattir.</Dialogue>
+        <Dialogue ID="3">Kanatlarınız yırtılsa bile, bacaklarınız tuttuğu sürece hizmet etmek için her şeyinizi vermelisiniz.</Dialogue>
+        <Dialogue ID="4">“Canını vermek” boş bir yemindir. Sizden istediğim, hayatta kalmanız ve beni korumaya devam etmeniz.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="SnowWhite_Vine">
+      <Abnormality>Pamuk Prenses’in Elması</Abnormality>
+      <CardName>Sarmaşıklar</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Perde'nin geri kalanı boyunca, Sahne başında rastgele bir düşmana 6 Bind uygular.
+Bu düşmana saldırırken Pierce zarları 1-2 Güç kazanır.</AbilityDesc>
+      <FlaborText>Bir gün içinden bir dal filizlendi. Yaprakları ve dalları çoktan solmuş ve kurumuştu ama büyümeye devam etti.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Elma çok uzun bir süre boyunca yapayalnızdı. Yanında yalnızca çürüyen cesetler vardı…</Dialogue>
+        <Dialogue ID="2">Sarmaşıklar solmuş ve kurumuştu ama elmayı her zaman sarmaladılar.</Dialogue>
+        <Dialogue ID="3">Varlığımla kutsanıp sonra da çekip giden o kişinin iki ayağını bağlamayı ne çok isterdim.</Dialogue>
+        <Dialogue ID="4">Elmadan bir ısırık alanlar da prenses gibi uykuya daldılar, ancak bir daha asla uyanamadılar.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="SnowWhite_Thorn">
+      <Abnormality>Pamuk Prenses’in Elması</Abnormality>
+      <CardName>Diken Bariyeri</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Hasar aldığında, saldırgana 2-8 hasar verir ve 1-3 Bind uygular.
+Tek seferde 3 Bind uygulandıysa, bu etkiyle verilen hasar miktarı kadar HP iyileşir.</AbilityDesc>
+      <FlaborText>Pamuk Prenses’in elinden tek bir ısırıkla düşen elma asla mutlu olamadı. Prensese karşı yalnızlık ve nefretle dolup taşan elma, çürüyüp toprağa karışacağı günü bekledi.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Issız bir yerde terk edilmiş güzel bir elma. Ah, güzel elma…</Dialogue>
+        <Dialogue ID="2">Elma toprağa karışamadı ve etrafında yalnızca çürüyen pislikler vardı.</Dialogue>
+        <Dialogue ID="3">Toprak zemine düşürülen elma mutlu olamadı.</Dialogue>
+        <Dialogue ID="4">Yaralı kalpten dikenli sarmaşıklar büyüdü.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="SnowWhite_malice">
+      <Abnormality>Pamuk Prenses’in Elması</Abnormality>
+      <CardName>Kin</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Bu Sahne'nin başında tüm düşmanlar, Librarian'ın kalan HP miktarıyla ters orantılı hasar alır. (En az 5, En fazla 30; Daha az HP, daha fazla Hasar)</AbilityDesc>
+      <FlaborText>İçindeki kin, tüm yaşamın daha filizlenir filizlenmez çökmesine neden oldu.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Varlığım gazap ve bir lanetten doğdu, yine de bir başkası için lütuf oldum.</Dialogue>
+        <Dialogue ID="2">Cansız sarmaşıklar büyümeye devam etti.</Dialogue>
+        <Dialogue ID="3">Korkunç intikam düşüncelerini, kendine duyduğu öfkeyi… ve yalnızlığı yutarak büyüdü.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+  
+  
+  <Sephirah SephirahType="Yesod">
+    <AbnormalityCard ID="ForsakenMurderer_Tie">
+      <Abnormality>Terk Edilmiş Katil</Abnormality>
+      <CardName>Zincirlenmiş Öfke</CardName>
+		<AbilityDesc>[Tek Müttefik]
+Blunt zarları 1-3 Güç kazanır. Hız 1'e sabitlenir.</AbilityDesc>
+		<FlaborText>Deli gömleği giyiyor ama herhangi bir insan kadar özgür. Hiçbir zincir ve kelepçe onu şiddet uygulamaktan alıkoymaya yetmez.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bedenim bağlı olsa bile… Herhangi bir insan kadar özgür olacağım.</Dialogue>
+        <Dialogue ID="2">Bırakın beni… Neden bağlanmak zorundayım!</Dialogue>
+        <Dialogue ID="3">Bana o gözlerle bakmayın. Buradaki en acınası kişiler sizlersiniz…</Dialogue>
+        <Dialogue ID="4">Bununla beni zincirde tutamayacaksınız!</Dialogue>
+        <Dialogue ID="5">Şu an perişan halde olabilirim ama yine de benden korkmak zorunda kalacaksınız.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="ForsakenMurderer_Metal">
+      <Abnormality>Terk Edilmiş Katil</Abnormality>
+      <CardName>Metalik Çınlama</CardName>
+		<AbilityDesc>[Tek Müttefik]
+Başarılı bir Blunt saldırısında, sonraki Sahne 1 Bind ve Paralysis uygular. (Toplu Saldırılar hariç)</AbilityDesc>
+		<FlaborText>“Başım… metale dönüşüyor… beynimdeki kıvrımlar, düzleşiyor…”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Başım çınlıyor. Metal sesini net ve yüksek bir şekilde duyabiliyorum…</Dialogue>
+        <Dialogue ID="2">Sanki başım soğuk çeliğe dönüşüyormuş gibi hissediyorum.</Dialogue>
+        <Dialogue ID="3">Başım gerçekten metale mi dönüşüyor?</Dialogue>
+        <Dialogue ID="4">Başımı duvara vurduğumda ferahlatıcı bir ses çıkıyor.</Dialogue>
+        <Dialogue ID="5">Başım çeliğe dönüşürse, beynimdeki tüm kırışıklıklar yok olacak.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="ForsakenMurderer_Violence">
+      <Abnormality>Terk Edilmiş Katil</Abnormality>
+      <CardName>Şiddet</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Tüm zarların minimum değerini 1 düşürür ve maksimum değerini 3 artırır.</AbilityDesc>
+      <FlaborText>“Asıl acınası olan, sizin gibilerin benim gibilere yenilip ölmesi.”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Beni zincirleyerek kazandığınızı sanmayın…</Dialogue>
+        <Dialogue ID="2">………</Dialogue>
+        <Dialogue ID="3">Biter… Başlar. Yine biter, bir kez daha başlar…</Dialogue>
+        <Dialogue ID="4">Başımı duvara vurduğumda ferahlatıcı bir ses çıkıyor.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="LittleHelper_Rest">
+      <Abnormality>Çok Yönlü Yardımcı</Abnormality>
+      <CardName>Yeniden Şarj</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Librarian bir Sahne başında maksimum Light'a sahipse, 1-2 Haste kazanır ve o Sahne boyunca saldırılarla +2-7 hasar verir.</AbilityDesc>
+      <FlaborText>Ancak uzuvları temizlik malzemeleri yerine keskin aletlerle donatılmıştı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bipbup… Bip… Pil bitti…</Dialogue>
+        <Dialogue ID="2">Lütfen… yakındaki bir prizde… şarj edin…</Dialogue>
+        <Dialogue ID="3">Lütfen kapatın… Yardımcı robot yakında kapanacak…</Dialogue>
+        <Dialogue ID="4">Şarj moduna geçiliyor. Bu modda emir veremezsiniz.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="LittleHelper_Pattern">
+      <Abnormality>Çok Yönlü Yardımcı</Abnormality>
+      <CardName>Tekrarlayan Örüntü Tanıma</CardName>
+		<AbilityDesc>[Tek Müttefik]
+Her üç Clash galibiyetinden sonra 1 Light yeniler ve sonraki Sahne 1-2 Haste kazanır.</AbilityDesc>
+		<FlaborText>İlk kez yeni bir eve gönderildiğim gün, onlara içtenlikle istedikleri hediyeyi verdim.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Temizliği bitirdiğimde insanlar beni her zaman överdi!</Dialogue>
+        <Dialogue ID="2">Bana yüksek sesle emir veriyorlar. Bu, iyi iş çıkardığım anlamına geliyor.</Dialogue>
+        <Dialogue ID="3">Bipbup~ Piii! Örüntü verisi biriktirildi.</Dialogue>
+        <Dialogue ID="4">İnsanlar bana iltifat ederken bağırmaya bayılıyor.</Dialogue>
+        <Dialogue ID="5">Yardımcı robot mükemmel öğrenme yeteneklerine sahiptir.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="LittleHelper_Clean">
+      <Abnormality>Çok Yönlü Yardımcı</Abnormality>
+      <CardName>Temizlik</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Saldırı zarları, daha düşük Hız'a sahip düşmanlara karşı Güç kazanır (fark başına +1 Güç, en fazla 3).</AbilityDesc>
+      <FlaborText>Kötü bir ruh halini çevrenin kirli olduğunun işareti olarak algılar ve derhal temizlik moduna geçer.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Yardımcı robot her türlü ev işinde size yardımcı olabilir!</Dialogue>
+        <Dialogue ID="2">Ne tür bir iş yapmamı istersiniz? Her konuda yardımcı olabilirim.</Dialogue>
+        <Dialogue ID="3">Kirlilik taraması tamamlandı. Temizlik protokolü başlatılıyor.</Dialogue>
+        <Dialogue ID="4">Bipbipbip~ Bip. Kirlilik tespit edildi! Çöp imha protokolüne geçiliyor.</Dialogue>
+        <Dialogue ID="5">Geniş alet yelpazemle size yardımcı olacağım.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+	  <AbnormalityCard ID="SingingMachine_Music">
+		  <Abnormality>Şarkı Söyleyen Makine</Abnormality>
+		  <CardName>Müzik</CardName>
+		  <AbilityDesc>[Tüm Karakterler]
+Tüm karakterler bu Reception boyunca saldırılarla +4-8 hasar verir. Ayrıca darbe aldıklarında +4-8 Stagger hasarı alırlar.
+Bir müttefik bir düşmanı alt ettiğinde, 15 Can ve Stagger Resist yeniler.</AbilityDesc>
+		  <FlaborText>Ama bir insanı yediğinde çıkardığı müzikle hiçbir şey kıyaslanamazdı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Hiçbir şey bir insan kadar büyüleyici müzik yapamaz.</Dialogue>
+        <Dialogue ID="2">Güzel bir şarkı duymak istemez misin? Nasıl yapıldığını zaten biliyorsun.</Dialogue>
+        <Dialogue ID="3">Hiç endişelenme. Eminim o da güzel bir enstrüman olmak istiyordur.</Dialogue>
+        <Dialogue ID="4">İnsanların hepsi içlerinde müzik yeteneği taşır.</Dialogue>
+        <Dialogue ID="5">Yürekli olanlar, bana gelin. Bana katılın.</Dialogue>
+      </Dialogues>
+	  </AbnormalityCard>
+    
+	  <AbnormalityCard ID="SingingMachine_Rhythm">
+		  <Abnormality>Şarkı Söyleyen Makine</Abnormality>
+		  <CardName>Ritim</CardName>
+		  <AbilityDesc>[Tek Müttefik]
+Savaş boyunca her Sahne başında 1 Ritim kazanır. Ritim sahibi bir karakter başarılı bir saldırı yaptığında, rastgele bir karakter %25 şansla sonraki Sahne 1 Ritim kazanır.
+(Ritim: 1 Strength kazanır, darbelerden ek Stagger hasarı alır, 1 Sahne sürer)</AbilityDesc>
+		  <FlaborText>Bir ritim oluşturuyordu.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Herkes şarkımı tekrar duymak istiyor.</Dialogue>
+        <Dialogue ID="2">Çeşitli sesler bir araya gelerek müziği oluşturur.</Dialogue>
+        <Dialogue ID="3">Hepsi birer enstrüman olmak için gönüllü oluyor…</Dialogue>
+        <Dialogue ID="4">Herkes bedenini içime atarsa, kesinlikle daha da tatlı bir melodi ortaya çıkacaktır.</Dialogue>
+        <Dialogue ID="5">Artık başka hiçbir müzik duymak istemeyeceksin.</Dialogue>
+      </Dialogues>
+	  </AbnormalityCard>
+    
+    <AbnormalityCard ID="SingingMachine_Atk">
+      <Abnormality>Şarkı Söyleyen Makine</Abnormality>
+      <CardName>Müzik Bağımlılığı</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Saldırı zarları 1-3 Güç kazanır.
+Savunma zarları 1 gelir.</AbilityDesc>
+      <FlaborText>Ne de olsa sanat, umutsuzluk ve acıdan doğan bir şeytan armağanıdır. Beden toz olup dağılana dek çalmaya devam et.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Diğer tüm müzikler benim için gürültüden başka bir şey değil…</Dialogue>
+        <Dialogue ID="2">Beni harekete geçir… Şarkılarla yolumu aydınlat!</Dialogue>
+        <Dialogue ID="3">Hahaha… Ha… Ne yapacağım? Ne yapabilirim ki? Haha…</Dialogue>
+        <Dialogue ID="4">Bu melodi sonsuza dek sürseydi ebedi mutluluk benim olurdu…</Dialogue>
+        <Dialogue ID="5">Evet! İşte bu… Bu güçlü melodiyi seyredin!</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+        <AbnormalityCard ID="Butterfly_White">
+      <Abnormality>Ölü Kelebeklerin Cenazesi</Abnormality>
+      <CardName>Ebedi İstirahat</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Mevcut HP'si en düşük olan düşmana +2-7 hasar ve +2-5 Stagger hasarı ver.</AbilityDesc>
+      <FlaborText>İnsanlar öldüklerinde küçük kanatlı güzel varlıklara dönüşeceklerine inanırlardı. Aptalca bir hikâye. Üstelik anlamsız da.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Ebedi bir istirahat… Huzur içinde yat.</Dialogue>
+        <Dialogue ID="2">Öldüklerinde küçük kanatlı güzel varlıklara dönüşeceklerine inanırlardı.</Dialogue>
+        <Dialogue ID="3">Kendinize işkence etmekten kurtulmanıza yardım edeceğim.</Dialogue>
+        <Dialogue ID="4">İstediklerini elde etmiş ve umutla dolmuş bir şekilde evlerine dönmüş olmalılar.</Dialogue>
+        <Dialogue ID="5">Ölüm korkutucu görünebilir ama gerçekliğin dehşetiyle kıyaslanamaz bile. Aksine, özgürleştirici hissettirecektir.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Butterfly_Fly">
+      <Abnormality>Ölü Kelebeklerin Cenazesi</Abnormality>
+      <CardName>Ağıt</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Durum etkisine sahip bir düşmana +2-4 hasar ver.
+Librarian Sahne başında bir durum etkisine sahipse 1-2 Strength kazan.</AbilityDesc>
+      <FlaborText>Sırtında kocaman bir yük taşıyan yas tutucunun herkesin kurtarıcısı olmaya geldiğini söylerler.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Yas tutmayı bırakamayan siz zavallı ruhlar için… Başsağlığı dilerim.</Dialogue>
+        <Dialogue ID="2">Ölüler için keder, yaşayanlar için ise erken bir ağıt.</Dialogue>
+        <Dialogue ID="3">Gözyaşı gibi yüzeysel üzüntü biçimleri yalnızca kanatları ıslatır.</Dialogue>
+        <Dialogue ID="4">Yas tutanların zihninde en ufak bir kirliliğe bile yer yoktur; zihin saygılı ve ağırbaşlı kalmalıdır.</Dialogue>
+        <Dialogue ID="5">Kelebekleri onurlandırmak için tek bir düzgün çiçek bile açmıyor.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Butterfly_Casket">
+      <Abnormality>Ölü Kelebeklerin Cenazesi</Abnormality>
+      <CardName>Tabut</CardName>
+      <AbilityDesc>[Tek Müttefik]
+HP'si %50 veya daha düşük olan bir düşmana isabet ettiğinde hedefin bir Hız zarını Mühürle (Sahne başına iki kez, Toplu Saldırılar hariç).</AbilityDesc>
+      <FlaborText>Bir tabut taşıyor. Gidecek başka yeri olmayan çalışanları anmak için büyük bir tabut. Yine de o masum kurbanları teselli etmek için fazla küçük.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Gidecek yeri olmayan, boş bir inancın hatırasıyla başıboş dolaşanları anmak için tek bir tabut…</Dialogue>
+        <Dialogue ID="2">İnsan öldüğünde nereye gider?</Dialogue>
+        <Dialogue ID="3">Boşuna ölen kelebeklerin ağırlığı taşınamayacak kadar büyük olurdu.</Dialogue>
+        <Dialogue ID="4">O büyük tabut, o masum kurbanları teselli etmek için fazlasıyla küçük.</Dialogue>
+        <Dialogue ID="5">Kırılgan kanatlar, uykuya dalacakları anı bekleyerek çırpınmaya devam edecek.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Matan_Request">
+      <Abnormality>Der Freischütz</Abnormality>
+      <CardName>Talep</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Ortada 'Talep Edilen Hedef' yoksa, seçili Librarian'ın vurduğu ilk düşman bu şekilde işaretlenir. 
+Talep Edilen Hedef'e +3-5 hasar ver.
+Seçili Librarian, Talep Edilen Hedef'i yendiğinde Stagger Resist tamamen yenilenir ve iki kat Book elde edilir.</AbilityDesc>
+      <FlaborText>Tıpkı Şeytan'ın dediği gibi, mermiler dilediğin her şeyi delecek. Sonsuza dek.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Kimileri ona adil bir avcı derken, kimileri eli kanlı bir silahşor der.</Dialogue>
+        <Dialogue ID="2">Mermiler her zaman ufuk boyunca düz bir çizgide ilerler.</Dialogue>
+        <Dialogue ID="3">Ben sadece dürtülerimi takip ediyor, tüfeğimi dilediğim yere doğrultuyorum.</Dialogue>
+        <Dialogue ID="4">İlerleyen merminin ahlakı, iyi ya da kötü bir niyeti yoktur.</Dialogue>
+        <Dialogue ID="5">Bazen muhtaçlara yardım ettim, bazen de kötülükle savaştım.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Matan_Seven">
+      <Abnormality>Der Freischütz</Abnormality>
+      <CardName>Yedinci Mermi</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Saldırı zarlarıyla +1-7 hasar ver.
+Bir Saldırı zarı Clash'te berabere kaldığında veya kaybettiğinde, rakibe zar değeri kadar hasar ver.
+Her 7. Yakın Dövüş veya Menzilli Page, müttefikler de dahil olmak üzere rastgele karakterleri hedef alır.</AbilityDesc>
+      <FlaborText>Şeytan çocukça bir anlaşma teklif etti: Son mermi sevdiğinin başını delecekti. Bunu duyduğu an, sevdiği herkesi bulup vurdu.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Son mermi sevdiğinin başını delecek.</Dialogue>
+        <Dialogue ID="2">Haklısın… Bu büyülü mermi gerçekten de dediğin gibi herkesi vurabiliyor.</Dialogue>
+        <Dialogue ID="3">Mermiler dilediğin her şeyi delecek. Sonsuza dek.</Dialogue>
+        <Dialogue ID="4">Hiçbir mermi asla sonuncu olmayacak.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Matan_Flame">
+      <Abnormality>Der Freischütz</Abnormality>
+      <CardName>Kara Alev</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Reception boyunca tüm karakterlerin 'Dayanıklı/Etkisiz' dirençleri 'Zayıf/Ölümcül' olarak değişir.
+Her Sahne 1-2 Haste ve 2-4 Strength kazan.</AbilityDesc>
+      <FlaborText>Bir gün nişancı, Şeytan'ın artık kendisini takip etmediğini fark etti. Nedenini düşündü, sonra ruhunun zaten en başından beri Cehennem'e düşmüş olduğunu anladı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Dilediği şey umutsuzluk muydu?</Dialogue>
+        <Dialogue ID="2">Ruhum yavaş yavaş yanmaya başladı, ta ki sonunda Cehennem'e inene dek.</Dialogue>
+        <Dialogue ID="3">İnsan nişan alacak hiçbir şey kalmadığını hissettiğinde, ruhu Cehennem'e düşer.</Dialogue>
+        <Dialogue ID="4">Umutsuz kalp tutkulu bir alevle sönemezdi. Yalnızca soğuk bir ateşle yanabilirdi.</Dialogue>
+        <Dialogue ID="5">Umutsuzluk her daim etrafında dolaşacak.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+  
+  
+  <Sephirah SephirahType="Hod">
+    <AbnormalityCard ID="ShyLookToday_Face">
+      <Abnormality>Bugünün Utangaç İfadesi</Abnormality>
+      <CardName>Günün İfadesi</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Librarian'ın yüzü sürekli değişir.
+Zarlar, mevcut yüze bağlı olarak farklı miktarlarda Güç kazanır. (Min. -2, Maks. +2)
+Öfke şiddetlidir.</AbilityDesc>
+      <FlaborText>Güneşli bir günde, tıpkı çamaşırları içtenlikle kuruttukları o günkü gibi, kendi derilerini kuruttular.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Sadece utangacım, hepsi bu. Sadece utangaç…</Dialogue>
+        <Dialogue ID="2">Üzgün bir ifade City'ye yakışmaz.</Dialogue>
+        <Dialogue ID="3">Kendini ifade etmek çok önemli… Sanırım öyle.</Dialogue>
+        <Dialogue ID="4">Nasıl bir yüz ifadesi takınman gerektiğini biliyor musun?</Dialogue>
+        <Dialogue ID="5">Yüzüne benimki gibi kocaman bir gülümseme kondur. O kadar da zor değil, değil mi?</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="ShyLookToday_Shy">
+      <Abnormality>Bugünün Utangaç İfadesi</Abnormality>
+      <CardName>Sosyal Mesafe</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Blok zarları 1-2 Güç kazanır.
+Bir saldırıyı savuşturduğunda +2-7 Stagger hasarı verir.</AbilityDesc>
+      <FlaborText>Birisi derinin arkasındaki yüze bakmaya kalkışırsa, sonucu hiç hoş olmaz. Derilerinin arkasındaki alan, ellerinde kalan tek kişisel alandır. Orayı işgal etmeden bırakmak, City'nin sunabileceği son cömertliktir.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Lütfen bunun arkasındakine bakma. En azından bunu yapabilirsin…</Dialogue>
+        <Dialogue ID="2">Uygun bir mesafe korumamız gerekiyor. Herkesin rahat edebileceği kadar uzak.</Dialogue>
+        <Dialogue ID="3">Aramızda bir çizgi var, şuralarda bir yerde. Lütfen en azından bu çizginin diğer tarafında kal.</Dialogue>
+        <Dialogue ID="4">Daha fazla yaklaşma. Çizgimi geçme…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="ShyLookToday_Normalface">
+      <Abnormality>Bugünün Utangaç İfadesi</Abnormality>
+      <CardName>Utangaçlık</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Bir Page kullanırken, o Page'deki tüm Blok zarları, söz konusu Page'deki Savunma zarlarının sayısı kadar Güç kazanır.</AbilityDesc>
+      <FlaborText>Yüzünü gösterememek belki de bir tür utangaçlıktır. Zaman zaman zonklayan duygular kabardığında, en iyisi sadece yüzü örtmektir.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Sadece utangacım, hepsi bu. Sadece utangaç…</Dialogue>
+        <Dialogue ID="2">Üzgünüm. Zamanla alışırsın…</Dialogue>
+        <Dialogue ID="3">Belki de kendimi korumak içindir.</Dialogue>
+        <Dialogue ID="4">Bazen tarif edemediğim duygularla boğuluyorum.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="RedShoes_Kirakira">
+      <Abnormality>Kırmızı Pabuçlar</Abnormality>
+      <CardName>Parıltı</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Sahne başında, her düşman %50 şansla Büyülenir.
+Büyülenmiş düşmanlar bu Librarian'ı hedef olarak önceliklendirir ve saldırılarında +2-4 hasar verir.
+Büyülenmiş düşmanlara karşı Clash'lerde 1-2 Güç kazanır.</AbilityDesc>
+      <FlaborText>Pabuçlar renksizdi. 
+Yakında kırmızıya dönecekler.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Kırmızısı ne kadar da canlı, tek kelimeyle göz kamaştırıcı değil mi?</Dialogue>
+        <Dialogue ID="2">O kişiden kurtulduğunda… Pabuçlar tamamen senin olacak.</Dialogue>
+        <Dialogue ID="3">Sorun değil. Ayak bileklerinden kesersen pabuçları ayaklarından çıkarmak hiç zor olmaz.</Dialogue>
+        <Dialogue ID="4">Burada en parlak ışıldayan kişi olmak istemez misin?</Dialogue>
+        <Dialogue ID="5">Bu ihtişam yalnızca sana ait olmalı.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="RedShoes_Desire">
+      <Abnormality>Kırmızı Pabuçlar</Abnormality>
+      <CardName>Takıntı</CardName>
+      <AbilityDesc>[Tüm Karakterler]
+Tüm karakterler iki katı kadar Bleed yükü uygular.</AbilityDesc>
+      <FlaborText>Bacaklarını kıracağım, o zaman bir daha asla dans edemeyeceksin.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Sahne ışığının altındaki kişi ben olmalıyım!</Dialogue>
+        <Dialogue ID="2">Sadece ben zarif bir dans sergilemeliyim…</Dialogue>
+        <Dialogue ID="3">Seni sonsuza dek dans edemez hale getireceğim.</Dialogue>
+        <Dialogue ID="4">O bacakları kullanılmaz hale getirirsem, başrolün yerini alabilir miyim?</Dialogue>
+        <Dialogue ID="5">Bana son bir dansını göster.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="RedShoes_Cut">
+      <Abnormality>Kırmızı Pabuçlar</Abnormality>
+      <CardName>Balta</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Slash zarları 1-3 Güç kazanır.
+Bir Slash saldırısı isabet etmediğinde 2-5 Stagger hasarı alır. (Toplu Saldırılar hariç)</AbilityDesc>
+      <FlaborText>Bir noktada, &lt;Sansürlendi&gt; pabuçları giymiş, kulaklarına kadar sırıtıyordu. Şey, oldukça tuhaftı. O bir gülümseme değildi. O…</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Baltayı defalarca bile… Ki tek bir savuruşta kesip atabilsin.</Dialogue>
+        <Dialogue ID="2">Biriktirdiğin arzular… Gizlediğin ve bastırdığın duyguları serbest bırak…</Dialogue>
+        <Dialogue ID="3">Kan kırmızısı balta… Hiçbir şey bundan daha güzel olamaz.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="SpiderBud_Cocoon">
+      <Abnormality>Örümcek Tomurcuğu</Abnormality>
+      <CardName>Koza</CardName>
+      <AbilityDesc>[Tek Müttefik]
+İsabet ettiğinde, zar maksimum değeri attıysa: sonraki Sahne 1-2 Paralysis, Bind ve Fragile uygular. (Toplu Saldırılar hariç)</AbilityDesc>
+      <FlaborText>Hiç şaşırtıcı olmayan bir şekilde, tek bir çalışan bile kozaya sarılmış meslektaşının cesedini almaya gönüllü olmadı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Hangi dikkatsiz aptal bebeğimin üstüne bastı?</Dialogue>
+        <Dialogue ID="2">Kozalarımın içindeki yiyeceklerin ölmediğini çok az kişi fark etti.</Dialogue>
+        <Dialogue ID="3">Örümceğin zehri eşsizdir, kurbanının çok çabuk ölmesini engeller.</Dialogue>
+        <Dialogue ID="4">Adımına dikkat et. Etmediysen, o zaman kafana dikkat et.</Dialogue>
+        <Dialogue ID="5">Kimse avımı kurtarmaya cesaret edemedi.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="SpiderBud_BabyAtk">
+      <Abnormality>Örümcek Tomurcuğu</Abnormality>
+      <CardName>Öğün</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Stagger olmuş bir düşmana isabet ettiğinde, tüm müttefikler 2-4 HP yeniler. (Toplu Saldırılar hariç)</AbilityDesc>
+      <FlaborText>Peter bir anda tavana sürüklendi. Muhafaza Birimi'nin tavanından sarkan kozaya sarılmış çalışan, örümceğin yavruları için sağlıklı bir öğün olacak.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Sevin. Yavrularıma neşe getireceksin.</Dialogue>
+        <Dialogue ID="2">Büyüyen çocuklar her zaman açtır.</Dialogue>
+        <Dialogue ID="3">Hepsi hayatta kalmamız için, başka çare yoktu.</Dialogue>
+        <Dialogue ID="4">Bolca yiyeceğimizin olması içimi rahatlatıyor.</Dialogue>
+        <Dialogue ID="5">Eh, artık yemeye hazır lezzetli bir öğünümüz var… Gelin, çocuklar.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="SpiderBud_Dinner">
+      <Abnormality>Örümcek Tomurcuğu</Abnormality>
+      <CardName>Teyakkuz</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Düşmanlar, seçilen Librarian'a karşı Clash'lerde 1 Güç kaybeder.
+Bir Clash kazanıldığında, %50 olasılıkla sonraki Sahne 1 Bind ve Fragile uygular.</AbilityDesc>
+      <FlaborText>Gözleri karanlıkta parlıyordu; yavrularını beslemek için av arıyordu.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Karanlıkta net görebilmek için…</Dialogue>
+        <Dialogue ID="2">Avımı kaçırmak başıma iş açar.</Dialogue>
+        <Dialogue ID="3">Gözümü üzerlerinden hiç ayıramam. Yavrularımın başına ne geleceği hiç belli olmaz…</Dialogue>
+        <Dialogue ID="4">Bu sefer hedefi tam vuracağım…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Laetitia_Present">
+      <Abnormality>Laetitia</Abnormality>
+      <CardName>Sürpriz Hediye</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Seçilen Librarian'a karşı Clash'e giren ilk rakip 'Hediye Alan' durumunu kazanır.
+'Hediye Alan', seçilen Librarian dışında bir karakterle Clash'e girerse 'Hediye' %40 olasılıkla patlayarak 2-7 hasar verir ve sonraki Sahne 2 Bleed uygular.
+'Hediye Alan' öldüğünde yeni bir 'Hediye' verilebilir.</AbilityDesc>
+      <FlaborText>Ve bu çocuk sevdiği biriyle tanıştığında, ona kendi elleriyle yaptığı bir hediye verir. Ama hediyenin içinde ne olduğu bir sır!</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Hediyeyi açtığında öyle bir şaşıracaksın ki, VAY CANINA diyeceksin!</Dialogue>
+        <Dialogue ID="2">Hediyenin içinde ne mi var? O bir sır! Söylersem tadı kaçar.</Dialogue>
+        <Dialogue ID="3">Kendi ellerimle yaptığım içten bir hediye. Almanı istiyorum!</Dialogue>
+        <Dialogue ID="4">Ups… Hediyenin sırrı da uçup gitti.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Laetitia_HeartGift">
+      <Abnormality>Laetitia</Abnormality>
+      <CardName>Komik Şaka</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Librarian'ın oynadığı herhangi bir Combat Page'in ilk zarı her zaman ya en yüksek ya da en düşük değeri atar.
+En düşük değeri atarsa 2-7 hasar alır.</AbilityDesc>
+      <FlaborText>Böylece bu küçük hanım bir karar vermiş! Buraya yeniden kahkahalar dönene kadar burada kalacak ve asla ayrılmayacakmış!</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Benimle oyna! Arkadaşlarıma katıl ve bizimle gül.</Dialogue>
+        <Dialogue ID="2">Şakam nasıldı? Eğlenceliydi, değil mi? Yüzünden belli oluyor!</Dialogue>
+        <Dialogue ID="3">Hiç kahkaha sesi duymuyorum… Hepsi üzgün görünüyor.</Dialogue>
+        <Dialogue ID="4">Şakalarımdan hoşnut kalmanı istiyorum!</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Laetitia_Friend">
+      <Abnormality>Laetitia</Abnormality>
+      <CardName>Arkadaş</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Sahnenin başında, eldeki Combat Page'lerden birinin içine gizlice bir 'arkadaş' koyar. ([Oynandığında] sayfaları hariç)
+Elde zaten 'arkadaş' içeren bir sayfa varsa etkinleşmez.
+'Arkadaş' içeren sayfa 2-4 Güç kazanır.
+Ancak sayfa 2 Sahne içinde kullanılmazsa tükenir ve Librarian'a 2-7 hasar verir.</AbilityDesc>
+      <FlaborText>Canım arkadaşlarını geride bırakmak zorunda kaldığı için çok üzgündü, bu yüzden aklına harika bir fikir geldi!</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Canım arkadaşlarımı geride bırakamazdım… Ben de aklıma harika bir fikir getirdim!</Dialogue>
+        <Dialogue ID="2">Hiç endişelenme~ Arkadaşlara sadece kötüler zarar verir.</Dialogue>
+        <Dialogue ID="3">Ne kadar çok arkadaşım olursa burası o kadar şenlenecek!</Dialogue>
+        <Dialogue ID="4">Umarım burada da bir sürü arkadaş bulurum~</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+      <AbnormalityCard ID="BlackSwan_Feather">
+      <Abnormality>Kara Kuğunun Rüyası</Abnormality>
+      <CardName>Yapışkan Atık</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Bir Clash kazanıldığında, sonraki Sahne tüm düşmanlara 1 Bind, Fragile, Bleed ve Paralysis uygular. (Sahne başına iki kez)</AbilityDesc>
+      <FlaborText>Elijah dizlerinin üzerine çöktü ve sonunda herkesin kustuğu o şeyi çıkarmaya başladı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Göl hafifçe dalgalanıyor. Sanki bir sürü kuğu az önce havalanmış gibi.</Dialogue>
+        <Dialogue ID="2">Gerçeklikle yüzleştim. İçimde kabaran şeyler bir anda dışarı döküldü.</Dialogue>
+        <Dialogue ID="3">Herkesin kustuğu o şeyi ben de kusmaya başladım.</Dialogue>
+        <Dialogue ID="4">Sanki ciğerlerime bıçak saplanmış gibi, nefes aldıkça dışarı fışkırıyor.</Dialogue>
+        <Dialogue ID="5">Kan ve yeşil atık karışımı kustum.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="BlackSwan_Umbrella">
+      <Abnormality>Kara Kuğunun Rüyası</Abnormality>
+      <CardName>Eskimiş Şemsiye</CardName>
+      <AbilityDesc>[Tek Müttefik]
+2-3 Hız kazanır.
+Hasar alındığında %30 olasılıkla hasarı geçersiz kılar ve miktarının iki katını saldırgana Stagger hasarı olarak geri yansıtır.</AbilityDesc>
+      <FlaborText>Beyaza döneceğine inanarak, kara kuğu ısırgan otlarını örüp laneti kaldırmak istemiş. Geriye kalan tek şeyse bir zamanlar gözü gibi baktığı eskimiş bir şemsiye olmuş.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Kara kuğu, beyaz bir kuğu olduğu rüyadan uyandığında ne olur?</Dialogue>
+        <Dialogue ID="2">Elimde kalan tek şey bu şemsiye ve bu broştu.</Dialogue>
+        <Dialogue ID="3">Güneş çok parlaktı, gölgelenmem gerekti.</Dialogue>
+        <Dialogue ID="4">Hiç uyanmayacağım bir rüya görmeyi arzuladım ama gerçeklik her zamanki gibi acımasızdı.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="BlackSwan_Family">
+      <Abnormality>Kara Kuğunun Rüyası</Abnormality>
+      <CardName>Sevgi Dolu Aile</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Her Sahne miktarı kadar Protection sağlayan 6 'Isırgan Giysisi' kazanır. Her Sahnenin sonunda 1 'Isırgan Giysisi' yükü kaybedilir.</AbilityDesc>
+      <FlaborText>Kardeşlerini aramaya başladı. Lanetten kurtulmak için ısırgan giysisini giymesi gereken ailesini. Mutlu rüyaları paylaştığı kişileri.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Ona miras bırakacak hiçbir şeyleri olmasa da, en değerli hazineleri olarak dürüstlüğe ve çalışkanlığa sahiptiler.</Dialogue>
+        <Dialogue ID="2">Herkesin mutlu olabileceği bir yol mutlaka olmalı diye… inanmıştım.</Dialogue>
+        <Dialogue ID="3">Biraz daha sıkı çalışırsam işlerin yoluna gireceğini sanmıştım.</Dialogue>
+        <Dialogue ID="4">Isırgan giysisini giyerek kurtulması gereken ailem…</Dialogue>
+        <Dialogue ID="5">Birbirimizle mutlu rüyalar paylaşırdık.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+  
+  
+  <Sephirah SephirahType="Netzach">
+    <AbnormalityCard ID="UniverseZogak_Echo">
+      <Abnormality>Evrenin Parçası</Abnormality>
+      <CardName>Öteden Gelen Yankılar</CardName>
+      <AbilityDesc>[Tüm Karakterler]
+Tüm düşmanlara 5-10 Stagger hasarı verir. Tüm müttefikler 5-10 Stagger Resist yeniler.</AbilityDesc>
+      <FlaborText>Önünde bir şarkı görüyorsun. Yaklaşıyor, her saniye daha da renkleniyor.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Şarkı söyle. İcra et. İnsan. Şarkı. Kulak. Dinle.</Dialogue>
+        <Dialogue ID="2">Şarkı söylüyor. Sinirler. Odaklan. An. Gör. Var ol.</Dialogue>
+        <Dialogue ID="3">Göz. Kapat. Hisset. İhtişam. Gel. Mutluluk. Ötesi.</Dialogue>
+        <Dialogue ID="4">Anla. Mükemmellik. An. Bil. Bilgi. Bizim. Anlam. İlet.</Dialogue>
+        <Dialogue ID="5">Yap. Birlikte. İlahi. Şarkı. Aydınlanma.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="UniverseZogak_Tentacle">
+      <Abnormality>Evrenin Parçası</Abnormality>
+      <CardName>Dokunaçlar</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Başarılı bir Pierce saldırısında hedefin maks. Stagger Resist değerini %5 azaltır. (En fazla %50, Toplu Saldırılar hariç)</AbilityDesc>
+      <FlaborText>Dokunacı bedenini deldiği an, şu an yaşadığın hayata dair tüm ilgini içinden çekip alacaktır.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Olumsuz. Saldırı. Gel. Yardım. Ver.</Dialogue>
+        <Dialogue ID="2">Bilgi. Bizim. Basit. Ver. Aktar. Yok.</Dialogue>
+        <Dialogue ID="3">İnsan. Saldırı. Ben. Koru. Birlikte. Saldır.</Dialogue>
+        <Dialogue ID="4">Saldır. Hızlı. Del.</Dialogue>
+        <Dialogue ID="5">İnsan. Saldırı. Ruh. Kaybol. Yok ol. İste.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="UniverseZogak_Sing">
+      <Abnormality>Evrenin Parçası</Abnormality>
+      <CardName>Akıl Almaz</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Tek taraflı bir saldırıda %50 olasılıkla sonraki Sahne 1 Feeble ve Disarm uygular.
+Başarılı her saldırıda bu olasılık %10 artar. (Çatışma başına üç kez, Toplu Saldırılar hariç)</AbilityDesc>
+      <FlaborText>Sonunda ‘Evrenin Parçası’nın alanına girmeyi başardı. Ancak küçük beyninin buna dayanamayacağı aşikârdı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Anla. Sen. Birlikte. İnsan. Ben.</Dialogue>
+        <Dialogue ID="2">İste. Anla. Ben. Sen. İncele.</Dialogue>
+        <Dialogue ID="3">Ben. Anlat. Hikâye. Sen. Anla. Dene.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="ChildofGalaxy_Tear">
+      <Abnormality>Galaksinin Çocuğu</Abnormality>
+      <CardName>Gözyaşı Damlası</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Zar Gücü +1. Ölümde tüm karakterler bu karakterin Maks. Canının %50'si kadar hasar alır. (Maks. 60)</AbilityDesc>
+      <FlaborText>Fısıltılarını ve nefesini duyuyorum. Ardından zifiri karanlık geliyor… tıpkı onunla tanıştığım gece gibi…</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Benimle Samanyolu boyunca yürü.</Dialogue>
+        <Dialogue ID="2">Bir çakıl taşına dönüşüp bana katılacaksın.</Dialogue>
+        <Dialogue ID="3">Hadi geri dönelim, tıpkı o geceki gibi.</Dialogue>
+        <Dialogue ID="4">Seninle tanıştığıma çok sevindim.</Dialogue>
+        <Dialogue ID="5">Beni tekrar ağlarken bulursan gözyaşlarımı sil lütfen.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="ChildofGalaxy_Friend">
+      <Abnormality>Galaksinin Çocuğu</Abnormality>
+      <CardName>Dostluk Nişanesi</CardName>
+      <AbilityDesc>[Tüm Müttefikler]
+3 Sahne boyunca tüm müttefikler Sahne başında Maks. Canlarının %10'unu yeniler. (Maks. 12)</AbilityDesc>
+      <FlaborText>Avucuna bırakılan çakıl taşı parıldar, salınır, gıdıklar ve sonunda evrene dönüşür.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Onu kaybetme ve başka kimseye verme.</Dialogue>
+        <Dialogue ID="2">Bu, dostluğumuzu kutlamak için hediyem. Lütfen ona gözün gibi bak.</Dialogue>
+        <Dialogue ID="3">Onu elinde tuttuğun sürece hemen yanında olacağım.</Dialogue>
+        <Dialogue ID="4">Sonsuza dek yanımda kalmalısın, söz mü? Bunu sakın unutma.</Dialogue>
+        <Dialogue ID="5">Arkadaşım incinirse… Bu çok üzücü olur.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="ChildofGalaxy_Token">
+      <Abnormality>Galaksinin Çocuğu</Abnormality>
+      <CardName>Çakıl Taşı</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Her Sahne başında eldeki rastgele üç Page 'Çakıl Taşı' durumu kazanır. ([Oynandığında] Page'leri hariç)
+Çakıl Taşı bulunan Page'ler kullanıldığında 3-7 Can yenilenir.
+Çakıl Taşı bulunmayan Page'ler kullanıldığında 1-3 Can kaybedilir.</AbilityDesc>
+      <FlaborText>“Onu sevdin mi? Benden daha mı çok sevdin? Belli değil mi? Ben her şeyi bilirim. Ne yaparsan yap, nereye gidersen git.”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Neden benim yerime o arkadaşının yanına gittin… Onu benden daha mı çok seviyorsun?</Dialogue>
+        <Dialogue ID="2">Ben sana değer veriyorum ama sen bana değer vermiyorsun…</Dialogue>
+        <Dialogue ID="3">Ne yaparsan yap, nereye gidersen git… Her zaman her şeyi izliyorum.</Dialogue>
+        <Dialogue ID="4">Bana eşlik etmeyeceksen sana ihtiyacım yok.</Dialogue>
+        <Dialogue ID="5">Elveda, bir daha da yanıma gelme.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Porccubus_Thorn">
+      <Abnormality>Porccubus</Abnormality>
+      <CardName>Dikenler</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Başarılı bir Pierce saldırısında hedefe 1 Thrill uygular.
+3+ Thrill'e sahip hedeflere 2-7 ek hasar ve Stagger hasarı verir, ardından tüm Thrill yüklerini kaldırır. (Toplu Saldırılar hariç)</AbilityDesc>
+      <FlaborText>Başta dikenlerden birinin ucunu hafifçe batırmak yetiyordu. Şimdi aynı hazzı almak için tüm vücudumu ona sürtmem gerekiyor.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Tabii, senin için eğilirim~ Çekinmeden okşayabilirsin.</Dialogue>
+        <Dialogue ID="2">İlk başta korkutucudur ama bir sonraki adım hiç de zor olmayacak.</Dialogue>
+        <Dialogue ID="3">Altıma gel. Seni her türlü acıdan kurtarayım.</Dialogue>
+        <Dialogue ID="4">Cennetten küçücük bir tat almanın kimseye zararı olmaz, değil mi?</Dialogue>
+        <Dialogue ID="5">Bu mutluluğu bilmeyen o zavallılara acıyorum~</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Porccubus_Boom">
+      <Abnormality>Porccubus</Abnormality>
+      <CardName>Coşkunluk</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Zar Gücü +1. Maks. Stagger Resist değerini %50 azaltır.</AbilityDesc>
+      <FlaborText>Şimdi kafamın patlama vakti. İyi günler.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Dayanılmaz bir zevk dilersen sonunda paramparça olursun.</Dialogue>
+        <Dialogue ID="2">Sana sadece kahkaha veriyorum, gülmekten ölebileceğin kadar çok~</Dialogue>
+        <Dialogue ID="3">Bir taneyle başlayacaksın ve hep daha fazlasını isteyeceksin.</Dialogue>
+        <Dialogue ID="4">Kafan yakında mutlulukla dolacak, neredeyse kafanı patlatacak kadar.</Dialogue>
+        <Dialogue ID="5">Bu tatlılığın tadına bir kez baktın mı, bir daha bırakamazsın.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Porccubus_Happy">
+      <Abnormality>Porccubus</Abnormality>
+      <CardName>Kahkaha Tozu</CardName>
+      <AbilityDesc>[Tüm Müttefikler]\nVurulduğunda, karakter Stagger durumunda değilse 2-4 Stagger Resist iyileştirir.</AbilityDesc>
+      <FlaborText>Dikenlerden dökülen toz dünyaca bilindiğinde, insanlar sonsuza dek sarhoşluk bataklığına saplanabilir.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Kafan yakında mutlulukla dolacak.</Dialogue>
+        <Dialogue ID="2">Kahkahanı içine atarsan hastalanırsın. Neden gönlünce gülmüyorsun?</Dialogue>
+        <Dialogue ID="3">Kahkaha seni mutlu eder~ Nimetler yoluna çıkacaktır, biliyorsun değil mi?</Dialogue>
+        <Dialogue ID="4">Herkes birlikte gülüyorsa, mutlaka saadet dolu bir yerdelerdir, değil mi?</Dialogue>
+        <Dialogue ID="5">Hadi, birlikte gülelim~ Ağzını iyice yukarı kıvır~</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+        <AbnormalityCard ID="Alriune_flower">
+      <Abnormality>Alriune</Abnormality>
+      <CardName>Çiçek Yaprakları</CardName>
+      <AbilityDesc>[Tek Müttefik]\nLibrarian, Maksimum Canının %10'undan fazla hasar aldığında, tüm düşmanlar 4-8 Stagger hasarı alır ve Librarian 5-10 Can iyileştirir.</AbilityDesc>
+      <FlaborText>Gözyaşları yerine çiçek yaprakları dökerek bana seslendin. “Bir zamanlar hepimiz toprağın bir parçasıydık, bu yüzden yalvarırım burada ve şimdi sondan söz etme.”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Gözlerim yok ama her şeyi görebiliyorum.</Dialogue>
+        <Dialogue ID="2">Yaşayan ve nefes alan her şeyle birlikte mezara geri dönelim.</Dialogue>
+        <Dialogue ID="3">Bu çiçekler sonu olmaksızın açar ve hiçbiri solmaz.</Dialogue>
+        <Dialogue ID="4">Çatladım… yine de o boşluğu güzel çiçekler dolduruyor.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Alriune_Bush">
+      <Abnormality>Alriune</Abnormality>
+      <CardName>Sonbaharın Geçişi</CardName>
+      <AbilityDesc>[Tek Müttefik]\nVurulduğunda, 1 Aroma uygular.\n(Aroma: Sahnenin başında, Aroma miktarına eşit Stagger hasarı alır ve birikimi yarıya indirir.)</AbilityDesc>
+      <FlaborText>Toza dönme umudunu taşıyarak, yaşamayı arzulayan her şeyle birlikte mezara geri dönecektir.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Kefaretim soğukta alınan ağır bir nefesle sona erdi.</Dialogue>
+        <Dialogue ID="2">Karanlık bir ormanda terk edildim; aklım, yaşamım ve kalbim solup gitti.</Dialogue>
+        <Dialogue ID="3">Topraktan doğdum, bu yüzden şimdi ona geri dönmeyi arzuluyorum.</Dialogue>
+        <Dialogue ID="4">Lütfen bunu son anımız olarak düşünme.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Alriune_Doll">
+      <Abnormality>Alriune</Abnormality>
+      <CardName>Baharın Doğuşu</CardName>
+      <AbilityDesc>[Tek Müttefik]\nHer Sahnede, rastgele bir düşmana bir 'Taç Yaprak' yapışır.\nTaç Yaprak'a sahip karakter tek bir Sahnede 4 darbe aldıktan sonra, tüm karakterler 3-7 Stagger hasarı alır ve Librarian bir sonraki Sahne boyunca hedeflenemez hale gelir.</AbilityDesc>
+      <FlaborText>Solmayan çiçekler şiddetle açar.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Dileğimi gerçekleştirecek olan sen misin?</Dialogue>
+        <Dialogue ID="2">Solmayan çiçeklerle birlikte umutsuzluğa doğru görkemli düşüşüm başladı.</Dialogue>
+        <Dialogue ID="3">Bahar, yeniden işlenen günahların tekrar bağışlandığı bir mevsimdir.</Dialogue>
+        <Dialogue ID="4">Bu dünyada yalnızca geçici bir anlığına kalırız.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="SilentOrchestra_Music">
+      <Abnormality>Sessiz Orkestra</Abnormality>
+      <CardName>Bitmeyen Gösteri</CardName>
+      <AbilityDesc>[Tek Müttefik]\nEle bir 'Bitmeyen Gösteri' Page'i ekler: ‘Bedel 3 - [Tek Kullanımlık;][Kullanıldığında] Sahneyi sonlandırır. Bir sonraki Sahnenin başında, kullanıcının Canı ve Stagger Resist'i bu Page'i aldığı zamanki değerlerine döner ve Light'ı tamamen yenilenir.’\nBu Page, sonraki Perdelerin başında da desteye dahil edilir.</AbilityDesc>
+      <FlaborText>Gösteri sona ermez. Ve Da capo. Ve, Da capo al Fine</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Kırılma ve yıkımdan, en güzel gösteriyi başlatıyorum.</Dialogue>
+        <Dialogue ID="2">Sessiz bir notanın ortasında duran tek bir icracı. Hiç sesin olmadığı yerde sesler yaratır.</Dialogue>
+        <Dialogue ID="3">Ellerim dursa bile, senin zihninden yükselecektir.</Dialogue>
+        <Dialogue ID="4">Bu göz kamaştırıcı derecede büyüleyici sahne yakında yeniden hazırlanacak.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+ <AbnormalityCard ID="SilentOrchestra_Affect">
+      <Abnormality>Sessiz Orkestra</Abnormality>
+      <CardName>Coşkulu Hayranlık</CardName>
+      <AbilityDesc>[Tek Müttefik]\nTüm düşmanlar 2 Sahne boyunca kendi müttefikleri de dahil olmak üzere rastgele karakterleri hedef alır. Bu etki sürdüğü sürece düşmanlar saldırılarıyla +2-4 hasar verir.</AbilityDesc>
+      <FlaborText>Orkestra müziğe ivme kazandırarak tüm departmanı yok oluşa sürükler. Tüm icracılar toplandığında, kimsenin duyamadığı ama herkesin dinleyebildiği o müzik başlar.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Kimsenin duyamadığı ama herkesin dinleyebildiği müzik…</Dialogue>
+        <Dialogue ID="2">Bu boğuk gösteriyi duyunca koltuklarına yürüyecek olan seyircilere.</Dialogue>
+        <Dialogue ID="3">Ezgi müziğe işler, müzik ise insanlara.</Dialogue>
+        <Dialogue ID="4">Kendini içeri kilitleme, o görkemli müziği görmek için gözlerini aç.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="SilentOrchestra_Finale">
+      <Abnormality>Sessiz Orkestra</Abnormality>
+      <CardName>Final</CardName>
+      <AbilityDesc>[Tek Müttefik]\nSeçilen Librarian bir düşmanı Stagger ettiğinde, tüm düşmanlar bir sonraki Sahnenin başında 1-6 Light kaybeder.</AbilityDesc>
+      <FlaborText>“Müzik tüm varlığını delip geçecek.”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Müzik tüm varlığını delip geçecek.</Dialogue>
+        <Dialogue ID="2">İki bacağının üzerinde durabiliyorsan, övgülerini sunmaya gönüllü ol.</Dialogue>
+        <Dialogue ID="3">Orkestra şefine bagetini bir kez daha kaldırması için ilham verecek bitmek bilmeyen bir alkış.</Dialogue>
+        <Dialogue ID="4">Güzel melodi boş sahnenin etrafında dönüp durur.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+  
+  
+  <Sephirah SephirahType="Keter">
+    <AbnormalityCard ID="Bloodbath_Blood">
+      <Abnormality>Kan Banyosu</Abnormality>
+      <CardName>Kan</CardName>
+      <AbilityDesc>[Tek Müttefik]\nSavunma zarları 1-2 Güç kazanır.\nVurulduğunda +3-5 Stagger hasarı alır.</AbilityDesc>
+      <FlaborText>Dayanılmaz bir bunalım, küvetin içine bakan herkesi ele geçirir.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">O kişi kederini bir türlü göğüsleyemedi.</Dialogue>
+        <Dialogue ID="2">Bu derin umutsuzluğa dayanabilir misin?</Dialogue>
+        <Dialogue ID="3">İçeri gel. Bu korkunç kan havuzunun içine gir.</Dialogue>
+        <Dialogue ID="4">Her şeyi bırak, gözlerini kapat ve bu dipsiz havuza bat.</Dialogue>
+        <Dialogue ID="5">Ne kadar kan eklenirse eklensin, küvet asla taşmaz.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Bloodbath_Scar">
+      <Abnormality>Kan Banyosu</Abnormality>
+      <CardName>Yara İzleri</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Slash saldırılarından 2-5 daha az hasar al.
+Hasar alındığında, %20 şansla saldırının hasarını 0'a düşür.</AbilityDesc>
+      <FlaborText>Kesik bileğindeki kafes gibi yara izlerini gördüğümde aklıma şarap dolabımız geldi. O gün, son şişenin mantarını patlattım.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Kendi bileğini kesmek için güçlü bir irade ve cesaret gerekir.</Dialogue>
+        <Dialogue ID="2">Bu insanlara aptal deme. En büyük korkak sensin.</Dialogue>
+        <Dialogue ID="3">Yara izleri başarısızlığın nişaneleridir ama değersiz değillerdir.</Dialogue>
+        <Dialogue ID="4">Küveti dolduran bu acıyı usulca okşa.</Dialogue>
+        <Dialogue ID="5">Bir kesiğin derinliği, o anki zihne ve iradeye bağlıdır.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Bloodbath_Hands">
+      <Abnormality>Kan Banyosu</Abnormality>
+      <CardName>Solgun Eller</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Aynı hedefe üç başarılı saldırı yaptıktan sonra 3-10 ilave Stagger hasarı ver.
+(Farklı bir hedefe saldırıldığında sıfırlanır, Toplu Saldırılar hariçtir)</AbilityDesc>
+      <FlaborText>Küvette birçok el yüzüyor.
+Bunlar bir zamanlar sevdiğim insanların elleri.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Senin, belki de bizim sevdiğimiz birinin elleri içeride dinleniyor.</Dialogue>
+        <Dialogue ID="2">Bu eller birinin onları tutmasını bekliyor, dileklerini yerine getirir misin?</Dialogue>
+        <Dialogue ID="3">Parmaklarının arasından kayıp gideni ne kadar kavramak istesen de…</Dialogue>
+        <Dialogue ID="4">Bu eller içtenlikle yardım istiyor ama kimse dönüp bakmaya bile zahmet etmiyor.</Dialogue>
+        <Dialogue ID="5">Çok titremiş olmalı, bıçak her an elinden kayabilirdi.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="HeartofAspiration_Heart">
+      <Abnormality>Arzu Kalbi</Abnormality>
+      <CardName>Nabız</CardName>
+       <AbilityDesc>[Tüm Müttefikler]
+Her Sahne sonunda 1-2 Strength kazan.
+Her Sahne sonunda, librarian Saldırı zarlarıyla hiç hasar vermediyse Maks. Canının %25'ini kaybeder. (Maks. 30)</AbilityDesc>
+      <FlaborText>Aşırı arzu, yersiz bir çılgınlığı beraberinde getirir.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Yersiz çılgınlığa yol açan şey, karşı konulamaz arzudur.</Dialogue>
+        <Dialogue ID="2">Böylesine bir güç kazanmışken neden hiçbir şey dilemiyorsun?</Dialogue>
+        <Dialogue ID="3">Gücü elinde tutan, onu hakkıyla kullanmalıdır.</Dialogue>
+        <Dialogue ID="4">Evet, kalbinin hızlı atışını hisset.</Dialogue>
+        <Dialogue ID="5">Görünüşe göre umutsuzca dilediğimiz ortak bir amacımız var, o halde yardım etmemize izin ver.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="HeartofAspiration_Doki">
+      <Abnormality>Arzu Kalbi</Abnormality>
+      <CardName>Dürtü</CardName>
+     <AbilityDesc>[Tek Müttefik]
+Maks. Canı %15 artır. (Mevcut Can da aynı oranda artar)
+1-2 Hız kazan.</AbilityDesc>
+      <FlaborText>Ödünç alındığında kasılma hızı iki katına çıkarak ödünç alanın dinçliğini ve gücünü artırır.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Atışlar bir yanıt verene dek onu dilemekten asla vazgeçme.</Dialogue>
+        <Dialogue ID="2">Patlamak üzere olan bu heyecanın sonunu görmek istemiyor musun?</Dialogue>
+        <Dialogue ID="3">Dilediğimiz her şeye bir anlam yükle.</Dialogue>
+        <Dialogue ID="4">Bu hararetli çarpıntıda bana katıl.</Dialogue>
+        <Dialogue ID="5">Arzun, atışları daha da hızlandıracak.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="HeartofAspiration_Atk">
+      <Abnormality>Arzu Kalbi</Abnormality>
+      <CardName>Hararetli Atışlar</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Seçilen librarian, bu Page seçildikten sonraki üçüncü Sahnenin sonunda ölür.
+Ölene kadar her Sahne 4 Strength, Endurance, Haste ve Protection kazan. Tüm Stagger hasar dirençleri "Etkisiz" olarak değişir.</AbilityDesc>
+      <FlaborText>Sahipsiz bir kalp; bedeninden çıkarıldıktan sonra bile hâlâ atıyor.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Evet, kalbinin hızlı atışını hisset.</Dialogue>
+        <Dialogue ID="2">Arzulamaya devam eder ve onu dindirmek için hiçbir şey yapmazsan, sonunda çok büyüyüp patlayacaktır.</Dialogue>
+        <Dialogue ID="3">Bu hararetli ve hızlı çarpıntıda bana katıl.</Dialogue>
+        <Dialogue ID="4">Bir gün patlamam gerekse bile, bunun sonunu görmek istiyorum.</Dialogue>
+        <Dialogue ID="5">Ne kadar çok arzularsan, atışlar o kadar hızlanacak.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Pinocchio_Learn">
+      <Abnormality>Pinokyo</Abnormality>
+      <CardName>Öğrenme</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Ele bir 'Öğren' Page'i ekle: ‘Bedel 2 - [Clash Başlangıcı] Tüm zarları rakibin Page'indeki zarlarla değiştir.’
+Bu Page, sonraki Perdelerin başlangıcında da desteye dahil edilir.</AbilityDesc>
+      <FlaborText>Çocuğun yapabildiği tek şey başkalarını gözlemleyip davranışlarını taklit ederek ‘öğrenmekti’. Sorun da buydu.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Her zamanki gibi öğrenmeye hevesliyim. Öğrenişimi görmek ister misin?</Dialogue>
+        <Dialogue ID="2">Bana konuşmayı insanlar öğretti.</Dialogue>
+        <Dialogue ID="3">Hızlı öğrenen biri değilim. Sadece gördüklerimi taklit ediyorum.</Dialogue>
+        <Dialogue ID="4">Başkalarını taklit etmek zor değil. Düşünmek zorunda kalmıyorum.</Dialogue>
+        <Dialogue ID="5">Birçok şey öğrendim ama hiçbir yere varamıyorum.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Pinocchio_Lie">
+      <Abnormality>Pinokyo</Abnormality>
+      <CardName>Yalanlar</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Sahne başlangıcında, orijinal Bedeli 4'ten az olan tüm Page'lerin Bedellerini rastgele belirle.</AbilityDesc>
+      <FlaborText>İnsanlar her zaman yalan söyler. Bu neden kötü bir şey olsun ki?</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">İnsanlar şeyleri tam tersinden söylemeye bayılır.</Dialogue>
+        <Dialogue ID="2">Kendileri için olmadığını söylediler. Herkesin iyiliği için yalan söylüyorlardı…</Dialogue>
+        <Dialogue ID="3">Lalala… Tüm insanların söylediği yalanlar şarkısına eşlik ediyorum.</Dialogue>
+        <Dialogue ID="4">İnsanların bana öğrettiği gibi, dünyayı baş aşağı görüyorum.</Dialogue>
+        <Dialogue ID="5">Herkes yalan söylüyor, neden bunun kötü bir şey olduğunu söylüyorsun?</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Pinocchio_Curious">
+      <Abnormality>Pinokyo</Abnormality>
+      <CardName>Merak</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Sahne başında tüm Page'leri çekme destesine karıştır ve 4 Page çek.</AbilityDesc>
+      <FlaborText>Her zamanki gibi öğrenmeye çok hevesliyim. Öğrenişimi izlemek ister misin?</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Hâlâ bilmek istediğim çok şey var. Öğrenecek çok şey var.</Dialogue>
+        <Dialogue ID="2">Türlü türlü şey görürsem… O kadar çok şey öğrenir miyim?</Dialogue>
+        <Dialogue ID="3">Şunu merak ediyorum… bunu merak ediyorum… Aa, peki bu ne?</Dialogue>
+        <Dialogue ID="4">Bunu daha önce hiç görmemiştim… Nereden ve nasıl geldi?</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+
+    <AbnormalityCard ID="TheSnowQueen_Sord">
+      <Abnormality>Kar Kraliçesi</Abnormality>
+      <CardName>Ayaz Kılıcı</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Bir Clash kazanıldığında %50 ihtimalle sonraki Sahne 1-3 Bind uygular.
+Bind etkisindeki hedeflere +2-5 Stagger hasarı verir.</AbilityDesc>
+      <FlaborText>Buz gibi kış ormanında tek başına bir kraliçe yaşar.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bu kılıcın ağzı keskin ve soğuktur.</Dialogue>
+        <Dialogue ID="2">Bu kılıcı yalnızca baharın sıcaklığı eritebilir.</Dialogue>
+        <Dialogue ID="3">Bu düz kılıç, ucunu tam olarak nereye doğrultacağını bilir.</Dialogue>
+        <Dialogue ID="4">Bir gün hava karları eritecek kadar ısındığında, bu kılıç da eriyip gidecektir.</Dialogue>
+        <Dialogue ID="5">Bu silah kalbine saplandığında, bir anlığına kendini unutacaksın.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="TheSnowQueen_Chu">
+      <Abnormality>Kar Kraliçesi</Abnormality>
+      <CardName>Bir Öpücük</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Tek bir Combat Page ile 2 veya daha fazla Clash kazandıktan sonra rakibe Buz Kıymığı uygular.
+Her Sahne sonunda 3 veya daha fazla Buz Kıymığı olan karakterler sonraki Sahne Hareketsiz kalır.
+      </AbilityDesc>
+      <FlaborText>Kar Kraliçesi'nin öpücüğü onun kalbini dondurdu ve artık soğuğu hissedemez oldu.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Tüm bunlara yalnızca güllerin kokusunu bilenler son verebilir.</Dialogue>
+        <Dialogue ID="2">Bir zamanlar senin de sıcak bir kalbin olmalıydı.</Dialogue>
+        <Dialogue ID="3">Soğuğu unutarak, anıları unutarak ve en sonunda…</Dialogue>
+        <Dialogue ID="4">Soğuğa karşı hissizleşmiş donmuş bir kalp çözülebilir mi?</Dialogue>
+        <Dialogue ID="5">Donmuş olanları yalnızca metanetli olanlar kurtarabilecektir.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="TheSnowQueen_Snow">
+      <Abnormality>Kar Kraliçesi</Abnormality>
+      <CardName>Tipi</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Seçilen Librarian dışındaki tüm karakterler bu Sahne Hareketsiz kalır.
+Sonraki Sahne tüm düşmanlara 6 Bind uygulanır.</AbilityDesc>
+      <FlaborText>Bahar, açan güllerle birlikte geldi. Sıcaklığı Kar Kraliçesi'nin sarayını eritti. Altında uyuyan kraliçeyi kimse hatırlamadı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bu yerde uykuya daldığımı kimse fark etmeyecek.</Dialogue>
+        <Dialogue ID="2">Bu kar eridiğinde ben de unutulacağım.</Dialogue>
+        <Dialogue ID="3">Kalem eriyor mu, ılık bahar gerçekten geldi mi…?</Dialogue>
+        <Dialogue ID="4">Güllerin tam açması bana baharın geldiğini haber veriyor.</Dialogue>
+        <Dialogue ID="5">O kişi bu soğuktan daha fazlasını istememiş olmalı.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+     <AbnormalityCard ID="QuietKid_Hammer">
+      <Abnormality>Sessiz Kız</Abnormality>
+      <CardName>Çekiç ve Çivi</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Başarılı bir Pierce saldırısında hedefe 1 'Çivi' uygular.
+'Çivi' etkisindeki bir karakter Blunt saldırısı ile vurulursa, üzerindeki Çivi sayısının 5 katı kadar ek hasar alır, ardından tüm Çivi birikimleri kaldırılır.</AbilityDesc>
+      <FlaborText>Çekiciyle çiviyi çaktığında zihindeki çatlak aşırı genişleyecek ve tamamen paramparça olacaktır.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Acaba zihninde çivi çakabileceğim bir çatlak var mıdır?</Dialogue>
+        <Dialogue ID="2">Bir yarığa çivi çakıldığında iki kat genişler.</Dialogue>
+        <Dialogue ID="3">Zihnindeki yüklerden çabucak kurtulmalıydın.</Dialogue>
+        <Dialogue ID="4">Çatlamış bir zihnin onarımı yoktur.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="QuietKid_Eyeshine">
+      <Abnormality>Sessiz Kız</Abnormality>
+      <CardName>Dik Bakış</CardName>
+      <AbilityDesc>[Tek Müttefik]
+İki kat fiziksel hasar verir ve alır.</AbilityDesc>
+      <FlaborText>Kız sessiz kalır. Derin gözleriyle yalnızca insanın iç dünyasının özüne dik dik bakardı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">…</Dialogue>
+        <Dialogue ID="2">……</Dialogue>
+        <Dialogue ID="3">………</Dialogue>
+        <Dialogue ID="4">Çok titriyorsun. Seni bu kadar korkutan ne?</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="QuietKid_Guilty">
+      <Abnormality>Sessiz Kız</Abnormality>
+      <CardName>Suçluluk</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Alınan Stagger hasarını 1-3 azaltır.
+Vurulduğunda, saldıran taraf bu karakterin aldığı fiziksel hasara eşit miktarda Stagger hasarı alır.</AbilityDesc>
+      <FlaborText>Ancak 'suçluluk' veya 'korku' taşıyan biriyle karşılaştığında, kız sırtının arkasında sakladığı çiviyi ve çekici ortaya çıkarırdı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Hâlâ o acı verici anılara tutunuyorsun… Zavallı şey.</Dialogue>
+        <Dialogue ID="2">Sorumluluğu başkalarının üzerine atma. Bu ıstırap senin taşıman gereken bir yük.</Dialogue>
+        <Dialogue ID="3">Kaçmakla fazlasıyla meşguldün, değil mi?</Dialogue>
+        <Dialogue ID="4">Canım, oldukça… tedirgin görünüyorsun, öyle değil mi?</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+  
+  
+  <Sephirah SephirahType="Tiphereth">
+    <AbnormalityCard ID="QueenOfHatred_Laser">
+      <Abnormality>Nefret Kraliçesi</Abnormality>
+      <CardName>Sevgi</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Saldırı zarıyla bir Clash kazandıktan sonra rastgele bir müttefik 3-5 Can yeniler.
+Savunma zarıyla bir Clash kazandıktan sonra rastgele bir müttefik 2-4 Stagger Resist yeniler.</AbilityDesc>
+      <FlaborText>Sevgi ve Adalet adına~ İşte Sihirli Kız geliyor!</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Merak etmeyin. Ben buradayken hepiniz güvende olacaksınız!</Dialogue>
+        <Dialogue ID="2">Bana her zaman güvenebilirsiniz! Sizi koruyacağım.</Dialogue>
+        <Dialogue ID="3">Gerçek bir büyülü kız, hiçbir zorluk karşısında asla kaçmaz!</Dialogue>
+        <Dialogue ID="4">Kötü bir şey olursa bana söyle, tamam mı? Sana yardım edebileceğimi biliyorum! </Dialogue>
+        <Dialogue ID="5">Ne zaman bir tehlike olsa beni çağırmaktan çekinme~!</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="QueenOfHatred_Gun">
+      <Abnormality>Nefret Kraliçesi</Abnormality>
+      <CardName>Adalet</CardName>
+      <AbilityDesc>[Tek Müttefik]\nÖnceki Sahnede müttefiklere en çok hasar veren düşman 'Kötü Adam' olarak işaretlenir.\n'Kötü Adam'a saldırırken +3-5 hasar ver.</AbilityDesc>
+      <FlaborText>Ben iyinin tarafındaysam, birilerinin de kötünün tarafında olması gerekir. Kötü adam rolünü oynayacak biri olmadan var olamam.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Sonunda bir kötü adam ortaya çıktı! Dikkatli olun, herkes.</Dialogue>
+        <Dialogue ID="2">Sorun değil. Kötülerin icabına bakabilirim!</Dialogue>
+        <Dialogue ID="3">Sevgi ve Adalet adına~ İşte geldim!</Dialogue>
+        <Dialogue ID="4">Toplumu bozanlar adalete teslim edilecektir.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+ <AbnormalityCard ID="QueenOfHatred_Snake">
+      <Abnormality>Nefret Kraliçesi</Abnormality>
+      <CardName>Nefret</CardName>
+      <AbilityDesc>[Tek Müttefik]\nBir clash kaybettikten sonra 2-4 Stagger hasarı al ve sonraki Sahnede 1 Strength kazan. (Sahne başına en fazla 2)\nTek bir Sahnede üç clash kaybettikten sonra eldeki en pahalı Page'in Maliyetini 1 azalt. (Sahne başına bir kez)</AbilityDesc>
+      <FlaborText>Dünyadaki her şeyi sevmeye ant içmişti ama geriye yalnızca çöken bir kalp kaldı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Neden herkes mutlu? Eğer mutlu olurlarsa var olmak için bir sebebim kalmaz ki…</Dialogue>
+        <Dialogue ID="2">Seçilmiş kişi benim. Benden başka kim dünyayı koruyabilir ki?</Dialogue>
+        <Dialogue ID="3">Kimseyi koruyamadım…</Dialogue>
+        <Dialogue ID="4">Barış dolu bir dünyadan nefret ediyorum… Sanki… Sanki bana artık ihtiyaç yokmuş gibi…</Dialogue>
+        <Dialogue ID="5">Herkesin kahramanı olmayı hak ediyorum. Ben böyle doğdum…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="KnightOfDespair_Gaho">
+      <Abnormality>Umutsuzluk Şövalyesi</Abnormality>
+      <CardName>Kutsama</CardName>
+      <AbilityDesc>[Tek Müttefik]\nKarakter önceki Sahnede saldırılardan hasar aldıysa, bu karakterin en çok hasar veren türe karşı direncini o Sahne boyunca "Dayanıklı" olarak değiştir. (Fiziksel ve Stagger hasarı için ayrı ayrı uygulanır)</AbilityDesc>
+      <FlaborText>Koruma arzusu bunca zaman geçmesine rağmen hiç değişmemiş gibi; muhafaza altında bile hâlâ koruma eylemine takıntılı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Geriye kalan tek şey, yıpranmış bir şövalyenin içi boş gururu.</Dialogue>
+        <Dialogue ID="2">Korumak için bir şansım daha olsaydı…</Dialogue>
+        <Dialogue ID="3">Endişelenme. Bu sefer seni güvende tutacağım.</Dialogue>
+        <Dialogue ID="4">Huzur içinde uyumak için…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="KnightOfDespair_Sword">
+      <Abnormality>Umutsuzluk Şövalyesi</Abnormality>
+      <CardName>Gözyaşlarıyla Bilenmiş Kılıçlar</CardName>
+      <AbilityDesc>[Tek Müttefik]\nBaşarılı bir Pierce saldırısında, zar maks. değeri atarsa hedefin Maks. HP'sinin %10'una eşit ek hasar ver. (Maks. 12, Toplu Saldırılar hariç)</AbilityDesc>
+      <FlaborText>Adalet bir kez daha sırtını döndüğünde, onlarca kılıç amaçsızca savrulacak. Kılıçlar eninde sonunda koruyamadıklarına yönelecek.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Gözyaşları ve umutsuzlukla bilenen bu kılıcın ağzı her zaman keskindir.</Dialogue>
+        <Dialogue ID="2">Umutsuzluk örsünde gözyaşlarıyla bilenen bu keskin kılıca yemin ettim.</Dialogue>
+        <Dialogue ID="3">Hile yapmak yasaktır. Merhamet de olmayacak…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="KnightOfDespair_Despair">
+      <Abnormality>Umutsuzluk Şövalyesi</Abnormality>
+      <CardName>Umutsuzluk</CardName>
+      <AbilityDesc>[Tüm Müttefikler]\nBir müttefik öldüğünde, diğer tüm müttefikler 1-3 Strength ve Haste kazanır, tüm düşmanlara ise 2 Fragile uygulanır.</AbilityDesc>
+      <FlaborText>Kederde olduğu gibi, belki yükü paylaşmak da keskinliğini köreltir.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">İçimde kabaran umutsuzluk artık gözlerimden ve kalbimden taşıyor…</Dialogue>
+        <Dialogue ID="2">Bu umutsuzluk… benim için ne ifade ediyor?</Dialogue>
+        <Dialogue ID="3">Neden diğerlerini tekrar tekrar kaybetmek zorundayım… Neden…</Dialogue>
+        <Dialogue ID="4">Yine, sonsuz bir umutsuzluk içimi dolduruyor…</Dialogue>
+        <Dialogue ID="5">Korumaya yemin ettim ama onları yine kaybettim…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  
+    <AbnormalityCard ID="Greed_Break">
+      <Abnormality>Açgözlülük Kralı</Abnormality>
+      <CardName>Ölçüsüzlük</CardName>
+      <AbilityDesc>[Tek Müttefik]\nBir Combat Page'in ilk zarı bir clash'i kazanırsa, %25 şansla rakibin kalan tüm zarlarını yok et.</AbilityDesc>
+      <FlaborText>Arzunun ilk tohumu, mutluluğa duyulan saf özlemden doğdu. Minik tohum daha fazlasına açlık duyarak giderek büyüdü. Zamanla sertleşti ve parlak bir mücevher parçasına dönüştü.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Kafamın içinde bir düşünce yankılandı. Beni mutluluğun peşinden koşmaya zorlayan, açgözlülüğe bulanmış bir düşünce.</Dialogue>
+        <Dialogue ID="2">Çiçekler varken bala arzu duymak bu kadar kötü mü?</Dialogue>
+        <Dialogue ID="3">Başlangıçta, mutluluğa duyulan saf bir özlemdi.</Dialogue>
+        <Dialogue ID="4">Mutluluğa duyulan özlem hep aynı kalacaktı.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Greed_Protect">
+      <Abnormality>Açgözlülük Kralı</Abnormality>
+      <CardName>Mutluluğa Giden Yol</CardName>
+      <AbilityDesc>[Tek Müttefik]\nBir Sahnede kazanılan her clash için 1 Endurance kazan. (Sahne başına en fazla 3)</AbilityDesc>
+      <FlaborText>Mutluluk takıntıya, takıntı açgözlülüğe dönüştü ve açgözlülük sonsuza dek katılaşarak altın bir kehribara dönüştü. Başlangıçtaki o mutluluk ise yüzünde hâlâ bir gülümsemeyle onun içinde yaşıyor.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Sonunda, bir zamanlar saf olan o arzu altın bir kehribara büründü ve katılaştı.</Dialogue>
+        <Dialogue ID="2">Bu açgözlülük sonsuza dek göz kamaştırıcı biçimde parlayacak.</Dialogue>
+        <Dialogue ID="3">Bu görkemli varlığın cazibesine kim karşı koyabilir ki.</Dialogue>
+        <Dialogue ID="4">Herkesin mutluluğunu dilemek, benimkini de kapsamalı…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Greed_Eat">
+      <Abnormality>Açgözlülük Kralı</Abnormality>
+      <CardName>Açgözlülük</CardName>
+      <AbilityDesc>[Tek Müttefik]\nBir clash'te, kazananın zar değeri kaybedeninkinden 4 veya daha fazla büyükse kaybeden 3-7 ek hasar alır ve kazanan 2-5 HP iyileşir. (Hem Librarian hem de rakibi bu etkiyi etkinleştirebilir)</AbilityDesc>
+      <FlaborText>Artık bir büyülü kız olmayan o büyülü kız pek çok şey yedi. Otorite, para, şöhret ve daha nice zevk biçimi. Sonunda gözüne kestirdiği her şeyi yiyip bitirdi. Şimdi geriye yalnızca ilkel bir açgözlülük kaldı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Mücevher, açlıktan kıvranan açgözlülüğü körükledi.</Dialogue>
+        <Dialogue ID="2">Ama açgözlülük sonsuzluğu arar—derin, çok derin bir sonsuzluğu.</Dialogue>
+        <Dialogue ID="3">Sepetim o kadar büyük ki, dünyanın tüm meyveleri bile onu dolduramaz.</Dialogue>
+        <Dialogue ID="4">Ardımda hiçbir şey kalmadı. Yalnızca içgüdüsel bir açgözlülük kaldı.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+        <AbnormalityCard ID="Angry_Angry">
+      <Abnormality>Gazabın Hizmetkârı</Abnormality>
+      <CardName>Gazap</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Seçilen Librarian Gazap durumuna girer.
+Librarian kontrol edilemez hâle gelir ve müttefikler dâhil rastgele karakterleri hedef alır.
+Ayrıca Librarian her Sahne 2 Strength kazanır, 2 Light yeniler ve 2 Page daha çeker.</AbilityDesc>
+      <FlaborText>Hizmetkâr, ilkelerini terk edip birine tüm kalbiyle safça güvendikten sonra ihanete uğradı. Şimdi ise yaptıklarından dolayı kendine duyduğu öfkenin esiri olmuş durumda.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">GRRRR!!!</Dialogue>
+        <Dialogue ID="2">UUUGH… AAARGH!!!</Dialogue>
+        <Dialogue ID="3">AAAAH!!!!!</Dialogue>
+        <Dialogue ID="4">ÖTEKİ DÜNYALARIN GÜNAHKÂRLARI!!! KÖTÜLÜĞÜN VÜCUT BULMUŞ HALLERİ!!!</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+<AbnormalityCard ID="Angry_Friend">
+      <Abnormality>Gazabın Hizmetkârı</Abnormality>
+      <CardName>Yoldaş</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Mevcut bir 'Yoldaş' yoksa, seçilen Librarian'ın vurduğu ilk düşman Yoldaş olarak işaretlenir. Seçilen Librarian Yoldaş'ı alt ettiğinde, tüm Librarian'lar 3 Light yeniler ve 10 HP ile Stagger Resist iyileştirir.</AbilityDesc>
+      <FlaborText>Gazabın Hizmetkârı adalet ve dengeye herkesten çok değer verirdi, ancak kendi diyarının düşmanı olan Münzevi ile bilgi paylaşmaya başladı ve gizlice onunla arkadaş oldu.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Seslen bana… Adımı söyle…</Dialogue>
+        <Dialogue ID="2">Dostum… Benim dostum… Birbirine… ihtiyaç duyanlar…</Dialogue>
+        <Dialogue ID="3">Biz… Biz gerçek dosttuk… Değil mi?</Dialogue>
+        <Dialogue ID="4">Benim için en değerli bağdı, peki ne oldu…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Angry_Poison">
+      <Abnormality>Gazabın Hizmetkârı</Abnormality>
+      <CardName>Asidik Balçık</CardName>
+      <AbilityDesc>[Tüm Düşmanlar]
+Tüm düşmanlara 5 'Aşınma' uygula. Aşınma'ya sahip düşmanlar ayrıca mevcut Aşınma miktarları kadar Bind kazanır.
+(Aşınma: Sahne sonunda Aşınma miktarı kadar hasar alır ve 1 yük kaybeder; darbe aldığında Aşınma miktarı kadar ek hasar ve Stagger hasarı alır.)</AbilityDesc>
+      <FlaborText>İkili nihayet buluştuğunda, Münzevi Hizmetkâr'ın dünyasını yok etmek için sayısız köle getirdi.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Denge yıkılır, adalet yok olur…</Dialogue>
+        <Dialogue ID="2">Bu yüzden kaybettim; sevgili yoldaşımın ellerinde düştüm.</Dialogue>
+        <Dialogue ID="3">Onları kullan, onlar da seni kullansın. Biz buyuz.</Dialogue>
+        <Dialogue ID="4">Bu daha önce de oldu… Onların uğruna her şeyi boşa çıkardım…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="NihilClown_Card">
+      <Abnormality>Hiçliğin Soytarısı</Abnormality>
+      <CardName>Büyülü Kızlar</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Sahne başında, eldeki Maliyet'i (4'ten düşük olan) en yüksek Combat Page bir Büyülü sembolle işaretlenir.
+İşaretli Page ile 4 Clash kaybettikten sonra her Sahne 5 Protection kazanır ve Reception'ın geri kalanı boyunca durum etkilerine karşı bağışıklık kazanır.
+Ayrıca darbe aldığında, saldırana sonraki Sahne 1 Aşınma ve Fragile uygular. (Sahne başına iki kez)</AbilityDesc>
+      <FlaborText>Soytarı, herkesin yürüyeceği bir yolun adımlarını geriye doğru takip etti. Soytarı kendini hep o yolun sonunda buldu. Onların bir araya gelip soytarıya mı dönüştüğünü, yoksa soytarının mı onlara benzemeye başladığını bilmenin bir yolu yoktu.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Beni sen mi yarattın, yoksa ben mi seni?</Dialogue>
+        <Dialogue ID="2">Ben tıpkı onlara benziyorum, onlar da bir araya geldiklerinde tıpkı bana benziyorlar.</Dialogue>
+        <Dialogue ID="3">Yolu yavaşça geriye doğru takip ettim. Bu, senin de yürüyeceğin yoldu.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="NihilClown_Nihil">
+      <Abnormality>Hiçliğin Soytarısı</Abnormality>
+      <CardName>Hiçlik</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Ele bir 'Her Şey Hiçliğe Döner' Page'i ekle: ‘Maliyet 3 - [Tek Kullanımlık;][Çatışma Başlangıcı] Eldeki tüm Page'leri tüket. Bundan sonraki her Sahne, bu şekilde tüketilen Page sayısı kadar Strength ve Endurance kazan.’
+Bu Page sonraki Perde'lerin başında da desteye dâhil edilir.</AbilityDesc>
+      <FlaborText>Soytarı derin düşüncelere dalmıştı, o zavallı soytarı. Yol gösterecek cesur köpek yavrusu olmadan, anlamsız adımlarla yürüyordu.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Doğru yol nerede? Nereye gidiyorum?</Dialogue>
+        <Dialogue ID="2">İleride beni neyin beklediğini bilmiyorum. Bir uçurum mu, yoksa bir çukur mu?</Dialogue>
+        <Dialogue ID="3">Yol göstermesine ihtiyacım varken o zeki köpek nerede?</Dialogue>
+        <Dialogue ID="4">Zihnim bir hiçlik, düşüncelerim bomboş. Onlar boşaldıkça ben daha da korkusuzlaşıyorum.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="NihilClown_fusion">
+      <Abnormality>Hiçliğin Soytarısı</Abnormality>
+      <CardName>Hiç</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Bu Page yalnızca Librarian şu dört Abnormality Page'inin tamamına sahipse etkilidir: 'Açgözlülük', 'Nefret', 'Umutsuzluk' ve 'Gazap'.
+Sahne başında, diğer tüm karakterlere 5 Zayıflık, Silahsızlandırma ve Bind uygula. 'Açgözlülük', 'Nefret' ve 'Gazap' dezavantajlarını kaybeder.</AbilityDesc>
+      <FlaborText>Kendi sezgilerine güvenmeye karar veren soytarı, attığı her adımda o yolda karşılaştığı herkesin adını söyledi.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Ahmaklık içinde yol alıyorum, bana rehberlik edecek tek bir şey bile yok.</Dialogue>
+        <Dialogue ID="2">Bedensel arzular ve kıskançlıkla gözü kör olmuş, bile isteye uçurumun kenarına yürüyor.</Dialogue>
+        <Dialogue ID="3">Şu anda doğru bir yöntem yokmuş gibi göründüğü için kafan karıştıysa, sadece sezgilerine güven!</Dialogue>
+        <Dialogue ID="4">Herkesin ıstırabı tek bir bedende birleşir.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+
+
+  <Sephirah SephirahType="Gebura">
+    <AbnormalityCard ID="Redhood_Hunt">
+      <Abnormality>Kırmızı Başlıklı Paralı Asker</Abnormality>
+      <CardName>Av</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Bu Page seçildikten sonra bu Librarian'ın saldırdığı ilk düşmanı işaretle.
+İşaretli düşmana saldırırken +2-6 ek hasar ver.</AbilityDesc>
+      <FlaborText>Kurdun ölümü, hayatımda sevebileceğim tek şeydir.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Ben bir profesyonelim. Bununla kolayca başa çıkabilirim.</Dialogue>
+        <Dialogue ID="2">Gözünü ondan ayırma. Bakışlarını hareketlerine sabitle.</Dialogue>
+        <Dialogue ID="3">Bir hedefe gözünü diktiğinde, avına odaklan. Vazgeçme.</Dialogue>
+        <Dialogue ID="4">Bakışlarını hedefine kilitle ve üzerine koş. Ne pahasına olursa olsun onu öldürme kararlılığına sahip ol.</Dialogue>
+        <Dialogue ID="5">Bir ricada bulunursan, belki sana yardım edebilirim.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Redhood_Revenge">
+      <Abnormality>Kırmızı Başlıklı Paralı Asker</Abnormality>
+      <CardName>İntikam</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Sahne başında, önceki Sahne alınan hasar miktarına göre Strength kazan. (Her 5 hasar için 1 Strength, en fazla 2)</AbilityDesc>
+      <FlaborText>Aramızda kazanılacak bir zafer yok. Tek düşündüğüm, o piçi bir öncekinden daha vahşi ve acı verici bir şekilde nasıl öldüreceğim.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">O lanet kurdun kellesini uçurmak için bıçağımı biliyordum.</Dialogue>
+        <Dialogue ID="2">O korkunç, kurnaz piçi bana teslim et.</Dialogue>
+        <Dialogue ID="3">Kafasını yatağımın üzerine asacağım. Ancak o zaman sabahları kabus görmeden uyanabilirim.</Dialogue>
+        <Dialogue ID="4">Her şey düşmanı okumak içindi. Şimdi karşılığını verme zamanı.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Redhood_RedScar">
+      <Abnormality>Kırmızı Başlıklı Paralı Asker</Abnormality>
+      <CardName>Kızarmış Yara İzleri</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Librarian'ın HP'si %50/%35/%25 veya daha düşükse, her Sahne 1/2/4 Strength kazanır.</AbilityDesc>
+      <FlaborText>15 yaşındayken çiçek toplamak yerine balta bilemeye alıştım.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bu, hayatta kalan birinin gurur duyacağı bir süs değil. Yaşama irademin kanıtı.</Dialogue>
+        <Dialogue ID="2">Ne kadar çok yara izi alırsan, hayatta kalma iraden o kadar güçlenir.</Dialogue>
+        <Dialogue ID="3">Bununla gurur duyma. Yeterince yetenekli olmadığının bir göstergesi.</Dialogue>
+        <Dialogue ID="4">…Bu yara izlerine baktığımda berbat hissediyorum. Öfkeden titrememe neden oluyor.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+     <AbnormalityCard ID="BigBadWolf_Claw">
+      <Abnormality>Büyük ve Kötü Olacak Kurt</Abnormality>
+      <CardName>Vahşet Pençeleri</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Librarian Maks. HP'sinin %25'inden fazla hasar aldıktan sonra, sonraki Sahne hedeflenemez ve Clash'a girilemez hale gelir.
+Librarian o Sahne 2 Strength kazanır ve her başarılı saldırıda 1 Bleed uygular.</AbilityDesc>
+      <FlaborText>Bir zamanlar bu pençeler sayısız yaratığın karnını deşer ve bağırsaklarını parçalardı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Ne kadar keskin pençelerim vardı, doğduğum rolü daha iyi yerine getirmek için…</Dialogue>
+        <Dialogue ID="2">Kurt kötü şeyler yapmak ve buna göre cezalandırılmak için doğmuştu…</Dialogue>
+        <Dialogue ID="3">Bu şiddetli ve vahşi pençeler her zaman taze etin derisini parçalardı…</Dialogue>
+        <Dialogue ID="4">Birinin bağırsaklarını parçalamakta bu pençelerden daha iyisi yoktu…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="BigBadWolf_Eat">
+      <Abnormality>Büyük ve Kötü Olacak Kurt</Abnormality>
+      <CardName>İçgüdüler</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Seçilen Librarian her Clash kazandığında, mevcut Page'indeki son zar 1-2 Güç kazanır.
+O son zarla başarılı bir vuruş yapıldığında 3-7 HP yeniler.</AbilityDesc>
+      <FlaborText>Bunca zaman sonra etin tadı o kadar güzeldi ki. O zamandan beri kendini dizginlemesi giderek zorlaştı. Yine de bu onun için önemli değildi. Ne de olsa büyük ve kötü bir kurt olmak onun “kaderiydi”.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Burası berbat bir koku yayıyor… Beni çağırıyor…</Dialogue>
+        <Dialogue ID="2">Karanlıkla dolan boş ay gibi, benim karnım da etle dolmalı…</Dialogue>
+        <Dialogue ID="3">Sana bakmak ağzımı sulandırıyor…</Dialogue>
+        <Dialogue ID="4">Karnımı doyurabilirsem… tatmin olacağım…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="BigBadWolf_Change">
+      <Abnormality>Büyük ve Kötü Olacak Kurt</Abnormality>
+      <CardName>Kurdun Rolü</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Karşı zarlar 1-2 Güç kazanır.
+Karşı zarlar bir Clash kazandığında 2 Fragile uygular. (Sahne başına 3 kez)</AbilityDesc>
+      <FlaborText>Kurtlar kötü şeyler yaparken sınırı aşamazdı. Ve kurtlar cezalandırılmalıydı. Kurtlar her zaman ibret olmalıydı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Fark etmez… Büyük ve kötü bir kurt olmak kaderimde var…</Dialogue>
+        <Dialogue ID="2">Herkes bana öyle dedi, o halde doğru olmalı… Eski masallar asla yanılmaz…</Dialogue>
+        <Dialogue ID="3">Kurdun isme ihtiyacı yoktur, sadece içine doğduğu role itaat eder…</Dialogue>
+        <Dialogue ID="4">Kimse korkunç kurda yaklaşmak istemedi…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+        <AbnormalityCard ID="Mountain_Eat">
+      <Abnormality>Gülümseyen Cesetler Dağı</Abnormality>
+      <CardName>Emilim</CardName>
+<AbilityDesc>[Tek Müttefik]
+Perde boyunca, bir düşmanı yendiğinde Maks. HP'nin %20'sini (Maks. 20) yeniler.
+Sahne başında, Librarian'ın bu Perde yenilediği HP miktarına bağlı olarak Strength kazanır. (İyileştirilen her %10 Maks. HP başına 1 Strength, en fazla 3)</AbilityDesc>
+      <FlaborText>Tek bir şey istiyor: kana bulanmış etimizi. Kokuyu bir kez aldı mı, anında peşimize düşecektir.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Et… Lezzetli… e…t…</Dialogue>
+        <Dialogue ID="2">Koku… bu… taraftan…</Dialogue>
+        <Dialogue ID="3">Yeterli… değil… daha fazla… yemeliyim…</Dialogue>
+        <Dialogue ID="4">Daha fazla ceset… bizi… daha güçlü… yapacak…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Mountain_Shout">
+      <Abnormality>Gülümseyen Cesetler Dağı</Abnormality>
+      <CardName>Kahkaha</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Librarian'ın HP'si %50 veya daha düşükken darbe aldığında, %50 şansla bir çığlık yükselir. (Sahne başına en fazla 3 kez)
+Çığlık tüm düşmanlara 2-5 Stagger hasarı verir ve sonraki Sahne 1 Fragile uygular.</AbilityDesc>
+      <FlaborText>Ceset dağlarından; ölüler bir şeye hayat verdi. Ölüler birbirleriyle kaynaştı, hepsi gülümsüyordu.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Krrrh… Ghh… Grgh…</Dialogue>
+        <Dialogue ID="2">Birbirimize… yardım ediyoruz… Paylaşıyoruz birbirimizle… ellerimizi… ve ayaklarımızı…</Dialogue>
+        <Dialogue ID="3">Hepsi… gülümsüyor… biz… mutluyuz…</Dialogue>
+        <Dialogue ID="4">Biz… birlikteyiz… yardım ediyoruz…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Mountain_Vomit">
+      <Abnormality>Gülümseyen Cesetler Dağı</Abnormality>
+<CardName>Ceset Dağı</CardName>
+<AbilityDesc>[Tek Müttefik]
+Bu Page seçildiğinde, seçilen hariç tüm Librarian'lar anında ölür.
+Seçilen Librarian, savaşın geri kalanı boyunca ölen Librarian sayısıyla orantılı olarak Maks. Light Kapasitesi, Light Yenilenmesi, Strength, Protection ve Haste kazanır.</AbilityDesc>
+      <FlaborText>Ne kadar çok cesetle karşılaşırsa, şekli o kadar belirginleşir. Ve asla tatmin olmaz.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Olmalıyız… tekrar bir… olmalıyız…</Dialogue>
+        <Dialogue ID="2">Geri dönmeliyiz… Acele… etmeliyiz…</Dialogue>
+        <Dialogue ID="3">Hayır… Bu… iyi… değil…</Dialogue>
+        <Dialogue ID="4">Kopmayın… Tekrar bir araya gelin… Biz biriz…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Nosferatu_BloodHope">
+      <Abnormality>Nosferatu</Abnormality>
+      <CardName>Su Korkusu</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Vuruşta, sonraki Sahne 1 Bleed uygular ve 1 Kan kazanır. (Toplu Saldırılar hariç)
+Kan; miktarına bağlı olarak HP karşılığında saldırı hasarını artırma, Sahne başında Stagger hasarı alma ve Strength kazandırma gibi çeşitli etkiler sağlar.</AbilityDesc>
+      <FlaborText>Kaybolmuş gibiydi. Bir şey arıyordu ama ne bulmak istediğini kendisi de bilmiyor gibiydi.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Kan… Canlı kan istiyorum!</Dialogue>
+        <Dialogue ID="2">İnsanın her türlü arzunun peşinden gitmesine izin verilen bir gece… Hiç bitmeyen, kan kızılı bir gece.</Dialogue>
+        <Dialogue ID="3">Kan—en saf ve en berrak haliyle! Bana ebedi mutluluğu getirin!</Dialogue>
+        <Dialogue ID="4">Ölüm Dansı herkesle birlikte! Herkesin yenmek için adil bir şansı var!</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Nosferatu_Wine">
+      <Abnormality>Nosferatu</Abnormality>
+      <CardName>Şarap</CardName>
+      <AbilityDesc>[Tek Müttefik]\nBleed'e sahip bir düşmanı yendiğinde tüm müttefikler 10 HP iyileşir ve seçilen Librarian maksimum Kan kazanır.</AbilityDesc>
+      <FlaborText>İnsan formunu korur ancak tek bir damla kan bile vahşi bir canavara dönüşüp geceyi dehşet saçarak geçirmesi için yeterlidir.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Ah… Bu susuzluğun acısını bastırmak pek de hoş bir manzara sayılmaz.</Dialogue>
+        <Dialogue ID="2">Kestirmek için henüz çok erken… Bana katılıp bu zevki paylaşmaz mısın?</Dialogue>
+        <Dialogue ID="3">Sahte umutlardan vazgeç ve insanlık numarasını unut…</Dialogue>
+        <Dialogue ID="4">Azgın susuzluğun cazibesine kapılan kadeh boşalır.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Nosferatu_Vampire">
+      <Abnormality>Nosferatu</Abnormality>
+      <CardName>Vampirizm</CardName>
+      <AbilityDesc>[Tek Müttefik]\nBleed'e sahip bir hedefe saldırdığında +2-4 hasar verir ve 2-5 HP iyileşir. (Toplu Saldırılar hariç)</AbilityDesc>
+      <FlaborText>…Ve susuzluk asla gerçekten dinmeyecekti.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Ölüm herkesle korkunç bir dansa tutuşuyor! Hepinizin tüketilmek için adil bir şansı var!</Dialogue>
+        <Dialogue ID="2">Ziyafet vakti! Delilikle bezenmiş kan kırmızısı gecenin tadını doyasıya çıkarın!</Dialogue>
+        <Dialogue ID="3">Bu susuzluktan kaçış yok!</Dialogue>
+        <Dialogue ID="4">Hepsini çiğneyip yutun! Son damlasına kadar için!</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="NothingThere_Goodbye">
+      <Abnormality>Nothing There</Abnormality>
+      <CardName>Elveda</CardName>
+      <AbilityDesc>[Tek Müttefik]\nLibrarian'ın her Sahne oynadığı son zarın Gücünü iki katına çıkarır.</AbilityDesc>
+      <FlaborText>Kaçtığı ve iki ayağı üzerinde doğrulduğu doğrulandıysa yapabileceğiniz tek bir şey vardır. Duruşunuzu düzeltin, ellerinizi usulca birleştirin, neye inanıyorsanız ona dua edin ve durumun gelişimini izleyin.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Yardım… et… Yar… YARDIM ET!!!</Dialogue>
+        <Dialogue ID="2">Kimse… mse… var mı?! KİMSE VAR MI!!!</Dialogue>
+        <Dialogue ID="3">İs… temi… İs… istemiyorum… Ölmek istemiyorum…</Dialogue>
+        <Dialogue ID="4">Merhaba. Mer-haba. Me… rha… Merhaba.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="NothingThere_Hello">
+      <Abnormality>Nothing There</Abnormality>
+      <CardName>Merhaba?</CardName>
+      <AbilityDesc>[Tek Müttefik]\nHer Sahne, Librarian'ın oynadığı ilk zar verdiği hasar miktarı kadar HP iyileştirir.</AbilityDesc>
+      <FlaborText>“Daha da kötüsü, insanları taklit etmeye çalışıyordu. Aynaya bakmak, kendi kendine mırıldanmak veya iskelet yapısını düzeltmeye çalışmak gibi şeyler yapıyordu; sanki ‘bizi’ taklit etmeye çalışıyor gibiydi.”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Cana… var. O… cana… var… O canavar… neden burada…</Dialogue>
+        <Dialogue ID="2">…ar!!! …ar!!! Kurtar… beni!</Dialogue>
+        <Dialogue ID="3">O… O… kork… unç… canavar… canavar…</Dialogue>
+        <Dialogue ID="4">er… haba… Merhaba? haba… Merhaba?</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="NothingThere_Skin">
+      <Abnormality>Nothing There</Abnormality>
+      <CardName>Kabuk</CardName>
+      <AbilityDesc>[Tek Müttefik]\nSaldırılardan gelen Stagger hasarını etkisiz kılar.</AbilityDesc>
+      <FlaborText>Görünüşü bir insanı andırır ancak kesinlikle insan değildir. Belirli aralıklarla çalışanları yutar ve onların kabuğunu giyer. Bu süreçte iskelet ve organlar yerinden oynadığı için tuhaf bir biçim alır.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Sev… Se… ni… Seni seviyorum…</Dialogue>
+        <Dialogue ID="2">Kabuk… istiyorum… Kabuk…</Dialogue>
+        <Dialogue ID="3">Teşek… kür ederim… Teşekkür ederim. Teşekkür ederim.</Dialogue>
+        <Dialogue ID="4">Harika… Harika. Harika.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+
+  
+  <Sephirah SephirahType="Chesed">
+    <AbnormalityCard ID="ScareCrow_Wisdom">
+      <Abnormality>Bilgelik Arayan Korkuluk</Abnormality>
+      <CardName>Koparılmış Bilgelik</CardName>
+      <AbilityDesc>[Tek Müttefik]\nLibrarian her Page kullandığında elinden rastgele bir Page atar ve 1 Light yeniler. ([Oynandığında] Page'leri hariç)</AbilityDesc>
+      <FlaborText>Geri döndüğünde başında belirgin, uzun bir yara izi vardı. İnsanlar ona nasıl hissettiğini sorduğunda başının daha hafif hissettiğini söyledi.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bilgelik… Eksik olduğum bilgeliği bana ver…</Dialogue>
+        <Dialogue ID="2">Kafam bomboş… Sadece pejmürde bir saman yığınıyım…</Dialogue>
+        <Dialogue ID="3">İnsanlar sık sık düşünmeden konuşuyor… O beyinleri daha iyi değerlendirebilirdim…</Dialogue>
+        <Dialogue ID="4">Acaba bilge olmak nasıl bir his… Her şeyi bilmek…</Dialogue>
+        <Dialogue ID="5">Tekrar bir araya geldiğinde daha iyi olacaksa başımı ayırmakta bir sakınca görmüyorum…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Scarecrow_Harvest">
+      <Abnormality>Bilgelik Arayan Korkuluk</Abnormality>
+      <CardName>Başak Toplama</CardName>
+      <AbilityDesc>[Tek Müttefik]\nDaha yüksek Stagger Resist'e sahip bir düşmana saldırdıktan sonra 2-4 ek Stagger hasarı verir ve 2-5 Stagger Resist iyileştirir. (Toplu Saldırılar hariç)</AbilityDesc>
+      <FlaborText>Belirli çalışanlara karşı saldırganlık gösterir ve beyinlerini almaya çalışır. Bu çalışanlar, zekâ testinden “Mükemmel” puan alanlardır.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Çok daha zeki hissediyorum… Artık her şeyi bilebilirim…</Dialogue>
+        <Dialogue ID="2">Güzel… Çok güzel… Yedikçe daha da zekileşeceğim, değil mi…?</Dialogue>
+        <Dialogue ID="3">Daha bilge oldum mu…? Belki de bir saman yığınından fazlası olurum…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Scarecrow_Rake">
+      <Abnormality>Bilgelik Arayan Korkuluk</Abnormality>
+      <CardName>Tırmık</CardName>
+      <AbilityDesc>[Tek Müttefik]\nBir düşmanı Stagger durumuna soktuktan sonra o düşmana ait iki Page'i kopyalar ve Librarian'ın eline 2 daha az Maliyetle ekler.\nKopyalanan Page'ler kullanıldığında tükenir.\n(Yalnızca Yakın Dövüş Key Page'i kuşanılmışken sadece Yakın Dövüş Page'leri kopyalanabilir ve tersi de geçerlidir; 'Shimmering' pasifine sahip karakterlere karşı etkisizdir)</AbilityDesc>
+      <FlaborText>Tırmık, tarla yerine insan beynini sürdü. Aramızdaki bilge insanların kaçı bu tırmık yüzünden hayatını kaybetti?</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bilgeliğini kazıyıp alacağım…</Dialogue>
+        <Dialogue ID="2">Diğerleri gibi zeki olmak istiyorum…</Dialogue>
+        <Dialogue ID="3">İlerlemek için gereken bilgelik… Onu istiyorum…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="LumberJack_Cut">
+      <Abnormality>Sıcak Kalpli Oduncu</Abnormality>
+      <CardName>Sıcak Bir Kalp</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Sahne başında, librarian'ın 3 veya daha fazla Light'ı varsa Sahne boyunca Saldırı zarlarının Gücünü +1-2 artır.</AbilityDesc>
+      <FlaborText>Öfkeyle baltasını büyücünün kalbine savurdu. Sıcak kalp güçlü bir şekilde atıyordu.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Demek… atan bir kalbe sahip olmak böyle bir hismiş…</Dialogue>
+        <Dialogue ID="2">Kalp ne kadar gür yankılanırsa… o kadar hızlı hareket ediyorum…</Dialogue>
+        <Dialogue ID="3">Kalbin sahibi ne kadar iyi yürekliyse… içim o kadar ısınıyor…</Dialogue>
+        <Dialogue ID="4">Kalp tuhaf bir şey… Artık gülebiliyorum…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="LumberJack_Tree">
+      <Abnormality>Sıcak Kalpli Oduncu</Abnormality>
+      <CardName>Kereste</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Librarian'dan daha fazla Light'a sahip bir hedefe saldırırken, Saldırı zarları hedefin sahip olduğu Light miktarı kadar Güç kazanır. (En fazla 2)</AbilityDesc>
+      <FlaborText>Burası kalplerle dolu bir orman. Ne kadarını keserse kessin, orman hâlâ sık kalıyor.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Kesiyorum, durmadan kesiyorum… Ama orman hâlâ sık…</Dialogue>
+        <Dialogue ID="2">Isınmak istiyorum… Daha güçlü bir şeye ihtiyacım var…</Dialogue>
+        <Dialogue ID="3">Bulabildiğim her şeyi bu boş tenekeye tıktım… ama hâlâ… hâlâ soğuk…</Dialogue>
+        <Dialogue ID="4">Daha fazla ağaç kesmek için baltayı bilemeyi hiç ihmal etmedim…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="LumberJack_Heart">
+      <Abnormality>Sıcak Kalpli Oduncu</Abnormality>
+      <CardName>Cardiae</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Tek bir Sahnede düşmanlara 15 veya daha fazla hasar verdikten sonra, eldeki en pahalı iki Page'in Maliyetini 1 azalt.
+Öldürme durumunda Maliyeti bunun yerine 0'a düşür.
+Page'ler kullanıldığında Maliyet azalması sıfırlanır.</AbilityDesc>
+      <FlaborText>Hiçbir zaman yeterince kalp olmayacak. Bir zamanlar Oduncu olan adam, şimdi ağaçlar yerine insanları deviriyor.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bu boşluğu dolduracak… bir nesneye ihtiyacım var…</Dialogue>
+        <Dialogue ID="2">Artık bu boşluk ve yalnızlık hissini yaşamak istemiyorum…</Dialogue>
+        <Dialogue ID="3">Kurşundan yapılmış kalp… sert ve soğuktu.</Dialogue>
+        <Dialogue ID="4">Boş göğsümü kavrayıp yas tuttum…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+
+   <AbnormalityCard ID="House_LionAtk">
+      <Abnormality>Eve Giden Yol</Abnormality>
+      <CardName>Cesaret</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Sahne başında, o an hayatta olan müttefik sayısının 2 eksiği kadar Strength ve Protection kazan. (Değer 0'dan küçükse, bunun yerine Zayıflık ve Fragile uygulanır.)</AbilityDesc>
+      <FlaborText>Seni sonsuza dek takip edebilir miyim? Böylece onları parçalayabilirim…</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Arkadaşım. Sen yanımdayken korkacak hiçbir şeyim yok!</Dialogue>
+        <Dialogue ID="2">Herkesle birlikte yola koyulduk~ Yol boyunca dans ederek!</Dialogue>
+        <Dialogue ID="3">Arkadaşım. Ah, arkadaşlarım~! Korkmayalım!</Dialogue>
+        <Dialogue ID="4">Bizi durdurabilecek hiçbir şey yok!</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="House_BigHouse">
+      <Abnormality>Eve Giden Yol</Abnormality>
+      <CardName>Ev</CardName>
+      <AbilityDesc>[Tüm Müttefikler]
+Sahne başında, o an hayatta olan müttefik sayısına bağlı olarak en fazla 3/2/2/1/1 düşmana numaralı hedefler yerleştirilir.
+Bir hedefe doğru sırayla her saldırıldığında, Sahne boyunca verilen hasar 3 artar.</AbilityDesc>
+      <FlaborText>Bir daha asla eve dönemeyerek sonsuz bir yolculuğa başladılar.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bize engel olmayın! Bırakın huzur içinde eve gidelim!</Dialogue>
+        <Dialogue ID="2">Ah~ O büyücü! O kötü kalpli büyücü!</Dialogue>
+        <Dialogue ID="3">Kötü büyücü arkadaşlarımı aldı!</Dialogue>
+        <Dialogue ID="4">Arkadaşlarım. Ah, arkadaşlarım. Eve dönebilecek miyiz?</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="House_Home">
+      <Abnormality>Eve Giden Yol</Abnormality>
+      <CardName>Birlikte Yürünen Yol</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Bir müttefik başlangıçta bu karakteri hedef alan bir saldırıyı yönlendirirse, o müttefikin Page'indeki zarlar Clash'te 1-2 Güç kazanır.</AbilityDesc>
+      <FlaborText>Birlikte yürüyelim. Harika bir diyara… Hayaller dünyasına.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Derin bir uykudaydım, sonra macera aniden başladı.</Dialogue>
+        <Dialogue ID="2">Hoyoyo~ Hadi gidelim, birlikte~!</Dialogue>
+        <Dialogue ID="3">Zıplaya zıplaya eve gidelim birlikte!</Dialogue>
+        <Dialogue ID="4">Yolun sonunda mutlaka güzel bir harikalar diyarı olmalı…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Ozma_Boom">
+      <Abnormality>Ozma</Abnormality>
+      <CardName>Geçmişin Gücü</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Combat Page'lerin Maliyetini 1 artır.
+Tüm zarlar 3-4 Güç kazanır.</AbilityDesc>
+      <FlaborText>Ozma balkabağı oyma bıçağını kavradı, ardından kadın büyücünün olması gereken yere doğru koşmaya başladı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Ben Ozma… Tek bir kişi her şeyimi elimden aldı…</Dialogue>
+        <Dialogue ID="2">Artık her şeyimin çalındığı bir hayat yaşamak istemiyorum…</Dialogue>
+        <Dialogue ID="3">Aynısını senin de hissetmeni istiyorum… Her şeyi unutmanın… her şeyi kaybetmenin sefaletini…</Dialogue>
+        <Dialogue ID="4">Bu sefer bir şeyleri elinden alan ben olacağım…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Ozma_forgotten">
+      <Abnormality>Ozma</Abnormality>
+      <CardName>Unutuluş</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Ele bir 'Unutuluş' Page'i ekle: ‘Maliyet 3 - [Tek kullanımlık;][Oynandığında] Bu Sahne boyunca hareketsiz kalır; hedef alınamaz. Bu Sahnenin sonunda Maks. Can'ın %40'ını (en fazla 48) iyileştirir ve Light'ı tamamen yeniler.’
+Bu Page sonraki Perdelerin başında da desteye dahil edilir.</AbilityDesc>
+      <FlaborText>Şaşkın bir ifadeyle ona bakan çok zarif ve güzel biri vardı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Neden bir yabancıya bu kadar safça güvendim… Neden…</Dialogue>
+        <Dialogue ID="2">Yüzüme dokunmadım bile… Çok korkmuştum…</Dialogue>
+        <Dialogue ID="3">Böyle bir hayatta yapabildiğim tek şey hayatta kalmak…</Dialogue>
+        <Dialogue ID="4">Yer altında sıkışıp kalmış unutulmuş bir varlık… Neden böyle olmak zorundaydı…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Ozma_Immortal">
+      <Abnormality>Ozma</Abnormality>
+      <CardName>Yaşam Tozu</CardName>
+      <AbilityDesc>[Tüm Müttefikler]
+Bir Librarian ölümcül hasar aldığında bunu etkisiz hale getir ve Maks. HP'sinin %20'sini (en fazla 24) iyileştir. Her Reception'da yalnızca bir kez etkinleşebilir.</AbilityDesc>
+      <FlaborText>Sonunda en sevdiği tarçın tozunu serpti ve balkabağını kollarının arasına sıkıca sardı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Artık elimde kalan tek şey… bu çocuklar.</Dialogue>
+        <Dialogue ID="2">Gel buraya çocuğum… Sana yeni bir hayat vereceğim.</Dialogue>
+        <Dialogue ID="3">Bana geri dön ki yalnız kalmayayım…</Dialogue>
+        <Dialogue ID="4">Hayır… Benim olanı benden alma, bir daha asla…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Oz_Emerald">
+      <Abnormality>Yalan Söyleyen Yetişkin</Abnormality>
+      <CardName>Zümrüt</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Ele bir 'Zümrüt' Page'i ekle: ‘Maliyet 5 - [Oynandığında;] [Hedef Düşman] Hedefin Hız zarlarındaki rastgele 2 Combat Page'i iptal et. Bu Sahne hedefe yapılan her başarılı vuruş için 1 Light yenile (En fazla 2)’.
+Bu Page, sonraki Perdelerin başında da desteye dahil edilir.</AbilityDesc>
+      <FlaborText>Oz'un aklına parlak bir fikir geldi. Zümrüt gözleri daha da parlak ışıldıyor gibiydi.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Zümrüt yollar her zamanki gibi parlak ışıldıyor.</Dialogue>
+        <Dialogue ID="2">Zavallı, çok zavallı bir çocuktu… Gözleri tıpkı benimkiler gibiydi.</Dialogue>
+        <Dialogue ID="3">Bu yolu takip et. Belki de tam istediğin şeyi bulursun.</Dialogue>
+        <Dialogue ID="4">Dileklerini gerçekleştireceğim. Ne diliyorsun?</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Oz_Gift">
+      <Abnormality>Yalan Söyleyen Yetişkin</Abnormality>
+      <CardName>Sahte Hediye</CardName>
+      <AbilityDesc>[Tüm Müttefikler]
+E.G.O Page listesine oynandığında etkinleşen 0 Maliyetli sahte hediye Page'lerini ekle: 'Sıvı Cesaret', 'İpek Talaş Kesesi', 'Kurşun Kalp', 'Ulaşılamayan Yuva' ve 'Dönüşüm'.
+Sahte hediye Page'leri, sonraki Perdelerin başında da E.G.O Page listesine eklenir.</AbilityDesc>
+      <FlaborText>Zavallı Ozma. Yalan söyleyen yetişkinlerin başkalarına sebepsiz yere yaklaşmadığını bilmiyordu.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Yaklaş. Tüm kederlerini ve endişelerini unutmana yardım edeceğim.</Dialogue>
+        <Dialogue ID="2">Sen bir makinesin, değil mi? Bir makine için kalp gereksizdir.</Dialogue>
+        <Dialogue ID="3">Bu iksiri iç, sana cesaret verecek. Herkesten daha cesur olacaksın.</Dialogue>
+        <Dialogue ID="4">Bu çift ayakkabıyı giy ve yola koyul. Çok özlediğin o memleketine doğru.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Oz_Control">
+      <Abnormality>Yalan Söyleyen Yetişkin</Abnormality>
+      <CardName>Sihir Numarası</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Ele bir 'Sihir Numarası' Page'i ekle: ‘Maliyet 4 - [Oynandığında] Eldeki tüm Page'lerin Maliyetini 0'a düşür. Kullanıldıklarında Maliyetleri bu etki uygulanmadan önceki değerine sıfırlanır.’
+Bu Page, sonraki Perdelerin başında da desteye dahil edilir.</AbilityDesc>
+      <FlaborText>Çok geçmeden insanlar Oz'u bir büyücü olarak anmaya başladı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Zavallı saman yığını. Sana her şey üzerine kafa yorabilecek bilgeliği vereceğim.</Dialogue>
+        <Dialogue ID="2">Teneke gibi soğuk oduncu. Sana herkesi affedecek ve sevecek bir kalp vereceğim.</Dialogue>
+        <Dialogue ID="3">Korkak kedicik. Sana her şeye ama her şeye karşı duracak cesareti vereceğim.</Dialogue>
+        <Dialogue ID="4">Son olarak, kaybolmuş yol. Seni evine göndereceğim.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+  
+  
+  <Sephirah SephirahType="Binah">
+    <AbnormalityCard ID="Bigbird_Eye">
+      <Abnormality>Büyük Kuş</Abnormality>
+      <CardName>Gözetleyen Gözler</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Seçilen Librarian'ın Light'ını tamamen yenile.
+Her Sahne, rastgele bir müttefik hiç Light kazanmazken seçilen Librarian 1 ek Light yeniler.</AbilityDesc>
+      <FlaborText>Gözler her zaman parlak bir şekilde ışıldar, gece göğündeki yıldızlar gibi yanardı. Fakat ormanı korumak için gözlerini Büyük Kuş'a verdi.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Ormanda kurtardığım her yaratık için gözlerimin sayısı bir tane daha arttı.</Dialogue>
+        <Dialogue ID="2">Burayı güvende tutabilmek için etrafı iyice kontrol edebilecek gözlere ihtiyacım var.</Dialogue>
+        <Dialogue ID="3">En küçük yaratığı bile gözden kaçırmayacağım…</Dialogue>
+        <Dialogue ID="4">Endişelenmene gerek yok. Seni güvende tutacağım…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+      
+    <AbnormalityCard ID="Bigbird_Lamp">
+      <Abnormality>Büyük Kuş</Abnormality>
+      <CardName>Sonsuza Dek Yanan Lamba</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Bu Librarian'ın hedef aldığı her düşman, Hızı ne olursa olsun Librarian'ı geri hedef almaya zorlanır.</AbilityDesc>
+      <FlaborText>“Yaratıkları önce ben öldürürsem, o zaman kimse canavar tarafından öldürülmez!”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bu lambayı takip edin. Hepinizi kurtaracağım.</Dialogue>
+        <Dialogue ID="2">Tüylerimden vazgeçerek… sonsuza dek yanacak bir ışık kazandım.</Dialogue>
+        <Dialogue ID="3">Buraya gel. Sana yardım edeyim.</Dialogue>
+        <Dialogue ID="4">Önümüzdeki yolu aydınlatalım ki kurtarmam gereken canları iyice görebileyim.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+      
+    <AbnormalityCard ID="Bigbird_Save">
+      <Abnormality>Büyük Kuş</Abnormality>
+      <CardName>Kurtuluş</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Daha yüksek Hıza sahip düşmanlara karşı tüm zarlar +1 Güç kazanır.
+Hedefin HP'si %25 veya altındaysa, bir Clash kazanıldığında hedefin tüm zarlarını yok et.</AbilityDesc>
+      <FlaborText>Bu kuş için ölümün kendisi kurtuluştur.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Onları önce ben öldürürsem, o zaman kimse canavar tarafından öldürülmez!</Dialogue>
+        <Dialogue ID="2">Bu ormanda büyük, korkunç bir canavar yaşıyor! Dikkatli ol.</Dialogue>
+        <Dialogue ID="3">Tehlikedeki bir çocuğun korumama ihtiyacı var.</Dialogue>
+        <Dialogue ID="4">Zayıflar ve güçsüzler için… önden ben gitmeliyim.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+      
+    <AbnormalityCard ID="SmallBird_Punishment">
+      <Abnormality>Cezalandırıcı Kuş</Abnormality>
+      <CardName>Ceza</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Hasar aldıktan sonra, Librarian'ın bir sonraki Sahne kullandığı ilk Page'in ilk zarı 2-4 Güç kazanır. ([Oynandığında] Page'leri hariç)</AbilityDesc>
+      <FlaborText>“Bunun sebebi insanları yaptıkları kötülükler yüzünden cezalandıracak kimsenin olmaması olmalı. Birisi bu görevi üstlenirse, bu dünyada bir daha asla kötü bir şey yaşanmaz!”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Onları cezalandırırsam, artık kötü insan kalmaz, değil mi?</Dialogue>
+        <Dialogue ID="2">Affetmenin bir anlamı yok. Kötülük kötülüktür.</Dialogue>
+        <Dialogue ID="3">Buldum! Bunun sebebi dünyadaki tüm kötü adamları cezalandıracak kimsenin olmaması olmalı.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+      
+    <AbnormalityCard ID="SmallBird_Beak">
+      <Abnormality>Cezalandırıcı Kuş</Abnormality>
+      <CardName>Cezalandırıcı Gaga</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Librarian'ın saldırıları, saldırılardan hasar almadan geçen Sahne sayısına eşit ek hasar verir. (Maks. 10)</AbilityDesc>
+      <FlaborText>İnsanlar çok eski zamanlardan beri günah işliyor. “Yanlış olduğunu bile bile neden günah işliyorlar?”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Yanlış olduğunu bildikleri hâlde neden günah işliyorlar?</Dialogue>
+        <Dialogue ID="2">Onlara iyi bir azar çekeceğim ki bir daha kötülük yapmayı akıllarından bile geçirmesinler.</Dialogue>
+        <Dialogue ID="3">Bundan sonra kötü şeyler yapmayın!</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+      
+    <AbnormalityCard ID="Smallbird_Fly">
+      <Abnormality>Cezalandırıcı Kuş</Abnormality>
+      <CardName>Küçük Çırpınışlar</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Kaçınma zarları 1-2 Güç kazanır.
+Kaçınma zarıyla bir Clash kazanıldığında, bir sonraki Saldırı zarı 1-2 Güç kazanır.</AbilityDesc>
+      <FlaborText>Kötüleri, suçluları ve her türlü saygısız insanı cezalandıran küçük ve kendinden emin bir kuş.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Ormandan ayrıldım ve bir daha asla geri dönmedim.</Dialogue>
+        <Dialogue ID="2">Yükseklere uçalım. Dünyanın daha iyiye doğru değişmesini umalım.</Dialogue>
+        <Dialogue ID="3">Kanat çırpışlarım dünyayı değiştirmek için gereken şey olabilir!</Dialogue>
+        <Dialogue ID="4">Heyecanla, kanatlarımı durmadan çırptım.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+      
+    <AbnormalityCard ID="LongBird_Sin">
+      <Abnormality>Yargı Kuşu</Abnormality>
+      <CardName>Günahın Ağırlığı</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Bu Librarian'ın oynadığı bir zar en düşük değeri getirdiğinde 2-7 hasar alır ve sonraki Sahne 1-2 Strength ile Endurance kazanır.</AbilityDesc>
+      <FlaborText>Terazisi en küçük günahın bile ağırlığını asla göz ardı etmezdi.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Günahlarını tartma zamanı.</Dialogue>
+        <Dialogue ID="2">Hiçbir günahın ağırlığını göz ardı etmeyeceğim.</Dialogue>
+        <Dialogue ID="3">Günahlarının ağırlığı, cezanın ağırlığını belirleyecek.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+      
+   <AbnormalityCard ID="LongBird_Scale">
+      <Abnormality>Yargı Kuşu</Abnormality>
+      <CardName>Eğik Terazi</CardName>
+      <AbilityDesc>[Tek Müttefik]
+En fazla HP'ye sahip düşmana saldırdıktan sonra, en az HP'ye sahip müttefikin HP'sini 2-8 yeniler. (Sahne başına 3 kez, Toplu Saldırılar hariç)</AbilityDesc>
+      <FlaborText>Geriye kalan tek şey adaletsiz terazi. Uzun kuş, yargı dağıtmaya devam ediyor.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bu terazi her zaman net bir hüküm verir; onunla sağlam ve kesin yargılara varabilirim.</Dialogue>
+        <Dialogue ID="2">Öznel görüşlerim adil yargıyı etkileyebilir.</Dialogue>
+        <Dialogue ID="3">Ya bir gün terazi hiçbir yöne eğilmezse…? Buna izin veremem.</Dialogue>
+        <Dialogue ID="4">Tüm kötü varlıklar yok olana dek terazim görevini bırakmayacak.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+      
+    <AbnormalityCard ID="LongBird_Judgement">
+      <Abnormality>Yargı Kuşu</Abnormality>
+      <CardName>Yargı</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Sahne başında tüm karakterler %50 şansla 1 Günah kazanır.
+Bir karakterde 5+ Günah varsa, Sahne başında Azami HP'sinin %10'u kadar hasar alır ve üzerindeki tüm Günah silinir.
+Günah, başka bir karaktere saldırıp hasar vererek aktarılabilir. (Page başına bir kez)</AbilityDesc>
+      <FlaborText>Sonra birisi dedi ki: “Peki ya bir gün terazi hiçbir yöne eğilmezse?” Endişelenen Uzun Kuş, her zaman tek bir tarafa eğilen bir terazi yaptı. Böylece her yargı net bir hüküm verecekti.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bu teraziyi kaldırdığımda, suçlular için ölümsüzlük dilerim.</Dialogue>
+        <Dialogue ID="2">Kötülükleri işaretleyerek herkesin üzerine adil bir yargı vereceğim…</Dialogue>
+        <Dialogue ID="3">Ormanı korumak için teraziyi kaldıracağım. Onlara ebedi yargı ulaştırılacak.</Dialogue>
+        <Dialogue ID="4">Bu ormanda yaşayan tüm canavarları yargılamak için…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+
+    
+    <AbnormalityCard ID="ApocalypseBird_BigEye">
+      <Abnormality>Kıyamet Kuşu</Abnormality>
+      <CardName>Büyük Gözler</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Sahne başında tüm düşmanlara 'Büyülenmiş' uygular.
+Büyülenmiş düşmanlar hedef olarak bu Librarian'ı önceliklendirir ve saldırılarıyla +2-4 hasar verir.
+Büyülenmiş düşmanlara karşı Clash'lerde 1-2 Güç kazanır ve bir Clash kazanıldığında 2-5 HP ile Stagger Resist yeniler.</AbilityDesc>
+      <FlaborText>Büyük Kuş'un gözleri ışığı hapsetti.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Parlak ışık hapsolmuş.</Dialogue>
+        <Dialogue ID="2">O korkuyla yüzleşmek zorunda kalmadan önce özgür olalım…</Dialogue>
+        <Dialogue ID="3">Tek bir basit hareketle sana kalıcı ve rahat bir dinlenme sunacağım…</Dialogue>
+        <Dialogue ID="4">Tetikte olmalıyım, davetsiz misafirlere karşı gözümü dört açmalıyım.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="ApocalypseBird_SmallPeak">
+      <Abnormality>Kıyamet Kuşu</Abnormality>
+      <CardName>Küçük Gaga</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Ele bir 'Küçük Gaga' Page'i ekler: ‘Bedel 0 - [Oynandığında;] [Ele Döner] Azami HP'nin %5'i kadar hasar al; 1 Light yenile’.
+Bu Page, sonraki Perdelerin başında da desteye dahil edilir.</AbilityDesc>
+      <FlaborText>Ve Küçük Kuş'un gagası durmaksızın fısıldadı…</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Durmaksızın fısıldarım…</Dialogue>
+        <Dialogue ID="2">Günahlarımız için cezalandırılıyoruz, ama günahın köklerinden daha nicelerinin filizleneceği aşikâr.</Dialogue>
+        <Dialogue ID="3">Bu yüzden ceza, günahı kökünden söküp atmalı…</Dialogue>
+        <Dialogue ID="4">Onları küçük ama sert gagamla cezalandırmalıyım.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+        <AbnormalityCard ID="ApocalypseBird_LongArm">
+      <Abnormality>Kıyamet Kuşu</Abnormality>
+      <CardName>Uzun Kollar</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Belirli durum etkilerinden (Burn, Bleed, Peri, Günah) hasar almaz.</AbilityDesc>
+      <FlaborText>Uzun Kuş'un kolları zamanı gizledi.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Zamanı saklarım.</Dialogue>
+        <Dialogue ID="2">Seni mahkûm ediyorum ama sen yine de sonu gelmeden daha fazla günah işleyeceksin…</Dialogue>
+        <Dialogue ID="3">Bu adalet terazisinin eğilmediği bir gün asla olmayacak…</Dialogue>
+        <Dialogue ID="4">Adil terazim kimin daha kötü olduğunu belirleyecek.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="ApocalypseBird_Apocalypse">
+      <Abnormality>Kıyamet Kuşu</Abnormality>
+      <CardName>Canavar</CardName>
+      <AbilityDesc>[Tek Müttefik]
+Seçilen Librarian şu Abnormality Page'lerinin tümüne sahip olduğunda etkinleşir: 'Büyük Gözler', 'Küçük Gaga', 'Uzun Kollar'.
+Bu karakteri hedef alan veya bu karakter tarafından hedef alınan karakterlerin tüm zarları Güç artışından veya kaybından etkilenmez ve en düşük ile en yüksek değerleri 3 azalır.
+Sahne sonunda diğer tüm karakterler 15 hasar alır ve bu karakterin Light'ı tamamen yenilenir.</AbilityDesc>
+      <FlaborText>Büyük Kuş'un yüzlerce kilometre öteyi görebilen gözleri, her günahı yargılayabilen Uzun Kuş ve her şeyi yutabilen Küçük Kuş'un ağzı tek bir bedende birleştiği gün, ormanın üzerine karanlık çöktü.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Kötülüğün tüm bu değerli şeyleri alıp götürmesine izin veremem.</Dialogue>
+        <Dialogue ID="2">Etrafımdaki her şeyi yutabilseydim…</Dialogue>
+        <Dialogue ID="3">Daha fazla insanı korumak için güçlerimizi birleştirdik.</Dialogue>
+        <Dialogue ID="4">Acele edip onları bulmalıyım. Canavarın burayı yok etmesine izin veremem…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="ApocalypseBird_Gate">
+      <Abnormality>Apocalypse Bird</Abnormality>
+      <CardName>Ormanın Muhafızları</CardName>
+      <AbilityDesc>[Single Ally]
+Reception boyunca tüm Librarian'lar her Sahnenin başında 1 Haste kazanır.
+Beş Librarian'ın her birinde birer Abnormality Page varsa, ek olarak 1-2 Strength ve Endurance kazanılır.</AbilityDesc>
+      <FlaborText>İşte o zaman kuşlar ormanın muhafızları olmaya karar verdi. Bu ormanı herkesten çok seviyorlardı; bu yüzden ormanda yaşayan canlıları korumak ve barışı sürdürmek istediler.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Herkesten çok sevdiğimiz bu yeri korumak için.</Dialogue>
+        <Dialogue ID="2">Zavallı hayatların huzur içinde yaşayabileceği bir dünya umuyoruz.</Dialogue>
+        <Dialogue ID="3">Burayı koruyabilecek tek kişiler biziz.</Dialogue>
+        <Dialogue ID="4">Onun yerine biz muhafız olmalı ve hayatları kurtarmalıyız.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+<AbnormalityCard ID="ApocalypseBird_Atk">
+      <Abnormality>Apocalypse Bird</Abnormality>
+      <CardName>Barış</CardName>
+      <AbilityDesc>[Single Ally]
+Ortada bir 'İstilacı' yokken, seçilen Librarian'ın saldırdığı ilk düşman 'İstilacı' olarak işaretlenir. (Toplu Saldırılar hariç)
+İstilacının tüm saldırıları 2-4 daha az fiziksel ve Stagger hasarı verir; ayrıca İstilacı, saldırılardan 1-2 ek hasar alır.</AbilityDesc>
+      <FlaborText>Kuş, canavarı arayarak ormanda kol gezmeye başladı. Ama hiçbir şey yoktu. Ne canlılar, ne güneşle ay, ne de canavar vardı. Geriye sadece bir kuş ve Kara Orman kalmıştı.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Korkuya göğüs gerenler barışa erişecek…</Dialogue>
+        <Dialogue ID="2">Hiçbir şey sana zarar vermeye cüret edemeyecek.</Dialogue>
+        <Dialogue ID="3">Sona ulaştığında, korku diye bir şey kalmayacak…</Dialogue>
+        <Dialogue ID="4">Ormana yeniden barış ve sükûnet geldi.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+
+  
+  <Sephirah SephirahType="Hokma">
+    <AbnormalityCard ID="Bloodytree_Wing">
+      <Abnormality>Burrowing Heaven</Abnormality>
+      <CardName>İnce, Kanlı Kanatlar</CardName>
+      <AbilityDesc>[Single Ally]
+Bir savuşturmada, Blok zarı atışının yarısı kadarını rakibe fiziksel hasar olarak ver.</AbilityDesc>
+      <FlaborText>Dikkatini ve odağını kaybettiğini fark ettiği an… Kanatlarını açacak. Bir melek gibi, kanatları göklere uzanıp yere doğru yayılacak ve sonunda güneşi örtecek.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Herkesin bakışları ve ilgisi altında yıkanarak… Sonunda meyvesini verecek ve kanatlarını açacak.</Dialogue>
+        <Dialogue ID="2">Kanatlarını açan kişi sahip olduğu her şeyi feda etti, ama yine de…</Dialogue>
+        <Dialogue ID="3">Bir gün gözlerimizi yeniden açarsak, o bakışlarda emeğimizin meyvesini görebilecek miyiz?</Dialogue>
+        <Dialogue ID="4">Buraya gelme… Dikenli bir ağaçtan başka hiçbir şey yok; burası senin dinleneceğin bir yer değil…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Bloodytree_Gaze">
+      <Abnormality>Burrowing Heaven</Abnormality>
+      <CardName>Başkalarının Bakışı</CardName>
+      <AbilityDesc>[Single Ally]
+Tek taraflı bir saldırıda +2-4 hasar ver.
+Bir Clash'te saldırılarla 3-6 daha az hasar ver, ancak Blok zarları 1-3 Güç kazanır.</AbilityDesc>
+      <FlaborText>Bakış dediğin budur. Dikkat. Bizi birbirimize bağlayan görünmez bir ip. Tek odak.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Sadece gözlerini kapat. Aferin, iyi gidiyorsun…</Dialogue>
+        <Dialogue ID="2">Göremiyorsan, ona ulaşamazsın.</Dialogue>
+        <Dialogue ID="3">Ulaşılamaz olana duyulan arzu sadece daha da büyüyecek. Ve onun peşinden gitmek… dikenlerle dolu bir yolda yürümektir.</Dialogue>
+        <Dialogue ID="4">Bir kez idrakinin sınırlarına girdiğinde… Bu derin, karanlık yeraltına geri dönecek…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Bloodytree_Forcus">
+      <Abnormality>Burrowing Heaven</Abnormality>
+      <CardName>Dikkat ve Odak</CardName>
+      <AbilityDesc>[Single Ally]
+Bir savuşturmada iki katı kadar Stagger hasarı ver ve al.</AbilityDesc>
+      <FlaborText>Gözlerini kaçırma, sadece ona bakmaya devam et. Onu görüş alanında tut.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bu nefes kesici manzarada gözünü bile kırpmayacaksın.</Dialogue>
+        <Dialogue ID="2">Ona bakmaya devam et… Sabitçe… Canlı o, karşılığında seni izliyor, öyle değil mi?</Dialogue>
+        <Dialogue ID="3">Onu görüş alanında tut…</Dialogue>
+        <Dialogue ID="4">Sen beni izliyorsun… ben de seni izliyorum…</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+        <AbnormalityCard ID="Clock_Time">
+      <Abnormality>The Price of Silence</Abnormality>
+      <CardName>Zaman</CardName>
+      <AbilityDesc>[All Allies]
+Oyuncunun her Sahnede çatışma aşaması başlamadan önce Combat Page'leri seçmek için 30 saniyesi vardır.
+Tüm Librarian'ların tüm zarlarının Gücünü 1-2 artır.</AbilityDesc>
+      <FlaborText>Zaman hayat gibi akar, hayat da zaman gibi geçer.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Yeterince zamanın olmaması boş bir yakınmadır.</Dialogue>
+        <Dialogue ID="2">Yarın gelebilir de, gelmeyebilir de.</Dialogue>
+        <Dialogue ID="3">Kaybettiğinden daha fazla zaman verilecek sana.</Dialogue>
+        <Dialogue ID="4">Zaman herkese eşit verilir, ama onu adaletsiz kılan kaderdir.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Clock_Thirteen">
+      <Abnormality>The Price of Silence</Abnormality>
+      <CardName>On Üçüncü Çan</CardName>
+      <AbilityDesc>[Single Ally]
+Librarian'ın oynadığı her 13. Combat Page 1-2 Güç kazanır. ([On Play] Page'leri hariç)
+Page'deki zarlar ayrıca şu etkiyi kazanır: ‘[On Hit] Hedefin Maks. Canının %(Zar değeri) kadarı ek hasar ver’.</AbilityDesc>
+      <FlaborText>Mutlak yalnızlığı bilirim. Sessizliğimi paylaştım ve şimdi bedelini alıyorum. Vakit gelip de asıl sahibi vardığında, bedel ödenecektir.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">O uğursuz çanı bir kez daha duydum.</Dialogue>
+        <Dialogue ID="2">Çan çaldığında, sonunda bir çığlık sessizliği bozdu…</Dialogue>
+        <Dialogue ID="3">Çan son kez çalıyor, hiç gelmeyecekmiş gibi görünen bir anda.</Dialogue>
+        <Dialogue ID="4">Sessizliğimi verdim ve şimdi bedelini alıyorum.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="Clock_Kill">
+      <Abnormality>The Price of Silence</Abnormality>
+      <CardName>Sessizlik</CardName>
+      <AbilityDesc>[Single Ally]
+Ele bir 'Sessizlik' Page'i ekle: ‘Maliyet 0 - [On Play] Maks. Canın %15'i kadar hasar al; diğer tüm karakterler 5 Hız kaybeder’. 
+Ele bir 'Güçlendirme' Page'i ekle: ‘Maliyet 0 - [On Play] Maks. Canın %10'u kadar hasar al; 5 Hız kazan’.
+Bu Page, sonraki Perdelerin başında da desteye dahil edilir.</AbilityDesc>
+      <FlaborText>Nadiren de olsa zamanın durduğunu hissederim. Bazen üzerime gelip geçici sessizlik anları çöker.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Sessizlik her zaman huzur getirmez.</Dialogue>
+        <Dialogue ID="2">Sanki zaman durmuş gibi, bir anlık sessizlik.</Dialogue>
+        <Dialogue ID="3">Zaman durduğunda sessizlik çöker. Bir bakıma, ikisi aynı şeydir.</Dialogue>
+        <Dialogue ID="4">Her şey durduğunda bile, ruh yok olmayacaktır.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="BlueStar_martyrdom">
+      <Abnormality>Blue Star</Abnormality>
+      <CardName>Şehit</CardName>
+      <AbilityDesc>[Tek Müttefik]\nEle bir 'Şehit' Page'i ekler: ‘Bedel 0 - [Oynandığında] Bu Sahne boyunca saldırılarla 4-6 fazladan Stagger hasarı ver, ancak başarılı bir saldırıdan sonra 1-3 hasar al’.\nBu Page, sonraki Perdelerin başında da desteye dahil edilir.</AbilityDesc>
+      <FlaborText>Yıldızlar olarak yeniden buluşalım.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bu evrenin sonunda ebedi mutluluğun tadını birlikte çıkaralım.</Dialogue>
+        <Dialogue ID="2">Yaşam içgüdülere karşı koyamaz; hepimiz bir gün o yere geri döneriz.</Dialogue>
+        <Dialogue ID="3">Ölmüyoruz. Sadece ait olduğumuz yere geri dönüyoruz.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+        <AbnormalityCard ID="BlueStar_Atonement">
+      <Abnormality>Blue Star</Abnormality>
+      <CardName>Kefaret</CardName>
+      <AbilityDesc>[Tek Müttefik]\nSahne başında Stagger durumuna düşmüş herhangi bir karakter varsa 3-7 hasar alır ve tüm müttefikler bu Sahne boyunca 1 Strength kazanır. (Birden fazla Stagger durumundaki karakter daha fazla Strength vermez)</AbilityDesc>
+      <FlaborText>Blue Star'ımız bizi kabul eden tek sığınaktır. Orada günahlarımızdan arınacağız.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bu kirli kabuğu tamamen çıkarıp atalım ve parlakça ışıldayalım.</Dialogue>
+        <Dialogue ID="2">Hatalarımızı silip unutmaya çalışarak oyalanıp endişemizin içimizde çürümesine izin vermemeliyiz.</Dialogue>
+        <Dialogue ID="3">Sonunda hepimiz o yere geri dönecek ve orada tüm günahlarımızdan arınacağız.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+        <AbnormalityCard ID="BlueStar_Melody">
+      <Abnormality>Blue Star</Abnormality>
+      <CardName>Nostaljik Bir Ses</CardName>
+      <AbilityDesc>[Tüm Müttefikler]\nTüm müttefikler bu Sahne boyunca +2-4 Stagger hasarı verir. Bu Page'in etkisi sonrasında her 3 Sahnede bir etkinleşir.</AbilityDesc>
+      <FlaborText>Bir yıldızın doğuşu yepyeni bir başlangıçtır. Borazanın o sonsuz sesini duymuyor musun?</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Bu sesi duyabiliyor musun? Hasretle aradığımız o nostaljik yankıyı?</Dialogue>
+        <Dialogue ID="2">Aah… Nihayet…! Nihayet bizi çağırıyor!</Dialogue>
+        <Dialogue ID="3">O çağrı bizi, bizi kabul edecek tek yere yönlendiriyor…!</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="WhiteNight_Bless">
+      <Abnormality>WhiteNight</Abnormality>
+      <CardName>Vaftiz</CardName>
+      <AbilityDesc>[Tek Müttefik]\nEle bir 'Vaftiz' Page'i ekler: ‘Bedel 2 - [Oynandığında;] [Ele Döner] Hedef 6 Can yeniler ve bu Sahne boyunca 1 Endurance kazanır (Her Sahnede bir kez)’.\nBu Page, sonraki Perdelerin başında da desteye dahil edilir.</AbilityDesc>
+      <FlaborText>“Seni iyileştireceğim, sahip olduğun tüm hastalık ve yaralardan seni arındıracağım.”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Hastalığı tedavi etmek için buradayım.</Dialogue>
+        <Dialogue ID="2">Güvenini bana bağla. Sana yardım edebilecek tek kişi benim.</Dialogue>
+        <Dialogue ID="3">O yara izini neden tedavi etmedin?</Dialogue>
+        <Dialogue ID="4">Seni iyileştireceğim, sahip olduğun tüm hastalık ve yaralardan seni arındıracağım.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+        <AbnormalityCard ID="WhiteNight_Red">
+      <Abnormality>WhiteNight</Abnormality>
+      <CardName>Zuhur</CardName>
+      <AbilityDesc>[Tek Müttefik]\nReception süresince, Sahne başında fazladan 1 Light yeniler.\nSeçilen Librarian ayrıca 'Vaftiz' Abnormality Page'ine sahipse, etkisi güçlenir: ‘Hedef 12 Can yeniler ve bu Sahne boyunca 2 Endurance kazanır’.</AbilityDesc>
+      <FlaborText>“Ben ölüm ve yaşamım. Karanlık ve ışığım.”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Ey günaha bulanmış olanlar. Ayağa kalkın ve benimle yüzleşin.</Dialogue>
+        <Dialogue ID="2">Böyle bir surete hüküm vermek için bürünmedim.</Dialogue>
+        <Dialogue ID="3">Sizi bu yere hapseden kısıtlamaları kaldıracak ve herkesi kucaklayan cennete götüreceğim.</Dialogue>
+        <Dialogue ID="4">Sizi o korkunç ölüm dehşetinden kurtarırken yanınızda olacağım.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="WhiteNight_Confess">
+      <Abnormality>WhiteNight</Abnormality>
+      <CardName>İtiraf</CardName>
+      <AbilityDesc>[Tüm Müttefikler]\nStagger Resist'i tamamen yeniler ve tüm durum etkilerini temizler. (Stagger durumundaki Librarian'lar için de geçerlidir)\nReception süresince saldırılardan 2 daha az Stagger hasarı alınır.</AbilityDesc>
+      <FlaborText>Acıya katlanmaya razı olmak, kefaretin yarısıdır.</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">…</Dialogue>
+        <Dialogue ID="2">… …</Dialogue>
+        <Dialogue ID="3">… … …</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="WhiteNight_Guard">
+      <Abnormality>WhiteNight</Abnormality>
+      <CardName>Muhafız</CardName>
+      <AbilityDesc>[Tek Müttefik]\nHedef alınabilecek başka müttefikler olduğu sürece, seçilen Librarian saldırılar için hedef alınmaz.\nBu karakter Reception sonunda hayattaysa, alt edilen her Guest için fazladan bir Book elde edilir.</AbilityDesc>
+      <FlaborText>“Sen O'nun Oğlusun; sen Kralsın.”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Ey lütuflarla dolu olanlar, sevinin. Zira ben sizinleyim.</Dialogue>
+        <Dialogue ID="2">Sizi herkesi kucaklayan cennete yönlendireceğim.</Dialogue>
+        <Dialogue ID="3">Sizi o korkunç ölüm dehşetinden kurtarırken yanınızda olacağım.</Dialogue>
+        <Dialogue ID="4">Sonsuza dek birlikte olmanın saadetiyle ışıldayacağız ve kimse ayrılmayacak.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="WhiteNight_White">
+      <Abnormality>WhiteNight</Abnormality>
+      <CardName>İlahi Kudret</CardName>
+      <AbilityDesc>[Tek Müttefik]\nBu karakter hayatta olduğu sürece, diğer tüm müttefikler her Sahne 2 Protection kazanır.\nBu karakter WhiteNight'ın E.G.O Page'ini kullandıysa, müttefikler 3 veya daha az hasarı da soğurur.</AbilityDesc>
+      <FlaborText>“Korkma. Ben senin kurtarıcınım ve seninle olacağım.”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">İçiniz rahat olsun. Hiçbir felaket size zarar veremeyecek.</Dialogue>
+        <Dialogue ID="2">Böyle bir yozlaşmadan arınmış bir bedene kavuşacaksınız; öyleyse bunun kurtuluş olduğunu kim inkar edebilir.</Dialogue>
+        <Dialogue ID="3">Bana inanın ve sonsuza dek karanlığın dışında kalın.</Dialogue>
+        <Dialogue ID="4">Size hürmet edilecek, zira ben ilahiyim.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    
+    <AbnormalityCard ID="WhiteNight_Apostle">
+      <Abnormality>WhiteNight</Abnormality>
+      <CardName>Havariler</CardName>
+      <AbilityDesc>[Tek Müttefik]\nBu karakter hayatta olduğu sürece, diğer tüm müttefikler saldırılarla +2-7 hasar verir.\nKarakter bu Reception'da 'Vaftiz'i 12 veya daha fazla kez kullandıysa, müttefikler ayrıca +1 Güç kazanır.</AbilityDesc>
+      <FlaborText>“Siz on ikinizi ben seçmedim mi? Şimdi kalkın, hizmetkarlarım. Kalkın ve bana hizmet edin.”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">Huzurun ve kutsallığın peşinden gidin. Bunlar olmadan bana bakamazsınız.</Dialogue>
+        <Dialogue ID="2">Sonuna kadar dayananlar ilerleyebilecek.</Dialogue>
+        <Dialogue ID="3">Lütfumu kabul et, hatalarını geçmişe gömeyim.</Dialogue>
+        <Dialogue ID="4">Bana itaat et ve sonsuz yaşamla neşenin tadını çıkar.</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+
+  
+  <Sephirah SephirahType="None">
+    <AbnormalityCard ID="Enemy_Fight">
+      <Abnormality />
+      <CardName>???</CardName>
+      <AbilityDesc>Sahne başında 1 Strength kazan.</AbilityDesc>
+      <FlaborText />
+      <Dialogues>
+        <Dialogue ID="1" />
+      </Dialogues>
+    </AbnormalityCard>
+
+    <AbnormalityCard ID="Enemy_Gloom">
+      <Abnormality />
+      <CardName>???</CardName>
+      <AbilityDesc>Sahne başında 1 Feeble ve 2 Endurance kazan.</AbilityDesc>
+      <FlaborText />
+      <Dialogues>
+        <Dialogue ID="1" />
+      </Dialogues>
+    </AbnormalityCard>
+
+    <AbnormalityCard ID="Enemy_Friend">
+      <Abnormality />
+      <CardName>? ? ?</CardName>
+      <AbilityDesc>Başka bir müttefik saldırıya uğradığında, sonraki Sahne 1 Strength kazan (Sahne başına iki kez)</AbilityDesc>
+      <FlaborText />
+      <Dialogues>
+        <Dialogue ID="1" />
+      </Dialogues>
+    </AbnormalityCard>
+
+    <AbnormalityCard ID="Enemy_Bind">
+      <Abnormality />
+      <CardName>? ? ?</CardName>
+      <AbilityDesc>Sahne başında 1 Endurance kazan.</AbilityDesc>
+      <FlaborText />
+      <Dialogues>
+        <Dialogue ID="1" />
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+</AbnormalityCardsRoot>

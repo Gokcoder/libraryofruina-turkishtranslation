@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Pierre'in Etli Turtaları</GroupName>
+  <Character ID="Pierre">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Aman aman, işi çok uzatırsak malzemeler gereğinden fazla yumuşar!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Vaaay~ Acaba tadınız nasıldır? Sizden bir parça kesebilir miyim?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Hey, oradaki! Az önce yanından geçerken ne kadar da güzel kokuyordun.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Tüh, elime geçen tek şey kitaplar oldu! Bunlar çiğnenebilir bile durmuyor!</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Hmm… Yok, yok. Belki de bunlardan yepyeni malzemeler çıkarabiliriz?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Hah…! Hayatımda bir gün… kendimin de… malzeme olacağını hiç düşünmezdim.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Jack… Beni böyle bırakıp gidemezsin. Dikkatli olmalıydın. Benimle kalacağına söz vermiştin.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Çoook güçsüzsün, değil mi! Bahse girerim tadın da pek güzel değildir.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Öf, öylece kitaba dönüşemezsin ama. Kitap bifteği falan mı yapmayı denesem?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Böyle bir şeye dönüşeceğini bilseydim senden birkaç dilim keserdim!</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">…Zaten ‘Sekiz Şef’e tek başıma katılmayı planlamıyordum. Böylesi… daha iyi.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Jack">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">…Sizler insansınız, değil mi? Değilseniz bile yeni malzemelere her zaman açığız.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Pierre’in hedefi uğruna…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Onları fazla ezmemeye dikkat etmeli… Malzemeleri en iyi kalitede tutmak gerek.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Çok şükür kazandık, Pierre. Eşyaları alıp geri dönelim, olur mu?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Burada iyi bir kitap bulursak ‘Sekiz Şef’in dikkatini hemen çekeriz, değil mi?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Üzgünüm, Pierre… Daha… güçlü olmalıydım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Peki ya bana verdiğin söz ne olacak.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bu adamdan yapılan bir turtanın tadı nasıl olurdu acaba…?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Seni doğramak, Backstreet'lerde bulduğumuz sıradan malzemelerden çok daha farklı hissettiriyor.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Pierre’in dediği gibi güzel kokuyordun. Ne yazık.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Artık sana yardım edemeyeceksem, senin peşinden oraya gelmem daha iyi olabilir.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

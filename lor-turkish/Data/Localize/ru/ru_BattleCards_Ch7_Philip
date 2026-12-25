@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardDescRoot>
+  <cardDescList>
+    <BattleCardDesc ID="703111">
+      <LocalizedName>Solmuş Alacakaranlık</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703112">
+      <LocalizedName>Çatışan Duygular</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kazanıldığında] Karşılıklı 1 Burn uygula</Behaviour>
+      <Behaviour ID="1">[Clash Kazanıldığında] Karşılıklı 1 Burn uygula</Behaviour>
+      <Behaviour ID="3">[Clash Kazanıldığında] Karşılıklı 1 Burn uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703113">
+      <LocalizedName>Umutsuzca Damgala</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Anında] 3 Negatif Emotion Coin kazan</Behaviour>
+      <Behaviour ID="1">[İsabet Anında] 3 Negatif Emotion Coin kazan</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703114">
+      <LocalizedName>Kavurucu Kararlılık</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Anında] 2 Burn uygula</Behaviour>
+      <Behaviour ID="1">[İsabet Anında] 1 Burn uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703115">
+      <LocalizedName>Ateşli Ruh</LocalizedName>
+      <Ability>[Savaş Başlangıcında] Sonraki Sahne Burn uygularken 2 yük daha fazla uygula; sonraki Sahne 2 Strength kazan</Ability>
+      <Behaviour ID="0">[Clash Kazanıldığında] Karşılıklı 1 Burn uygula</Behaviour>
+      <Behaviour ID="1">[İsabet Anında] 1 Burn uygula</Behaviour>
+      <Behaviour ID="2">[İsabet Anında] 1 Burn uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703116">
+      <LocalizedName>Tutuşan Cesaret</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Anında] Hedefte 10 veya daha fazla Burn varsa tüm karakterlere 1 Burn uygula</Behaviour>
+      <Behaviour ID="1">[İsabet Anında] Hedefte 10 veya daha fazla Burn varsa tüm karakterlere 1 Burn uygula</Behaviour>
+      <Behaviour ID="2">[İsabet Anında] Hedefte 10 veya daha fazla Burn varsa tüm karakterlere 1 Burn uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703117">
+      <LocalizedName>Dizginle</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[İsabet Anında] Sonraki Sahne 2 Feeble, Disarm ve Bind uygula</Behaviour>
+      <Behaviour ID="2">[Clash Kazanıldığında] Karşılıklı 1 Burn uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703118">
+      <LocalizedName>Keder Yarası</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703119">
+      <LocalizedName>Yeniden Alevlenen Darbe</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[İsabet Anında] 5 Burn uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703110">
+      <LocalizedName>Kavurucu Çaresizlik</LocalizedName>
+      <Behaviour ID="1">[İsabet Anında] 3 Burn uygula</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="703121">
+      <LocalizedName>Mırıltı</LocalizedName>
+      <Ability />
+      <Behaviour ID="1" />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703122">
+      <LocalizedName>Kanat Darbesi</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[İsabet Anında] Sonraki Sahne 1 Feeble uygula</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703123">
+      <LocalizedName>Kurban Et</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">İsabet Anında] Sonraki Sahne 1 Disarm uygula</Behaviour>
+      <Behaviour ID="2">[İsabet Anında] Sonraki Sahne 1 Feeble uygula</Behaviour>
+    </BattleCardDesc>
+  </cardDescList>
+</BattleCardDescRoot>

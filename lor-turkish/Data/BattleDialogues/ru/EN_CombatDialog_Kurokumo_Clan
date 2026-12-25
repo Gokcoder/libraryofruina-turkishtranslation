@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Kurokumo Clan</GroupName>
+  <Character ID="Sayo">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Ne de sevimli bir ufaklık sürüsü böyle~</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Şu işi tek nefeste bitirelim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Bizi alt etmekte bu kadar ısrarcıysanız… Herkes, hazırlansın.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Umarım bu size iyi bir ders olmuştur.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Kuyruğunuzu kıstırıp teslim olsaydınız bunlar yaşanmazdı… Ah, ne yazık.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Keşke o kaltak işimize burnunu sokmasaydı…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Tüh. Beni korumaya yemin etmiş bir zavallının gücü bu kadar mı?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bu hiç olmadı… Henüz görevini tam olarak yerine getirmedin.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Görünüşe göre durum oldukça endişe verici bir yöne gidiyor.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bu kadar beceriksizseniz pılınızı pırtınızı toplayıp bu işi bırakmalıydınız.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Pek sabırsız görünüyordunuz~ Yoksa gözünüz mü korktu?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Böylesine kötü şöhretli bir grup için fazlasıyla sönük kaldınız.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Gin">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Onu ben hallederim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Kolay rakiplere benzemiyorlar.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Denk güçte olsak bile sonuna kadar tetikte kalmalıyız.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bir günde iki zorlu kavgaya girince bütün enerjim tükendi.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Artık geri dönelim. Görünüşe göre hepsinin icabına baktık.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Suç benim beceriksizliğimde. Bunun için üzgünüm.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Böyle köpek gibi ölmekten kurtulabilirdik.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Dışarıdaki o belayla uğraşırken epey güç kaybettik… Sanırım buradakini halletmeye takatimiz yetmedi.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Başka kimsenin daha geride kaldığını görmek istemiyorum.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bu kadarcık güçle mi beni durdurmaya kalktın?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Haddini bilmeliydin.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Talihsiz bir durum, ama artık pes etme vaktin geldi.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Yang">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Of~ Amma yoruldum ya.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Üstümü başımı şu pis kan lekelerine bulamaktan ne zaman kurtulacağım?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Öyle telaşa kapılmaktan kimseye hayır gelmez~</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">O veletin bizi neden buraya gönderdiğini şimdi anladım. Bir sürü tuhaf şey gördüm.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">O kadar cılızsın ki izlemeye dayanamıyorum.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Lanet olsun… Kurokumo'ya böyle davranırsanız başınıza neler geleceğini biliyor musunuz siz…?</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bu… epey keskindi. Buna dikkat etsem iyi olur.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Olamaz. Şu aşağılık heriflere mi yeniliyoruz?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Adamlarımızı birer birer kaybetmenin sonu iyi olmayacak…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Hah, ben de istemediğim kadar çok açık verdim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bu işi şaka olsun diye yapmıyoruz, bilesin.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Kaçınmaya bile değmezdi.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Normal Enemies">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Sayo Hanım'a kılıç değdirmelerine izin vermeyeceğim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Biz Kurokumo'lara kafa tutmak ha… Epey yürekliymişsiniz, hakkınızı vereyim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">İlk hamleyi biz yapacağız. Herkes hazır olsun…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bunu bir başarı sayabiliriz sanırım.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Şu kanların hepsini güzel, sıcak bir banyoda yıkamak için sabırsızlanıyorum.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Böyle bir hata yapacağımı… hiç düşünmemiştim…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">K—Kaçın, hanımım. Bu yerde bir tuhaflık var…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Biri daha düştü… Bu hiç iyi değil.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Sırtımdan aşağı soğuk terler aktı. Kahretsin… Bu beni korkutuyor.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">İlerlerken biraz daha dikkatli olsak fena olmaz.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Oldukça yetenekliydin… Ama son anda aceleci davrandın.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Hiçbirinizin kaçmasına izin vermeyeceğim.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

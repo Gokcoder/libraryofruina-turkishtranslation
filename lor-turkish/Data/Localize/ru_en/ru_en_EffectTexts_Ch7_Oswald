@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleEffectTextRoot>
+  <effectTextList>
+    <BattleEffectText ID="Oswald_Daze">
+      <Name>Sersemlemiş</Name>
+      <Desc>2 Sahne sürer. Kontrol edilemez. Müttefikleri hedef alır. Bir Clash kaybettiğinde, Maksimum Stagger Resist değerinin %5'i kadar ek Stagger hasarı alır. Karakter Stagger olursa, bu durum Sahne sonunda kaldırılır ve karakter bir sonraki Sahne Stagger'dan çıkar.</Desc>
+    </BattleEffectText>
+  </effectTextList>
+</BattleEffectTextRoot>

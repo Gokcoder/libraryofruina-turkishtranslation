@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>WarpCrew</GroupName>
+  <Character ID="Rose">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">İkiniz de odaklanın. Fazla vaktimiz yok.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Sohbete vaktimiz yok, savaşa hazırlanın.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Yorulmaya başladığınızı biliyorum, o yüzden bunu çabucak halledip döneceğiz.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Döndüğümüzde rapor edecek çok şeyimiz var, o yüzden Book'ları almakta acele edin.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Fazla mesai yapacağız… Sadece bu gecelik dişinizi sıkın, herkes.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Demek zayıf olan bendim… Ne kadar da acınasıyım.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Şimdilik devam etmeliyiz. Ölümde onlara katılmaya gerek yok.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Kendini toparla. Tereddüt edersen sıradaki hedefleri sen olursun.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">…Durum ne kadar kötüleşirse, o kadar sıkı bastırmalıyız.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Eve dönmeye bir adım daha yaklaştık.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">İşini tek nefeste bitireceğim.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Sen">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Rose odaklanmamızı söylüyor. Hazırlanalım, çaylak.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Her zamanki gibi ortalığı temizleyelim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Hey, çaylak… Beklediğimden daha rahatmşsın. Korkarsın sanmıştım.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Döndüğümüzde treni temizlemeyi bitirmek zorunda mıyız? Off, çoook yorgunum…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Böyle işler bizim için çocuk oyuncağı. Her zaman yaptığımız şey.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Lanet olsun… Bunun kötü bir fikir olduğunu biliyordum…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Talihsiz bir durum… Ama bunu büyütmenin bir anlamı yok.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Üzüntünün beni ele geçirmesine izin vermemeliyim. Şu an sakin kalmalıyım.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Şehir Kâbusu dedikleri bu kadarmış demek…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Çocuk oyuncağı. Senden daha dişli yolcularla dövüşmüşlüğüm var.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Aslında o keşiş kılıklı yolculardan daha kolay geldi sanki?</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Lesti">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Vay canına, burası dışarıdan gördüğümden çok daha büyük duruyor?!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Trende şunlar kadar güçlü görünen insanlar mı vardı?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Bu iş bittikten sonra hep beraber gopchang-jeongol yemeye gideceğiz, değil mi?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Güvenilir kıdemlilerim sayesinde kolayca halledebildik~</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bu Book'u alacağız… Şunu da… Artık geri dönelim mi?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Daha yeni bir hayata başlamıştım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Böyle şeylerin üstesinden de gelmeliyim… Ama… o-o benim kıdemlimdi…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Alışmaya başladığımı sanıyordum…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Hıhıhım~ Her gün yaptığım şey bu!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bu benim için çocuk oyuncağı!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Buradaki insanlar epey dişli… Kıl payı kurtuldum.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="WarpCrewUnit">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bu fazla mesai mi oluyor? Bir molaya ihtiyacım var, lütfen…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">O et yığınlarını da daha yeni halletmiştik… Off, geberiyorum yorgunluktan…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Hadi işe koyulalım millet! Emir aldık, bizim işimiz de emirlere uymak.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Şu et topakları kadar kötü değildir herhalde, değil mi?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">O şeyler iğrençti, doğru… Ama ek mesai kadar iğrenç değil.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">Başka seçeneğimiz yok. Yapmamız gereken bir iş, o yüzden söylenip durmayın.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Görünüşe göre ortalık tamamen temizlendi… Artık eve gidebiliriz, değil mi?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Oh be, kriz atlatıldı… W Corp. bugün batmayacak…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Bir yabancının bu Book'u ele geçirdiğini düşünsenize.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">İşimi kaybetmeye çok yakındım… En azından başka kimse almadan Book'ları geri almayı başardık.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Nasıl bir Singularity insanlardan böyle Book'lar yapabiliyor?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Eğer bunda başarısız olursam… W Corp.'un sırrı…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Ölmek istemiyorum… Daha yeni Nest'e girip ajan olmuştum…</BattleDialog>
+      <BattleDialog ID="DEATH_2">Sırrın sızmasını… engellemeliyiz…</BattleDialog>
+      <BattleDialog ID="DEATH_3">El kitabına uydum… Her zaman… Tek yaptığım buydu…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Dişimizi sıkıp dayanmalıyız.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bu berbat bir iş… Bir an önce istifa etmek istiyorum…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Hep biz ajanların başına geliyor.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Bugün birkaç iş arkadaşımı kaybettim ama… Hâlâ çok acıtıyor.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Treni temizlemek, böyle ek işler… Hepsi aynı şey.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Az önce uğraşmak zorunda kaldığımız canavarlardan çok daha basit.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Onları tren yolcusu gibi düşünürsen kolay.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Burada insanlar ölünce böyle oluyor demek… Dikkatimi toplamalıyım.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardDescRoot>
+  <cardDescList>
+    <BattleCardDesc ID="703901">
+      <LocalizedName>Özgürlük Sözleşmesi</LocalizedName>
+      <Ability>[Savaş Başlangıcı] Hedefin eline bir 'Karşılık - Özgürlük' kopyası ekle (Özgürlük: Bedelleri rastgele değiştir; belirli bir Bedel'e sahip Page'ler kullanılmalıdır)</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703902">
+      <LocalizedName>Güçlendirme Sözleşmesi</LocalizedName>
+      <Ability>[Savaş Başlangıcı] Hedefin eline bir 'Karşılık - Güçlendirme' kopyası ekle (Güçlendirme: Belirli bir Bedel'e sahip Page'ler Güç kazanır; diğerleri Güç kaybeder)</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703903">
+      <LocalizedName>Çeviklik Sözleşmesi</LocalizedName>
+      <Ability>[Savaş Başlangıcı] Hedefin eline bir 'Karşılık - Çeviklik' kopyası ekle (Çeviklik: Haste kazan; Clash'lere girmek zorundasın)</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703904">
+      <LocalizedName>Kudret Sözleşmesi</LocalizedName>
+      <Ability>[Savaş Başlangıcı] Hedefin eline bir 'Karşılık - Kudret' kopyası ekle (Kudret: Strength kazan; tek Saldırı zarına sahip Page'ler kullanılmalıdır)</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703905">
+      <LocalizedName>Light Sözleşmesi</LocalizedName>
+      <Ability>[Savaş Başlangıcı] Hedefin eline bir 'Karşılık - Light' kopyası ekle (Light: Light'ı tamamen yenile; tamamını kullanmak zorundasın)</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703906">
+      <LocalizedName>Karşılık - Özgürlük</LocalizedName>
+      <Ability>[Elde Kalır] Bu Page elindeyken 'Sözleşme Yükümlülüğü: Özgürlük' etkisini kazan</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703907">
+      <LocalizedName>Karşılık - Güçlendirme</LocalizedName>
+      <Ability>[Elde Kalır] Bu Page elindeyken 'Sözleşme Yükümlülüğü: Güçlendirme' etkisini kazan</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703908">
+      <LocalizedName>Karşılık - Çeviklik</LocalizedName>
+      <Ability>[Elde Kalır] Bu Page elindeyken 'Sözleşme Yükümlülüğü: Çeviklik' etkisini kazan</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703909">
+      <LocalizedName>Karşılık - Kudret</LocalizedName>
+      <Ability>[Elde Kalır] Bu Page elindeyken 'Sözleşme Yükümlülüğü: Kudret' etkisini kazan</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703910">
+      <LocalizedName>Karşılık - Light</LocalizedName>
+      <Ability>[Elde Kalır] Bu Page elindeyken 'Sözleşme Yükümlülüğü: Light' etkisini kazan</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703911">
+      <LocalizedName>Büyü: Saptırma</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703912">
+      <LocalizedName>Büyü: Füze</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703913">
+      <LocalizedName>Büyü: Taarruz</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703914">
+      <LocalizedName>Büyü: Koruma</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703915">
+      <LocalizedName>Lanet: Mühür</LocalizedName>
+      <Ability>[Kullanıldığında] Hedefi sonraki Sahne'de bir bariyere hapset</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703916">
+      <LocalizedName>Lanet: Çağrı</LocalizedName>
+      <Ability>[Savaş Başlangıcı] Bariyere hapsedilen Librarian'ın bir Gölgesini sonraki Sahne'de çağır</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703917">
+      <LocalizedName>Lanet: Takas</LocalizedName>
+      <Ability>Sahne sonunda, bariyere hapsedilen Librarian'ın HP'sini bir Gölge'ninkiyle değiştir</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703918">
+      <LocalizedName>Kol Sükûnetleri Tufanı</LocalizedName>
+      <Ability>Sahne sonunda, her bir zarın hasar veremediği sefer sayısının 5 katı kadar Stagger hasarı al</Ability>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="703921">
+      <LocalizedName>Gölge Suret</LocalizedName>
+      <Ability />
+      <Behaviour ID="1">[Clash Kaybında] Bu karakter sonraki Sahne'de Clash'e girdiği Page'i kullanacak</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703922">
+      <LocalizedName>GERÇEK OLAN BENİM!!!</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703923">
+      <LocalizedName>Gölgeli Sıyırma</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703924">
+      <LocalizedName>Gölgeli Darbe</LocalizedName>
+      <Ability />
+    </BattleCardDesc>
+    <BattleCardDesc ID="703925">
+      <LocalizedName>Gölge Suret</LocalizedName>
+      <Ability />
+      <Behaviour ID="0">[Clash Kaybında] Bu karakter sonraki Sahne'de Clash'e girdiği Page'i kullanacak</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703926">
+      <LocalizedName>Gölge Suret</LocalizedName>
+      <Ability />
+      <Behaviour ID="2">[Clash Kaybında] Bu karakter sonraki Sahne'de Clash'e girdiği Page'i kullanacak</Behaviour>
+    </BattleCardDesc>
+  </cardDescList>
+</BattleCardDescRoot>

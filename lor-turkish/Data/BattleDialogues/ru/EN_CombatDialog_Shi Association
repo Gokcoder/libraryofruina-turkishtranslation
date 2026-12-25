@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Shi Association</GroupName>
+  <Character ID="Yujin">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Daha yüksek konumlara tırmanmak için krizlerin üstesinden gelmeliyiz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Ben iyiyim. Önce kendi güvenliğinize öncelik verin.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Sabırsızlanmayın. Endişe, iradenizi ve odağınızı kaybetmenize yol açar.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Umarım bu kitapların sunacağı değerli bilgiler vardır.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">…Çetin bir savaştı. Hayatta kalan diğerleriyle birlikte geri çekilelim.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">İstediğime ulaşmaya çok yaklaşmıştım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Bir anlık saygı duruşu.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Sonuna kadar dayanarak iyi iş çıkardın. …Bizimle olduğun için teşekkürler.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Gereksiz hamleleri en aza indiremezsen zayıflığını açık edersin.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Düşmanlarımınki bile olsa hiçbir ölümü hafife almam.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Görev henüz tam olarak bitmedi, o yüzden ciddiyetinizi koruyun.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Tenma">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Endişelenmeyin, direktör. Size eksiksiz destek olacağız.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Burası oldukça geniş bir alan… Daha önce hiçbir talepte böyle bir şey görmemiştim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Neredeyse kırılma noktasındayım… Herkes dikkatli olsun ve güvende kalsın.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…Eminim direktörümüzün parlak bir fikri vardır.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bize bunları yaşatmak için ne planlıyor olabilirler ki…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Hayır… Diğerlerinin işi daha da zorlaşacak…</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Böyle olması gerekiyordu… Sizin için… daha sıkı savaşacağım.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Direktör!!! …Ne cüretle… Direktör Yujin’i yaralamaya nasıl cüret edersin…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Ne olursa olsun duruşumun bozulmayacağını aklından çıkarma…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Dayanabilirim… Bunu atlatmak zorundayım.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">İyiyim. Devam etmek için bedenimde hâlâ yeterince güç var.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Valentin">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Hiç de kolay lokmaya benzemiyorlar.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Size güveneceğim, direktör.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Her zaman yaptığımız gibi çatışmaya giriyoruz.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bu işi bitirdik ama pek memnun olduğumu söyleyemem…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bunun son olmadığı ihtimalini düşündükçe geriliyorum.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Sınırım bu kadar… Daha uzun süre dayanamadığım için üzgünüm.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">…Senin yerine hepsini öldüreceğim.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Yemin ederim hayatlarını kendi kılıcımla sonlandıracağım…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Toplayabilecek bu kadar gücüm kaldığına sevinmeliyim…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Başa çıkılacak sadece birkaç kişi kalmış olabilir, yine de her daim tetikte olmalıyız.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Hareketlerin dikkat dağıtmaktan başka bir şey değildi.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Shi-Fixers">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bunun gibi işlerle kendimizi bu kadar uçlara zorlamamız gerçekten şart mı…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bu, haberdar olmadığımız bir komplonun parçası olmalı. Başka türlü mantıklı gelmiyor…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Her zamanki gibi sadece hedeflerimizi ortadan kaldırmamız gerekiyor. Bunun hakkında şikâyet etmeyelim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Sohbet edecek enerjin varsa gözünü hedeflerden ayırma. Geliyorlar.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Diğerlerine katılıyorum. Bu işi bitiremeyecek kadar yorgunum…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…Umarım bu sonuncusuydu.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bunu bitirmeyi başarabildiğimize sevindim.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Daha fazla iş alacak durumda değilim…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Böyle olacağını biliyordum.</BattleDialog>
+      <BattleDialog ID="DEATH_1">Bedenim daha iyi bir durumda olsaydı… bunda zorlanmazdım.</BattleDialog>
+      <BattleDialog ID="DEATH_2">Panik yapmayın arkadaşlar, sadece… göreve odaklanın.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Çok yorulmuş olmalısın… Huzur içinde dinlen.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…Yakında aynı kaderi paylaşmaktan korkuyorum.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Hiçbirimiz iyi bir durumda görünmüyoruz… Bunu çabucak bitirmeliyiz.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Kolay bir hedefti, tam beklediğim gibi hareket etti.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Ne kadar daha devam edebilirim… Pek emin değilim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">…Sorumluluğumuzu yerine getirmeliyiz.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Hızlı ve temiz… Doğrudan hedefimizi vuruyoruz.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Bu bölge ve burada yaşayan varlıklar… Hepsi tam bir muamma.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

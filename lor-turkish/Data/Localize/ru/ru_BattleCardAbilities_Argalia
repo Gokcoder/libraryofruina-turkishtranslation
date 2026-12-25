@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardAbilityDescRoot>
+  <BattleCardAbility ID="argaliaVibrateUp2">
+    <Desc>[İsabet Halinde] Hedef 2 Vibration kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaVibrateUp3">
+    <Desc>[İsabet Halinde] Hedef 3 Vibration kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaVibrateUp4">
+    <Desc>[İsabet Halinde] Hedef 4 Vibration kazanır</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaVibrateDown1">
+    <Desc>[İsabet Halinde] Hedef 1 Vibration kaybeder</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaVibrateDown2">
+    <Desc>[İsabet Halinde] Hedef 2 Vibration kaybeder</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="argaliaLoseDice">
+    <Desc>[Clash Kaybında] Rakip 2 Vibration kaybeder</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="argaliaStrengthPl">
+    <Desc>[Clash Kaybında] Gelecek Sahne 3 Strength kazan</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="vibrateActivate">
+    <Desc>[Kullanımda] Hız, hedefin Vibration değerine eşitse bu Page'deki tüm zarlar +4 Güç kazanır ve hedef tüm Vibration'ını kaybeder</Desc>
+    <Desc />
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="argaliaDefense">
+    <Desc>Sahne sonuna kadar bu Page'den herhangi bir Counter zarı kalırsa gelecek Sahne 3 Strength kazan (birikmez)</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaDefenseDice">
+    <Desc>Bu zar Sahne sonuna kadar kalırsa gelecek Sahne 3 Strength kazan</Desc> 
+  </BattleCardAbility>
+</BattleCardAbilityDescRoot>

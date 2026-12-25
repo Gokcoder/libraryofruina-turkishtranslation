@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='utf-8'?>
+<localize>
+  <text id="quest_keter1_1">Invitation'ı gönder</text>
+  <text id="quest_keter1_2">[Finn] Book'unu elde et</text>
+  <text id="quest_keter2_1">Tüm Alt Floor'ların kilidini aç</text>
+  <text id="quest_keter2_2">Şehir Miti rütbesine yüksel</text>
+  <text id="quest_keter2_3">Şehir Efsanesi rütbesine yüksel</text>
+  <text id="quest_keter3_1">Tüm Orta Floor'ların kilidini aç</text>
+  <text id="quest_keter3_2">Şehir Vebası rütbesine yüksel</text>
+  <text id="quest_keter3_3">Şehir Kabusu rütbesine yüksel</text>
+  <text id="quest_keter4_1">Tüm Üst Floor'ların kilidini aç</text>
+  <text id="quest_keter4_2">Şehrin Yıldızı rütbesine yüksel</text>
+  <text id="quest_keter5_1">???</text>
+
+  <text id="quest_malkuth1_1">[Brotherhood of Iron] Book'unu elde et</text>
+  <text id="quest_malkuth2_1">Savaşta Librarian'lar üzerinde Abnormality Page'leri kullan</text>
+  <text id="quest_malkuth2_3">[Distortion] Book'unu elde et</text>
+  <text id="quest_malkuth3_1">[The Carnival] Book'unu elde et</text>
+  <text id="quest_malkuth3_2">[Gaze Office] Book'unu elde et</text>
+  <text id="quest_malkuth3_3">[Alloc] Book'unu elde et</text>
+  <text id="quest_malkuth4_1">[Bir Sweeper] Book'unu elde et</text>
+  <text id="quest_malkuth4_2">[Bir Index Müridi] Book'unu elde et</text>
+
+  <text id="quest_yesod1_1">[Jack] Book'unu elde et</text>
+  <text id="quest_yesod1_2">[Pierre] Book'unu elde et</text>
+  <text id="quest_yesod2_1">Üç Librarian Emotion Level 2'ye ulaştıktan sonra bir Sahneyi tamamla</text>
+  <text id="quest_yesod2_2">[Walter] Book'unu elde et</text>
+  <text id="quest_yesod2_3">Malkuth'un hikayesinin üçüncü bölümünü izle</text>
+  <text id="quest_yesod3_1">[Full-Stop Office] Book'unu elde et</text>
+  <text id="quest_yesod3_2">[Liwei] Book'unu elde et</text>
+  <text id="quest_yesod3_3">[Gaze Office] Book'unu elde et</text>
+  <text id="quest_yesod4_1">[Tomerry] Book'unu elde et</text>
+  <text id="quest_yesod4_2">[Bir Kukla] Book'unu elde et</text>
+  <text id="quest_yesod4_3">[WARP Temizlik Ekibi] Book'unu elde et</text>
+  <text id="quest_yesod5_1">Tarih Floor'unu tamamen gerçekleştir</text>
+
+  <text id="quest_hod1_1">[Lulu] Book'unu elde et</text>
+  <text id="quest_hod2_1">Yalnızca Maliyeti tek sayı olan Page'leri kullanarak bir Reception tamamla</text>
+  <text id="quest_hod2_2">[Olga] Book'unu elde et</text>
+  <text id="quest_hod2_3">Yesod'un hikayesinin üçüncü bölümünü izle</text>
+  <text id="quest_hod3_1">[The Carnival] Book'unu elde et</text>
+  <text id="quest_hod3_2">[Salvador] Book'unu elde et</text>
+  <text id="quest_hod4_1">[Shi Association] Book'unu elde et</text>
+  <text id="quest_hod4_2">[Smiling Faces] Book'unu elde et</text>
+  <text id="quest_hod5_1">Teknolojik Bilimler Floor'unu tamamen gerçekleştir</text>
+
+
+  <text id="quest_netzach1_1">[Zwei Güney 6. Bölüm, Cilt Ⅰ] elde et</text>
+  <text id="quest_netzach2_1">Hiç Librarian kaybetmeden bir Reception tamamla</text>
+  <text id="quest_netzach2_2">[Gyeong-mi] Book'unu elde et</text>
+  <text id="quest_netzach2_3">Hod'un hikayesinin üçüncü bölümünü izle</text>
+  <text id="quest_netzach3_1">[Full-Stop Office] Book'unu elde et</text>
+  <text id="quest_netzach3_2">[Salvador] Book'unu elde et</text>
+  <text id="quest_netzach4_1">[Wedge Office] Book'unu elde et</text>
+  <text id="quest_netzach4_2">[Emma] Book'unu elde et</text>
+  <text id="quest_netzach4_3">[Ağlayan Çocuklar'ın Kararsız Book'unu] elde et</text>
+  <text id="quest_netzach5_1">Edebiyat Floor'unu tamamen gerçekleştir</text>
+
+  <text id="quest_tiphereth1_1">[Sayo] Book'unu elde et</text>
+  <text id="quest_tiphereth1_2">[Meow] Book'unu elde et</text>
+  <text id="quest_tiphereth2_1">[Tomerry] Book'unu elde et</text>
+  <text id="quest_tiphereth2_2">[Oscar] Book'unu elde et</text>
+  <text id="quest_tiphereth2_3">[Wedge Office] Reception'ını tamamla</text>
+  <text id="quest_tiphereth3_1">[Ağlayan Çocuklar'ın Kararsız Book'unu] elde et</text>
+  <text id="quest_tiphereth4_1">[Liu Association 1. Bölüm] Reception'ını tamamla</text>
+  <text id="quest_tiphereth4_2">[Liu Association 1. Bölüm] Book'unu elde et</text>
+  <text id="quest_tiphereth4_3">[Chun] Book'unu elde et</text>
+  <text id="quest_tiphereth5_1">Tarih Floor'unu tamamen gerçekleştir</text>
+
+  <text id="quest_gebura1_1">[Bir Sweeper] Book'unu elde et</text>
+  <text id="quest_gebura1_2">[Shi Association] Book'unu elde et</text>
+  <text id="quest_gebura1_3">[Yujin] Book'unu elde et</text>
+  <text id="quest_gebura2_1">[Bir Index Müridi] Book'unu elde et</text>
+  <text id="quest_gebura2_2">[Smiling Faces] Book'unu elde et</text>
+  <text id="quest_gebura2_3">[Wang] Book'unu elde et</text>
+  <text id="quest_gebura3_1">[Blue Reverberation] Reception'ını tamamla</text>
+  <text id="quest_gebura3_2">[Bir Church of Gears Mümini] Book'unu elde et</text>
+  <text id="quest_gebura4_1">[Red Mist] Book'unu elde et</text>
+  <text id="quest_gebura5_1">Doğa Bilimleri Floor'unun Realization'ını tamamla</text>
+	
+  <text id="quest_chesed1_1">[Bir Puppet] Book'unu elde et</text>
+  <text id="quest_chesed1_2">[Bir Weighty Puppet] Book'unu elde et</text>
+  <text id="quest_chesed1_3">[Emma] Book'unu elde et</text>
+  <text id="quest_chesed2_1">[Bir Index Müriti] Book'unu elde et</text>
+  <text id="quest_chesed2_2">[WARP Temizlik Ekibi] Book'unu elde et</text>
+  <text id="quest_chesed2_3">[Rose] Book'unu elde et</text>
+  <text id="quest_chesed3_1">[Nemo] Book'unu elde et</text>
+  <text id="quest_chesed3_2">[Martina] Book'unu elde et</text>
+  <text id="quest_chesed3_3">[Bada] Book'unu elde et</text>
+  <text id="quest_chesed4_1">[Index] Book'unu elde et</text>
+  <text id="quest_chesed4_2">[Esther] Book'unu elde et</text>
+  <text id="quest_chesed4_3">[Nikolai] Book'unu elde et</text>
+  <text id="quest_chesed5_1">Dil Floor'unun Realization'ını tamamla</text>
+
+  <text id="quest_binah1_1">[Lowell] Book'unu elde et</text>
+  <text id="quest_binah1_2">[Mei] Book'unu elde et</text>
+  <text id="quest_binah1_3">[Cecil] Book'unu elde et</text>
+  <text id="quest_binah2_1">[Liu Association 1. Şube] Book'unu elde et</text>
+  <text id="quest_binah2_2">[Chun] Book'unu elde et</text>
+  <text id="quest_binah3_1">[Red Mist] Book'unu elde et</text>
+  <text id="quest_binah3_2">[Nikolai] Book'unu elde et</text>
+  <text id="quest_binah3_3">[Myo] Book'unu elde et</text>
+  <text id="quest_binah4_1">[Xiao] Book'unu elde et</text>
+  <text id="quest_binah4_2">[Hana Association] Book'unu elde et</text>
+  <text id="quest_binah4_3">Sosyal Bilimler Floor'unun Realization'ını tamamla</text>
+  <text id="quest_binah4_4">Genel Çalışmalar Floor'unun Realization seviyesini 5'e yükselt</text>
+
+
+  <text id="quest_hokma1_1">[Kalo] Book'unu elde et</text>
+  <text id="quest_hokma1_2">[Boris] Book'unu elde et</text>
+  <text id="quest_hokma1_3">[Katriel] Book'unu elde et</text>
+  <text id="quest_hokma1_4">[Denis] Book'unu elde et</text>
+  <text id="quest_hokma2_1">[Esther] Book'unu elde et</text>
+  <text id="quest_hokma2_2">[Hubert] Book'unu elde et</text>
+  <text id="quest_hokma2_3">[Gloria] Book'unu elde et</text>
+  <text id="quest_hokma3_1">[Rudolph] Book'unu elde et</text>
+  <text id="quest_hokma3_2">[Maxim] Book'unu elde et</text>
+  <text id="quest_hokma4_1">[얀샋ㄷ요무] Book'unu elde et</text>
+  <text id="quest_hokma4_2">[Hana Association] Book'unu elde et</text>
+  <text id="quest_hokma4_3">Sanat Floor'unun Realization'ını tamamla</text>
+  <text id="quest_hokma4_4">Genel Çalışmalar Floor'unun Realization seviyesini 5'e yükselt</text>
+
+  <text id="quest_getbook">[???] Book'unu elde et</text>
+  <text id="quest_battle">[???] Reception'ını tamamla</text>
+</localize>

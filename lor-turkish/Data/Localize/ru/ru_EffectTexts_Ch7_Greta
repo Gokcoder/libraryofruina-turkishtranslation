@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleEffectTextRoot>
+  <effectTextList>
+    <BattleEffectText ID="Resistance">
+      <Name>Dayanıklılık</Name>
+      <Desc>{0} kez durum rahatsızlığı uygulanmasını engelleyebilir. Bununla bir durum rahatsızlığı engellendiğinde bu durumun 1 yığını kaybedilir.
+Belirli Combat Page'lere karşı Clash kazanılarak Dayanıklılık daha da azaltılabilir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Greta_Meat">
+      <Name>Ana Malzemem Sen Olacaksın!</Name>
+      <Desc>Greta tarafından hedef alındı. Saldırısı bu karaktere her isabet ettiğinde Greta 8 HP iyileşir.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Greta_Meat_Librarian">
+      <Name>Esir Alınmış Librarian</Name>
+      <Desc>Bu karakterin HP'si 0'a ulaşırsa Librarian ölür. Yalnızca Librarian'lardan Stagger hasarı alır. Stagger durumuna düştüğünde Librarian bir sonraki Sahne'de bir miktar HP ve Stagger Resist kaybederek serbest kalır.</Desc>
+    </BattleEffectText>
+    
+    <BattleEffectText ID="Resistance_simple">
+      <Name>Dayanıklılık</Name>
+      <Desc>{0} kez durum rahatsızlığı uygulanmasını engelleyebilir. Bununla bir durum rahatsızlığı engellendiğinde bu durumun 1 yığını kaybedilir.</Desc>
+    </BattleEffectText>
+  </effectTextList>
+</BattleEffectTextRoot>

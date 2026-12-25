@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>The Blue Reverberation2 Chesed</GroupName>
+  <Character ID="C_J_Jae-heon">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Şu an bağlı olabilirsin ama tüm o ipleri senin için keseceğim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">…Küçük bir kukla gösterisinin vakti geldi.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Ne gerekiyorsa yaparak o dünyaya ulaşacağız.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Sonunda… İpler çözülemedi…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Ne zahmet. Oldukça şiddet yanlısı davranıyorsun…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Kuklalarıma zarar veriyorsun.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Oyuna ayak uydurmak canını mı yakıyor?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">O kukla artık işe yaramaz…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Senden bir kukla yapamamak ne büyük yazık.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Sen de iplerini kesip özgürlüğüne kavuşmak istemez misin?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">…Kuklalar. Son yaklaşıyor.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Şöhretinin hakkını veremedi.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="C_J_Puppet">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Gigigigigig.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Grgrgr. Grgrg.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Gygygy… Gyg.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Grgrgrgrgrg. Grgr.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Gygygyg. Grgrg. Gig.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Gigigi…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Grgrgr. Grgrgrgr.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Gii ghghghghgh… Ghgh.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Gigigigigi. Gigigig…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Gigig… Ghghgh… Gii…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Gigigi… Gigig…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Grgrgr… Grgrgrgrgrg…</BattleDialog>
+      <BattleDialog ID="DEATH_2">Gy… Gygygyg…</BattleDialog>
+      <BattleDialog ID="DEATH_3">Gigigigigig…</BattleDialog>
+      <BattleDialog ID="DEATH_4">Grgrgrgrgrgrg…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Ghghghgh. Gygygygygy. Gh.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Grgrgr… Gigigi… Gigigigigig…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Gig… Gigigi… Gygygygy… Grgh.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Gigigigigi… Gig… Ghghghghg.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Ghghghgh. Gigi… Gigigigigi.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Gigigigi… Gig.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Ghgh.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Gigigigigi. Ghghghghgh…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Ghghghghghgh… Gigi…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Gigi… Gig… Ghghgh… Gigigigigig.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="C_J_Chesed">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Sıkma canını~ Çok da gerilmemek en iyisi bence.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Tüm iplerin gevşediği özgür bir dünya, öyle mi…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Onları durduracak kadar iyi değilmişim demek…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Acele etmeyelim. Hâlâ başarabileceğimizi düşünüyorum.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Eminim boşuna bir fedakârlık değildi.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">…Biz olmasak onları kimse durduramaz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Yorulduysan biraz geri çekil.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">İşler tıkırında gidiyor gibi görünüyor~</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Yavaşlamaya pek vaktimiz yok sanırım…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Herkes. Tempoyu biraz artıralım~</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Yakında bu işi bitirebiliriz gibi görünüyor~</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="C_J_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Gerçekten… başarabilir miyiz? Biraz endişeliyim.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bir şekilde başardık gibi… Öyle değil mi?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Eminim diğerleri… halledebilir…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bu tür acılardan ne zaman kurtulacağız?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bir dakikalık saygı duruşu.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Ben… Her şey yoluna girecek. Onları kesinlikle durdurabiliriz.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Biraz uğraştırdı ama…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">İşlerini çabucak bitirelim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bunu hallettim, diğerlerinde de yardım edeyim.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="C_J_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Onları yenmemiz gerekiyor, değil mi?</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">G—Gerçekten bitti mi?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">En azından… müttefiklerimin yoluna çıkmadım.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Biraz nefes almaya ihtiyacımız var.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Birimizin tetikte kalması gerek.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Şimdilik odağımızı dövüşte tutmalıyız bence.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">…Tam isabet!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Tamamen parçalandı…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Basit iplere bağlı bir kuklanın beni alt etmesine izin vermeyeceğim…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="C_J_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Artık sadece sesi bile tüylerimi ürpertiyor.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Acaba Puppeteer'ı öldürmek kuklaları gerçekten özgür bırakır mı?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Kahretsin… Artık hareket edemiyorum…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bu… nasıl oldu?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bay Chesed… Şimdi ne yapmalıyız…?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Belki de bu kötü bir fikirdi…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">O kadar da zor değilmiş, değil mi?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">İpleri kesilince hareket edemiyorlar.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Aynı şeyin başıma gelmesine izin veremem…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="C_J_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">…O korkunç kuklalar geri döndü.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Oh… Kuklaların efendisi o kadar da güçlü değilmiş.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Umarım… bu iş halledilir…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Bize daha sert vurmadan karşılık vermeliyiz.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Sorumluluğunla yüzleştin. Söylenmesi gereken tek şey bu.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Onlar için cesaretimi toplamam gerekecek…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Biz… onların iplerini mi kesiyoruz?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Düşününce o kuklalar gerçekten talihsiz.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">…Anlaşıldı! İyi ilerliyoruz.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

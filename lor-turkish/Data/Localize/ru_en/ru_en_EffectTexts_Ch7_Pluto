@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleEffectTextRoot>
+  <effectTextList>
+    <BattleEffectText ID="Pluto_Contracted_1">
+      <Name>Sözleşme Yükümlülüğü: Özgürlük</Name>
+      <Desc>Sahne başında, orijinal Maliyeti 3 veya daha az olan tüm Combat Page'lerin Maliyetini rastgele belirle. Karakter, Maliyeti {0} olan herhangi bir Combat Page oynarsa, Sahne sonunda %25 HP kaybeder.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Pluto_Contracted_2">
+      <Name>Sözleşme Yükümlülüğü: Güçlendirme</Name>
+      <Desc>Maliyeti {0} olan (her Sahne 0 ile 3 arasında rastgele belirlenir) Combat Page'ler oynandığında, zarları +3 Güç kazanır. Diğer sayfalar 3 Güç kaybeder.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Pluto_Contracted_3">
+      <Name>Sözleşme Yükümlülüğü: Sürat</Name>
+      <Desc>Sahne başında 3 Haste kazan. Bir Sahnede yapılan her tek taraflı saldırı için, sonraki Sahne kendine 1 Feeble ve Disarm uygula.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Pluto_Contracted_4">
+      <Name>Sözleşme Yükümlülüğü: Kudret</Name>
+      <Desc>Sahne başında 2 Strength kazan. Karakter, Counter olmayan 2 veya daha fazla Saldırı zarına sahip bir Combat Page kullanırsa, sonraki Sahne Stagger durumuna geçer.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Pluto_Contracted_5">
+      <Name>Sözleşme Yükümlülüğü: Light</Name>
+      <Desc>Sahne başında Light'ı tamamen yenile. Sahne sonunda, kalan her 1 Light puanı için Maks. HP'nin %10'una eşit hasar al.</Desc>
+    </BattleEffectText> 
+    <BattleEffectText ID="Pluto_Barrier">
+      <Name>Mühür Bariyeri</Name>
+      <Desc>Hareket edemez. Librarian'lar tarafından hedeflenebilir. Stagger durumuna geçtiğinde bariyer dağılır.</Desc>
+    </BattleEffectText>   
+  </effectTextList>
+</BattleEffectTextRoot>

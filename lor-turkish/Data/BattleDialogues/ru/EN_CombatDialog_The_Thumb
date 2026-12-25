@@ -1,0 +1,143 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>The Thumb</GroupName>
+  <Character ID="Thumb_WithBoss">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Thumb_NoBoss">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bu kadar konuşma yeter. Daha ne söylemeye gerek var?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Geri durmaya gerek yok. İşimize bakalım.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Çeneni fazla çalıştırırsan istesen de istemesen de kabalık etmiş olursun.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Rütbeleri bizden yüksek… Terbiyeni takın.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Sadece işimizi yapmamız gerekiyor…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">İş bitti, öyleyse geri dönüp bunu rapor edelim.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Her yanım ağrıyor… Kolay bir dövüş değildi.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Bu Book ile… Onları alt edebileceğiz.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">Zorlu rakiplerdi…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">Burada yazılı bilgiler işimize yarayabilir.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Lanet olsun. Sonumuz böyleymiş.</BattleDialog>
+      <BattleDialog ID="DEATH_1">…</BattleDialog>
+      <BattleDialog ID="DEATH_2">Adil koşullar altında hayatımı ortaya koydum… Ölüm için üzülmemeli…</BattleDialog>
+      <BattleDialog ID="DEATH_3">…Üzerime düşen işi fazlasıyla yaptım.</BattleDialog>
+      <BattleDialog ID="DEATH_4">Kimi suçlayabilirim ki… Sadece yeterince yetenekli değildim.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Durum ne kadar kötü olursa olsun, şikayet etmeden işimizi yapmalıyız.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bedelini ödeyen birine acımaya gerek yok.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Umursamam gereken tek şey kendi güvenliğim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">Kaderini zarafetle kabullenmezsen hiç hoş görünmez.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">Şimdilik bir sorun yok.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Vücudum şimdiden ağrımaya başladı…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bunu hızlıca bitirmek ikimiz için de daha iyi olur…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Nihayetinde bu, her birimizin yapması gereken bir iş.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">Ortada geçerli bir sebep yokken rakibe acımak saygılı bir davranış değildir.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">Saygı gösterirken kendini tam anlamıyla adamamak yanlıştır.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Kalo">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Düşman bölgesinde olabiliriz ama karşımızda bir Star of the City var… Edebini takın.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Tekliflerini reddetmek gibi bir seçeneğimiz yoktu. Bunu bir onur say.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Karşılıklı saygı duymak ne güzel.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Hiçbir şartı olmayan, temiz bir ödül.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Son ana kadar kibar olmayı unutma.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Kaçınılmaz bir durumdu.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bu savaşın sonucu için kimseyi tek başına suçlamayacağım.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Böylesine önemsiz meseleler yüzünden telaşlanma.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">İki tarafın da pek zararlı çıkmadığı bir anlaşma yaptık.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Biz sadece işimizi yerine getiriyoruz.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Zafere giden yolu gördüğünde tereddüt etmemelisin.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Katriel">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Denis">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Hazırlanalım… Çok daha yüksek yetkiye sahip üstlerimiz müdahale etmek zorunda kalmadan…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Aceleye gerek yok…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">En azından bazıları gibi kaba değillerdi…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Adil bir ödül… Fena değil…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Artık söyleyebileceğim bir şey yok.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Mezara kadar peşinden gelecek bir pişmanlığın olmamasına dikkat et…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Önce elimizdeki işi çözmeye odaklanmalıyız…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Henüz o kadar da tehlikeli değil…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Adil bir teklif sundunuz… Öyleyse pek üzülmeyin…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Size son selamlarımı sunuyorum…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Umarım içtenlikle elinizden gelenin en iyisini yapmışsınızdır…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Boris">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Şu cılız Messenger olmasaydı kendimi gayet iyi hissederdim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Kirli taktikler kullanmak savaşa saygısızlık olur…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Kazanacağımız bir şey olmasaydı en başında bu işe kalkışmazdık.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Görünüşe göre ihtiyacımız olan tüm istihbaratı topladık.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Son ana kadar… kendimi kaybetmemeliyim…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Sanırım teklifi kabul etme cüretini göstermenin adil bedeli bu.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">İki taraf da sadece anlaşmada söz verilen şeyi alıyor.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Sessiz bir anma, gösterebileceğim en iyi saygıdır.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Amansızdın ama o gücü ölçülü kullanmalıydın.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Tüm gücünle savaşmak, rakibini küçümsemediğini göstermenin yoludur.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

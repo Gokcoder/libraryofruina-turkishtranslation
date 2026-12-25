@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Yun Office</GroupName>
+  <Character ID="Finn">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bunları yenip kendimi operatöre kanıtlayacağım.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">9. Seviye bir Fixer olarak hâlâ öğrenecek çok şeyim var ama yine de iyi bir dövüş olmasını umuyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Korkuyorum… Ama kazanmak istiyorum.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Gerçekten kazandım mı…? Başardım! Bak, uğraşırsam yapabiliyormuşum.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Operatörün yüzündeki şaşkın ifadeyi görmek için sabırsızlanıyorum!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Ben… Böyle ölmek istemiyordum…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Üstelik 9. Seviye olmayı da daha yeni başarmıştım…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">B-bu noktada… devam etmemiz gerçekten doğru mu…?</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bu… olamaz. Yavaş yavaş… eziliyoruz gibi görünüyor…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Bacaklarım titriyor… Ne yapmalıyım? Ne yapmam gerekiyor ki…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Başardım! Tek başıma başardım!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Üzgünüm…! Ama burada kazanmak zorundayım.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">İyi bir başlangıç yaptık! Bu tempoyu koruyalım.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Yun">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Daha fazla uzatmaya gerek yok. Şunu temiz bir şekilde bitirelim.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bizden önce gelenlerin hepsi burada mı öldü?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Göründükleri kadar zayıf olmayabilirler. Tetikte kalmalıyız.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Finn bu kadar basit bir işi bile tamamlayamadı, ha?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">O hâlde teklif ettiğiniz malları alıyoruz.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Ben… Yenildim mi…? …Ne büyük rezalet.</BattleDialog>
+      <BattleDialog ID="DEATH_1">Demek ben de bir kitaba dönüşüyorum… Beklediğim şey bu değildi.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Boş ver. Zaten fazla yumuşaktı.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…Sırf zayıfın biri yanımda öldü diye geri çekilecek değilim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Böyle şeyleri unutup geçmek çok daha iyidir.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bitti, sıradaki kim?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Benimle kavgaya tutuşmak son hatandı.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Pekâlâ, geri kalanınızı da aynı şekilde ortadan kaldıracağım.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Üstelik 8. Seviye Fixer olduğu için de çok mutluydu…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Eri">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Pekâlâ, işte topyekûn saldırı geliyor~ Bu canınızı yakacak.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Hıh, sizin gibi toy ineklerden oluşan bir çeteye yenileceğimi mi sandınız?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Bakın, biri bana vurursa hesabı eşitlemek için ona iki katıyla karşılık veririm.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Fazlasıyla basitti, değil mi?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Buradan ne alacaksak harcadığım zamana değse iyi olur!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Bu… haksızlık! Hayır… Neden böyle ölmek zorundayım ki!!!</BattleDialog>
+      <BattleDialog ID="DEATH_1">Yun'un peşinden buraya gelmemeliydim… O pislik yardım bile etmedi…!</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Cık, er ya da geç ölecekleri belliydi…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Ne işe yaramaz aptallar sürüsü!</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">…Kendimizi burada daha büyük bir riske atmıyoruzdur, değil mi?</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Fazla açık vermiyor musun?</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Gördün mü, burada kaybetmem imkânsız.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Beni küçümsersen olacağı budur. Tam ortadan ikiye biçildin~</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Bu işten o kadar emindin ki, öylece ölüp beni burada tek başıma bırakamazsın!</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

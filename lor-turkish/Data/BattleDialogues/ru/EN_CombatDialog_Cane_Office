@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Cane Office</GroupName>
+  <Character ID="Nemo">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Ha! Ha! Ha! Hiç de kolay lokma gibi görünmüyorlar, hem de hiç.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Bak sen şu işe, tanıştığımıza memnun oldum; sanırım birbirimizi epey sık göreceğiz!</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Hiç endişelenmeyin! Kaybetmemiz için ortada gerçek bir sebep de yok.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Şu tipler açıkçası beklediğimden daha hantal çıktı.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Bu kadar değerli bilgi bu fiyata resmen bedava! Umarım sık sık uğramamızdan rahatsız olmazsınız!</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">O kaçık ne yapmayı planlıyor böyle… böyle bir yerle…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Sorun yok! Ben hâlâ sapasağlamım.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Vah vah, yaralanmamak için dikkatli olmalıydın!</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Üzerine gelen tehlikelere karşı gözünü dört açmak tamamen senin sorumluluğunda!</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">O kadar inanılmaz derecede yavaşsın ki, uğraşsam bile gözlerim seni asla kaçırmaz!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Singularity'nin sırlarını ele geçirmemiz… sadece an meselesi!</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Çocuk oyuncağıydı! Başınızı dik tutun ve biraz daha ilerleyin, millet!</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Martina">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Başkan… Çok sinirlenme…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">…Sözleşmeyi daha dikkatli okumalıydım…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Her zamanki işimizden pek bir farkı yok… Yeter ki panik yapma…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Demek W Corp hakkındaki bilgiler… bu şeyin içindeymiş…</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">İçim rahatladı…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Demek… böyle öleceğim…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Huzur içinde uyu… O darbeyi senin yerine karşılayamadığım için üzgünüm…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Demek ölünce kitaba dönüşüyoruz…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">İşler lehimize gitmiyor… Durumu dikkatle izlemeliyiz…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Hedefimiz için… bunu yapmak zorundayım…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Az kaldı… Biraz toparlanalım…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bundan sonra halledilmesi gereken dağlar kadar iş var…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Bada">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Başkanımız haklı; bu meseleyi layıkıyla çözebileceğiz.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Lütfen öfkenize hakim olun ve önünüze sakinlikle bakın.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Tek yapmamız gereken kitapları almak. Hiçbir sorun çıkmamalı.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">İyi misiniz? Durumunuzu kontrol etmek hayati önem taşıyor.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Kitapları aldım. Geri dönelim.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Geri… dönmeliyim.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">…Başımız sağ olsun. Huzur içinde yatın.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Bunu önleyememem benim yetersizliğimden kaynaklanıyor.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Hayatta kalmaya odaklanmalıyız…</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Önemsiz tipler… Hiç zor olmadı.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">İşlerini çabucak bitirebilirim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Görünüşe göre işleri neredeyse bitti.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Sirk</GroupName>
+  <Character ID="Ema">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bir gösteri için hep birlikte toplanalım.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Göremesem de korkmuyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Yedi adım ötede düşmanlar var.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Çok acele hareket etme ve dikkatli ol. Yönleri ben söylerim.</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">Acaba Bayan Angela gösterimizi beğenmiş midir?</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">Bu sayede sirk şefimiz daha fazla insana mutluluk getirebilecek.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_3">Her şeyi adım adım halledersek bunun üstesinden geliriz.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_4">Sanırım buna düşündüğümden daha hızlı alışıyoruz.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_5">Dikkatlice bakıp bana söylemelisin, tamam mı? Bunu tek başıma yapamam.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_6">Sorun değil. Nereye gideceğimi göstermesi için Noah'ya güveniyorum.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_7">Önümde kaç kişi var… Az önce kim öldü… Hiçbir fikrim yok.</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_8">Göremiyorum… Korkuyorum. Korkuyorum…</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_9">Bana yolu gösterecek bir dostum olmadan… Bir adım daha nasıl atacağım…?</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Umarım bu, gösterimizi harika bir hale getirebilmiştir…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Gösterimizi… sonuna kadar izlediğiniz için teşekkürler…</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Noah">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bir gösteri için hep birlikte toplanalım.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Göremesem de korkmuyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Yedi adım ötede düşmanlar var.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Çok acele hareket etme ve dikkatli ol. Yönleri ben söylerim.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">…Hiçbir şey duyamıyorum. Tek gördüğüm karanlık.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleCardDescRoot>
+  <cardDescList>
+    <BattleCardDesc ID="703201">
+      <LocalizedName>Düşünce Çarkı: Hızlandır</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703202">
+      <LocalizedName>Düşünce Çarkı: Vaaz Ver</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703203">
+      <LocalizedName>Düşünce Çarkı: Yay</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703204">
+      <LocalizedName>Et Çarkı: Güçlendir</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703205">
+      <LocalizedName>Et Çarkı: İlham Ver</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703206">
+      <LocalizedName>Et Çarkı: Devir Yükselt</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703207">
+      <LocalizedName>Düşünce Çarkı: Beyin Yıka</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <BattleCardDesc ID="707201">
+      <LocalizedName>Düşünce Çarkı: Öngör</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707202">
+      <LocalizedName>Düşünce Çarkı: Tutuştur</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707203">
+      <LocalizedName>Düşünce Çarkı: Oksit Taşkını</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707204">
+      <LocalizedName>Et Çarkı: Smoke Döngüsü</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707205">
+      <LocalizedName>Et Çarkı: Aşıla</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707206">
+      <LocalizedName>Düşünce Çarkı: Zuhur</LocalizedName>
+    </BattleCardDesc>
+  </cardDescList>
+</BattleCardDescRoot>

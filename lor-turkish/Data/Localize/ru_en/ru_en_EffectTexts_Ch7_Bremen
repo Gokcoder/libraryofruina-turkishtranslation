@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleEffectTextRoot>
+  <effectTextList>
+    <BattleEffectText ID="Bremen_Head_Donkey">
+      <Name>Heehaw'ın Parlama Zamanı</Name>
+      <Desc>Heehaw'ın Combat Page'i dördüncü Hız zarında oynanır. Stagger olduğunda ilk Hız zarı kırılır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Bremen_Head_Dog">
+      <Name>Woof'un Isınma Performansı</Name>
+      <Desc>Woof'un Combat Page'i dördüncü Hız zarında oynanır. Stagger olduğunda ikinci Hız zarı kırılır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Bremen_Head_Chicken">
+      <Name>Doodle-doo'nun Küstah Seansı</Name>
+      <Desc>Doodle-doo'nun Combat Page'i dördüncü Hız zarında oynanır. Stagger olduğunda üçüncü Hız zarı kırılır.</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Bremen_Influenced">
+      <Name>İşaretli</Name>
+      <Desc>Bir Sahne sürer. Bu etki aktifken bu duruma sahip karakter bir Combat Page'deki zara karşı Clash kazanırsa, o Page'in bir kopyası eline eklenir. (Page başına bir kez)</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Bremen_Vulnerable">
+      <Name>Evrensel Savunmasızlık</Name>
+      <Desc>Bu Sahne boyunca tüm dirençler "Ölümcül" olarak değişir.</Desc>
+    </BattleEffectText>
+  </effectTextList>
+</BattleEffectTextRoot>

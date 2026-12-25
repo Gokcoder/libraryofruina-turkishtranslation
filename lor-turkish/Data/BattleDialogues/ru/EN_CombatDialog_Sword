@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Kılıç</GroupName>
+  <Character ID="kimsatgat">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Fenerleri yakın ve yolu açın.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Burası adeta kaynar su dolu bir hendekle çevrili… Ne pahasına olursa olsun savunmalarını yaracağız.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Temelleri unutmayın. Kılıcınızı tereddüt etmeden savurun.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Tekne batarken yolcular birbirini kurtarmak için güçlerini birleştirir. Zor zamanlarda birbirimize yardım etmeliyiz. Onlarla yeniden karşılaşacağız.</BattleDialog>      
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Binbir düşüncenin içindeki tek bir hata… Suç benim.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bıçaklar kırıldı, oklar tükendi… Mevzimizi kaybediyoruz.</BattleDialog>      
+      <BattleDialog ID="COLLEAGUE_DEATH_1">…Gökyüzünü kara bir bulutun kapladığını görüyorum. Yakında yağmur yağacak gibi.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Çatının üzerinde küçülen bir ay parlıyor… Üzgünüm.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Kafada çok fazla düşünce olunca hata yapmak kaçınılmaz olur.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Ne kadar da aptalsın. Fazla kurnazlık zehir olabilir.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Yaşlı bir küheylan nereye gideceğini iyi bilir.</BattleDialog>
+    </Type>
+  </Character>
+
+  <Character ID="sword">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">İster kaynar su olsun ister yakıcı ateş… Bekleyip görecek lüksümüz yok.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Sanırım burada herkesin ölümü mübah.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Aptal bir ördek gibi oturup kalırsan savaşı kaybedersin.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">Sorunsuzca başaracağımıza inanıyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">Bu da daha önceki bıçaklı kavgalardan farksız olacak.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bunu Paslı Zincirler'e bildireceğim.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Onlarla aynı gemideyiz… Onlara yardım etmemiz en doğrusu.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">Bugün kendimi her zamankinden daha halsiz hissediyorum…</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Hata benim…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Utanç verici… Böyle bir fırsatı kaçırmak…</BattleDialog>
+      <BattleDialog ID="DEATH_2">Sonunda bu kılıcın keskin yüzü… canımı aldı.</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Kendimizi gerçekten zor bir duruma soktuk…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Önce kendi canımı düşünmeliyim.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">Çetin ve çalkantılı yolculuğun burada sona eriyor; umarım huzur içinde yatarsın.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bu kadar uzun süre dövüştükten sonra yorgun düşmüş olmalısın.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Bunca ihtiyat yüzünden bir kılıçtan kaçamayacak kadar kaskatı kesildin.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Bu kılıcın savurduğu darbelere karşı daha iyi dayanmalıydın.</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BattleDialogRoot>
+  <GroupName>Gaze Office</GroupName>
+  <Character ID="Alloc">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bu pahalı işlemin değerini kanıtlama vakti geldi.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Kesinlikle… Buradaki şeyleri analiz etmek daha zor.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Acele etmemeliyiz, harekete geçmeden önce düşmanın davranışını çözmeliyiz…</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bu, genellikle bilgi toplama yöntemimizden daha dürüstçe hissettirdi.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Ağır hasar alan var mı? Bedenlerinizi kontrol edin.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Diğerlerini böyle geride tutmak istemezdim.</BattleDialog>
+      <BattleDialog ID="DEATH_1">Para gözümü kör etti ve hepimizi cehenneme sürükledim. Ne acınası bir aptala dönüştüm böyle…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Burada duramam, ulaşmamız gereken bir hedef var.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Böyle kayıplar vermek hiç iyi değil.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bu tür saldırılar sadece zaman kaybı.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Saldırı menzilimin içindesin.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Burayı dert etmeyin. Şunu az önce indirdim.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Dalloc">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Dikkatli olun. Güç seviyelerini tahmin edemiyorum.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Şikayet edecek vaktin varsa önüne bak.</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Düşmanın hareketlerini izle.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Umarım bu, Singularity hakkında birkaç ipucu bulmamıza yardımcı olur.</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">Biraz hasar aldım… Ama hareket etmekte sorunum yok.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Hayır… Hasar çok ağır. Sınırıma ulaştım…</BattleDialog>
+      <BattleDialog ID="DEATH_1">Görüşüm kesik kesik. Kameramda bir sorun olabilir…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Bu kötü… Parçalarımın çoğu da hasar görüyor.</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Ciddi bir kayıp verebiliriz.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Düşman etkisiz hale getirildi. Ama savaş henüz bitmedi.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Düşman önümde. Saldırmak için hızlı olmalıyım…</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Ayak bağı oluyorsun… Çekil yolumdan.</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Bono">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Bu işin buna değip değmeyeceğini gerçekten tekrar düşünmeliyiz…</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">Molar Fixer'ların sahip olduğu bilgiyi bu yolla alabileceğimizden emin misin?</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">Tamam, anladım… Ciddiye alacağım.</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Bu kâğıt yığınları ne kadar değerli olabilir bilmiyorum ama… Gerçekten dişimizle tırnağımızla savaşmaya değer miydi…?</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">İki yüz milyon Ahn'ımızı artık alabilir miyiz? Fena sonuç değil.</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">Sadece bu cehennem çukurundan çıkmak istiyorum!!!</BattleDialog>
+      <BattleDialog ID="DEATH_1">Lanet olsun. Böyle akıl almaz bir yere hiç gelmemeliydik…</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">Kendini bu kadar paralayıp sonra öylece ölüp gidemezsin…</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Hepiniz delisiniz… Bu akla gelebilecek her yönden aptalca bir fikirdi.</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">Bu çok kıl payıydı… Hiç iyi değil.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">Daha pahalı olan ameliyatı boşuna seçmedim.</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">Gerçekten ağır hasar aldık… Ne kadar süre dayanabilirim ki?</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

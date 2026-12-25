@@ -1,0 +1,1480 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PassiveDescRoot>
+
+  
+  <PassiveDesc ID="105010">
+    <Name>Korozyon</Name>
+    <Desc>HP 1'e düştükten sonra bir sonraki aşamaya geçer.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305510">
+    <Name>Korozyon</Name>
+    <Desc>HP 0'a düştükten sonra bir sonraki aşamaya geçer.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="105111">
+    <Name>Yeniden Tutuşan Alev</Name>
+    <Desc>Bir müttefik öldüğünde Maks. HP'nin %25'ini kaybeder ve Stagger olur.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="105112">
+    <Name>Küller</Name>
+    <Desc>Stagger olduğunda 1 Light kaybeder.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="105211">
+    <Name>Şefkat</Name>
+    <Desc>Karakter her Page kullandığında, hedefine 1 Şefkat uygulanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="105212">
+    <Name>Eski Günlerin Nostaljik Kucaklaması</Name>
+    <Desc>Bir Librarian'da 4 veya daha fazla Şefkat birikimi varsa, güçlü bir Combat Page kullanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="105311">
+    <Name>Anlık Doyum</Name>
+    <Desc>Bir müttefikin 20 veya daha az HP'si varsa, Sahnenin başında onu tüketerek 20 HP iyileşir ve 2 Strength kazanır.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="105312">
+    <Name>Doymak Bilmezlik</Name>
+    <Desc>Savaş boyunca toplam 40 hasar aldıktan sonra, Sahnenin başında en düşük HP'ye sahip müttefiki tüketir ve 40 HP iyileşir. Bu şekilde yenilen her müttefik için kalıcı olarak 2 Strength kazanır.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="105313">
+    <Name>Kudurmuş Açlık</Name>
+    <Desc>HP %50 veya daha altına düşerse, bir sonraki Sahnenin başında Light'ı tamamen doldurur ve ele 3 güçlü Combat Page ekler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="105314">
+    <Name>Taze Et</Name>
+    <Desc>Sahnenin başında rastgele bir Librarian'a 'Taze Et' durumunu verir.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="105321">
+    <Name>Bakım</Name>
+    <Desc>Her Sahnenin başında 10 HP iyileştirir.</Desc>
+  </PassiveDesc>
+
+
+  
+  <PassiveDesc ID="105411">
+    <Name>Doğurganlık</Name>
+    <Desc>Sahnenin başında hayatta 2 veya daha az İşçi Arı varsa, tüm Librarian'lara 2 Spor uygular.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="105412">
+    <Name>Başkalaşım</Name>
+    <Desc>Bir Librarian Spor etkisi altındayken ölürse, bir sonraki Sahnede bir İşçi Arı ortaya çıkarır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="105413">
+    <Name>Feromonlar</Name>
+    <Desc>Her 3 Sahnede bir tüm müttefiklerin saldırganlığını ve sadakatini artıran Page'ler kullanır.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="105421">
+    <Name>Sadakat</Name>
+    <Desc>Önceki Sahnede Angela'nın saldırdığı son düşmanı hedef alır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="105511">
+    <Name>Sarmaşık Duvarları</Name>
+    <Desc>5 Sarmaşık Duvarı yenilene kadar saldırıya uğrayamaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="105512">
+    <Name>Ormanın Derinliklerindeki Elma</Name>
+    <Desc>5 Sarmaşık Duvarının tamamı yıkıldıktan sonra, dirençler 2 Sahne boyunca değişir. Ardından normale dönerler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="105513">
+    <Name>Boğucu Sarmaşıklar</Name>
+    <Desc>3 Sahne boyunca yayılan bir sarmaşık alanı oluşturur. Sarmaşıkların üzerinde duran Librarian'lara Bind uygulanır. Bind miktarı sarmaşık alanının genişliğiyle birlikte artar.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="105514">
+    <Name>Prensim Nerede?</Name>
+    <Desc>Sarmaşık alanı maksimum genişliğe ulaştığında, o Sahnede güçlü bir toplu saldırı Page'i kullanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="105521">
+    <Name>Solma</Name>
+    <Desc>Angela alt edildiğinde bastırma tamamlanır.</Desc>
+  </PassiveDesc>
+
+
+  
+  <PassiveDesc ID="205010">
+    <Name>Korozyon</Name>
+    <Desc>HP 1'e düştükten sonra bir sonraki aşamaya geçer.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205111">
+    <Name>Metalik Çınlama</Name>
+    <Desc>Başarılı bir Blunt saldırısında 2 Bind ve Paralysis uygular</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205112">
+    <Name>Şiddet</Name>
+    <Desc>Bir düşmanı yendiğinde 1 Light yeniler ve bir sonraki Sahne 2 Strength kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205113">
+    <Name>Korku</Name>
+    <Desc>Karakterde durum etkileri varken tüm zarlar 4 Güç kaybeder.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205114">
+    <Name>Biter, Başlar, Biter</Name>
+    <Desc>Korku 2 kez etkinleştikten sonra, güçlü bir tek hedefli Combat Page kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205211">
+    <Name>Tam Şarj!</Name>
+    <Desc>Karakterin 4 veya daha fazla Light'ı varsa bir Toplu Saldırı Page'i kullanır. Karakter 3 Sahne boyunca Toplu Saldırı Page'ini kullanmadıysa, Maliyetini 0 yapar ve kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205212">
+    <Name>Tekrarlı Örüntü Tanıma Mk2</Name>
+    <Desc>Bir Combat Page ile toplam 10 veya daha fazla hasar verdikten sonra 1 Light yeniler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205221">
+    <Name>Tekrarlı Örüntü Tanıma</Name>
+    <Desc>Bir Sahnede toplam 10 veya daha fazla hasar verdikten sonra 1 Light yeniler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205311">
+    <Name>Lütfen Daha Çok Çalışın!</Name>
+    <Desc>Sahnenin başında, hayatta bir veya daha fazla müttefik varsa 4 Protection kazanır ve en düşük HP'ye sahip müttefikin 10 HP'sini iyileştirir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205312">
+    <Name>Hadi Müzik Yapalım!</Name>
+    <Desc>'O Melodiyi ARZULUYORUM!' etkinleştiği Sahnede, müttefikleri güçlendiren bir Page kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205313">
+    <Name>Umutsuzluğun Armonisi</Name>
+    <Desc>Şarkı Söyleyen Makine müzik çalarken, güçlü bir Combat Page kullanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205321">
+    <Name>Şarkı Söyleyen Makine</Name>
+    <Desc>Hedef alınamaz. Eylemde bulunmaz. Hasar almaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205322">
+    <Name>Gösteriyi Başlat</Name>
+    <Desc>'O Melodiyi ARZULUYORUM!' etkinleştirildikten sonraki Sahnenin başında makinenin içinde bir karakter varsa, o Sahne için 'Performans' etkinleşir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205323">
+    <Name>Performans</Name>
+    <Desc>Sahnenin başında, makinenin içindeki karakter Maks. HP'sinin %30'u kadar hasar alır. Müzik çalarken tüm karakterler 5 Strength kazanır ve tüm Stagger hasar dirençleri "Fatal" olarak değişir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205331">
+    <Name>O Melodiyi ARZULUYORUM!</Name>
+    <Desc>Üçüncü Sahneden itibaren: her dört Sahnede bir kendine 5 Bind uygula, fazladan bir Hız zarı kazan ve farklı bir Combat Page seti kullan.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205332">
+    <Name>Müzik Bağımlılığı</Name>
+    <Desc>'O Melodiyi ARZULUYORUM!' etkinleştirildiği Sahnenin sonunda Singing Machine'in içinde kimse yoksa, en düşük HP'ye sahip Bağımlı Çalışan makineye girer.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205411">
+    <Name>Kurtuluş Eli</Name>
+    <Desc>En az HP'ye sahip düşmanı hedefler. Mühürlü zarları olan hedeflere öncelik verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205412">
+    <Name>Istırap</Name>
+    <Desc>Zarlar, hedefin HP'sine bağlı olarak Güç kazanır. (%75~%50 HP: Güç +1; %50 veya altı: Güç +2)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205413">
+    <Name>Huzur</Name>
+    <Desc>Bir karakterin tüm Hız zarları bu karakterin sayfa etkileriyle Mühürlenirse, Stagger olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205414">
+    <Name>Ağıt</Name>
+    <Desc>Sahnenin başında Stagger olmuş bir düşman varsa özel bir Combat Page kullanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205415">
+    <Name>Ebedi İstirahat</Name>
+    <Desc>Her 3 Sahnede bir Toplu Saldırı sayfası kullanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205421">
+    <Name>Nafile Çırpınış</Name>
+    <Desc>En az HP'ye sahip düşmanı hedefler; Angela bir sonraki aşamaya geçtiğinde bastırılır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205511">
+    <Name>Yedi Kurşun</Name>
+    <Desc>Stagger Resist 1'in altına düşmez. Angela'nın Stagger Resist'i 1'e ulaşırsa 50 HP kaybeder, sonraki Sahne tüm Stagger Resist'ini yeniler ve davranışını değiştirir.</Desc>
+  </PassiveDesc>
+
+
+  
+  <PassiveDesc ID="305111">
+    <Name>İfadeler</Name>
+    <Desc>Hız zarı sayısı, hayatta olan Librarian'ların sayısına göre belirlenir. Hız zarlarının atıldığı anda takınılan yüz ifadesine göre farklı Combat Page'ler kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305112">
+    <Name>Yüzüne Daha Büyük Bir Gülümseme Kondur</Name>
+    <Desc>Zarlar, mevcut ifadeye bağlı olarak farklı miktarlarda Güç kazanır; daha mutlu ifadeler daha az Güç anlamına gelir. Angela'nın kullandığı Combat Page'lerin mevcut ifadesine bağlı ek etkileri vardır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305113">
+    <Name>Dalgalanan Duygular</Name>
+    <Desc>Her 3 Sahnede bir güçlü bir Combat Page kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305211">
+    <Name>Cezbolmuş</Name>
+    <Desc>Bleed olan hedeflere öncelik verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305212">
+    <Name>Devasa Balta</Name>
+    <Desc>İsabet halinde 1 'Derin Yara' uygular. Hedefte 5 yığın Derin Yara varsa, Maks. HP'sinin %25'i kadar hasar verir ve tüm Derin Yara yığınlarını kaldırır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305213">
+    <Name>Parıltı</Name>
+    <Desc>Sahnenin başında bir düşmanda 3 veya daha fazla Bleed varsa güçlü bir Combat Page kullanır. Kullanıldıktan sonra, sonraki 2 Sahne boyunca bu sayfa tekrar kullanılmaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305221">
+    <Name>Hızlı</Name>
+    <Desc>Hız Zarı Yuvası +1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305311">
+    <Name>Av Başlıyor</Name>
+    <Desc>Bir müttefik öldükten sonra iki Sahne boyunca etkinleşir ve düşmanları hedefler. Bir müttefiki öldürmüş olan düşmanları hedefler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305312">
+    <Name>Teyakkuz</Name>
+    <Desc>Her 2 Sahnede bir diğer müttefiklere 4 Protection verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305321">
+    <Name>Yemek Vakti!</Name>
+    <Desc>'Koza' durumuna sahip düşmanları hedefler</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305411">
+    <Name>Sana Bir Hediye Vereceğim!</Name>
+    <Desc>Elinde en az 'Hediye' bulunan hedefe öncelik verir</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305412">
+    <Name>Komik Şaka</Name>
+    <Desc>Her 2 Sahnede bir her Librarian'ın eline bir 'Hediye' ekler. Ölen her iki Küçük Cadı’nın Dostu için fazladan bir 'Hediye' verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305413">
+    <Name>Kocamaaan~ Hediye!!</Name>
+    <Desc>Tüm Hediye Paketli Dostlar yenilirse, sonraki Sahne bir Toplu Saldırı sayfası kullanır. Ardından bu sayfa her 3 Sahnede bir kullanılır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305414">
+    <Name>Benimle Oynar Mısın?</Name>
+    <Desc>Blok zarları, rakibin elindeki 'Hediye' sayısının 4 katı kadar Güç kaybeder</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305415">
+    <Name>Yalnız Kalmak Üzücü</Name>
+    <Desc>Diğer tüm müttefikler öldüyse, tüm dirençler "Fatal" olarak değişir</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305421">
+    <Name>He…diye…</Name>
+    <Desc>Elinde en fazla 'Hediye' bulunan hedefe öncelik verir</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305422">
+    <Name>BUM!</Name>
+    <Desc>Üçüncü Sahnede, büyük hasar veren ve kullanıcıyı kendi kendini imha ettirmeden önce hedefine üç adet 'Hediye' kopyası veren güçlü bir Combat Page kullanır. Karakter bu sayfayı kullandıktan sonra ölür.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305423">
+    <Name>İşte Sürpriz Bir Hediye Geliyor</Name>
+    <Desc>Bu karakter ölürse, sonraki Sahne bir Küçük Cadı’nın Dostu ortaya çıkar. Karakter özel Combat Page'i kullanarak kendini imha edemeden öldürülürse, Dost %80 HP ile ortaya çıkar.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305431">
+    <Name>He…diye…</Name>
+    <Desc>Elinde en fazla 'Hediye' bulunan hedefe öncelik verir</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305432">
+    <Name>Ver Şu Hediyeyi!</Name>
+    <Desc>Saldırı zarları, hedefin elindeki 'Hediye' sayısı kadar Güç kazanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305511">
+    <Name>Isırgan Otundan Giysi</Name>
+    <Desc>2. Sahneden itibaren, her Sahnenin başında bir Kardeş çağırır. Halihazırda hayatta olan 5 müttefik varsa etkinleşmez.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305512">
+    <Name>Korunacak Aile</Name>
+    <Desc>Sahnenin başında dört Kardeş hayattaysa, bir Toplu Saldırı sayfası kullanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305513">
+    <Name>Kırık Rüya</Name>
+    <Desc>Sahne başında dört Kardeş ölmüşse bir Mass Attack sayfası kullanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305521">
+    <Name>Birinci Kardeş</Name>
+    <Desc>Bu karakter hayattayken Angela bir Speed zarı kazanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305531">
+    <Name>İkinci Kardeş</Name>
+    <Desc>Bu karakter hayattayken Angela'nın Speed değerleri 3 artar</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305541">
+    <Name>Üçüncü Kardeş</Name>
+    <Desc>Bu karakter hayattayken Angela saldırıları yansıtan bir Combat Page kullanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305551">
+    <Name>Dördüncü Kardeş</Name>
+    <Desc>Bu karakter hayattayken Angela'nın saldırıları dirençlerden bağımsız olarak "Fatal" hasar verir</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305561">
+    <Name>Beşinci Kardeş</Name>
+    <Desc>Bu karakter hayattayken Angela 5 Bleed ve Fragile uygulayan bir Combat Page kullanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305571">
+    <Name>Altıncı Kardeş</Name>
+    <Desc>Bu karakter ölürse Angela Stagger olur</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="405111">
+    <Name>Dokunaçlar</Name>
+    <Desc>Başarılı bir Pierce saldırısında hedefin Maksimum Stagger Resist değerini %5 azaltır. (En fazla 10 kez birikir)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405112">
+    <Name>Yankılar</Name>
+    <Desc>Üçüncü Sahne'den başlayarak her 2 Sahne'de bir 'Echoes from the Beyond' Combat Page'ini kullanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405113">
+    <Name>Anlaşılmaz</Name>
+    <Desc>Saldırılarla iki kat Stagger hasarı verir</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="405211">
+    <Name>İki Kişilik Evren</Name>
+    <Desc>Diğer tüm müttefikler öldükten sonra HP kaybeder ve Stagger olur. Ardından hedeflenebilir hale gelir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405212">
+    <Name>Veda Gözyaşları</Name>
+    <Desc>Sahne başında bir müttefik askıya alınmış yaşam durumundaysa Ağlama moduna geçer; değilse İyileştirme moduna geçer. Karakter Sahne başında Ağlama modundaysa bir Mass Attack sayfası kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405213">
+    <Name>Çakıl Taşı</Name>
+    <Desc>Karakter Sahne başında İyileştirme modundaysa diğer tüm müttefiklerin HP'sini maks. HP'lerinin %10'u kadar yeniler ve hiçbir eylemde bulunmaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405221">
+    <Name>Beni Bırakma</Name>
+    <Desc>HP 1'in altına düşmez; ölümcül hasar aldığında sonraki 2 Sahne boyunca askıya alınmış yaşam durumuna girer. Bu durumdan uyandığında Maks. HP'nin %70'ini yeniler. Sahne başında Angela hariç tüm müttefiklerin HP'si 1 ise ölür.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="405311">
+    <Name>Dayanılmaz Zevk</Name>
+    <Desc>Her Sahne'nin başında karakterler ellerindeki her 'Pleasure' sayfası için 1 Light yeniler. İsabet halinde hedefte üç 'Pleasure' sayfası varsa 20 hasar verir ve o sayfaları tüketir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405312">
+    <Name>Kafanın Patlama Zamanı</Name>
+    <Desc>Bir Librarian'da 2 veya daha fazla 'Pleasure' kopyası varsa bir Mass Attack sayfası kullanır. Kullanıldıktan sonra bu sayfa sonraki Sahne boyunca tekrar kullanılmaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405313">
+    <Name>Mutluluk Veren Dikenler</Name>
+    <Desc>İsabet halinde hedefe 2 Pozitif Emotion Coin verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405314">
+    <Name>Çırpınış</Name>
+    <Desc>Menzilli sayfalardan hasar almaz.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="405415">
+    <Name>Topraktan Yapılmış Bebek</Name>
+    <Desc>Burn veya Bleed'den hasar almaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405412">
+    <Name>Açan Çiçek Kokusu</Name>
+    <Desc>Bu karakterin saldırıları Librarian'lara yalnızca Stagger hasarı verir. Bir Librarian Stagger olursa anında öldürülür ve sonraki Sahne'de 'Topraktan Çıkan' ortaya çıkar.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405411">
+    <Name>Nefessiz Kefaret</Name>
+    <Desc>Bu karakter yalnızca 'Defne Çelengi' durumuna sahip Librarian'dan hasar alır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405413">
+    <Name>Solmayan Çiçek</Name>
+    <Desc>2. Sahne'den başlayarak her Sahne'nin başında Angela'nın arkasında bir taç yaprak açar. Sahne başında üç taç yaprak birikmişse hepsini kaldırır ve bir Mass Attack sayfası kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405414">
+    <Name>Taç Yaprak Gözyaşları</Name>
+    <Desc>Stagger olduğunda 40 HP kaybeder ve sonraki Sahne'nin başında tüm taç yaprakları kaldırır. Ayrıca tüm Librarian'lar maks. Stagger Resist değerlerinin %50'sini yeniler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405421">
+    <Name>Geldiğim Toprağa…</Name>
+    <Desc>Bu karakter Stagger olduğunda ölür.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405423">
+    <Name>Topraktan Yapılmış Bebek</Name>
+    <Desc>Burn veya Bleed'den hasar almaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405422">
+    <Name>Açan Çiçek Kokusu</Name>
+    <Desc>Bu karakterin saldırıları Librarian'lara yalnızca Stagger hasarı verir. Bir Librarian Stagger olursa anında öldürülür ve sonraki Sahne'de 'Topraktan Çıkan' ortaya çıkar.</Desc>
+  </PassiveDesc>
+
+
+  
+  <PassiveDesc ID="405511">
+    <Name>Dünyanın En Güzel Performansı</Name>
+    <Desc>Savaş 5 Sahne sürer; 6. Sahne'de sonraki aşamaya geçer. Her Sahne'de benzersiz Combat Page'ler kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405512">
+    <Name>Topluluk</Name>
+    <Desc>Sahne başında eylem yapabilen diğer müttefiklerin sayısı kadar Güç kazanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405521">
+    <Name>Sessiz Performans</Name>
+    <Desc>Combat Page kullanmaz. Stagger olduğunda aşama boyunca Hareketsiz kalır.</Desc>
+  </PassiveDesc>
+
+
+  <PassiveDesc ID="405611">
+    <Name>Dünyanın En Güzel Performansı</Name>
+    <Desc>Her 6 Sahne'de bir döngüye giren benzersiz bir davranış düzenini izler. Dirençler ve Speed zarı sayısı her Sahne değişir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405612">
+    <Name>Durmadan Tekrarlayan Performans</Name>
+    <Desc>'Curtain Call' Combat Page'ini kullandıktan sonra tüm müttefiklerin HP'sini yeniler. İyileştirme her tekrarda azalır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405613">
+    <Name>Coşkulu Hayranlık</Name>
+    <Desc>Stagger olmuş Librarian'lara 'Coşkulu Hayranlık' durumu verilir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405614">
+    <Name>Topluluk</Name>
+    <Desc>Sahne başında, eyleme geçebilen diğer müttefiklerin sayısı kadar Güç kazanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405621">
+    <Name>Sessiz Doruk</Name>
+    <Desc>Döngünün beşinci ve altıncı ölçülerinde eyleme geçmez</Desc>
+  </PassiveDesc>
+
+
+  
+  <PassiveDesc ID="505101">
+    <Name>Tersine Değişim</Name>
+    <Desc>
+      Histeri göstergesi dolduğunda dönüşür. Histeri göstergesi Clash kaybedildiğinde veya işaretli karakterler tarafından saldırıya uğrandığında artar; Clash kazanıldığında veya işaretli karakterlere saldırıldığında azalır. Gösterge doldukça ekran soldan sağa doğru pembeleşir.
+      Sahne sonunda tüm Light'ı yeniler ve 2 Page çeker.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505102">
+    <Name>Nefret Adına</Name>
+    <Desc>Her 2 Sahnede bir hedefte "işaret" bırakan bir Page kullanır. İşaretli karakterin tüm dirençleri "Zayıf" olur ve karakter öncelikli olarak Roland tarafından hedef alınır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505103">
+    <Name>Arcana Slave</Name>
+    <Desc>Her 4 Sahnede bir tüm Librarian'ları hedef alan bir Toplu Saldırı Page'i kullanır. Her bir Librarian, oynadığı Page'deki tüm zar atışlarının toplamı Toplu Saldırı'nın zar atışına eşit veya daha yüksekse saldırıyı engelleyebilir.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="505211">
+    <Name>Sadık Koruma</Name>
+    <Desc>Hedef alınamaz. Eyleme geçmez.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505212">
+    <Name>Keder</Name>
+    <Desc>Her 3 Sahnede bir rastgele bir kılıca Gözyaşı verir. Karakter Stagger durumundaysa bir sonraki Sahne etkinleşir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505213">
+    <Name>Umutsuzluk</Name>
+    <Desc>Gözyaşı etkisindeki bir kılıç ölümcül hasar aldığında, bir sonraki Sahne Umutsuzluk durumuna düşer.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505214">
+    <Name>Umutsuzluğun Lütfu</Name>
+    <Desc>Karakter Umutsuzluk durumuna düştüğünde, tüm kılıçlar HP ve Stagger Resist değerlerini tamamen yeniler ve özel Combat Page'ler kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505215">
+    <Name>Kırık Bir Kalp</Name>
+    <Desc>Umutsuzluk durumundaki tüm kılıçlar karakteri delip geçerse, bir sonraki Sahne Stagger olur ve hedef alınabilir hale gelir.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="505221">
+    <Name>Gözyaşı</Name>
+    <Desc>Gözyaşı etkisi altındayken bir Hız zarı kazanır, özel Page'ler kullanır ve dirençlerini değiştirir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505222">
+    <Name>Mühlet</Name>
+    <Desc>Ölümcül hasar aldığında askıya alınma durumuna geçer. İki Sahne sonra yeniden canlanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505223">
+    <Name>Umutsuzluğu Delen Kılıç</Name>
+    <Desc>Umutsuzluk durumundayken hedefine hiç hasar veremezse, kılıç Roland'ı delip geçerek ona hasar verir.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="505311">
+    <Name>Titreyen Arzu</Name>
+    <Desc>HP %50 veya daha altına düşerse, bir sonraki Sahne Açgözlülük Kralı'na dönüşür. Dönüşmeden önce HP %50'nin altına düşmez.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505312">
+    <Name>Altın Yol</Name>
+    <Desc>Her 3 Sahnede bir Parlak Saadet oluşturur ve hedef alınamaz hale gelir, ancak eyleme geçmez. Bir sonraki Sahne tüm Librarian'lara karşı özel bir Combat Page kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505313">
+    <Name>Narsisizm</Name>
+    <Desc>Üç veya daha az Librarian özel Combat Page'in saldırısını engellemeyi başarırsa, bir sonraki Sahne 3 Strength ve Haste kazanır. (İki veya daha az Librarian hayattaysa, Page'i bir Librarian'ın engellemesi veya hiçbirinin engellememesi bu etkiyi etkinleştirir)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505314">
+    <Name>Anlık Saadet</Name>
+    <Desc>Tüm Librarian'lar özel Combat Page'in saldırısını başarıyla engellerse, Roland bir sonraki Sahne Stagger olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505321">
+    <Name>Açgözlülük Kralı</Name>
+    <Desc>Farklı bir Combat Page seti kullanır. İsabetli bir vuruşta, hedefteki Bleed birikimi kadar ek hasar verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505322">
+    <Name>Kralın Yolu</Name>
+    <Desc>Her 3 Sahnede bir Parlak Saadet oluşturur ve hedef alınamaz hale gelir, ancak eyleme geçmez. Bir sonraki Sahne tek bir hedefe karşı özel bir Combat Page kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505323">
+    <Name>Oburluk</Name>
+    <Desc>Bir Librarian özel Combat Page'in saldırılarından herhangi birini engelleyemezse, tüm Librarian'lara 15 hasar verir ve 25 HP yeniler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505324">
+    <Name>Bir Anlık Saadet</Name>
+    <Desc>Bir Librarian özel Combat Page'in tüm saldırılarını başarıyla engellerse, Roland bir sonraki Sahne Stagger olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505331">
+    <Name>Parlak Saadet</Name>
+    <Desc>Bir Sahne boyunca var olur. Onu yenen Librarian'a özel Combat Page'ler verir.</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="505411">
+    <Name>Bugünün Oyunu</Name>
+    <Desc>Münzevi'yi yalnızca Roland yenebilir. Münzevi yenildiğinde savaş bir sonraki aşamaya geçer.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505412">
+    <Name>Kör Öfke</Name>
+    <Desc>Öncelikli olarak Münzevi'nin Asaları'na saldırır. Hiç Münzevi'nin Asası yoksa Münzevi'ye saldırır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505413">
+    <Name>Öte Dünyaların Günahkârları!</Name>
+    <Desc>Bir veya daha fazla Münzevi'nin Asası mevcutken toplam 30 hasar aldıktan sonra, bir sonraki Sahne 'KÖTÜLÜĞÜN TECELLİLERİ!!!!' adlı Toplu Saldırı Page'ini kullanır. Ardından toplam hasar sayacı sıfırlanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505414">
+    <Name>Kaynayan Öfke</Name>
+    <Desc>Roland Münzevi'ye saldırmaya başladığında, 'KÖTÜLÜĞÜN TECELLİLERİ!!!!' adlı Toplu Saldırı Page'ini kullanır. Bu Page bundan sonra her 2 Sahnede bir kullanılır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505421">
+    <Name>Sömürülen</Name>
+    <Desc>Bir Librarian'ın saldırılarıyla HP 30'un altına düşmez. Sahne sonunda karakterin HP'si 30 veya daha düşükse, bir sonraki Sahne Maks. HP'nin %50'sini yeniler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505422">
+    <Name>Sevgili Yoldaş</Name>
+    <Desc>Roland'a karşı Clash yaparken +5 Güç kazanır. Burn, Bleed veya Erosion'dan hasar almaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505423">
+    <Name>Başka Dünyadan Gelen Ziyaretçi</Name>
+    <Desc>Bir veya daha fazla Münzevi'nin Asası mevcutken her 2 Sahnede bir Toplu Saldırı Page'i kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505424">
+    <Name>İki Diyar Buluştuğunda</Name>
+    <Desc>
+      Tüm Münzevi'nin Asaları yenildiğinde davranışını değiştirir. Yeni döngünün ilk Sahnesinde Roland'a saldırır.
+      İkinci Sahnede Roland'a tekrar saldırdıktan sonra, daha fazla Münzevi'nin Asası çağıran bir Toplu Saldırı Page'i kullanır.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505431">
+    <Name>Münzevi'nin Asası</Name>
+    <Desc>Roland'a saldırır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="505500">
+    <Name>Her Şey Hiçliğe Döner</Name>
+    <Desc>Şu sırayla döngüye giren benzersiz davranış modlarına sahiptir: Hiçlik -&gt; Açgözlülük -&gt; Nefret -&gt; Umutsuzluk -&gt; Gazap. Her mod farklı pasif yetenekler ve Combat Page'ler içerir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505501">
+    <Name>Beyhude Çaba</Name>
+    <Desc>'Gazap' modu dışında Stagger hasarı almaz. Bleed, Burn ve Erosion'dan hasar almaz. Bu karakterin Hız zarları mühürlenemez.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505502">
+    <Name>Değersiz Açgözlülük</Name>
+    <Desc>
+      Kullanan kişi 'Mutluluğun Büyülü Kızı' olmadığı sürece bu karaktere karşı kullanılan Combat Page'ler 5 Güç kaybeder.
+      Bu karakter bir Clash'i her kaybettiğinde, rastgele bir müttefik 'Saadet Parçası' Combat Page'ini kazanır. İkinci Sahne'de 'Altın Yol' Toplu Saldırı sayfasını kullanır.
+      Tüm müttefikler 'Altın Yol' saldırısını engellerse 50 HP kaybeder ve sonraki Sahne 'Nefret' moduna geçer.
+      Herhangi bir müttefik isabet alırsa tüm Librarian'lara 10 hasar verir ve 20 HP yeniler.
+      Başarılı bir isabette hedefteki Bleed miktarına eşit ek hasar verir.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505503">
+    <Name>Anlamsız Nefret</Name>
+    <Desc>
+      Kullanan kişi 'Sevginin Büyülü Kızı' olmadığı sürece bu karaktere karşı kullanılan Combat Page'ler 5 Güç kaybeder.
+      Toplam 10 Clash kazandıktan sonraki Sahne 'Arcana Slave' Toplu Saldırı sayfasını kullanır.
+      Sevginin Büyülü Kızı 'Arcana Slave!' sayfasını kullanırsa 50 HP kaybeder ve sonraki Sahne 'Umutsuzluk' moduna geçer.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505504">
+    <Name>Manasız Umutsuzluk</Name>
+    <Desc>
+      Kullanan kişi 'Adaletin Büyülü Kızı' olmadığı sürece bu karaktere karşı kullanılan Combat Page'ler 5 Güç kaybeder.
+      Bu karakterin kullandığı bir Combat Page'deki tüm zarlar bir Clash'te kaybeder veya berabere kalırsa, o sayfa sonraki Sahne'den itibaren kilitlenir.
+      Üç sayfanın tümü kilitlenirse 50 HP kaybeder ve sonraki Sahne 'Öfke' moduna geçer.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505505">
+    <Name>Nedensiz Öfke</Name>
+    <Desc>
+      Kullanan kişi 'Cesaretin Büyülü Kızı' olmadığı sürece bu karaktere karşı kullanılan Combat Page'ler 5 Güç kaybeder.
+      Her 2 Sahne'de bir Toplu Saldırı sayfası kullanır. Stagger durumuna girdiğinde 50 HP kaybeder ve 'Nihil' moduna geçer.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505511">
+    <Name>Taşlaşmış Nefret</Name>
+    <Desc>
+      Sonraki Sahne'nin başında Sevginin Büyülü Kızı, bu heykeli kıran Librarian'ın yerini alır.
+      Heykeli bir Büyülü Kız kırarsa bunun yerine mevcut HP'si en düşük olan Librarian'ın yeri değiştirilir.
+      Büyülü Kızlar; özgün istatistiklere, pasif yeteneklere ve Combat Page'lere sahip özel Key Page'lere sahiptir.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505521">
+    <Name>Kemikleşmiş Umutsuzluk</Name>
+    <Desc>
+      Sonraki Sahne'nin başında Adaletin Büyülü Kızı, bu heykeli kıran Librarian'ın yerini alır.
+      Heykeli bir Büyülü Kız kırarsa bunun yerine mevcut HP'si en düşük olan Librarian'ın yeri değiştirilir.
+      Büyülü Kızlar; özgün istatistiklere, pasif yeteneklere ve Combat Page'lere sahip özel Key Page'lere sahiptir.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505531">
+    <Name>Fosilleşmiş Açgözlülük</Name>
+    <Desc>
+      Sonraki Sahne'nin başında Mutluluğun Büyülü Kızı, bu heykeli kıran Librarian'ın yerini alır.
+      Heykeli bir Büyülü Kız kırarsa bunun yerine mevcut HP'si en düşük olan Librarian'ın yeri değiştirilir.
+      Büyülü Kızlar; özgün istatistiklere, pasif yeteneklere ve Combat Page'lere sahip özel Key Page'lere sahiptir.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505541">
+    <Name>Kayaçlaşmış Öfke</Name>
+    <Desc>
+      Sonraki Sahne'nin başında Cesaretin Büyülü Kızı, bu heykeli kıran Librarian'ın yerini alır.
+      Heykeli bir Büyülü Kız kırarsa bunun yerine mevcut HP'si en düşük olan Librarian'ın yeri değiştirilir.
+      Büyülü Kızlar; özgün istatistiklere, pasif yeteneklere ve Combat Page'lere sahip özel Key Page'lere sahiptir.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505561">
+    <Name>Sahipsiz Kılıç</Name>
+    <Desc>Adaletin Büyülü Kızı dışındaki herhangi bir karakteri hedef alır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505600">
+    <Name>Gerçek Bir Büyülü Kız</Name>
+    <Desc>Sahne başında 3 sayfa çek ve Light'ı tamamen yenile.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505611">
+    <Name>Sevgi!</Name>
+    <Desc>Özgün Combat Page'lerden oluşan bir set kullanır. Toplamda 10 Clash kazandıktan sonra 'Arcana Slave!' sayfasının Maliyeti 0'a düşer. (Sayfa kullanıldığında Maliyet sıfırlanır)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505621">
+    <Name>Adalet!</Name>
+    <Desc>Özgün Combat Page'lerden oluşan bir set kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505631">
+    <Name>Mutluluk!</Name>
+    <Desc>Özgün Combat Page'lerden oluşan bir set kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505641">
+    <Name>Cesaret!</Name>
+    <Desc>Özgün Combat Page'lerden oluşan bir set kullanır.</Desc>
+  </PassiveDesc>
+
+  
+  
+  <PassiveDesc ID="605111">
+    <Name>Kabusun Sonu</Name>
+    <Desc>Paralı Asker Roland, Kurt'u öldürürse savaş sonraki aşamaya geçer; Kurt'tan önce ölürse savaş kaybedilir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605112">
+    <Name>İntikam Hırsı</Name>
+    <Desc>HP %50 veya altındayken her Sahne 1 Strength kazanır. (Öfke veya Sapmış Öfke sırasında etkinleşmez)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605113">
+    <Name>Tereddütsüz</Name>
+    <Desc>Her 2 Sahne'de bir tüm karakterleri hedef alan 'Tereddütsüz Vuruş' kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605114">
+    <Name>Öfke</Name>
+    <Desc>Öfke göstergesi dolduğunda öfke durumuna geçer. Öfke göstergesi Kurt'tan hasar alındığında yükselir, Kurt'a hasar verildiğinde azalır. Öfke göstergesi doldukça ekran daha da kızarır. (Öfke: 2 Sahne sürer. Her Sahne +2 Strength kazanır ve Toplu Saldırı sayfaları kullanır.)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605115">
+    <Name>Çıkışsız Hiddet</Name>
+    <Desc>Bir Librarian Kurt'a öldürücü darbeyi indirirse 'Sapmış Öfke' durumuna geçer, ardından Maks. HP'sinin %50'sini ve Stagger Resist'ini tamamen yeniler. (Sapmış Öfke: Kalıcıdır. Her Sahne +4 Strength kazanır ve Toplu Saldırı sayfaları kullanır.)</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="605120">
+    <Name>Keskin Pençeler</Name>
+    <Desc>İsabette hedefe 1 Yara İzi uygular. Hedefteki Yara İzi yığınlarına eşit ek hasar verir. 4 veya daha fazla Yara İzi'ne sahip hedeflere karşı zarlar +2 Güç kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605121">
+    <Name>Kükreyen Kurt</Name>
+    <Desc>HP %50'den yüksekken her 4 Sahne'de bir 'Uluma' Toplu Saldırı sayfasını kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605122">
+    <Name>Uluyan Kabus</Name>
+    <Desc>HP %50 veya altına düştüğünde 2 Hız Zarı kazanır ve her 2 Sahne'de bir 'Uluma' kullanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="605211">
+    <Name>Kurdun Rolü</Name>
+    <Desc>Savaş başlangıcında rastgele bir yardımcı Librarian'ı yutar. Yutulan Librarian kaçarsa veya sindirilirse 2 Sahne sonra başka bir Librarian'ı yutar.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605212">
+    <Name>İlahi Adalet Saati</Name>
+    <Desc>Bir Librarian'ı yuttuktan sonra Maks. Stagger Resist'i geçici olarak iki katına çıkarır ve tamamen yeniler; ardından sonraki Sahne için tüm Stagger hasar dirençleri "Ölümcül" olarak değişir. Hız Zarı sayısı değişir ve farklı Combat Page'ler kullanılır. Kurt Roland o Sahne içinde Stagger durumuna girerse esir Librarian'ı dışarı çıkarır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605213">
+    <Name>Koyun Postu</Name>
+    <Desc>Yutulan Librarian dışarı çıkarıldığında Maks. HP'sinin %25'ini kaybeder ve Stagger durumuna geçer.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605214">
+    <Name>İçgüdüler</Name>
+    <Desc>Kurt Roland bir Librarian'ı yuttuğu Sahne'nin ardından Stagger olmazsa Librarian ölür.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605215">
+    <Name>Koca Kötü Kurt Olmaya Yazgılı</Name>
+    <Desc>İki Librarian yutulup sindirilmişse dönüşür. Ayrıca bir Sahne'nin başında HP %50 veya altındaysa da dönüşür. Dönüşmeden önce HP %50'nin altına düşmez.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605221">
+    <Name>Dönüşüm</Name>
+    <Desc>Dönüştüğünde Maks. Stagger Resist artar ve Stagger Resist tamamen yenilenir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605222">
+    <Name>Karanlığın İçine</Name>
+    <Desc>Karakter, dönüşüm anındaki HP'sinin %25'ini veya daha fazlasını kaybettikten sonra sonraki 2 Sahne boyunca 'Gölgelerde Gizlenme' durumunu kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605223">
+    <Name>Gölgelerdeki Pusucu</Name>
+    <Desc>Karakter 'Gölgelerde Gizlenme' durumuna sahipken, karakterin hedef aldığı Librarian'lar dışındaki Librarian'lar onu hedef alamaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605224">
+    <Name>Bitkinlik</Name>
+    <Desc>'Gölgelerde Gizlenme' etkisi sona erdikten sonra 'Uluma' Toplu Saldırı sayfasını kullanır; o Sahne için tüm Stagger hasar dirençleri "Ölümcül" olarak değişir.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="605301">
+    <Name>Cesetlerin Peşinde</Name>
+    <Desc>'Korkunç Çığlık' ve 'Kusmuk' dışındaki Combat Page'leri ayrım gözetmeksizin kullanır. Bir müttefiki yendiğinde mevcut HP'sinin %30'unu yeniler.</Desc>
+  </PassiveDesc>
+    <PassiveDesc ID="605302">
+    <Name>Erimiş Cesetler</Name>
+    <Desc>Karakter Maks. HP'sinin %25'inden fazlasını (62/87/112) her kaybettiğinde, sonraki Sahnenin başında 'Eriyen Cesetler' ortaya çıkar.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605311">
+    <Name>Bölünen</Name>
+    <Desc>HP 0'a düştüğünde cesetlere bölünür. Tüm cesetler 3 Sahne içinde yenilirse savaş sonraki aşamaya geçer. Aksi takdirde karakter 1. Aşama olarak dirilir. (Dirildiğinde, kalan tüm Eriyen Cesetlerin sahip olduğu HP toplamı kadar HP yeniler.)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605312">
+    <Name>Büyüyen Kütle</Name>
+    <Desc>HP tamamen yenilendiğinde 2. Aşamaya dönüşür.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605321">
+    <Name>Bölünebilir Ama Eklenebilir</Name>
+    <Desc>HP 0'a düştüğünde tekrar 1. Aşamaya dönüşür. HP tamamen yenilendiğinde 3. Aşamaya dönüşür.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605322">
+    <Name>Korkunç Kahkaha</Name>
+    <Desc>Sahnenin başında 1 Strength kazanır. Her 2 Sahnede bir 'Korkunç Çığlık' kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605331">
+    <Name>Bölünme</Name>
+    <Desc>HP 0'a düştüğünde tekrar 2. Aşamaya dönüşür.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605332">
+    <Name>Kokuşmuş Kusmuk</Name>
+    <Desc>Sahnenin başında 2 Strength kazanır. Her 2 Sahnede bir 'Kusmuk' kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605341">
+    <Name>Çürüme</Name>
+    <Desc>Vuruş aldığında, kendisine saldıran Librarian'a 8 hasar verir ve ona 1 Fragile uygular.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="605411">
+    <Name>Su Korkusu</Name>
+    <Desc>Karakterin 5'ten az Kanı varsa, eksik Kan miktarıyla orantılı olarak Strength kazanır. (En fazla 3)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605412">
+    <Name>Susuzluk</Name>
+    <Desc>Karakterin 2 veya daha az Kanı varsa özel bir Combat Page kullanır. (2 Sahne bekleme süresi vardır.)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605413">
+    <Name>Kan Ziyafeti</Name>
+    <Desc>
+      Karakterin 5 veya daha fazla Kanı varsa bir Toplu Saldırı sayfası kullanır: 'Kan Ziyafeti'. (3 Sahne bekleme süresi vardır.)
+      Karakter aşamanın ilk 4 Sahnesinde bu sayfayı kullanmadıysa, 5. Sahnede kullanılır.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605414">
+    <Name>Şekil Değiştirme</Name>
+    <Desc>
+      HP %50 veya altına düşerse sonraki Sahne şekil değiştirir. Bundan önce HP %50'nin altına inmez.
+      Şekil değiştirdiğinde tüm Kızıl Yarasaları yener ve 5 Kan kazanır.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605431">
+    <Name>Şekil Değiştirme</Name>
+    <Desc>Şekil değiştirdiğinde tüm Kızıl Yarasaları yener ve 5 Kan kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605432">
+    <Name>Su Korkusu</Name>
+    <Desc>Karakterin 5'ten az Kanı varsa, eksik Kan miktarıyla orantılı olarak Strength kazanır. (En fazla 3)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605433">
+    <Name>Akan Kan</Name>
+    <Desc>Sahnenin başında 1 Kan kaybeder.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605434">
+    <Name>Dayanılmaz Kuraklık</Name>
+    <Desc>Karakterin 2 veya daha az Kanı varsa özel bir Combat Page kullanır. (2 Sahne bekleme süresi vardır.)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605435">
+    <Name>Kan Şehveti</Name>
+    <Desc>
+      Karakterin 0 Kanı varsa bir Toplu Saldırı sayfası kullanır: 'Kan Şehveti'. (3 Sahne bekleme süresi vardır.)
+      Karakter şekil değiştirdikten sonraki 3 Sahne boyunca bu sayfayı kullanmadıysa, 4. Sahnede kullanılır.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605421">
+    <Name>Su Korkusu</Name>
+    <Desc>Karakterin 1 veya daha az Kanı varsa 2 Strength kazanır.</Desc>
+  </PassiveDesc>
+
+
+  
+  <PassiveDesc ID="605511">
+    <Name>Kabuk</Name>
+    <Desc>Her 2 Sahnede bir, rastgele bir yardımcı Librarian üzerinde 'Kabuk Giy' Combat Page'ini kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605512">
+    <Name>Evrimleşen</Name>
+    <Desc>HP 0'a ulaşırsa, sonraki Sahnenin başında ikinci formuna dönüşür.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605521">
+    <Name>Hâlâ Evrimleşiyor</Name>
+    <Desc>2 Sahne geçtikten sonra üçüncü forma evrimleşir. Üçüncü formun HP'si, evrim anında mevcut formun sahip olduğu kalan HP miktarına bağlıdır. (Maks. HP'nin en az %70'i)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605522">
+    <Name>Yenileyici</Name>
+    <Desc>Sahnenin başında Maks. HP'nin %50'sini yeniler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605531">
+    <Name>Sertlik</Name>
+    <Desc>10 veya daha az hasar verecek saldırıları yok sayar.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605532">
+    <Name>Yenileyici</Name>
+    <Desc>Karakter bir Sahne içinde 80 veya daha az hasar aldıysa, Sahnenin sonunda Maks. HP'sinin %10'unu yeniler.</Desc>
+  </PassiveDesc>
+
+  
+  
+  
+  <PassiveDesc ID="705111">
+    <Name>Bereketli Mahsul</Name>
+    <Desc>Elinde en fazla 'Bilgelik' kopyası bulunan hedefe öncelik verir. Zarlar, hedefin elindeki 'Bilgelik' sayısı kadar Güç kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705112">
+    <Name>Hasat</Name>
+    <Desc>Her 3 Sahnede bir güçlü bir Combat Page kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705121">
+    <Name>Bilgelik Devşirme</Name>
+    <Desc>Her 3 Sahnede bir ilave Hız zarı kazanır ve isabet ettiğinde hedefin Combat Page'ini emip kullanıcının HP'sini yenileyen 'Bilgelik Hasadı' sayfasını kullanır. Hedefin emilecek Combat Page'i kalmadıysa bunun yerine ilave hasar (5~20) verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705122">
+    <Name>Bilgenin Huzuru</Name>
+    <Desc>'Bilgelik Hasadı', 'Bilgelik' ile Clash'e girerse hasatçı (kullanıcı) çatışmanın sonunda 20 Stagger hasarı alır ve sonraki Sahne 3 Feeble ile Bind kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705123">
+    <Name>Zihinsel Çaba</Name>
+    <Desc>'Bilgelik Hasadı' ile 'Bilgelik' olmayan bir sayfa emdikten sonra, emilen sayfa sayısı kadar Strength ve Endurance kazanır ve emilen sayfalardan birini kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705124">
+    <Name>Saman Beyinli</Name>
+    <Desc>Sahnenin başında hiç sayfası olmayan tüm Librarian'lar Stagger durumuna geçer.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="705211">
+    <Name>Sık Orman</Name>
+    <Desc>Aşama boyunca tüm Librarian'ların Light'ı maksimuma yenilenir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705212">
+    <Name>Hâlâ Yetersiz</Name>
+    <Desc>
+      Her Sahne, en fazla Light'a sahip karakteri hedef alır.
+      Saldırırken, tüm zarlar hedefin sahip olduğu Light miktarı kadar Güç kazanır.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705213">
+    <Name>Sıcak Bir Kalp</Name>
+    <Desc>Sahnenin başında, Sıcak Kalp miktarı kadar Light yeniler. Sahnenin sonunda 1 yük Sıcak Kalp kaybeder.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705214">
+    <Name>Bir Kalp İstiyorum</Name>
+    <Desc>Sahne başlangıcında Sıcak Kalp miktarı 0 ise en düşük HP'ye sahip Ağacı hedef al.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705215">
+    <Name>Atan Kalp</Name>
+    <Desc>Başka bir karakteri alt ettiğinde Maksimum HP'nin %20'sini iyileştir ve 3 yük Sıcak Kalp kazan.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705216">
+    <Name>Boş Göğüs</Name>
+    <Desc>
+      Karakter 2 Sahne boyunca Sıcak Kalp'e sahip olmazsa bir sonraki Sahne başlangıcında Stagger olur.
+      Stagger'dan kurtulduğunda en düşük HP'ye sahip bir Ağacı kes.
+    </Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="705311">
+    <Name>Eve Giden Yolda</Name>
+    <Desc>Aşama başladığında 'Ev'i ortaya çıkarır ve 'Ev' ile iki librarian'a 'Sarı Tuğlalı Yol' uygulayan bir Toplu Saldırı sayfası kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705312">
+    <Name>Arkadaşlar! Hadi Eve Gidelim~!</Name>
+    <Desc>İkinci Sahne'de, 'Ev'i ve 'Sarı Tuğlalı Yol'a sahip librarian'ları hedef alan 'Arkadaşlar! Hadi Eve Gidelim~!' Combat Page'ini kullanır. 
+Combat Page 'Ev'e isabet ederse savaş kaybedilir.
+'Sarı Tuğlalı Yol'a sahip tüm librarian'lar 'Arkadaşlar! Hadi Eve Gidelim~!' ile olan Clash'i kazanırsa 'Ev'e yapılan saldırı iptal edilir.</Desc>  </PassiveDesc>
+  <PassiveDesc ID="705313">
+    <Name>Seni… Kahrolası Büyücü…!</Name>
+    <Desc>
+      Karakterin 'Ev'e yönelik saldırısı iki kez iptal edildikten sonra tüm dirençleri "Fatal" olarak değişir ve bir sonraki Sahne'de güçlü bir Toplu Saldırı kullanır.
+      Herhangi bir librarian bu saldırıdan isabet alırsa sonraki Sahne'de 'Ev' ortaya çıkar.
+      Hiçbir librarian saldırıdan hasar almazsa karakter sonraki Sahne'de Stagger olur ve Stagger'dan sonraki Sahne'de 'Ev' ortaya çıkar.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705321">
+    <Name>Cesur</Name>
+    <Desc>'Eve Giden Yol' ölene kadar tüm hasar türlerine karşı bağışıktır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705322">
+    <Name>Korkak</Name>
+    <Desc>'Eve Giden Yol' öldüğünde tüm dirençler "Fatal" olarak değişir ve Maksimum HP azalır. Hız zarı ve Combat Page sayısı da değişir.</Desc>
+  </PassiveDesc>
+
+  
+  
+  <PassiveDesc ID="705411">
+    <Name>Diriliş</Name>
+    <Desc>İlk Sahne'de tüm Jack'leri uyandıran ve bir librarian'a Unutkanlık uygulayan Combat Page'ler kullanır. Ardından her 4 Sahne'de bir tekrarlanan özgün bir davranış düzeni izler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705412">
+    <Name>Mahrum Bırakılanın Istırabı</Name>
+    <Desc>Unutkanlık durumundaki bir librarian bu durumdan kurtulduktan sonra, sonraki Sahne'nin başında bu karakterin tüm dirençleri "Fatal" olarak değişir ve bir Toplu Saldırı sayfası kullanır. Ardından bu düzeni tekrarlar.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705413">
+    <Name>Mahrum Bırakılanın Kederi</Name>
+    <Desc>2 döngü geçtikten sonra, sonraki Sahne'nin başında bu karakterin tüm Stagger hasar dirençleri "Fatal" olarak değişir ve son derece güçlü bir Toplu Saldırı sayfası kullanır.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="705421">
+    <Name>Çalınan Güç</Name>
+    <Desc>Unutkanlık durumundaki librarian'ın Combat Page'lerini kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705422">
+    <Name>Gerçek Olan Kim?</Name>
+    <Desc>
+      Uyanan Jack'lerden yalnızca biri gerçektir; diğerleri sahtedir.
+      Unutkanlık durumundaki bir librarian gerçek Jack'e her vurduğunda, ondan çalınan bir Combat Page'i geri verir.
+      Gerçek Jack'e vurulduğunda ekran yanıp söner.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705423">
+    <Name>Çal ya da Çalın</Name>
+    <Desc>
+      Unutkanlık durumundaki librarian gerçek Jack'e 9 kez vurduktan sonra tüm Jack'ler ölür.
+      Unutkanlık uygulandıktan sonraki 3 Sahne içinde bu koşul yerine getirilmezse, bu duruma sahip librarian sonraki Sahne'de bir balkabağına dönüşür.
+      Ardından gerçek Jack 'Dirilen Jack'e dönüşür ve kalıcı olarak Unutkanlık durumuna sahip olan librarian'ın Key Page'ini ve Combat Page'lerini kullanır.
+    </Desc>
+  </PassiveDesc>
+
+
+  
+  
+  <PassiveDesc ID="705510">
+    <Name>Büyücünün Sınavı</Name>
+    <Desc>
+      Beş aşama belirli bir sırayla oynanır. Beş aşamanın tamamı geçilirse 'Öfke' aşamasına geçilir.
+      Eve Giden Yol'un aşaması başlamadan önce Stagger hasarına karşı bağışıktır. Öfke aşaması başlamadan önce fiziksel hasara karşı bağışıktır.
+    </Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="705511">
+    <Name>Sınav Başlıyor</Name>
+    <Desc>
+      Aşama başladığında, ölü librarian'lar tam HP ile hayata geri döner.
+      Tüm librarian'ların eline 5 özel Combat Page eklenir. Sonraki aşamalar bunların özel güçleri kullanılarak aşılabilir.
+    </Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="705512">
+    <Name>Bana Sıcak Kalbini Göster</Name>
+    <Desc>
+      Oduncu durumuna sahip olan dışındaki tüm librarian'ların Light miktarını sınırlar.
+      2 Sahne içinde tüm 'Zümrüt Kristaller' yok edilirse sonraki Sahne'de Korkuluk aşamasına geçilir.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705513">
+    <Name>Ne Kadar da Boş Bir Kalp</Name>
+    <Desc>2 Sahne içinde 'Zümrüt Kristaller' yok edilmezse Korkuluk aşamasına geçmeden önce bir Toplu Saldırı sayfası kullanılır.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="705514">
+    <Name>Bana Bilgeliğini Göster</Name>
+    <Desc>
+      Korkuluk durumuna sahip olan dışındaki tüm librarian'ları 'Parlayan Heykeller'e dönüştürür.
+      Korkuluk librarian'ın eline bir kopya 'Bilgelik' ve 4 özel Combat Page eklenir.
+      Sonraki Sahne'de Kedi aşamasına geçilir.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705515">
+    <Name>Ne Değersiz Bir Bilgelik</Name>
+    <Desc>Sahne sonuna kadar librarian'lar gerçek hallerine döndürülmezse Korkuluk librarian'ın Hız zarı sayısını 1'e düşür.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="705516">
+    <Name>Bana Cesaretini Göster</Name>
+    <Desc>
+      Tüm librarian'lara 2 Sahne boyunca 10 Feeble, Disarm ve Fragile uygula.
+      Tüm 'Asık Suratlar' alt edilirse sonraki Sahne'de Eve Giden Yol'un aşamasına geçilir.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705517">
+    <Name>Kedice Korkaklık Kesindi</Name>
+    <Desc>Kedi durumuna sahip olan dışındaki bir librarian isabet alırsa, Kedi librarian'a savaşın sonuna kadar 5 Feeble, Disarm ve Fragile uygulanır.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="705518">
+    <Name>Ne Yapabilirdin Ki?</Name>
+    <Desc>Stagger olduğunda sonraki Sahne'de Öfke aşamasına geç.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="705519">
+    <Name>Öfke</Name>
+    <Desc>Karakterin HP'si 0'a ulaşırsa veya farklı bir varlığa dönüşürse savaş kazanılır.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="705521">
+    <Name>Light İçeren Kristal</Name>
+    <Desc>Saldırana 8 fiziksel ve Stagger hasarı verir. Yok edildiğinde bir librarian'ın 1 Light kapasite sınırı kalkar.</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="705531">
+    <Name>Parçalanan Zümrüt</Name>
+    <Desc>Sahne sonuna kadar gerçek haline döndürülmezse mevcut HP'sinin %80'ine eşit hasar alır.</Desc>
+  </PassiveDesc>
+
+
+  
+  
+  <PassiveDesc ID="805111">
+    <Name>Sonsuza Dek Yanan Bir Lamba</Name>
+    <Desc>İlk Sahne'den başlayarak her 3 Sahne'de bir rastgele bir yardımcı librarian'a 'Büyülenmiş' uygular. Sonraki tekrarlarda daha fazla librarian etkilenir (1-2-2-3).</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805112">
+    <Name>Karanlık</Name>
+    <Desc>Üçüncü Sahne'den başlayarak her 3 Sahne'de bir 'Karanlık' Combat Page'ini kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805113">
+    <Name>Uykulu Gözler</Name>
+    <Desc>Bir müttefik her alt edildiğinde kalıcı olarak 5 Feeble ve Disarm kazanır. Tüm müttefikler öldüğünde tüm Stagger hasar dirençleri "Fatal" olarak değişir.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="805211">
+    <Name>Kötülüklere İzin Yok!</Name>
+    <Desc>Saldırı zarları, Saldırı zarlarına karşı Clash yaparken +50 Güç kazanır</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805212">
+    <Name>Cezalandırılmalılar!</Name>
+    <Desc>Karakter hasar alırsa saldırana 'Cezalı' uygular. Sonraki Sahne'de Ceza moduna girer.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805213">
+    <Name>Ceza!</Name>
+    <Desc>
+      Ceza modunda, bir Sahne boyunca Hız zarı sayısı 5'e çıkar ve kendisine en son saldıran karaktere karşı özel bir Combat Page kullanır.
+      Ayrıca tüm Stagger hasar dirençleri "Fatal" olarak değişir.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805221">
+    <Name>Korumak İçin…</Name>
+    <Desc>Roland Ceza modunda değilken her 2 Sahnede bir Teyakkuz kazanır ve her Sahne saldırı ile savunma modları arasında geçiş yapar.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805222">
+    <Name>Kovala…</Name>
+    <Desc>Roland Ceza modundayken o Sahne boyunca saldırı moduna geçer.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805223">
+    <Name>Orman Bekçisi</Name>
+    <Desc>Öncelikli olarak Stagger durumundaki karakterleri hedef alır. Hızı her Sahne belirli değerlere sabitlenir. Saldırı zarları, Hızı daha düşük hedeflere karşı +2 Güç kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805224">
+    <Name>Tünek</Name>
+    <Desc>HP'si 1'in altına düşmez. HP'si 1'e düştüğünde uyku durumuna geçer ve 3 Sahne sonra tam HP ve Stagger Resist ile uyanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="805311">
+    <Name>Yırtık Sargılar</Name>
+    <Desc>Bleed, Burn veya Peri etkilerinden hasar almaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805312">
+    <Name>Günah Damgası</Name>
+    <Desc>Savaşın başında 10 Günah Damgası kazanır. İsabet halinde hedefe 1 yük Günah Damgası aktarır. Tüm zarlar, hedefin sahip olduğu Günah Damgası miktarı kadar Güç kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805313">
+    <Name>Adaletsiz Terazi</Name>
+    <Desc>1. Sahne'den itibaren tüm karakterler her Sahnenin başında 1 Günah Damgası kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805314">
+    <Name>Yargı</Name>
+    <Desc>Sahnenin başında bir karakterde 5 veya daha fazla Günah Damgası varsa ona özel bir Combat Page olan ‘Yargı’yı kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805315">
+    <Name>Bitmeyen Yargı</Name>
+    <Desc>Sahnenin başında üç veya daha fazla karakterde 3+ Günah Damgası varsa bir Toplu Saldırı sayfası olan ‘Bitmeyen Yargı’yı kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805316">
+    <Name>Taşan Günahlar</Name>
+    <Desc>'Yargı' veya 'Bitmeyen Yargı' kullandıktan sonra Maks. Stagger Resist değerinin %25'ini kaybeder.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805321">
+    <Name>Delici Çığlık</Name>
+    <Desc>Bir saldırı aldıktan sonra sonraki Sahne 'Delici Çığlık' Combat Page'ini kullanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="805511">
+    <Name>Kara Orman'daki Canavar</Name>
+    <Desc>3 Sahne boyunca olası 8 örüntüden 3'ünü kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805512">
+    <Name>Üç Kuş</Name>
+    <Desc>
+      Her iki Sahnede bir Kıyamet Kuşu'nun aktif yumurta etkisini değiştirir.
+      Kıyamet Kuşu'nun yumurtaları şu sırayla döngüye girer: Büyük Gözler -&gt; Küçük Gaga -&gt; Uzun Kollar -&gt; (Tekrar).
+      Roland'ın dirençleri o an aktif olan yumurta etkisine göre değişir.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805521">
+    <Name>Çatlayan Yumurtalar</Name>
+    <Desc>Kıyamet Kuşu'nun yumurta etkisi aktifken Stagger olursa karakter HP kaybeder ve o an aktif olan yumurta etkisi kalıcı olarak sona erer.
+Sonraki Sahnenin başında Stagger durumundan çıkar, tüm olumsuz durum etkilerinden arınır ve 2 Strength ile 2 Endurance kazanır.
+    </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805513">
+    <Name>Ebedi Barış</Name>
+    <Desc>HP %75'in altına düşmez.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805514">
+    <Name>Ebedi Huzur</Name>
+    <Desc>HP %50'nin altına düşmez.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805515">
+    <Name>Ebedi Sessizlik</Name>
+    <Desc>HP %25'in altına düşmez.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805516">
+    <Name>Büyük Kuş'un Anısı</Name>
+    <Desc>Belirlenmiş Combat Page'leri kullanır. Büyük Gözler'in etkisi sona erdiğinde bu örüntü artık kullanılmaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805517">
+    <Name>Yargıç Kuş'un Hatırası</Name>
+    <Desc>Belirlenmiş Combat Page'leri kullanır. Uzun Kollar'ın etkisi sona erdiğinde bu örüntü artık kullanılmaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805518">
+    <Name>Cezalandırıcı Kuş'un Anımsayışı</Name>
+    <Desc>Belirlenmiş Combat Page'leri kullanır. Küçük Gaga'nın etkisi sona erdiğinde bu örüntü artık kullanılmaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805519">
+    <Name>Kıyamet Kuşu</Name>
+    <Desc>Belirlenmiş Combat Page'leri kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805520">
+    <Name>Kıyamet Kuşu</Name>
+    <Desc>Belirlenmiş Combat Page'leri kullanır.</Desc>
+  </PassiveDesc>
+
+
+
+  
+  <PassiveDesc ID="9055111">
+    <Name>Peygamber</Name>
+    <Desc>Hedef alınamaz. HP ve Stagger Resist 1'in altına düşmez. Burn, Bleed veya Erozyon etkilerini engeller. </Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="9055112">
+    <Name>Güvenini Bana Emanet Et</Name>
+    <Desc>Sahnenin başında, ölü Havari sayısı kadar 'Vaftiz' Combat Page'ini kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="9055113">
+    <Name>Dünyanın Sonundan</Name>
+    <Desc>12 Havari yenildikten sonra bir sonraki aşamaya geçer.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="9055121">
+    <Name>Vakit geldi.</Name>
+    <Desc>İlk Sahne'de 'Kalk ve Bana Hizmet Et' Combat Page'ini kullanır. Üçüncü Sahne'den itibaren her 3 Sahnede bir 'Ben Senin Kurtarıcınım' Combat Page'ini kullanır.</Desc> 
+  </PassiveDesc>
+  <PassiveDesc ID="9055122">
+    <Name>Kalkın, kullarım. Kalkın ve bana hizmet edin.</Name>
+    <Desc>İkinci Sahne'de 2 Koruyucu Havari çağırır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="9055131">
+    <Name>Neden korku içindesin?</Name>
+    <Desc>İlk Sahne'de tüm Librarian'lar Stagger olur. 'Beni İnkâr Etme' Combat Page'ini kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="9055132">
+    <Name>Ben seninleyim.</Name>
+    <Desc>İkinci Sahne'de 2 Koruyucu Havari çağırır. Patron Librarian'a '???' uygular.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="9055133">
+    <Name>???</Name>
+    <Desc>Patron Librarian'ın tüm Combat Page'lerini kaldırır ve ona özel Combat Page'ler verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905500">
+    <Name>Ölümsüz</Name>
+    <Desc>HP 1'in altına düşmez.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905501">
+    <Name>Askıda</Name>
+    <Desc>HP 2 veya altına düşerse süresiz olarak Stagger olur. Yalnızca Paradise Lost, Havariyi 'dirilten' bir Combat Page kullandığında Stagger durumundan çıkabilir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905502">
+    <Name>Seni Takip Edeceğim</Name>
+    <Desc>Saldırı zarları, 'Vahiy' etkisindeki Librarian'lara karşı +2 Güç kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905521">
+    <Name>Muhafız</Name>
+    <Desc>Sahnenin başında Paradise Lost'a 5 Protection ve Stagger Protection verir.
+Bu karakter Askıya Alınmış durumdaysa sonraki Sahne Angela'nın dirençleri "Ölümcül" olarak değişir; karakter Askıya Alınmış durumdan çıkana kadar ona Protection veya Stagger Protection vermez.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905522">
+    <Name>Seni Koruyacağım</Name>
+    <Desc>Önceki Sahne Paradise Lost'a saldıran Librarian'ları hedef almaya öncelik verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905523">
+    <Name>Yeniden Doğan</Name>
+    <Desc>Belirli bir Librarian'ın Key Page'iyle aynı dirençlere sahiptir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905531">
+    <Name>Tırpan Havarisi</Name>
+    <Desc>En düşük HP'ye sahip Librarian'ı hedef almaya öncelik verir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905551">
+    <Name>Mızrak Havarisi</Name>
+    <Desc>Durum etkilerine sahip Librarian'ları hedef almaya öncelik verir.</Desc>
+  </PassiveDesc>
+
+  
+  
+  <PassiveDesc ID="1005011">
+    <Name>Geçmişle Yüzleşmek</Name>
+    <Desc>Bu karakter yenilirse savaş kaybedilir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005012">
+    <Name>Angela</Name>
+    <Desc>Değiştirilemeyen veya takas edilemeyen benzersiz bir Key Page'e ve Combat Page'lere sahiptir. Pasif yetenek atayamaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005013">
+    <Name>Rolüyle Adaş Yönetici</Name>
+    <Desc>Perdenin başında fazladan 2 Page çek. Sahnenin başında 1 Light yenile ve 1 Page çek.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005014">
+    <Name>Işığın Tohumu</Name>
+    <Desc>Tüm müttefiklerin Emotion'ları iki kat hızlı birikir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005015">
+    <Name>???</Name>
+    <Desc>Savaş bir sonraki aşamaya geçtiğinde E.G.O Page'leri kazan. 9 benzersiz E.G.O Page kullandıktan sonra özel bir E.G.O Page kazan.</Desc>
+  </PassiveDesc>
+
+
+  
+  <PassiveDesc ID="1005111">
+    <Name>Kırılma</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Bedelleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005112">
+    <Name>Yara İzleri</Name>
+    <Desc>Slash saldırılarından 1-5 daha az hasar alır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005113">
+    <Name>Kan</Name>
+    <Desc>Blok Zarı Gücü +3</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="1005211">
+    <Name>Çarpıntı</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Bedelleri 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005212">
+    <Name>Nabız Hareketi</Name>
+    <Desc>Her 4 Sahnede bir saldırıya geçer.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005213">
+    <Name>Akciğer Seferberliği</Name>
+    <Desc>Saldırıya geçtikten sonra, Sahnenin sonunda başka 4 müttefik olana kadar Arzu Akciğerleri çağırır ve 30 HP kaybeder. Karakter Stagger durumundaysa, Akciğerler Stagger'dan çıktığında çağrılır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005214">
+    <Name>Aspirasyon Zatürresi</Name>
+    <Desc>8 veya daha fazla müttefik yenildikten sonra Stagger olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005215">
+    <Name>Dağılan Dilekler</Name>
+    <Desc>Stagger olduğunda, 'Özlem' miktarı ve karakterin davranış düzeni sıfırlanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="1005221">
+    <Name>Arzu</Name>
+    <Desc>Aspiration'ın 'Özlem'iyle ilgili benzersiz bir etkiye sahiptir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005222">
+    <Name>Hararetli Atışlar</Name>
+    <Desc>Aspiration hariç iki veya daha az müttefik birim varsa, 'Arzu' etkisini kaybeder ve 'Hararetli Atışlar' durumunu kazanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="1005311">
+    <Name>Aynalama</Name>
+    <Desc>Patron Librarian'ın destesini kopyalar. Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüket; ele yeni Page'ler ekle. Bedelleri 0 olur. ('Yalanlar Şarkısı'nı yok sayar)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005312">
+    <Name>Yalancı</Name>
+    <Desc>Üçüncü Sahneden itibaren: her 3 Sahnede bir kendine 10 Bind uygular ve yanlış bilgi içeren ("Yalan" olarak adlandırılan) 1~2 Page kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005313">
+    <Name>Burnu Uzarken Yakalandı</Name>
+    <Desc>Yalan içeren bir Page, 'Yalan Söylemek Kötüdür!' ile Clash'e girdiğinde Page'deki tüm zarlar 8 Güç kaybeder.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005314">
+    <Name>Neşeli Masal</Name>
+    <Desc>Yalan içeren bir Page, 'Yalan Söylemek Kötüdür!' ile Clash'e girmediğinde Page'deki tüm zarlar 8 Güç kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005315">
+    <Name>Neden Kötüymüş?</Name>
+    <Desc>Yalan ortaya çıkarıldıktan sonra, sonraki Sahne tüm müttefiklere 4 Feeble ve Disarm uygulanır ve sonraki Sahne için tüm Stagger hasar dirençleri "Ölümcül" olarak değişir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005316">
+    <Name>Lalala~</Name>
+    <Desc>Yalan yakalanmazsa, tüm müttefikler sonraki Sahne 4 Strength ve Endurance kazanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="1005321">
+    <Name>Yalanlar Şarkısı</Name>
+    <Desc>Birinci Assistant Librarian'ın destesini kopyalar.
+Bu karakter hayattayken, her Sahnenin başında tüm karakterlerin elindeki orijinal bedeli 3 veya daha az olan tüm Combat Page'lerin bedellerini rastgele belirler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005322">
+    <Name>Tersten Bir Şarkı</Name>
+    <Desc>İkinci Assistant Librarian'ın destesini kopyalar.
+Bu karakter hayattayken, tüm müttefikler destesini kopyaladıkları Librarian'ların durum etkilerini de kopyalar.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005323">
+    <Name>Herkes İçin Bir Şarkı</Name>
+    <Desc>Üçüncü Assistant Librarian'ın destesini kopyalar.
+Bu karakter hayattayken, tüm müttefikler her Sahnenin başında 2 Strength veya 2 Endurance kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005324">
+    <Name>Merak Şarkısı</Name>
+    <Desc>Dördüncü Assistant Librarian'ın destesini kopyalar.
+Bu karakter hayattayken, tüm Librarian'lar her Sahnenin başında ellerindekileri çekme destesine karıştırır ve 3 Page çeker.</Desc>
+  </PassiveDesc>
+
+
+  
+  <PassiveDesc ID="1005411">
+    <Name>Dondurucu Rüzgar</Name>
+    <Desc>Sahnenin başında tüm Librarian'lar Maksimum HP'lerinin %5'i kadar HP kaybeder.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005412">
+    <Name>Suskun Ayaz</Name>
+    <Desc>Tüm Buz Hapishaneleri yok edilene kadar saldırılardan hasar almaz. Burn veya Bleed'den hasar almaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005413">
+    <Name>Buz Sütunu</Name>
+    <Desc>Yok edilen Buz Hapishanesi sayısına göre Hız zarı ve Light kapasitesi kazanır. İki veya daha fazla Hapishane yok edilmişse, bu karakterin destesine bir yakın dövüş Combat Page'i eklenir.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005414">
+    <Name>Kışın Zalimliğini ve Güllerin Kokusunu Bilenler</Name>
+    <Desc>Tüm Buz Hapishaneleri yok edildikten sonra, bir sonraki Sahnenin başında tüm Librarian'lar Maks. Canlarının %50'sini yeniler. Kar Kraliçesi aynı Sahne içinde bir Toplu Saldırı Page'i kullanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005415">
+    <Name>Soğuk Kalpli</Name>
+    <Desc>Hareketsizliğe karşı bağışıklıdır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="1005421">
+    <Name>Kai ve Gerda</Name>
+    <Desc>Bu karakterin Canı 0'a düşerse, bir sonraki Sahne hapsedilmiş bir Librarian serbest kalır.</Desc>
+  </PassiveDesc>
+
+
+  
+  <PassiveDesc ID="1005512">
+    <Name>Parıldayan</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Bunların Maliyeti 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005511">
+    <Name>…</Name>
+    <Desc>Hem Çivi hem de Çekiç yenildiğinde savaş bir sonraki aşamaya geçer.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005513">
+    <Name>Durum Bağışıklığı</Name>
+    <Desc>Durum etkilerinden hasar almaz.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005514">
+    <Name>Sırıtış</Name>
+    <Desc>Hareketsizliğe karşı bağışıklıdır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005515">
+    <Name>Sinsi Bakış</Name>
+    <Desc>Vurulduğunda, gelen hasarı saldıranda bulunan 'Suçluluk'un Maliyeti kadar azaltır.</Desc>
+  </PassiveDesc>
+
+
+
+  
+  <PassiveDesc ID="1005521">
+    <Name>Çivi</Name>
+    <Desc>Her Sahne Light'ı tamamen yeniler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005522">
+    <Name>Suçluluk</Name>
+    <Desc>Zarlar, Page'in Maliyeti kadar Güç kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005523">
+    <Name>Zihindeki Boşluk</Name>
+    <Desc>Vuruşta, hedefin elindeki en yüksek Maliyetli bir Page'e 'Maliyet Düşüşü' uygulanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="1005531">
+    <Name>Çekiç</Name>
+    <Desc>Tek sayılı Sahnelerde Light'ı tamamen yeniler.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005532">
+    <Name>Zihindeki Çatlak</Name>
+    <Desc>Vuruşta, hedefin elindeki en yüksek Maliyetli bir Page'e 'Maliyet Artışı' uygulanır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="1005541">
+    <Name>Parıldayan</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Bunların Maliyeti 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005542">
+    <Name>Filizlenen Arzular</Name>
+    <Desc>Vurulduğunda, bir sonraki Sahne tüm zarlar için +10 Güç kazanır.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005543">
+    <Name>Siyah Tüyler</Name>
+    <Desc>Durum etkilerinden yarı yarıya az hasar alır.</Desc>
+  </PassiveDesc>
+
+  
+  <PassiveDesc ID="1005551">
+    <Name>Parıldayan</Name>
+    <Desc>Her Sahnenin başında eldeki ve destedeki tüm Page'leri tüketir; ele yeni Page'ler ekler. Bunların Maliyeti 0 olur.</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005552">
+    <Name>Ezici İçgüdüler</Name>
+    <Desc>Zarlar, hedefte bulunan 'Suçluluk'un mevcut Maliyetine eşit Güç kazanır (Hedefte Suçluluk yoksa Güç kazanılmaz)</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005553">
+    <Name>Siyah Tüyler</Name>
+    <Desc>Durum etkilerinden yarı yarıya az hasar alır.</Desc>
+  </PassiveDesc>
+</PassiveDescRoot>

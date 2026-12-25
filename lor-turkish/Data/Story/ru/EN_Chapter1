@@ -1,0 +1,2951 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScenarioRoot>
+  <Chapter ID="1">
+    <Title>Bölüm 1-Canard-‘Ellerim cebimde sokağa çıkıyorum.’</Title>
+  </Chapter>
+  <Group>
+    <GroupName>Prolog</GroupName>
+    <Episode>
+      <EpisodeName>1. Kısım</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library'nin İçi</PlaceName>
+        <Dialog ID="0" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela1</VoiceFile>
+          <Content>Hâlâ buradan ayrılamıyorum…</Content>
+        </Dialog>
+        <Dialog ID="1" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela2</VoiceFile>
+          <Content>Bunca şeyin sonunda bile özgür olamıyorum…</Content>
+        </Dialog>
+        <Dialog ID="2" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela3</VoiceFile>
+          <Content>Gücümün ötesinde bir hayal kurmama izin yok mu…?</Content>
+        </Dialog>
+        <Dialog ID="3" Model="롤랑">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_roland1</VoiceFile>
+          <Content>Lanet olsun… Purple Tear…</Content>
+        </Dialog>
+        <Dialog ID="4" Model="롤랑">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_roland2</VoiceFile>
+          <Content>İşi bu şekilde halledeceğine inanamıyorum…</Content>
+        </Dialog>
+        <Dialog ID="5" Model="롤랑">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_roland3</VoiceFile>
+          <Content>Neler oluyor burada be? Bu duman da neyin nesi?</Content>
+        </Dialog>
+        <Dialog ID="6" Model="롤랑">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_roland4</VoiceFile>
+          <Content>Off… Sanırım ona güvenmek zorundayım…</Content>
+        </Dialog>
+        <Dialog ID="7" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela4</VoiceFile>
+          <Content>…Bunu yalnızca bir kez söyleyeceğim.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela5</VoiceFile>
+          <Content>Doğrudan konuya girmeyen, lafı dolandıran uzun konuşmalardan nefret ederim.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela6</VoiceFile>
+          <Content>O yüzden lafı uzatmaya kalkma. Sadece sorularıma cevap ver.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela7</VoiceFile>
+          <Content>Bana soru sorma hakkın da yok.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela8</VoiceFile>
+          <Content>Nereden geldin, buraya nasıl girdin ve amacın ne?</Content>
+        </Dialog>
+        <Dialog ID="12" Model="롤랑">
+          <Teller>???</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol1_ep1_roland5</VoiceFile>
+          <Content>Şey, sen kim oluyorsun da…</Content>
+        </Dialog>
+        <Dialog ID="13" Model="롤랑">
+          <Teller>???</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol1_ep1_roland6</VoiceFile>
+          <Content>Üf, be… Birden fena hâlde midem bulanmaya başladı…</Content>
+        </Dialog>
+        <Dialog ID="14" Model="롤랑">
+          <Teller>???</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol1_ep1_roland7</VoiceFile>
+          <Content>AHHHHHH!!! Bacağım!!!</Content>
+        </Dialog>
+        <Dialog ID="15" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela9</VoiceFile>
+          <Content>Seni uyardım ve sınırı aştın. Bir kez daha sorayım.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela10</VoiceFile>
+          <Content>Nereden geldin, buraya nasıl girdin ve amacın ne?</Content>
+        </Dialog>
+        <Dialog ID="17" Model="롤랑">
+          <Teller>???</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol1_ep1_roland8</VoiceFile>
+          <Content>…Öylece yürüyordum, ne olduğunu bile anlamadan kendimi burada buldum. Buraya nasıl geldiğime dair hiçbir fikrim yok. Kahretsin, sağ bacağımdan oluk oluk kan akıyor… Yemin ederim izinsiz girmeye çalışmıyordum, buranın neresi olduğunu bile bilmiyorum.</Content>
+        </Dialog>
+        <Dialog ID="18" Model="롤랑">
+          <Teller>???</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol1_ep1_roland9</VoiceFile>
+          <Content>Öğleden sonra 1 civarı uyandım ve 13. Bölge sokaklarında dolaşmaya başladım. Hazır dışarı çıkmışken canımın istediği yere gidebilirim diye düşünüp HamHamPangPang'a uğramaya karar verdim. Haftalık özel bir sandviç çıkarıyorlarmış diye duymuştum.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="롤랑">
+          <Teller>???</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol1_ep1_roland10</VoiceFile>
+          <Content>Her neyse, ödeyecek faturalarım vardı, iş de yoktu; bir şekilde geçimimi sağlamak zorunda olan tek kişilik bir Offi—</Content>
+        </Dialog>
+        <Dialog ID="20" Model="롤랑">
+          <Teller>???</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol1_ep1_roland11</VoiceFile>
+          <Content>AAAAARGH!!!!!</Content>
+        </Dialog>
+        <Dialog ID="21" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela11</VoiceFile>
+          <Content>Çok oyalandın. Şimdi sol kolunla sol bacağını alacağım.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela12</VoiceFile>
+          <Content>Hiçbir amacın yok, buraya nasıl geldiğini bile bilmiyorsun… Kimsin sen?</Content>
+        </Dialog>
+        <Dialog ID="23" Model="롤랑">
+          <Teller>???</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol1_ep1_roland12</VoiceFile>
+          <Content>Dibin dibini görmüş sıradan bir Fixer'ım sadece. Ne cehennem bir yer burası? Ve sen kimsin?</Content>
+        </Dialog>
+        <Dialog ID="24" Model="롤랑">
+          <Teller>???</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol1_ep1_roland13</VoiceFile>
+          <Content>Grrhhhhrhghh!!! Hadi ama, tek seferde iki uzuv almak hile sayılır…</Content>
+        </Dialog>
+        <Dialog ID="25" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela13</VoiceFile>
+          <Content>Soruları ben sorarım. Adın?</Content>
+        </Dialog>
+        <Dialog ID="26" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol1_ep1_roland14</VoiceFile>
+          <Content>Roland…</Content>
+        </Dialog>
+        <Dialog ID="27" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela14</VoiceFile>
+          <Content>Güzel. Library'ye hoş geldin. Henüz hiçbir Guest'i ağırlamış değiliz ama sen birdenbire yoktan var oldun.</Content>
+        </Dialog>
+        <Dialog ID="28" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela15</VoiceFile>
+          <Content>Gördüğün gibi, hiçbir davetsiz Guest'in içeri girememesi için bu Library'yi tasarlarken epey çaba sarf etmiştim.</Content>
+        </Dialog>
+        <Dialog ID="29" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol1_ep1_roland15</VoiceFile>
+          <Content>…Lanet olsun, tek sahip olduğum şey bu uzuvlardı… Artık yenilerini alacak ne param ne de ipotek ettirecek bir şeyim kaldı…</Content>
+        </Dialog>
+        <Dialog ID="30" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol1_ep1_angela16</VoiceFile>
+          <Content>Görünüşe göre bayılmış.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Bölüm 2</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="0" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela1</VoiceFile>
+          <Content>Uyan.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol2_ep1_roland1</VoiceFile>
+          <Content>Hıh! Hah, hah… Bacaklarım! Kollarım!!</Content>
+        </Dialog>
+        <Dialog ID="2" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol2_ep1_roland2</VoiceFile>
+          <Content>…Dur bir dakika, hepsi yeniden sapasağlam mı?</Content>
+        </Dialog>
+        <Dialog ID="3" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela2</VoiceFile>
+          <Content>Artık kollarını sallayıp yeniden yürüyebiliyor olmalısın.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela3</VoiceFile>
+          <Content>Ayrıca kullanımını biraz daha kolaylaştırmak için vücudunda birkaç ufak ayarlama yaptım.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela4</VoiceFile>
+          <Content>Library'me izinsiz girmiş olsan da uzuvlarını rızan olmadan aldığım için bunları sana bir özür olarak veriyorum.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela4_1</VoiceFile>
+          <Content>Gördüğün üzere oldukça sabırlı ve cömert biriyim.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol2_ep1_roland3</VoiceFile>
+          <Content>Sabırlıymış, külahıma anlat… Bunun için gerçekten minnettar mı olmam gerekiyor?</Content>
+        </Dialog>
+        <Dialog ID="8" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol2_ep1_roland4</VoiceFile>
+          <Content>Ve şey, ııı… uyarın artık geçerli değil, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="9" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela5</VoiceFile>
+          <Content>Hayır, artık değil. Sen baygınken birkaç şey düşündüm.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela6</VoiceFile>
+          <Content>Ve vardığım sonuç şu: Burada bana yardım edeceksin.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol2_ep1_roland5</VoiceFile>
+          <Content>Ne? Ha? Syndicate'ler günümüzde insanları böyle mi kaçırıyor artık? Yoksa burası Wing'lerden biri mi?</Content>
+        </Dialog>
+        <Dialog ID="12" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol2_ep1_roland6</VoiceFile>
+          <Content>Singularity araştırmaları için oradan buradan denek kaçırdıklarına dair söylentiler duymuştum.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol2_ep1_roland7</VoiceFile>
+          <Content>Görünüşe göre bir tanıdığım o deneylerden birinin yan etkisi olarak boyutlar arasında zıplamaya başlamış…</Content>
+        </Dialog>
+        <Dialog ID="14" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol2_ep1_roland8</VoiceFile>
+          <Content>Of… Hayatım gerçekten de şanssız bir karmaşadan ibaret.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela7</VoiceFile>
+          <Content>Burası bir kütüphane. Bahsettiğin “Syndicate'leri” bilmiyorum ama burası en azından bir Wing değil.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Davetsiz Misafir</Title>
+          <VoiceFile>ch1_prol2_ep1_roland9</VoiceFile>
+          <Content>Pek de fark etmez. Her halükârda burada kapana kısıldım ve beni sömüreceksin, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="17" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela8</VoiceFile>
+          <Content>Evet. Seni iki sebepten ötürü hayatta tutuyorum.</Content>
+        </Dialog>
+        <Dialog ID="18" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela9</VoiceFile>
+          <Content>İlk olarak, buraya davetsiz bir şekilde nasıl girebildiğinin analizini yapmam gerekiyor.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela9_1</VoiceFile>
+          <Content>Sebebini bilmeden seni geri göndermek veya başıboş bırakmak, Library için ciddi bir tehdit oluşturabilir.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela10</VoiceFile>
+          <Content>Gerçi, artık iznim olmadan buradan ayrılabilmen de pek mümkün değil.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela11</VoiceFile>
+          <Content>İkinci olarak, bundan böyle o tek mutlak kitabın peşinde City hakkındaki kitapları toplayacağım.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela12</VoiceFile>
+          <Content>Ve bu süreçte bana yardım etmeni istiyorum.</Content>
+        </Dialog>
+        <Dialog ID="23" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela13</VoiceFile>
+          <Content>City sakini olduğun için çeşitli şekillerde faydalı olmanı bekliyorum.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol2_ep1_roland10</VoiceFile>
+          <Content>…Bir gün başıma bunun geleceğini biliyordum. İnsanlar ardında hiçbir iz bırakmadan kaybolur, çok sonraları ise et parçaları hâlinde bulunurdu…</Content>
+        </Dialog>
+        <Dialog ID="25" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol2_ep1_roland11</VoiceFile>
+          <Content>Eskiden o zavallılara dikkatsiz ve şanssız oldukları için gülerdim, ama şimdi bunun dikkatsizlikle falan hiç alakası olmadığını görüyorum, ha. Bir anda oluveriyor işte…</Content>
+        </Dialog>
+        <Dialog ID="26" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela14</VoiceFile>
+          <Content>Hayatın için bu kadar endişelenme. Ben izin vermediğim sürece burada ölmene müsaade edilmiyor.</Content>
+        </Dialog>
+        <Dialog ID="27" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol2_ep1_roland12</VoiceFile>
+          <Content>Lanet olsun, demek burası da öyle çılgın bir laboratuvar tarzı bir yermiş.</Content>
+        </Dialog>
+        <Dialog ID="28" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol2_ep1_roland13</VoiceFile>
+          <Content>İnsanların midelerine mısır taneleri, saat çarkları gibi rastgele şeyler tıkıştırıp onları yürüyen, patlamış mısır püskürten patlamış mısır makinesi adamlara falan mı dönüştürüyorsunuz?</Content>
+        </Dialog>
+        <Dialog ID="29" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol2_ep1_roland14</VoiceFile>
+          <Content>Bundan daha kötüsü olamaz herhâlde… Ölüp her şeyden kurtulmayı yeğlerim…</Content>
+        </Dialog>
+        <Dialog ID="30" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela15</VoiceFile>
+          <Content>Bir kez daha böyle saçmalıklar yumurtlarsan, çok istediğin gibi seni memnuniyetle insan patlamış mısır makinesine dönüştürürüm.</Content>
+        </Dialog>
+        <Dialog ID="31" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela16</VoiceFile>
+          <Content>Her türlü anlamsız zırvalığa yanıt vererek sayısız saçmalık döngüsünden geçtim zaten.</Content>
+        </Dialog>
+        <Dialog ID="32" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol2_ep1_roland15</VoiceFile>
+          <Content>Kusura bakmayın, hanımefendi…</Content>
+        </Dialog>
+        <Dialog ID="33" Model="앤젤라">
+          <Teller>???</Teller>
+          <Title>???</Title>
+          <VoiceFile>ch1_prol2_ep1_angela17</VoiceFile>
+          <Content>Kendimi düzgünce tanıtmama izin ver.</Content>
+        </Dialog>
+        <Dialog ID="34" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_prol2_ep1_angela18</VoiceFile>
+          <Content>Benim adım Angela. Bu Library'nin baş Librarian'ı ve yöneticisiyim.</Content>
+        </Dialog>
+        <Dialog ID="35" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol2_ep1_roland16</VoiceFile>
+          <Content>Ange…la… Güzel isimmiş.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Bölüm 3</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library'nin İçi</PlaceName>
+        <Dialog ID="0" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol3_ep1_roland1</VoiceFile>
+          <Content>Peki, benim ne yapmam gerekiyor?</Content>
+        </Dialog>
+        <Dialog ID="1" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_prol3_ep1_angela1</VoiceFile>
+          <Content>Görevin, Library'ye davet edilen Guest'leri “karşılamak”.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_prol3_ep1_angela2</VoiceFile>
+          <Content>Hangi Guest'leri davet edeceğimi dikkatle belirleyip buna göre bir Invitation yazacağım; onlar da Invitation'ı kabul edip Library'ye geldiklerinde sen onları ağırlayacaksın.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_prol3_ep1_angela3</VoiceFile>
+          <Content>Bir Fixer olarak gerçek çalışma deneyimin olduğu için, çeşitli türdeki Guest'lere benden çok daha iyi bir Reception sunabileceğinden eminim.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol3_ep1_roland2</VoiceFile>
+          <Content>Gerçi ben sadece gözden düşmüş 9. Derece bir Fixer'ım…</Content>
+        </Dialog>
+        <Dialog ID="5" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol3_ep1_roland3</VoiceFile>
+          <Content>Bu “Reception” olayı da neyin nesi zaten? Dikkatlerini mi çekeceğim, yoksa onlara garsonluk falan mı yapacağım?</Content>
+        </Dialog>
+        <Dialog ID="6" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_prol3_ep1_angela4</VoiceFile>
+          <Content>Çok basit. Sadece Guest'lerle ilgilenmen gerekiyor. Elbette fiziksel bir şekilde.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_prol3_ep1_angela5</VoiceFile>
+          <Content>Library, Guest'lerin karşısına bir sınav çıkarır ve bu süreçte Book'lar açılır.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_prol3_ep1_angela6</VoiceFile>
+          <Content>Sınavı aşan Guest'ler, Book'larını kazanmaya layık görülür.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_prol3_ep1_angela7</VoiceFile>
+          <Content>Reception sürecinde ölme ihtimalin var ama bu yalnızca geçici. Library kapandığında tekrar ayağa kalkacaksın.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_prol3_ep1_angela8</VoiceFile>
+          <Content>Burada kimse benim iznim olmadan dinlenemez.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol3_ep1_roland4</VoiceFile>
+          <Content>Fixer'lar hakkında tuhaf fantezilerin falan mı var? 9. Derece birinden çok fazla şey beklemiyor musun? Sandığın kadar yetenekli değilim, haberin olsun.</Content>
+        </Dialog>
+        <Dialog ID="12" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_prol3_ep1_angela9</VoiceFile>
+          <Content>Bu beni ilgilendirmez. Senin için bir el kitabı hazırladım, git ve işleri kendin çöz.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol3_ep1_roland5</VoiceFile>
+          <Content>Sanırım meselenin özünü şimdi anladım. Peki, bu Invitation tam olarak nasıl işliyor?</Content>
+        </Dialog>
+        <Dialog ID="14" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_prol3_ep1_angela10</VoiceFile>
+          <Content>Invitation'ı aç ve Guest'lerine sunmak istediğin Book'ları kaydet.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol3_ep1_roland6</VoiceFile>
+          <Content>Sonra?</Content>
+        </Dialog>
+        <Dialog ID="16" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_prol3_ep1_angela11</VoiceFile>
+          <Content>Invitation, Book'lara ihtiyaç duyanlara kendiliğinden gönderilecektir.</Content>
+        </Dialog>
+        <Dialog ID="17" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol3_ep1_roland7</VoiceFile>
+          <Content>Bu kadar mı? Kulağa biraz fazla kolay geliyor.</Content>
+        </Dialog>
+        <Dialog ID="18" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_prol3_ep1_angela12</VoiceFile>
+          <Content>Invitation, tıpkı Library gibi özenle hazırladığım bir başka eserim.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_prol3_ep1_angela13</VoiceFile>
+          <Content>Evet, onu bir pusula gibi düşün. Bu şekilde anlamak daha kolay olacaktır.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol3_ep1_roland8</VoiceFile>
+          <Content>Ah~ Pusula mı? Yönleri gösteren alet gibi yani?</Content>
+        </Dialog>
+        <Dialog ID="21" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_prol3_ep1_angela14</VoiceFile>
+          <Content>Doğru. Invitation'lar, gerçekten elde etmek istediğim o tek Book'a giden yolda bana rehberlik edecek.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_prol3_ep1_angela15</VoiceFile>
+          <Content>Ve bazen, kaydettiğin Book'lara göre Invitation kırmızıya dönebilir.</Content>
+        </Dialog>
+        <Dialog ID="23" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_prol3_ep1_angela16</VoiceFile>
+          <Content>Kırmızı bir Invitation, hikâyenin bir sonraki kısmını çözecek özel Guest'lere gönderilebileceğini gösterir.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_prol3_ep1_angela17</VoiceFile>
+          <Content>Kırmızı Invitation'ın istediği Book'ları kaydedene kadar yolculuğumuz biraz duraklayacaktır.</Content>
+        </Dialog>
+        <Dialog ID="25" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol3_ep1_roland9</VoiceFile>
+          <Content>Ama Guest'in Invitation'a her zaman yanıt vereceğinin bir garantisi yok, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="26" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_prol3_ep1_angela18</VoiceFile>
+          <Content>Aslında var. Gelmeleri kaderlerinde yazılı.</Content>
+        </Dialog>
+        <Dialog ID="27" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_prol3_ep1_angela19</VoiceFile>
+          <Content>Ve Guest'ler kendi iradeleriyle Invitation'ı kabul edip Library'ye girecekler.</Content>
+        </Dialog>
+        <Dialog ID="28" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol3_ep1_roland10</VoiceFile>
+          <Content>Bu City'de gerçekleşen bir şey için şaşırtıcı derecede nazik ve adil.</Content>
+        </Dialog>
+        <Dialog ID="29" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol3_ep1_roland11</VoiceFile>
+          <Content>Çoğu zaman insanların hayatları, hiçbir rıza veya anlaşma olmaksızın başkaları tarafından ellerinden alınır.</Content>
+        </Dialog>
+        <Dialog ID="30" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol3_ep1_roland12</VoiceFile>
+          <Content>Neyse, her hâlükârda, o Book'ları aldıktan sonra sırada ne var?</Content>
+        </Dialog>
+        <Dialog ID="31" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_prol3_ep1_angela20</VoiceFile>
+          <Content>Library, sınırsız olasılıkların bulunduğu bir yerdir.</Content>
+        </Dialog>
+        <Dialog ID="32" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_prol3_ep1_angela21</VoiceFile>
+          <Content>Bu Library'nin sonsuz alanını ve gücünü henüz ben bile tam olarak kavrayamıyorum.</Content>
+        </Dialog>
+        <Dialog ID="33" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_prol3_ep1_angela22</VoiceFile>
+          <Content>Bu yüzden o alanı Book'larla doldurarak Library'yi tamamlamak istiyorum.</Content>
+        </Dialog>
+        <Dialog ID="34" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_prol3_ep1_angela23</VoiceFile>
+          <Content>Ve beni ve Library'mi tamamlayacak o tek kusursuz Book'u ellerime alacağım.</Content>
+        </Dialog>
+        <Dialog ID="35" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_prol3_ep1_roland13</VoiceFile>
+          <Content>Kusursuz Book, ha… Sanırım o “Book”lar benim bildiklerimden farklı.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Bölüm 4</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library'nin İçi</PlaceName>
+        <Dialog ID="0" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Prol_ep4_roland1</VoiceFile>
+          <Content>Görünüşe göre buradaki Book'lar pek de aşina olduğum türden değil, ha.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Prol_ep4_angela1</VoiceFile>
+          <Content>Bu Library'deki Book'lar özeldir, çünkü insanlardan yapılırlar.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch1_Prol_ep4_angela2</VoiceFile>
+          <Content>Bu kitaplar okuyucuya görmek istediği şeyi gösterir.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch1_Prol_ep4_angela3</VoiceFile>
+          <Content>Bir kitabın gösterebileceği şeyler, asıl kişinin sahip olduğu bilgilerle sınırlıdır; dolayısıyla sınırları vardır. Yine de değeri, onu kimin okuduğuna bağlı olarak büyük ölçüde değişebilir.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Prol_ep4_roland2</VoiceFile>
+          <Content>Bilgi… İşte bu buram buram para kokuyor. Bir sürü haşereyi de üstüne çekecektir.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>Rats</GroupName>
+    <Episode>
+      <EpisodeName>1. Bölüm</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Backstreet'lerde Bir Yer</PlaceName>
+        <Dialog ID="0" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit1</VoiceFile>
+          <Content>Hey! Çabuk olun da şunları sıyırıp alın! Şu Zwei herifleri her an gelebilir!</Content>
+        </Dialog>
+        <Dialog ID="1" Model="레니">
+          <Teller>Lenny</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_lenny1</VoiceFile>
+          <Content>Elimden geleni yapıyorum burada!</Content>
+        </Dialog>
+        <Dialog ID="2" Model="레니">
+          <Teller>Lenny</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_lenny2</VoiceFile>
+          <Content>Bağırsaklarını bir türlü temizce söküp alamıyorum, bu herifin içi tuhaf bir şekilde farklı.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="레니">
+          <Teller>Lenny</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_lenny3</VoiceFile>
+          <Content>Böyle bir şey yapan bir vücut modifikasyonu prosedürü hiç duymamıştım…</Content>
+        </Dialog>
+        <Dialog ID="4" Model="망치">
+          <Teller>Mang-chi</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi1</VoiceFile>
+          <Content>Bu organlarda bir gariplik var. Çok tuhaf görünüyorlar…</Content>
+        </Dialog>
+        <Dialog ID="5" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit2</VoiceFile>
+          <Content>Kahretsin! Ayak sesleri yaklaşıyor.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit3</VoiceFile>
+          <Content>Temiz kesimi boş verin, çekip çıkarın da alın şunları!!</Content>
+        </Dialog>
+        <Dialog ID="7" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit4</VoiceFile>
+          <Content>Bu gidişle kafalarımız gövdemizden güzelce kesilip atılacak.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="레니">
+          <Teller>Lenny</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_lenny4</VoiceFile>
+          <Content>Vücudunda neden böyle şeyler var ki…</Content>
+        </Dialog>
+        <Dialog ID="9" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit5</VoiceFile>
+          <Content>Her neyse, alın şunları! Vaktimiz kalmadı!</Content>
+        </Dialog>
+        <Dialog ID="10" Model="망치">
+          <Teller>Mang-chi</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi2</VoiceFile>
+          <Content>Neredeyse bitti!</Content>
+        </Dialog>
+        <Dialog ID="11" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit6</VoiceFile>
+          <Content>Şimdi kaçın!</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Backstreet'lerde Bir Sığınak</PlaceName>
+        <Dialog ID="12" Model="레니">
+          <Teller>Lenny</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_lenny5</VoiceFile>
+          <Content>Oh… Ucuz atlattık.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="망치">
+          <Teller>Mang-chi</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi3</VoiceFile>
+          <Content>Cesur adamsın Pete. Zwei tarafından yönetilen bir bölgede organ hasadına çıkmak da ne.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit7</VoiceFile>
+          <Content>Elimizde kalan tek işler bunlar.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit8</VoiceFile>
+          <Content>Ne gerekiyorsa yapıp yukarı tırmanmalıyız. Bedeli ne olursa olsun…</Content>
+        </Dialog>
+        <Dialog ID="16" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit9</VoiceFile>
+          <Content>Hayalimi biliyorsunuz, değil mi? Backstreet'lerin Finger'larından biri olmak.</Content>
+        </Dialog>
+        <Dialog ID="17" Model="망치">
+          <Teller>Mang-chi</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi4</VoiceFile>
+          <Content>İtiraf edeyim, bugünlerde hayali olan birini görmek nadir.</Content>
+        </Dialog>
+        <Dialog ID="18" Model="망치">
+          <Teller>Mang-chi</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi5</VoiceFile>
+          <Content>Önce şu topladığımız iç organları satalım.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="망치">
+          <Teller>Mang-chi</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi6</VoiceFile>
+          <Content>Stray Dogs'a sunacak kadar nakit hazırlamamız lazım.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit10</VoiceFile>
+          <Content>Doğru… Bu, Şehir Efsanesi sınıfı bir Syndicate'e katılma şansımız olabilir…</Content>
+        </Dialog>
+        <Dialog ID="21" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit11</VoiceFile>
+          <Content>Pekâlâ, hasadı kontrol etme zamanı.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit12</VoiceFile>
+          <Content>Hey! Bu bir şaka mı? Doğru şeyleri topladığından emin misin?!</Content>
+        </Dialog>
+        <Dialog ID="23" Model="레니">
+          <Teller>Lenny</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_lenny6</VoiceFile>
+          <Content>Sana demiştim. Bu herifin içinde tek bir düzgün organ bile yoktu.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit13</VoiceFile>
+          <Content>En kötü ihtimalle Enkephalin gibi uyuşturuculara bulanmış iç organlar bekliyordum…</Content>
+        </Dialog>
+        <Dialog ID="25" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit14</VoiceFile>
+          <Content>Bunlar çok ağır hasar görmüş. Sanki birisi çoktan içlerini patlatmış gibi.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="망치">
+          <Teller>Mang-chi</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi7</VoiceFile>
+          <Content>Biz ona sadece anestezi sıktık. Hiç zarar vermedik.</Content>
+        </Dialog>
+        <Dialog ID="27" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit15</VoiceFile>
+          <Content>Bu hiç mantıklı değil… Bu kadar mahvolmuş organlarla nasıl etrafta yürüyebiliyordu ki…</Content>
+        </Dialog>
+        <Dialog ID="28" Model="망치">
+          <Teller>Mang-chi</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi8</VoiceFile>
+          <Content>…Ya onlardan biriyse? Bilirsin, söylentilere göre insanları canlı canlı şişleyip ipliğe geçirerek bebeğe dönüştüren bir herif varmış…</Content>
+        </Dialog>
+        <Dialog ID="29" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit16</VoiceFile>
+          <Content>Evet, ben de duymuştum. Ama şunların haline bak! Alakası bile yok.</Content>
+        </Dialog>
+        <Dialog ID="30" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit17</VoiceFile>
+          <Content>Duyduğuma göre o bebekler etle kemiği birbirine dikerek yapılıyormuş. Ama bu herifin dışında ne bir yara izi ne de dikiş vardı!</Content>
+        </Dialog>
+        <Dialog ID="31" Model="망치">
+          <Teller>Mang-chi</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi9</VoiceFile>
+          <Content>…Şimdi düşününce, ensesinde yuvarlak turuncu bir sembol vardı.</Content>
+        </Dialog>
+        <Dialog ID="32" Model="망치">
+          <Teller>Mang-chi</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi10</VoiceFile>
+          <Content>İlk başta dövme sandım ama dövme yaptıracak bir tipe benzemiyordu. Masa başı çalışan eziklerden biriydi.</Content>
+        </Dialog>
+        <Dialog ID="33" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit18</VoiceFile>
+          <Content>Semboller mi? Dövmeler mi? Kahretsin, lütfen yanlış arı kovanına çomak soktuk deme bana…</Content>
+        </Dialog>
+        <Dialog ID="34" Model="레니">
+          <Teller>Lenny</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_lenny7</VoiceFile>
+          <Content>Onun dışında…</Content>
+        </Dialog>
+        <Dialog ID="35" Model="레니">
+          <Teller>Lenny</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_lenny8</VoiceFile>
+          <Content>Vücudunun içinde bir de bu zarf vardı.</Content>
+        </Dialog>
+        <Dialog ID="36" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit19</VoiceFile>
+          <Content>İnsan vücudunun içinde bir zarfın ne işi var lan?! Durum gittikçe kötüleşiyor… Ver şunu!</Content>
+        </Dialog>
+        <Dialog ID="37" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit20</VoiceFile>
+          <Content>Bir kütüphaneye davetiye mi? Bu da neyin nesi…</Content>
+        </Dialog>
+        <Dialog ID="38" Model="망치">
+          <Teller>Mang-chi</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi11</VoiceFile>
+          <Content>Kitaplar mı? Kütüphaneden kitap alabiliyormuşuz ha? Tamamen saçmalık.</Content>
+        </Dialog>
+        <Dialog ID="39" Model="레니">
+          <Teller>Lenny</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_lenny9</VoiceFile>
+          <Content>Sonuçta tam bir fiyaskoydu. …Ödemenin son günü yarın.</Content>
+        </Dialog>
+        <Dialog ID="40" Model="레니">
+          <Teller>Lenny</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_lenny10</VoiceFile>
+          <Content>Tam olarak 7 saatimiz var. Yeni bir organ hasadı turu için çok az zaman…</Content>
+        </Dialog>
+        <Dialog ID="41" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit21</VoiceFile>
+          <Content>…Invitation'ın dediği gibi Library'ye gidiyoruz.</Content>
+        </Dialog>
+        <Dialog ID="42" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit22</VoiceFile>
+          <Content>Bu ‘book’ denen şeyin ne olduğunu bilmiyorum ama başka çaremiz kalmadı. Elimize geçen her şansı değerlendirmeliyiz.</Content>
+        </Dialog>
+        <Dialog ID="43" Model="망치">
+          <Teller>Mang-chi</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi12</VoiceFile>
+          <Content>Bu düpedüz intihar değil mi? Nasıl bir yer olduğunu bile bilmiyoruz.</Content>
+        </Dialog>
+        <Dialog ID="44" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit23</VoiceFile>
+          <Content>Stray Dogs'un veya Zwei Association'ın elinde ölmekten daha kötü olamaz; her türlü bittik zaten! Yaşamak istiyorsan çeneni kapa ve beni takip et.</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Library İçi - 1. Invitation Gönderildi</PlaceName>
+        <Dialog ID="45" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland1</VoiceFile>
+          <Content>Az önce gördüğümüz şey de neydi…?</Content>
+        </Dialog>
+        <Dialog ID="46" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_rat_ep1_angela1</VoiceFile>
+          <Content>Invitation sürecinden parçalar.</Content>
+        </Dialog>
+        <Dialog ID="47" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_rat_ep1_angela2</VoiceFile>
+          <Content>Yaklaşan Guest'lerimizin hikâyelerine kısaca göz atabiliyoruz.</Content>
+        </Dialog>
+        <Dialog ID="48" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland2</VoiceFile>
+          <Content>Seni pek röntgenci sanmazdım.</Content>
+        </Dialog>
+        <Dialog ID="49" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_rat_ep1_angela3</VoiceFile>
+          <Content>Bizi nasıl Guest'lerin ziyaret edeceğini önceden bilmek daha kullanışlı, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="50" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_rat_ep1_angela4</VoiceFile>
+          <Content>Ayrıca bu benim değil, Invitation'ın iradesi.</Content>
+        </Dialog>
+        <Dialog ID="51" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland3</VoiceFile>
+          <Content>Elindeki gerçekten şahane bir şeymiş, hanımefendi. Hem insanların hayatını dikizliyor hem de onları kaçırıyor. Suç işlemek için kusursuz bir araç.</Content>
+        </Dialog>
+        <Dialog ID="52" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland4</VoiceFile>
+          <Content>Hatta Invitation tüm bunları yapabiliyorsa, neden şu Reception kısmını tamamen atlamıyoruz?</Content>
+        </Dialog>
+        <Dialog ID="53" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland5</VoiceFile>
+          <Content>Onları doğrudan tuzaklarla dolu bir odaya falan ışınlayamaz mıyız?</Content>
+        </Dialog>
+        <Dialog ID="54" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_rat_ep1_angela5</VoiceFile>
+          <Content>Bunu yapamam. Sadece Guest'lerin buraya kendi iradeleriyle gelmeye karar verdikleri kesinleştiğinde bir göz atabiliriz.</Content>
+        </Dialog>
+        <Dialog ID="55" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_rat_ep1_angela6</VoiceFile>
+          <Content>Hem Invitation'ın gücü tamamen bana ait değil. Sadece onu ödünç alıyorum.</Content>
+        </Dialog>
+        <Dialog ID="56" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland6</VoiceFile>
+          <Content>Tabii tabii, City'de hiçbir şeyin bu kadar pürüzsüz gitmesine imkân yok zaten.</Content>
+        </Dialog>
+        <Dialog ID="57" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_rat_ep1_angela7</VoiceFile>
+          <Content>Çaresiz Guest'ler.</Content>
+        </Dialog>
+        <Dialog ID="58" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland7</VoiceFile>
+          <Content>Söyle bakalım, o sembolden ve iç hasardan da Invitation mı sorumluydu?</Content>
+        </Dialog>
+        <Dialog ID="59" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_rat_ep1_angela8</VoiceFile>
+          <Content>Ne? Mümkün değil, olanlarla hiçbir ilgisi yok.</Content>
+        </Dialog>
+        <Dialog ID="60" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_rat_ep1_angela9</VoiceFile>
+          <Content>Invitation, ona ihtiyacı olanlara bir şekilde ulaşır.</Content>
+        </Dialog>
+        <Dialog ID="61" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland8</VoiceFile>
+          <Content>Yani o tuhaf olayların arkasında başka biri vardı… </Content>
+        </Dialog>
+        <Dialog ID="62" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland9</VoiceFile>
+          <Content>Fixer olduğum zamanlarda bile böyle bir olaya hiç rastlamamıştım. Sanki Ruins'ten çıkmış bir şey gibi…</Content>
+        </Dialog>
+        <Dialog ID="63" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_rat_ep1_angela10</VoiceFile>
+          <Content>Ruins mi?</Content>
+        </Dialog>
+        <Dialog ID="64" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland10</VoiceFile>
+          <Content>…Benim de pek bir bilgim yok aslında. Sadece hikâyelerini duydum. Nasıl tarif etsem… büyü mü desem?</Content>
+        </Dialog>
+        <Dialog ID="65" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland11</VoiceFile>
+          <Content>Görünüşe göre Ruins'te böyle şeyler varmış.</Content>
+        </Dialog>
+        <Dialog ID="66" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_rat_ep1_angela11</VoiceFile>
+          <Content>Her halükârda, biz sadece Guest'lerimizi karşılarız. Alt sınıftan birilerine benziyorlar ama neyse.  </Content>
+        </Dialog>
+        <Dialog ID="67" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland12</VoiceFile>
+          <Content>Bunlar muhtemelen Backstreet'lerden gelme bir grup adi haydut. Biz onlara ‘Rat’ deriz.</Content>
+        </Dialog>
+        <Dialog ID="68" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland13</VoiceFile>
+          <Content>Syndicate bile sayılmayacak, yarım yamalak serseri grupları işte. Ne paraları vardır ne de güçleri.</Content>
+        </Dialog>
+        <Dialog ID="69" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland14</VoiceFile>
+          <Content>Sadece günü kurtarmaya çalışan zavallılardır.</Content>
+        </Dialog>
+        <Dialog ID="70" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland15</VoiceFile>
+          <Content>Hmm… Galiba az önce kendimi de gömmüş oldum.</Content>
+        </Dialog>
+        <Dialog ID="71" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_rat_ep1_angela12</VoiceFile>
+          <Content>Backstreet'ler… Orasını biliyorum.</Content>
+        </Dialog>
+        <Dialog ID="72" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland16</VoiceFile>
+          <Content>Biliyor musun?</Content>
+        </Dialog>
+        <Dialog ID="73" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_rat_ep1_angela13</VoiceFile>
+          <Content>Tanıdığım biri Backstreet'lerdendi.</Content>
+        </Dialog>
+        <Dialog ID="74" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland17</VoiceFile>
+          <Content>Eh, pek de şaşılacak bir şey değil aslında. Backstreet'ler, City'nin dört bir yanına damar gibi yayılmıştır.</Content>
+        </Dialog>
+        <Dialog ID="75" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland18</VoiceFile>
+          <Content>Hatta Backstreet'lerden olmayan birini bulmak daha zor bile olabilir.</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Library Girişi</PlaceName>
+        <Dialog ID="76" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit24</VoiceFile>
+          <Content>Demek kütüphane dediğin böyle bir yermiş. Sandığımdan daha süslü görünüyor.</Content>
+        </Dialog>
+        <Dialog ID="77" Model="레니">
+          <Teller>Lenny</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_lenny11</VoiceFile>
+          <Content>Burada bir sürü değerli şey olabilir.</Content>
+        </Dialog>
+        <Dialog ID="78" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_rat_ep1_angela14</VoiceFile>
+          <Content>Hoş geldiniz, değerli Guest'ler. Burası Library.</Content>
+        </Dialog>
+        <Dialog ID="79" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_rat_ep1_angela15</VoiceFile>
+          <Content>Ben de görevimin adını taşıyan Librarian, Angela.</Content>
+        </Dialog>
+        <Dialog ID="80" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_rat_ep1_angela16</VoiceFile>
+          <Content>Burada arzuladığınız şeyi bulabilirsiniz; ancak değerli varlıklarınızı bize teslim etmek zorunda da kalabilirsiniz.</Content>
+        </Dialog>
+        <Dialog ID="81" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit25</VoiceFile>
+          <Content>Buranın sahibi sen misin? Burada istediğimiz her şeyi alabiliyoruz, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="82" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Yöneticisi</Title>
+          <VoiceFile>ch1_rat_ep1_angela17</VoiceFile>
+          <Content>Öyle. Daha doğrusu, kitap kazanabilirsiniz.</Content>
+        </Dialog>
+        <Dialog ID="83" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Yöneticisi</Title>
+          <VoiceFile>ch1_rat_ep1_angela18</VoiceFile>
+          <Content>Tabii başarabilirseniz.</Content>
+        </Dialog>
+        <Dialog ID="84" Model="망치">
+          <Teller>Mang-chi</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi13</VoiceFile>
+          <Content>O kitap denen şeyler gerçekten çok para ediyor mu peki…?</Content>
+        </Dialog>
+        <Dialog ID="85" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Yöneticisi</Title>
+          <VoiceFile>ch1_rat_ep1_angela19</VoiceFile>
+          <Content>Elbette edebilir, tabii içerdikleri bilgi değerliyse.</Content>
+        </Dialog>
+        <Dialog ID="86" Model="피트">
+          <Teller>Pete</Teller>
+          <Title>Rat</Title>
+          <VoiceFile>ch1_rat_ep1_pit26</VoiceFile>
+          <Content>Mang-chi! Seçme şansımız yok. Bulabildiğimiz her şeye tutunmak zorundayız.</Content>
+        </Dialog>
+        <Dialog ID="87" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Yöneticisi</Title>
+          <VoiceFile>ch1_rat_ep1_angela20</VoiceFile>
+          <Content>Öyleyse burada kitabınızı bulmanızı dilerim.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Bölüm 1 - Sonuç</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Kütüphane'nin İçi</PlaceName>
+        <Dialog ID="0" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Yöneticisi</Title>
+          <VoiceFile>ch1_rat_ep1_angela21</VoiceFile>
+          <Content>Merak ediyorum da, tanınmış bir Syndicate'e ait olmak onlar için bu kadar önemli mi?</Content>
+        </Dialog>
+        <Dialog ID="1" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_rat_ep1_roland19</VoiceFile>
+          <Content>Bunların hepsi City yaşamının bir parçası. İster bir Syndicate olsun ister başka bir şey, bir gruba ait olmak zorundasın. Yoksa City'de yaşamak fazlasıyla zorlaşır.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>Demir Kardeşliği</GroupName>
+    <Episode>
+      <EpisodeName>Bölüm 1</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Backstreet'lerde Bir Yer</PlaceName>
+        <Dialog ID="0" Model="모">
+          <Teller>Mo</Teller>
+          <Title>Demir Kardeşi</Title>
+          <VoiceFile>ch1_Iron_ep1_mo1</VoiceFile>
+          <Content>K-kafanızı düzenli olarak beyin sıvısıyla doldurmalısınız.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="모">
+          <Teller>Mo</Teller>
+          <Title>Demir Kardeşi</Title>
+          <VoiceFile>ch1_Iron_ep1_mo2</VoiceFile>
+          <Content>K-kuru bir beyin düşüncelerinizi köreltir.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="아놀드">
+          <Teller>Arnold</Teller>
+          <Title>Demir Kardeşi</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold1</VoiceFile>
+          <Content>B-bu aralar kafamın neden bu kadar bulanık olduğunu anlamıştım.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="콘스타">
+          <Teller>Consta</Teller>
+          <Title>Demir Kardeşi</Title>
+          <VoiceFile>ch1_Iron_ep1_consta1</VoiceFile>
+          <Content>B-bu sefer nereyi soyacağız?</Content>
+        </Dialog>
+        <Dialog ID="4" Model="아놀드">
+          <Teller>Arnold</Teller>
+          <Title>Demir Kardeşi</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold2</VoiceFile>
+          <Content>B-bence bir atölyeye gidelim. A-atölyeler zengindir, hem işe yarar parçaları da olur.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="콘스타">
+          <Teller>Consta</Teller>
+          <Title>Demir Kardeşi</Title>
+          <VoiceFile>ch1_Iron_ep1_consta2</VoiceFile>
+          <Content>P-peki ya bir Office? B-bir iki Office'i indirirsek epey nam salarız.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="아놀드">
+          <Teller>Arnold</Teller>
+          <Title>Demir Kardeşi</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold3</VoiceFile>
+          <Content>Ş-şu an başa çıkabileceğimiz Office'lerden değerli bir şey çıkacağını sanmıyorum.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="콘스타">
+          <Teller>Consta</Teller>
+          <Title>Demir Kardeşi</Title>
+          <VoiceFile>ch1_Iron_ep1_consta3</VoiceFile>
+          <Content>O-o zaman bir restoran! B-ben lezzetli şeyleri severim.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="모">
+          <Teller>Mo</Teller>
+          <Title>Demir Kardeşi</Title>
+          <VoiceFile>ch1_Iron_ep1_mo3</VoiceFile>
+          <Content>S-seni ahmak. Y-yeni bedenlerimizi neden aldığımızı şimdiden unuttun mu?!</Content>
+        </Dialog>
+        <Dialog ID="9" Model="아놀드">
+          <Teller>Arnold</Teller>
+          <Title>Demir Kardeşi</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold4</VoiceFile>
+          <Content>Y-yemek ya da hastalık derdi olmadan para kazanmaya odaklanmak istediğimiz için.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="모">
+          <Teller>Mo</Teller>
+          <Title>Demir Kardeşi</Title>
+          <VoiceFile>ch1_Iron_ep1_mo4</VoiceFile>
+          <Content>D-doğru. Ç-çılgınlar gibi katlanıyoruz.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="모">
+          <Teller>Mo</Teller>
+          <Title>Demir Kardeşi</Title>
+          <VoiceFile>ch1_Iron_ep1_mo5</VoiceFile>
+          <Content>B-bu bedenlerin sadece ara sıra beyin sıvısına, yakıta ve biraz tamire ihtiyacı var.</Content>
+        </Dialog>
+        <Dialog ID="12" Model="모">
+          <Teller>Mo</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_mo6</VoiceFile>
+          <Content>A-açlık ya da susuzluk hissetmeden para kazanabiliriz.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="콘스타">
+          <Teller>Consta</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_consta4</VoiceFile>
+          <Content>D-doğru. T-tüm vücudumuzu değiştirmek bir servete mal oldu.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="콘스타">
+          <Teller>Consta</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_consta5</VoiceFile>
+          <Content>A-ama hâlâ rahatsız edici. A-artık yemek yemem gerekmediğini biliyorum ama eskiden yediğim tüm o lezzetli şeyleri düşünüp duruyorum, bu da onları tekrar tatmak istememe neden oluyor.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="모">
+          <Teller>Mo</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_mo7</VoiceFile>
+          <Content>B-bunun sebebi ucuz bir atölyeden ucuz bedenler almış olmamız.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="모">
+          <Teller>Mo</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_mo8</VoiceFile>
+          <Content>S-sadece daha fazla kazanmamız lazım. O-o zaman bedenlerimizi daha iyileriyle değiştirebiliriz.</Content>
+        </Dialog>
+        <Dialog ID="17" Model="아놀드">
+          <Teller>Arnold</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold5</VoiceFile>
+          <Content>E-en pahalıları yüksek performansın yanı sıra duyguları bile ayarlayabiliyor ve arzuları tamamen kapatabiliyormuş…</Content>
+        </Dialog>
+        <Dialog ID="18" Model="아놀드">
+          <Teller>Arnold</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold6</VoiceFile>
+          <Content>A-ama onlar da neredeyse bir Nest evi kadar pahalı.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="모">
+          <Teller>Mo</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_mo9</VoiceFile>
+          <Content>B-bunu sonra dert ederiz. Ş-şimdi para kazanmaya odaklanalım.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="모">
+          <Teller>Mo</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_mo10</VoiceFile>
+          <Content>S-sonuçta her şey paraya bakıyor.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="모">
+          <Teller>Mo</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_mo11</VoiceFile>
+          <Content>B-bu yüzden restoranlardan bahsedip durma. B-benim de canımı çektiriyorsun.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="콘스타">
+          <Teller>Consta</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_consta6</VoiceFile>
+          <Content>M-Mo…! V-vücuduna bir kâğıt parçası yapışmış.</Content>
+        </Dialog>
+        <Dialog ID="23" Model="모">
+          <Teller>Mo</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_mo12</VoiceFile>
+          <Content>B-bu bedende hiçbir duyu sistemi olmamasını seviyorum ama b-böyle şeyleri hissedememek sinir bozucu.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="아놀드">
+          <Teller>Arnold</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold7</VoiceFile>
+          <Content>Ö-önce şu kâğıt parçasına bir bakalım.</Content>
+        </Dialog>
+        <Dialog ID="25" Model="아놀드">
+          <Teller>Arnold</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold8</VoiceFile>
+          <Content>A-az öncesine kadar vücudunda olduğunu sanmıyorum.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="콘스타">
+          <Teller>Consta</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_consta7</VoiceFile>
+          <Content>B-belki de namımız fazla yayıldı da birisi bize kartvizit falan göndermiştir?</Content>
+        </Dialog>
+        <Dialog ID="27" Model="콘스타">
+          <Teller>Consta</Teller>
+          <Title>Demir Kardeş</Title>
+          <VoiceFile>ch1_Iron_ep1_consta8</VoiceFile>
+          <Content>Y-ya da belki lezzetli yeni bir yemek için indirim kuponudur…</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="28" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch1_Iron_ep1_angela1</VoiceFile>
+          <Content>Tüm Syndicate'ler böyle kıt akıllı tiplerden mi oluşuyor? Daha nezih birilerini bekliyordum.</Content>
+        </Dialog>
+        <Dialog ID="29" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland1</VoiceFile>
+          <Content>Tamamen Syndicate'ine göre değişir. City bunlarla kaynıyor. Hatta dışarıdaki her Fixer başına bir tane düştüğünü bile söyleyebilirsin.</Content>
+        </Dialog>
+        <Dialog ID="30" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland2</VoiceFile>
+          <Content>Bir grup serseri toplanıp tek bir isim altında iş çevirmeye başlar, al sana bir Syndicate.</Content>
+        </Dialog>
+        <Dialog ID="31" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland3</VoiceFile>
+          <Content>Akla gelebilecek her türlü işe bulaştıkları için bundan öte genel bir tanım yapmak zor.</Content>
+        </Dialog>
+        <Dialog ID="32" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch1_Iron_ep1_angela2</VoiceFile>
+          <Content>Oldukça özensiz görünüyorlar. Bunlar makine mi?</Content>
+        </Dialog>
+        <Dialog ID="33" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland4</VoiceFile>
+          <Content>Görünüşlerine rağmen makine ya da yapay zekâ değiller.</Content>
+        </Dialog>
+        <Dialog ID="34" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland5</VoiceFile>
+          <Content>Kendi duygu ve arzularını taşıyan saf makineler City'den çoktan silindi.</Content>
+        </Dialog>
+        <Dialog ID="35" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland6</VoiceFile>
+          <Content>Bunlar sadece tam vücut protezi kullanıyor. Hem de derme çatma bir atölyeden çıkma kalitesiz olanlarından…</Content>
+        </Dialog>
+        <Dialog ID="36" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Iron_ep1_angela3</VoiceFile>
+          <Content>…Anlıyorum.</Content>
+        </Dialog>
+        <Dialog ID="37" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland7</VoiceFile>
+          <Content>Pekâlâ! Reception için hazırlanalım mı?</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Library Girişi</PlaceName>
+        <Dialog ID="38" Model="콘스타">
+          <Teller>Consta</Teller>
+          <Title>Brother of Iron</Title>
+          <VoiceFile>ch1_Iron_ep1_consta9</VoiceFile>
+          <Content>Y-yani burada değerli şeyler bulabiliriz, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="39" Model="모">
+          <Teller>Mo</Teller>
+          <Title>Brother of Iron</Title>
+          <VoiceFile>ch1_Iron_ep1_mo13</VoiceFile>
+          <Content>S-sadece birkaç canavarı doğrayıp birkaç Book almamız gerekiyor.</Content>
+        </Dialog>
+        <Dialog ID="40" Model="모">
+          <Teller>Mo</Teller>
+          <Title>Brother of Iron</Title>
+          <VoiceFile>ch1_Iron_ep1_mo14</VoiceFile>
+          <Content>B-bu vücudun başka bir şeyi yoksa bile gücü var.</Content>
+        </Dialog>
+        <Dialog ID="41" Model="아놀드">
+          <Teller>Arnold</Teller>
+          <Title>Brother of Iron</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold9</VoiceFile>
+          <Content>G-ganimet için geldik ama ya o kâğıt parçası tamamen yalansa?</Content>
+        </Dialog>
+        <Dialog ID="42" Model="아놀드">
+          <Teller>Arnold</Teller>
+          <Title>Brother of Iron</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold10</VoiceFile>
+          <Content>B-belki de fazla saftık.</Content>
+        </Dialog>
+        <Dialog ID="43" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Iron_ep1_angela4</VoiceFile>
+          <Content>Endişelenmenize gerek yok, sevgili Guest'ler.</Content>
+        </Dialog>
+        <Dialog ID="44" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Iron_ep1_angela5</VoiceFile>
+          <Content>Burada, Invitation üzerinde yazılı kurallara harfiyen uyarız.</Content>
+        </Dialog>
+        <Dialog ID="45" Model="콘스타">
+          <Teller>Consta</Teller>
+          <Title>Brother of Iron</Title>
+          <VoiceFile>ch1_Iron_ep1_consta10</VoiceFile>
+          <Content>Ö-ödüm koptu.</Content>
+        </Dialog>
+        <Dialog ID="46" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Iron_ep1_angela6</VoiceFile>
+          <Content>Hoş geldiniz, sevgili Guest'ler. Burası Library.</Content>
+        </Dialog>
+        <Dialog ID="47" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Iron_ep1_angela7</VoiceFile>
+          <Content>Ben de Angela; görevimin adına yakışır şekilde buranın yöneticisi ve Librarian'ıyım.</Content>
+        </Dialog>
+        <Dialog ID="48" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Iron_ep1_angela8</VoiceFile>
+          <Content>Bu Library'de, Invitation'da listelenen Book'ları elde edebilirsiniz. Tabii bu sınavı aşabilirseniz.</Content>
+        </Dialog>
+        <Dialog ID="49" Model="아놀드">
+          <Teller>Arnold</Teller>
+          <Title>Brother of Iron</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold11</VoiceFile>
+          <Content>Z-zenginlerin o oyunlarından biri olmalı. O-onlar için hepsi birer eğlence.</Content>
+        </Dialog>
+        <Dialog ID="50" Model="콘스타">
+          <Teller>Consta</Teller>
+          <Title>Brother of Iron</Title>
+          <VoiceFile>ch1_Iron_ep1_consta11</VoiceFile>
+          <Content>B-bunu duymuştum, B-Backstreet'lerden insanları kaçırıp kimsenin çıkamadığı bir labirente hapsediyorlarmış ve sonsuza dek savaşarak orada dolanıp durmalarını sağlıyorlarmış…</Content>
+        </Dialog>
+        <Dialog ID="51" Model="콘스타">
+          <Teller>Consta</Teller>
+          <Title>Brother of Iron</Title>
+          <VoiceFile>ch1_Iron_ep1_consta12</VoiceFile>
+          <Content>Ö-ölene kadar, bir daha asla gün yüzü görmeden…</Content>
+        </Dialog>
+        <Dialog ID="52" Model="모">
+          <Teller>Mo</Teller>
+          <Title>Brother of Iron</Title>
+          <VoiceFile>ch1_Iron_ep1_mo15</VoiceFile>
+          <Content>B-buraya kadar geldik bile, bunu yapmak zorundayız. K-karamsar olma bu kadar.</Content>
+        </Dialog>
+        <Dialog ID="53" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Iron_ep1_angela9</VoiceFile>
+          <Content>Öyleyse, burada kendi Book'unuzu bulabilmeniz dileğiyle.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>1. Bölüm - Sonuç</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="0" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland8</VoiceFile>
+          <Content>Bak, beynini bir hurda metal yığınının içinde tutmak pek iyi bir fikir değil.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Iron_ep1_angela10</VoiceFile>
+          <Content>Yine de kırılgan bir insan bedeninden daha iyi değil mi?</Content>
+        </Dialog>
+        <Dialog ID="2" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland9</VoiceFile>
+          <Content>Bedenini tamamen yenisiyle değiştirmeden güçlendirmenin bir sürü yolu var.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland10</VoiceFile>
+          <Content>Hatta aslında bir dolu seçenek var. Dövmeler, protez uzuvlar, ilaçlar ve uyarıcılar, aklına ne gelirse. Paran olduğu sürece hepsi mümkün.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland11</VoiceFile>
+          <Content>Bedenini bir makineyle değiştirmek ise geri dönüşü olmayan tek yönlü bir bilet.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland12</VoiceFile>
+          <Content>Robotik bedenler, etini kemiğini değiştiren biri için bile olsa insanlara fazla benzeyemez. Yoksa hayatın anında kayar.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Iron_ep1_angela11</VoiceFile>
+          <Content>Öyleyse insan beynini ne zaman bir makineye koyar?</Content>
+        </Dialog>
+        <Dialog ID="7" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland13</VoiceFile>
+          <Content>Birincisi, acilen büyük miktarda paraya ihtiyacın olduğunda. Eski bedenini ve organlarını iyi bir fiyata satabilirsin.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland14</VoiceFile>
+          <Content>İkincisi, uzun süre boyunca tekrarlayan işler yapman gerektiğinde. Duyduğuma göre o tür mekanik bedenler böyle işler için fena değilmiş.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland15</VoiceFile>
+          <Content>Kırılan parçalar çabucak değiştirilebiliyor, arzular da kontrol altında tutulabiliyor; yani kendine göre artıları var.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Iron_ep1_angela12</VoiceFile>
+          <Content>Uzun süre boyunca tekrarlayan işler…</Content>
+        </Dialog>
+        <Dialog ID="11" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Iron_ep1_roland16</VoiceFile>
+          <Content>Ne oldu, yeni bir beden edinmek ilgini mi çekti?</Content>
+        </Dialog>
+        <Dialog ID="12" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Iron_ep1_angela13</VoiceFile>
+          <Content>Hayır, sadece bir anlığına geçmişimi hatırladım.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>Yun's Office</GroupName>
+    <Episode>
+      <EpisodeName>Bölüm 1</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Backstreet'lerde Bir Yer</PlaceName>
+        <Dialog ID="0" Model="해결사1">
+          <Teller>Fixer 1</Teller>
+          <Title>Yun's Office</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer1_1</VoiceFile>
+          <Content>Yine boşa kürek çektik. Ben bu tür sıradan ayak işlerini yapmak için onca zahmete girip Fixer olmadım.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="해결사2">
+          <Teller>Fixer 2</Teller>
+          <Title>Yun's Office</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer2_1</VoiceFile>
+          <Content>İşlerin nasıl yürüdüğünü biliyorsun. Sadece seçkin bir azınlık rütbe atlayabiliyor.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="핀">
+          <Teller>Finn</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep1_finn1</VoiceFile>
+          <Content>Ama yine de, küçük işlerle başlarsak bir gün önümüz açılabilir, öyle değil mi?</Content>
+        </Dialog>
+        <Dialog ID="3" Model="해결사2">
+          <Teller>Fixer 2</Teller>
+          <Title>Yun's Office</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer2_2</VoiceFile>
+          <Content>Bu iyimserliğine imreniyorum, Finn.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="해결사2">
+          <Teller>Fixer 2</Teller>
+          <Title>Yun's Office</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer2_3</VoiceFile>
+          <Content>Ama “Lütfen gece çökmeden kayıp kedimi bulun” gibi bir iş talebi de cidden olacak şey değil.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="해결사2">
+          <Teller>Fixer 2</Teller>
+          <Title>Yun's Office</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer2_4</VoiceFile>
+          <Content>Çöp Office'lere çöp talepler gelir.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="해결사1">
+          <Teller>Fixer 1</Teller>
+          <Title>Yun's Office</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer1_2</VoiceFile>
+          <Content>Evet, Finn. Sen de Fixer olurken aklında muhtemelen daha iyi şeyler vardı.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="해결사1">
+          <Teller>Fixer 1</Teller>
+          <Title>Yun's Office</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer1_3</VoiceFile>
+          <Content>Bilirsin, oynayacak daha büyük bir alan.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="핀">
+          <Teller>Finn</Teller>
+          <Title>Yun'ın Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep1_finn2</VoiceFile>
+          <Content>Sıkı çalışmaya devam edersem bir gün daha iyi bir Office'e geçebilir ya da Associate Fixer olabilirim, eminim. O zaman belki…</Content>
+        </Dialog>
+        <Dialog ID="9" Model="핀">
+          <Teller>Finn</Teller>
+          <Title>Yun'ın Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep1_finn3</VoiceFile>
+          <Content>Garip… Cebimde şöyle bir zarf var. Üzerinde ‘The Invitation’ yazıyor.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="해결사1">
+          <Teller>Fixer 1</Teller>
+          <Title>Yun's Office</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer1_4</VoiceFile>
+          <Content>İşin içinde bir bit yeniği var.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="해결사2">
+          <Teller>Fixer 2</Teller>
+          <Title>Yun's Office</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer2_5</VoiceFile>
+          <Content>Böyle bir şeyi görmezden gelemeyiz.</Content>
+        </Dialog>
+        <Dialog ID="12" Model="해결사2">
+          <Teller>Fixer 2</Teller>
+          <Title>Yun's Office</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer2_6</VoiceFile>
+          <Content>Üstelik Invitation'da yazanlar doğruysa, o “Book”lar birkaç Association'ın ilgisini çekecektir.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="핀">
+          <Teller>Finn</Teller>
+          <Title>Yun'ın Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep1_finn4</VoiceFile>
+          <Content>İlginç olmasına ilginç ama… Library'de tam olarak ne olduğunu bilmiyoruz, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="14" Model="핀">
+          <Teller>Finn</Teller>
+          <Title>Yun'ın Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep1_finn5</VoiceFile>
+          <Content>Önce bunu Office'e bildirip işi resmi yoldan halletmeliyiz.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="해결사1">
+          <Teller>Fixer 1</Teller>
+          <Title>Yun's Office</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer1_5</VoiceFile>
+          <Content>Beni doyurmayan beş para etmez bir Office'i besleyecek değilim. İstemiyorsan sen kal, biz önden gidiyoruz.</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="16" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Yun_ep1_angela1</VoiceFile>
+          <Content>Kendilerine Fixer diyorlardı; yoksa onlarla arkadaş mısın?</Content>
+        </Dialog>
+        <Dialog ID="17" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep1_roland1</VoiceFile>
+          <Content>Ne? Bak, bütün Fixer'ların birbirini tanıdığını varsaymak…</Content>
+        </Dialog>
+        <Dialog ID="18" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep1_roland2</VoiceFile>
+          <Content>Yoldan rastgele iki kişi çevirip birbirlerini tanımalarını ummak gibi bir şey.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep1_roland3</VoiceFile>
+          <Content>Senin sorun resmen bu iki yabancıya “İkiniz de insansınız, o zaman birbirinizi tanıyorsunuzdur, değil mi?” diye sormakla aynı şey. Anlatabiliyor muyum?</Content>
+        </Dialog>
+        <Dialog ID="20" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Yun_ep1_angela2</VoiceFile>
+          <Content>Ah… Dediğin doğruysa çok farklı türden Fixer'lar görmeyi beklemeliyim.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep1_roland4</VoiceFile>
+          <Content>Aşağı yukarı öyle.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>2. Bölüm</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Yun's Office</PlaceName>
+        <Dialog ID="0" Model="핀">
+          <Teller>Finn</Teller>
+          <Title>Yun'ın Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep2_finn1</VoiceFile>
+          <Content>Efendim, hâlâ bize geri dönüş yapmadılar.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="핀">
+          <Teller>Finn</Teller>
+          <Title>Yun'ın Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep2_finn2</VoiceFile>
+          <Content>O ‘Library’de bir şey olmuş olmalı.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office İşletmecisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun1</VoiceFile>
+          <Content>Birçok Fixer ardında iz bırakmadan ortadan kaybolur.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office İşletmecisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun2</VoiceFile>
+          <Content>İster ölmüş ister kaçmış olsunlar, daha fazla yanıt vermemeleri sözleşme ihlali anlamına gelir ve Office'imden atılırlar.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office İşletmecisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun3</VoiceFile>
+          <Content>Ayrıca bu “Invitation” hakkındaki iddianı destekleyecek çok az kanıt var.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office İşletmecisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun4</VoiceFile>
+          <Content>Kâğıdı imzaladıklarında yoktan bir kapı belirmiş ve içine girip kaybolmuşlar, öyle mi? Zenginlerin bir oyunu ya da Singularity'siyle deney yapan bir Wing olabilir.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun5</VoiceFile>
+          <Content>‘Yun’s Office’in böyle şeylere ayıracak vakti yok.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="핀">
+          <Teller>Finn</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep2_finn3</VoiceFile>
+          <Content>Hâlâ 9. Seviye bir Fixer olabilirim ama bu işte bir tuhaflık olduğunu sezebiliyorum.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun6</VoiceFile>
+          <Content>Öyle mi? 9. Seviye bir Fixer'ın böylesine keskin içgüdülerinin bizim mütevazı Office'imizde heba olması ne acı.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="핀">
+          <Teller>Finn</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep2_finn4</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="10" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun7</VoiceFile>
+          <Content>Dinle beni, kuyudaki küçük kurbağa. Bu şehirde günün her saniyesi akıl almaz olaylar yaşanıyor; çoğunun adını bile duymamışsındır.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun8</VoiceFile>
+          <Content>İlgilenmen gereken bir sürü başka iş varken bir şeyleri “tuhaf” bulmaya vaktin kalmayacak.</Content>
+        </Dialog>
+        <Dialog ID="12" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun9</VoiceFile>
+          <Content>Şu an gözle görülür bir kanıt sunamıyorsan araştırmaya değmez.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="핀">
+          <Teller>Finn</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep2_finn5</VoiceFile>
+          <Content>Peki ya tam önünüzdeki şu zarf ne olacak, yönetici?</Content>
+        </Dialog>
+        <Dialog ID="14" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun10</VoiceFile>
+          <Content>…Ne?</Content>
+        </Dialog>
+        <Dialog ID="15" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun11</VoiceFile>
+          <Content>Seni küçük velet, bana ucuz bir numara mı çekmeye çalışıyorsun?</Content>
+        </Dialog>
+        <Dialog ID="16" Model="핀">
+          <Teller>Finn</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep2_finn6</VoiceFile>
+          <Content>…Ben bir şey yapmadım, yemin ederim.</Content>
+        </Dialog>
+        <Dialog ID="17" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun12</VoiceFile>
+          <Content>Bir dakikalığına dışarı çık.</Content>
+        </Dialog>
+        <Dialog ID="18" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun13</VoiceFile>
+          <Content>Hey. Burası Yun’s Office.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun14</VoiceFile>
+          <Content>Bu sefer elime sağlam bir ipucu geçti.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun15</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="21" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun16</VoiceFile>
+          <Content>Birkaç kişi tutabilmem için bana biraz nakit borç ver.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun17</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="23" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun18</VoiceFile>
+          <Content>Hayır ciddiyim, bu konuda içimde iyi bir his var.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun19</VoiceFile>
+          <Content>…Doğru, dediğin gibi sonu başarısızlıkla bitebilir.</Content>
+        </Dialog>
+        <Dialog ID="25" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun20</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="26" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun21</VoiceFile>
+          <Content>…İstersen bir kez daha kontrol edebilirim.</Content>
+        </Dialog>
+        <Dialog ID="27" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep2_yun22</VoiceFile>
+          <Content>Bu yöntem pek hoşuma gitmiyor ama…</Content>
+        </Dialog>
+        <Dialog ID="28" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Operatörü</Title>
+          <VoiceFile>ch1_Yun_ep2_yun23</VoiceFile>
+          <Content>Evet, bu işe uygun bir elemanım var.</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="29" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch1_Yun_ep2_angela1</VoiceFile>
+          <Content>Görünüşe göre Fixer'lar işe başlamadan önce bile kendi Office'lerine rapor vermek zorundalar.</Content>
+        </Dialog>
+        <Dialog ID="30" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep2_roland1</VoiceFile>
+          <Content>Yani, resmiyette öyle. Gerçi ben tek kişilik bir Office işlettiğim için bunu es geçebiliyordum.</Content>
+        </Dialog>
+        <Dialog ID="31" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep2_roland2</VoiceFile>
+          <Content>Açgözlülük söz konusu olduğunda Fixer'ların Syndicate'lerden pek bir farkı yok.</Content>
+        </Dialog>
+        <Dialog ID="32" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep2_roland3</VoiceFile>
+          <Content>Ve görünüşe göre bu herif saf bir çocuğu da kullanmaya çalışıyor.</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Library Girişi</PlaceName>
+        <Dialog ID="33" Model="핀">
+          <Teller>Finn</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep2_finn7</VoiceFile>
+          <Content>Demek Library burası…</Content>
+        </Dialog>
+        <Dialog ID="34" Model="핀">
+          <Teller>Finn</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep2_finn8</VoiceFile>
+          <Content>Evet, Yun eğer başarırsam bir Association'dan sponsorluk bile alabileceğimizi söyledi. Elimden gelenin en iyisini yapacağım!</Content>
+        </Dialog>
+        <Dialog ID="35" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch1_Yun_ep2_angela2</VoiceFile>
+          <Content>Selamlar, Fixer. Ben Angela, unvanımın da işaret ettiği gibi buranın kütüphanecisiyim.</Content>
+        </Dialog>
+        <Dialog ID="36" Model="핀">
+          <Teller>Finn</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep2_finn9</VoiceFile>
+          <Content>Merhaba. Ben Finn, Yun's Office'ten bir Fixer'ım.</Content>
+        </Dialog>
+        <Dialog ID="37" Model="핀">
+          <Teller>Finn</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep2_finn10</VoiceFile>
+          <Content>…Burada içinde bir sürü bilgi barındıran “Book”lar bulabileceğim doğru mu?</Content>
+        </Dialog>
+        <Dialog ID="38" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch1_Yun_ep2_angela3</VoiceFile>
+          <Content>Evet, elbette. Sana tam da bu yüzden Invitation verildi.</Content>
+        </Dialog>
+        <Dialog ID="39" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch1_Yun_ep2_angela4</VoiceFile>
+          <Content>Dilerim burada kendi Book'unu bulursun.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Bölüm 2 - Sonuç</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="0" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep2_roland4</VoiceFile>
+          <Content>Vay canına. Her şeyi hesaba katınca, bu kadar genç bir çaylağın böyle düşüşünü görmek pek de iç açıcı değil.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch1_Yun_ep2_angela5</VoiceFile>
+          <Content>Daha önce yöntemimizin oldukça nazik ve adil olduğunu bizzat kendin söylemiştin, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="2" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch1_Yun_ep2_angela6</VoiceFile>
+          <Content>“Çoğu zaman insanların hayatlarının, hiçbir rıza veya anlaşma olmaksızın başkaları tarafından ellerinden alındığını” söylemiştin.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch1_Yun_ep2_angela7</VoiceFile>
+          <Content>Library farklıdır.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch1_Yun_ep2_angela8</VoiceFile>
+          <Content>Buraya giren insanlar, istediklerini elde etmek uğruna ölümü göze almayı kabul etmişlerdir. Hatta bu anlaşmayı göstermek için belgeyi bile imzalarlar.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch1_Yun_ep2_angela9</VoiceFile>
+          <Content>Bu süreçte hiçbir zorlama ya da baskı yoktur. Kendi seçimlerini yapar ve bedelini de ona göre öderler.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep2_roland5</VoiceFile>
+          <Content>Yani, evet, haklısın. Ama yine de bir şekilde insanın içine sinmiyor.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Bölüm 3</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Yun's Office</PlaceName>
+        <Dialog ID="0" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Operatörü</Title>
+          <VoiceFile>ch1_Yun_ep3_yun1</VoiceFile>
+          <Content>Finn beklendiği gibi başarısız oldu. Zaten pek uzun süre dayanamayacaktı.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Operatörü</Title>
+          <VoiceFile>ch1_Yun_ep3_yun2</VoiceFile>
+          <Content>Sıradan biriydi. Ya düzgün bir modifikasyon ameliyatı geçirmeliydi ya da deneyimsizliğini telafi edecek kadar yetenekli olmalıydı.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Operatörü</Title>
+          <VoiceFile>ch1_Yun_ep3_yun3</VoiceFile>
+          <Content>Ama onda bunların hiçbiri yoktu. Kendine fazla güvenen bir veletten başka bir şey değildi.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="에리">
+          <Teller>Eri</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep3_eri1</VoiceFile>
+          <Content>Yazık olmuş, o cana yakın ve sevimli tavırları hoşuma gidiyordu.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="에리">
+          <Teller>Eri</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep3_eri2</VoiceFile>
+          <Content>Gerçi haklısın, er ya da geç öleceği kesindi.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Operatörü</Title>
+          <VoiceFile>ch1_Yun_ep3_yun4</VoiceFile>
+          <Content>Bu arada tebrikler. Artık 8. Derece Fixer olduğuna göre önünde daha fazla seçenek vardır.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="에리">
+          <Teller>Eri</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep3_eri3</VoiceFile>
+          <Content>Öyle! O yüzden dikkatli olsan iyi edersin. Bana yeterince iyi ödeme yapmazsan başka bir Office'e geçebilirim.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="에리">
+          <Teller>Eri</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep3_eri4</VoiceFile>
+          <Content>Duyduğuma göre bu Office'in aylık kirasını geçtim, şu aralar kendi vergilerini bile zar zor ödüyormuşsun, yanılıyor muyum?</Content>
+        </Dialog>
+        <Dialog ID="8" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Operatörü</Title>
+          <VoiceFile>ch1_Yun_ep3_yun5</VoiceFile>
+          <Content>…Finn'e verdiğim işin bir dönüm noktası olabileceğine inanıyorum.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="에리">
+          <Teller>Eri</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep3_eri5</VoiceFile>
+          <Content>Daha önce bahsettiğin Library ve Invitation meselesini diyorsun.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="에리">
+          <Teller>Eri</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep3_eri6</VoiceFile>
+          <Content>Ama Invitation'ın rastgele ortaya çıktığını söylemiştin, değil mi? Bir tane daha nasıl bulacaksın?</Content>
+        </Dialog>
+        <Dialog ID="11" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Operatörü</Title>
+          <VoiceFile>ch1_Yun_ep3_yun6</VoiceFile>
+          <Content>Emin olmasaydım seni çağırmazdım. Yakın zamanda yeni bir Invitation daha aldım.</Content>
+        </Dialog>
+        <Dialog ID="12" Model="에리">
+          <Teller>Eri</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep3_eri7</VoiceFile>
+          <Content>Hmm. Öyle mi?</Content>
+        </Dialog>
+        <Dialog ID="13" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Operatörü</Title>
+          <VoiceFile>ch1_Yun_ep3_yun7</VoiceFile>
+          <Content>Office'imizin varlığı bu işe bağlı.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Operatörü</Title>
+          <VoiceFile>ch1_Yun_ep3_yun8</VoiceFile>
+          <Content>Library kesinlikle kârlı çıkacak. İçimde öyle bir his var. Bu yüzden elimizdeki her şeyi ortaya koyuyoruz.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="에리">
+          <Teller>Eri</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep3_eri8</VoiceFile>
+          <Content>Pekâlâ, paraları cukkalayalım o zaman! Hem az önce bir atölyeden şu güzel şeyi de aldım.</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="16" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch1_Yun_ep3_angela1</VoiceFile>
+          <Content>Bu Guest'ler epey kararlı görünüyor. Buna göre hazırlanmalıyız.</Content>
+        </Dialog>
+        <Dialog ID="17" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep3_roland1</VoiceFile>
+          <Content>Koskoca bir Office üstümüze geliyor, ha.</Content>
+        </Dialog>
+        <Dialog ID="18" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep3_roland2</VoiceFile>
+          <Content>Küçük ve önemsiz bir yer olabilir ama şu anki Library için biraz zorlu çıkabilir.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep3_roland3</VoiceFile>
+          <Content>Ya senin odana kadar ulaşırlarsa?</Content>
+        </Dialog>
+        <Dialog ID="20" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch1_Yun_ep3_angela2</VoiceFile>
+          <Content>Guest'ler kendileri için hazırladığımız alanın dışında hareket edemez. Burası böyle işler.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Direktörü</Title>
+          <VoiceFile>ch1_Yun_ep3_angela3</VoiceFile>
+          <Content>Ne de olsa bu alan sınırsız bir güçle yaratıldı.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Yun_ep3_angela4</VoiceFile>
+          <Content>Yine de davet edilmemiş olmana rağmen bir şekilde doğrudan odama atladın… </Content>
+        </Dialog>
+        <Dialog ID="23" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Yun_ep3_angela5</VoiceFile>
+          <Content>Her neyse, kendimi koruyabilecek durumdayım, bu yüzden endişelenmeni gerektirecek bir şey yok.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Yun_ep3_angela6</VoiceFile>
+          <Content>Selamlar, sevgili Guest'ler.</Content>
+        </Dialog>
+        <Dialog ID="25" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep3_yun9</VoiceFile>
+          <Content>Buranın sahibi sen olmalısın.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="에리">
+          <Teller>Eri</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep3_eri9</VoiceFile>
+          <Content>O kadar da güçlü görünmüyor.</Content>
+        </Dialog>
+        <Dialog ID="27" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep3_yun10</VoiceFile>
+          <Content>Finn daha önce burada olmalıydı; ona ne oldu?</Content>
+        </Dialog>
+        <Dialog ID="28" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Yun_ep3_angela7</VoiceFile>
+          <Content>Ah, o bir Book'a dönüştü.</Content>
+        </Dialog>
+        <Dialog ID="29" Model="에리">
+          <Teller>Eri</Teller>
+          <Title>Yun'un Fixer'ı</Title>
+          <VoiceFile>ch1_Yun_ep3_eri10</VoiceFile>
+          <Content>Anladım, demek burada ölürsen bir Book'a dönüşüyorsun~</Content>
+        </Dialog>
+        <Dialog ID="30" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep3_yun11</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="31" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Yun_ep3_angela8</VoiceFile>
+          <Content>Başarısız olacağını bile bile onu buraya gönderen senken şimdi duygusallık mı yapıyorsun?</Content>
+        </Dialog>
+        <Dialog ID="32" Model="윤">
+          <Teller>Yun</Teller>
+          <Title>Office Yöneticisi</Title>
+          <VoiceFile>ch1_Yun_ep3_yun12</VoiceFile>
+          <Content>Kapa çeneni. Hayatımızın bir noktasında hepimiz sömürülür ve terk ediliriz.</Content>
+        </Dialog>
+        <Dialog ID="33" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Yun_ep3_angela9</VoiceFile>
+          <Content>…Umarım bu yerde kendi Book'unu bulursun.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>3. Bölüm - Sonuç</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library'nin İçi</PlaceName>
+        <Dialog ID="0" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Yun_ep3_angela10</VoiceFile>
+          <Content>Mükemmel. Yun adındaki bu Guest bizim için özellikle değerli bir Book olabilir.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep3_roland4</VoiceFile>
+          <Content>Hepsi alevlere dalan güveler gibiler.</Content>
+        </Dialog>
+        <Dialog ID="2" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep3_roland5</VoiceFile>
+          <Content>Şu Yun denen adam zeki birine benziyordu ama o bile istediğini elde etmek için körü körüne ateşin içine atladı.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Yun_ep3_angela11</VoiceFile>
+          <Content>“Arzunun tadını bir kez aldın mı, durdurulamaz bir dalga gibi gelir.” Uzun zaman önce duyduğum bir söz. </Content>
+        </Dialog>
+        <Dialog ID="4" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Yun_ep3_angela12</VoiceFile>
+          <Content>Ama o arzu gerçekten kişinin kalbinden mi gelir…?</Content>
+        </Dialog>
+        <Dialog ID="5" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep3_roland6</VoiceFile>
+          <Content>Vay be, ne komiksin. Dolambaçlı konuşmalardan nefret ettiğini söylemiştin, şimdi ise gayet şiirsel takılıyorsun.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Yun_ep3_roland7</VoiceFile>
+          <Content>On üzerinden onluk bir anlatım; tanıdığım bir Librarian bunu duysaydı bir kolunu bacağını koparırdı.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Yun_ep3_angela13</VoiceFile>
+          <Content>Of… Book'ları düzenlemeye geri dön.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>Hook Office</GroupName>
+    <Episode>
+      <EpisodeName>1. Bölüm</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Backstreet'lerde Bir Yer</PlaceName>
+        <Dialog ID="0" Model="맥컬린">
+          <Teller>McCullin</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin1</VoiceFile>
+          <Content>Son işimizden beri bütün vücudum hâlâ sızlıyor.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="태인">
+          <Teller>Taein</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_taein1</VoiceFile>
+          <Content>Sandığımdan uzun sürdü. Yine de dün bayağı çılgıncaydı, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="2" Model="맥컬린">
+          <Teller>McCullin</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin2</VoiceFile>
+          <Content>Evet. Atölyeden aldığın yeni silah tam bir ölüm makinesiydi, orası kesin.</Content>
+        </Dialog>
+        <Dialog ID="3" Model="나오키">
+          <Teller>Naoki</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki1</VoiceFile>
+          <Content>Ne demezsin. Silahla fazla gaza geldin ve işler kontrolden çıktı. Senin yüzünden planlanandan 20 kişi daha fazla öldürmek zorunda kaldık.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="나오키">
+          <Teller>Naoki</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki2</VoiceFile>
+          <Content>Bizim hatamız olduğu için fazladan öldürdüklerimizin parasını bile alamadık.</Content>
+        </Dialog>
+        <Dialog ID="5" Model="태인">
+          <Teller>Taein</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_taein2</VoiceFile>
+          <Content>Hadi ama, bu kadar oyunbozanlık etme. Sonunda en çok zıvanadan çıkan sendin.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="태인">
+          <Teller>Taein</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_taein3</VoiceFile>
+          <Content>Seni sakinleştirmek için uğraşmaktan Macca'nın bütün kasları tutuldu.</Content>
+        </Dialog>
+        <Dialog ID="7" Model="나오키">
+          <Teller>Naoki</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki3</VoiceFile>
+          <Content>Ş-şey, bunun için özür diledim ya…</Content>
+        </Dialog>
+        <Dialog ID="8" Model="맥컬린">
+          <Teller>McCullin</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin3</VoiceFile>
+          <Content>Dert etmeye gerek yok. Benim de size birkaç borcum var zaten.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="나오키">
+          <Teller>Naoki</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki4</VoiceFile>
+          <Content>İtiraf etmekten nefret ediyorum ama Taein haklı.</Content>
+        </Dialog>
+        <Dialog ID="10" Model="나오키">
+          <Teller>Naoki</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki5</VoiceFile>
+          <Content>Hepimiz biraz öfkemizi dizginlemeye çalışmalıyız.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="나오키">
+          <Teller>Naoki</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki6</VoiceFile>
+          <Content>Fixer olarak çalıştığımız sürece gereğinden fazla bela çıkarmak iyi değil.</Content>
+        </Dialog>
+        <Dialog ID="12" Model="태인">
+          <Teller>Taein</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_taein4</VoiceFile>
+          <Content>Katil bir Syndicate'in eski üyeleri, şimdi bir Office'e kaydolup Fixer işi yapıyor…</Content>
+        </Dialog>
+        <Dialog ID="13" Model="태인">
+          <Teller>Taein</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_taein5</VoiceFile>
+          <Content>Hayat gerçekten sürprizlerle dolu, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="14" Model="나오키">
+          <Teller>Naoki</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki7</VoiceFile>
+          <Content>Bu Office de bayağı tuhaf. Bizim gibilerin kabul edildiğine inanamıyorum.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="맥컬린">
+          <Teller>McCullin</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin4</VoiceFile>
+          <Content>Patronun dediğini hatırla. Bu aralar o kadar çok Office ve Fixer var ki, bu sektörde hayatta kalmanın en iyi yolu diğerlerinden sıyrılmak.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="맥컬린">
+          <Teller>McCullin</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin5</VoiceFile>
+          <Content>Kıyafetlerimiz de diğer Office'lerinkine kıyasla epey radikal.</Content>
+        </Dialog>
+        <Dialog ID="17" Model="태인">
+          <Teller>Taein</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_taein6</VoiceFile>
+          <Content>Zaten bu yüzden bizim gibi manyaklarla dolu ya.</Content>
+        </Dialog>
+        <Dialog ID="18" Model="맥컬린">
+          <Teller>McCullin</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin6</VoiceFile>
+          <Content>Tek yapmamız gereken hedefleri olabilecek en vahşi şekilde öldürüp cesetlerini herkesin göreceği bir yere asmak. Herkesin katılmak için can atmasına şaşmamalı.</Content>
+        </Dialog>
+        <Dialog ID="19" Model="태인">
+          <Teller>Taein</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_taein7</VoiceFile>
+          <Content>Her zaman yaptığımız şeyden hiçbir farkı yok.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="나오키">
+          <Teller>Naoki</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki8</VoiceFile>
+          <Content>İlk başta bir Office'in bu tarz işler yapması bana çılgınca gelmişti…</Content>
+        </Dialog>
+        <Dialog ID="21" Model="나오키">
+          <Teller>Naoki</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki9</VoiceFile>
+          <Content>Ama sanırım “hedefleri tehdit edip onlara uyarı göndermek” yeterince mantıklı. Gayet de iyi işliyor gibi.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="태인">
+          <Teller>Taein</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_taein8</VoiceFile>
+          <Content>Gerçi şimdilik sadece adı sanı duyulmamış Syndicate'lerden ve garibanlardan iş alıyoruz. Bu Office'in daha gidecek çok yolu var.</Content>
+        </Dialog>
+        <Dialog ID="23" Model="나오키">
+          <Teller>Naoki</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki10</VoiceFile>
+          <Content>Düzgün bir Office'ten çok bir Rats sürüsü gibi hissettiriyor.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="맥컬린">
+          <Teller>McCullin</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin7</VoiceFile>
+          <Content>…Patrondan mesaj geldi. Yeni iş almak için yanına uğramamızı söylüyor.</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Library İçi</PlaceName>
+        <Dialog ID="25" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland1</VoiceFile>
+          <Content>Bugünlerde onun gibi serseriler bile Office'lere girebiliyor demek.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland2</VoiceFile>
+          <Content>Piyasanın tamamı kızıl okyanusa dönmüş. Herkes Fixer olmak istiyor.</Content>
+        </Dialog>
+        <Dialog ID="27" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela1</VoiceFile>
+          <Content>Ve bu, kendini de haşlamak sayılmıyor, çünkü…?</Content>
+        </Dialog>
+        <Dialog ID="28" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland3</VoiceFile>
+          <Content>…Bak, öyle görünmeyebilirim ama eskiden bayağı sıkı biriydim, biliyor musun?</Content>
+        </Dialog>
+        <Dialog ID="29" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland4</VoiceFile>
+          <Content>Ama sonra bir şeyler oldu ve dibi boyladım.</Content>
+        </Dialog>
+        <Dialog ID="30" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela2</VoiceFile>
+          <Content>Peki, geçimini neyle sağlıyordun?</Content>
+        </Dialog>
+        <Dialog ID="31" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland5</VoiceFile>
+          <Content>Her türlü işi yaptım, gerçekten. Elimden ne geliyorsa!</Content>
+        </Dialog>
+        <Dialog ID="32" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela3</VoiceFile>
+          <Content>Hmm. Öyle mi?</Content>
+        </Dialog>
+        <Dialog ID="33" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela4</VoiceFile>
+          <Content>O zaman doğru düzgün bir iş yapma şansın olmamış demek.</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>Konum: Library Girişi</PlaceName>
+        <Dialog ID="34" Model="나오키">
+          <Teller>Naoki</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki11</VoiceFile>
+          <Content>Vay be, gerçekten de göz açıp kapayıncaya kadar ışınlandık.</Content>
+        </Dialog>
+        <Dialog ID="35" Model="태인">
+          <Teller>Taein</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_taein9</VoiceFile>
+          <Content>Bu o Singularity'lerden biri mi?</Content>
+        </Dialog>
+        <Dialog ID="36" Model="맥컬린">
+          <Teller>McCullin</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin8</VoiceFile>
+          <Content>Bugünlerde sürprizlerin ardı arkası kesilmiyor.</Content>
+        </Dialog>
+        <Dialog ID="37" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela5</VoiceFile>
+          <Content>Selamlar, değerli Guest'ler.</Content>
+        </Dialog>
+        <Dialog ID="38" Model="나오키">
+          <Teller>Naoki</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki12</VoiceFile>
+          <Content>Selam?</Content>
+        </Dialog>
+        <Dialog ID="39" Model="태인">
+          <Teller>Taein</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_taein10</VoiceFile>
+          <Content>Bu da ne… Bayağı da sağlam duruyor. O vücuda ne kadar harcadın?</Content>
+        </Dialog>
+        <Dialog ID="40" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela6</VoiceFile>
+          <Content>Kendinizi boş yere yormanıza gerek yok, değerli Guest.</Content>
+        </Dialog>
+        <Dialog ID="41" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela7</VoiceFile>
+          <Content>Çok geçmeden var gücünüzle saldırmanız gerekecek.</Content>
+        </Dialog>
+        <Dialog ID="42" Model="태인">
+          <Teller>Taein</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_taein11</VoiceFile>
+          <Content>Bu yumuşak ses tonun hiç hoşuma gitmedi.</Content>
+        </Dialog>
+        <Dialog ID="43" Model="나오키">
+          <Teller>Naoki</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki13</VoiceFile>
+          <Content>Sen insan değilsin, değil mi?</Content>
+        </Dialog>
+        <Dialog ID="44" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <Content>…</Content>
+        </Dialog>
+        <Dialog ID="45" Model="태인">
+          <Teller>Taein</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_taein12</VoiceFile>
+          <Content>Oo, şunun suratına bakın. Demek gerçekten değilmiş?</Content>
+        </Dialog>
+        <Dialog ID="46" Model="맥컬린">
+          <Teller>McCullin</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin9</VoiceFile>
+          <Content>Bir sürpriz daha. Bu City'de insan olmayıp da akıl sahibi bir varlığa rastlamak çok nadir bir şey.</Content>
+        </Dialog>
+        <Dialog ID="47" Model="나오키">
+          <Teller>Naoki</Teller>
+          <Title>Hook Fixer</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki14</VoiceFile>
+          <Content>Değil mi ya? Bundan bir sürü para kırabiliriz!</Content>
+        </Dialog>
+        <Dialog ID="48" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Hook_ep1_angela8</VoiceFile>
+          <Content>…Dilerim bu yerde Book'unu bulursun.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Bölüm 1 - Sonuç</EpisodeName>
+      <Place>
+        <PlaceName>Konum: Library'nin İçi</PlaceName>
+        <Dialog ID="0" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Hook_ep1_angela9</VoiceFile>
+          <Content>Her zamanki gibi harika iş. Bu Guest'ler sayesinde Office'ler hakkında daha fazla şey öğrenebildim.</Content>
+        </Dialog>
+        <Dialog ID="1" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland6</VoiceFile>
+          <Content>Şey, ıı… Senin hakkında söylediklerini pek kafana takma, tamam mı?</Content>
+        </Dialog>
+        <Dialog ID="2" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Hook_ep1_angela10</VoiceFile>
+          <Content>Beni teselli etmeye mi çalışıyorsun?</Content>
+        </Dialog>
+        <Dialog ID="3" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland7</VoiceFile>
+          <Content>Belki evet, belki hayır… Açıkçası gerçekten insan olup olmaman pek umurumda değil.</Content>
+        </Dialog>
+        <Dialog ID="4" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Hook_ep1_angela11</VoiceFile>
+          <Content>Bunu duymak güzel. Böyle teselli edici sözler duymayalı epey zaman olmuştu. Tek bir kişiden bile olsa…</Content>
+        </Dialog>
+        <Dialog ID="5" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland8</VoiceFile>
+          <Content>Eh, ne de olsa insanlık çağındayız.</Content>
+        </Dialog>
+        <Dialog ID="6" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Yöneticisi</Title>
+          <VoiceFile>ch1_Hook_ep1_angela12</VoiceFile>
+          <Content>İnsanlık çağı mı? Tam olarak ne demek oluyor bu?</Content>
+        </Dialog>
+        <Dialog ID="7" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland9</VoiceFile>
+          <Content>Öyle dik dik bakma bana… Ben de tüm detayları bilmiyorum.</Content>
+        </Dialog>
+        <Dialog ID="8" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland10</VoiceFile>
+          <Content>Bir noktada, insan olmayan zeki veya akıl sahibi varlıklar City'den Outskirts'e sürüldü.</Content>
+        </Dialog>
+        <Dialog ID="9" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland11</VoiceFile>
+          <Content>Neden yapıldığından pek emin değilim ama o hareketin bir parçası olarak Yapay Zekâ Etik Yasası yürürlüğe kondu…</Content>
+        </Dialog>
+        <Dialog ID="10" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland12</VoiceFile>
+          <Content>Aslında duyguları ve arzuları hissedebilen makineler üretmek zaten mümkündü. Yani… neredeyse insan sayılacak olanlardan.</Content>
+        </Dialog>
+        <Dialog ID="11" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland13</VoiceFile>
+          <Content>Sanırım sorun da buydu.</Content>
+        </Dialog>
+        <Dialog ID="12" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland14</VoiceFile>
+          <Content>YZ Etik Yasası yüzünden, yedek bedenler de dâhil olmak üzere hiçbir makine insana benzeyecek şekilde yapılamaz hale geldi.</Content>
+        </Dialog>
+        <Dialog ID="13" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland15</VoiceFile>
+          <Content>Gerçi birkaç istisna olmuş gibi görünüyor.</Content>
+        </Dialog>
+        <Dialog ID="14" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela13</VoiceFile>
+          <Content>…Dedikleri gibi; ben insan değilim. Bir makineyim, yapay bir varlığım.</Content>
+        </Dialog>
+        <Dialog ID="15" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela14</VoiceFile>
+          <Content>Daha doğrusu, bir insan şablon alınarak tasarlandım. Yaratılışımda beyninin yalnızca küçük bir kısmı kullanıldı.</Content>
+        </Dialog>
+        <Dialog ID="16" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland16</VoiceFile>
+          <Content>Yani robotik bir bedenin içinde duran bir insan beyni bile değil mi…?</Content>
+        </Dialog>
+        <Dialog ID="17" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela15</VoiceFile>
+          <Content>Hiç değil. Ben tamamen bir makineyim.</Content>
+        </Dialog>
+        <Dialog ID="18" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland17</VoiceFile>
+          <Content>Peki ya bahsettiğin o insan beyni parçası ne olacak?</Content>
+        </Dialog>
+        <Dialog ID="19" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela16</VoiceFile>
+          <Content>O yalnızca beyninin haritasının elektronik bir kopyasıydı.</Content>
+        </Dialog>
+        <Dialog ID="20" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela17</VoiceFile>
+          <Content>Bedenim tamamen mekanik parçalardan oluşuyor.</Content>
+        </Dialog>
+        <Dialog ID="21" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland18</VoiceFile>
+          <Content>…Tahmin etmiştim.</Content>
+        </Dialog>
+        <Dialog ID="22" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland19</VoiceFile>
+          <Content>Dünyanın işleyişinden bu kadar habersiz olduğuna göre, belli ki bütün hayatını bir mağarada yaşamışsın…</Content>
+        </Dialog>
+        <Dialog ID="23" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland20</VoiceFile>
+          <Content>O zaman ekstra dikkatli olman gerekecek. Özellikle de günün birinde buradan ayrılmayı planlıyorsan.</Content>
+        </Dialog>
+        <Dialog ID="24" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland21</VoiceFile>
+          <Content>Duyguları ve arzuları olan, düşünebilen bir androidsin. Varlığın büyük ihtimalle Yapay Zekâ Etik Yasası'nın tamamen ihlali anlamına geliyor.</Content>
+        </Dialog>
+        <Dialog ID="25" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland22</VoiceFile>
+          <Content>Head, senin gibi anormallikleri tespit etmekte korkutucu derecede iyidir.</Content>
+        </Dialog>
+        <Dialog ID="26" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland23</VoiceFile>
+          <Content>Ah, doğru ya. Bilmiyorsan diye söylüyorum; Head dediğimiz şey, temelde tüm City'yi yöneten bir avuç tekinsiz tipten ibaret.</Content>
+        </Dialog>
+        <Dialog ID="27" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland24</VoiceFile>
+          <Content>Gerçi onlarla muhtemelen hiç yüz yüze gelmeyeceğiz.</Content>
+        </Dialog>
+        <Dialog ID="28" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland25</VoiceFile>
+          <Content>Her neyse, bu Library zaten başlı başına büyük bir tehlike altında.</Content>
+        </Dialog>
+        <Dialog ID="29" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland26</VoiceFile>
+          <Content>Buradaki Librarian'lar da hem insan gibi görünüyorlar hem de pek “insan” sayılmazlar.</Content>
+        </Dialog>
+        <Dialog ID="30" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela18</VoiceFile>
+          <Content>Tam da dediğin gibi…</Content>
+        </Dialog>
+        <Dialog ID="31" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela19</VoiceFile>
+          <Content>Duyguları hissedecek şekilde tasarlandım ve hiç bitmeyecekmiş gibi görünen bir oyunu tekrar tekrar sergileyerek bir sahnede sonsuzluk gibi gelen bir süre geçirdim.</Content>
+        </Dialog>
+        <Dialog ID="32" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Library Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela20</VoiceFile>
+          <Content>Ve sonunda bittiğini sandığımda, aslında hiç bitmemiş olduğu ortaya çıktı.</Content>
+        </Dialog>
+        <Dialog ID="33" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland27</VoiceFile>
+          <Content>Şunu söylemeliyim ki, seni kim yarattıysa o da gerçekten bambaşka biriymiş.</Content>
+        </Dialog>
+        <Dialog ID="34" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland28</VoiceFile>
+          <Content>Onları neyin motive ettiğini bilmiyorum ama bizzat Head tarafından konulan kuralları çiğnemek sadece cesaretten fazlasını gerektirir.</Content>
+        </Dialog>
+        <Dialog ID="35" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland29</VoiceFile>
+          <Content>Kimse Head'in yaptırımlarından kaçamaz.</Content>
+        </Dialog>
+        <Dialog ID="36" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela21</VoiceFile>
+          <Content>Sonunda hepsi öldü.</Content>
+        </Dialog>
+        <Dialog ID="37" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela22</VoiceFile>
+          <Content>…Ama Library güvende olacak. Güvende olmak zorunda.</Content>
+        </Dialog>
+        <Dialog ID="38" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela23</VoiceFile>
+          <Content>Bir kuş kafesi gibi; kimse özgürce giremiyor, kimse de özgürce çıkamıyor…</Content>
+        </Dialog>
+        <Dialog ID="39" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland30</VoiceFile>
+          <Content>Yine o çok “hor gördüğün” hülyalı konuşmaların başladı. Bununla ne demek istiyorsun ki?</Content>
+        </Dialog>
+        <Dialog ID="40" Model="앤젤라">
+          <Teller>Angela</Teller>
+          <Title>Kütüphane Müdürü</Title>
+          <VoiceFile>ch1_Hook_ep1_angela24</VoiceFile>
+          <Content>…Bir gün buradan ayrılacağım, beni ben yapan her şeyden intikamımı alacağım ve gerçek özgürlüğü kazanacağım.</Content>
+        </Dialog>
+        <Dialog ID="41" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland31</VoiceFile>
+          <Content>Öyle ya da böyle pek umurumda değil.</Content>
+        </Dialog>
+        <Dialog ID="42" Model="롤랑">
+          <Teller>Roland</Teller>
+          <Title>Hizmetkâr</Title>
+          <VoiceFile>ch1_Hook_ep1_roland32</VoiceFile>
+          <Content>O ayrı, bu ayrı.</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+</ScenarioRoot>
